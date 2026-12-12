@@ -1,12 +1,18 @@
-# Japanese vocabulary lesson sources
+# Japanese Vocabulary · 日语常用词汇
 
-Ten kana groups, 9,238 entries, 316 editable sections. Japanese narration with Chinese and English text. The workbook reflects the lesson records in playback order. Reference numbers may restart. Use excel_row or the entry ID for matching.
+**9,238 entries · 10 video lessons · Japanese with Chinese and English translations**
+
+[Download the Excel workbook](https://github.com/zhhwang168/Japanese-Vocabulary-9238/raw/refs/heads/main/Vocabulary.xlsx) · [Watch the series](https://www.youtube.com/playlist?list=PLUjASI3Eo95A) · [Browse the lesson files](lessons)
+
+I started these lessons with an Excel workbook and a VBA button that read each word aloud. Years later, I returned to the unfinished series and completed all ten kana groups, from あ行 to わ行. You can study from the spreadsheet or follow along on YouTube. This repository contains the editable lesson materials. Audio recordings and finished videos are excluded.
+
+**中文使用说明**　全套共 10 集，按假名读音排列，收录 9,238 个词条。点击上方链接下载 Excel 词表，或从下表选择对应的视频。每个单词朗读两遍，再读一遍日语例句，画面同时显示中文和英文翻译。第一集あ行包含 894 个词条。
 
 ## Watch the 10 lessons
 
 [Full YouTube playlist](https://www.youtube.com/playlist?list=PLUjASI3Eo95A) · [How I made the series](https://www.youtube.com/watch?v=Mf0ktUy5mDc)
 
-The recordings are excluded from this repository. You can open [Vocabulary.xlsx](Vocabulary.xlsx) directly and inspect the bilingual cards and timing files without installing any software. The links below are for the finished lessons.
+Choose a row to start studying. Each video reads the word twice and then gives a Japanese example with Chinese and English translations.
 
 | Row | Entries | Sections | Watch on YouTube |
 |---|---:|---:|---|
@@ -21,13 +27,25 @@ The recordings are excluded from this repository. You can open [Vocabulary.xlsx]
 | ら ra |399|14| [Watch lesson 9](https://www.youtube.com/watch?v=VJ2413TY3Dc) |
 | わ wa |128|5| [Watch lesson 10](https://www.youtube.com/watch?v=AcAV0Lx-fXw) |
 
+## Explore the lesson files
+
+Start with [section 001 of the あ row](lessons/a/001). The five cards include 愛 and 藍. Both are read あい. Compare the examples to see which meaning fits.
+
+| File | What to look for |
+|---|---|
+| [Vocabulary.xlsx](Vocabulary.xlsx) | All entries in playback order. Columns A–C give the word, reading and part of speech. D–E give Chinese and English meanings. F–H contain the example and its translations. The reference number in I can repeat. |
+| [lesson.json](lessons/a/001/lesson.json) | Readings, translations, source notes and the matching Excel row. Use the entry ID or `excel_row` to report corrections. |
+| [compositions](lessons/a/001/compositions) | Edit the HTML for each card here. Changing the workbook alone does not rebuild the cards. |
+| [timeline-plan.json](lessons/a/001/timeline-plan.json) | When the word repeats and when the example starts. |
+| [sections.json](sections.json) | Playback order and checksums for all 316 sections. |
+
 ## Rendering with the original audio packs
 
 These commands require the separate original ZIP packs. The supplied script verifies their checksums. To use your own recordings, adapt the manifest and timing first.
 
-Keep audio/ alongside lesson-sources/. The ZIP files contain only the spoken word and sentence tracks used in each section. No voice model is needed. Use Python 3.10+, Node and npm. The original environment used Windows with Microsoft YaHei and Yu Mincho. Install compatible Japanese and Chinese fonts locally and check line wrapping if substituting fonts.
+Place the `audio/` directory next to the repository directory. The ZIP files contain only the spoken word and sentence tracks used in each section. No voice model is needed. Use Python 3.10+, Node and npm. The original environment used Windows with Microsoft YaHei and Yu Mincho. Install compatible Japanese and Chinese fonts locally and check line wrapping if substituting fonts.
 
-Run from lesson-sources:
+Run these commands from the repository root.
 
 ~~~sh
 python prepare.py all --check
@@ -37,10 +55,14 @@ python prepare.py a 1 --render
 
 For one whole row use python prepare.py ka --render. For all sections use python prepare.py all --render. The script extracts recordings, installs the local GSAP asset in each section and calls HyperFrames 0.9.71 at 30 fps. Outputs go to renders/ in section order. Assemble each row in numeric order in your editor. For offline staging pass --gsap followed by the path to an existing gsap.min.js file and omit --render.
 
-## Edit
+## Sources and corrections
 
-Use sections.json for order and audio archive checksums. Each section in lessons/ contains the actual editable HTML scenes, index.html for the audio and scene schedule, lesson.json for text and credits, and timeline-plan.json for timing. To change a card edit its composition HTML. Workbook changes alone do not regenerate the scenes. The two word plays share a recording. Recheck timing when replacing audio.
+The collection combines everyday dictionary entries with selected vocabulary from the *Red Treasure Book* (红宝书) N1 study materials. The N1 label records a reference match. It does not establish official JLPT level or frequency.
 
-## Source review
+- [JMdict / EDRDG](https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project) contributed dictionary material under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Tatoeba](https://tatoeba.org/) examples were obtained through [ManyThings](https://www.manythings.org/anki/). See the individual `lesson.json` records for sentence IDs, contributors and applicable terms, including [CC BY 2.0 France](https://creativecommons.org/licenses/by/2.0/fr/).
+- Some translations and examples were written or revised with AI assistance. Some early records lack detailed attribution. Check the relevant terms before reusing individual materials. No single license covers this entire collection.
 
-These are editable lesson sources. They include material from the Red Treasure Book N1 reference, dictionary contributions including JMdict / EDRDG (CC BY-SA 4.0), and Tatoeba via ManyThings (see per-entry credits and terms in lesson.json). Some early entries lack field-level attribution. Generated translations and readings may need corrections. Source association is not an official JLPT classification. No blanket license is granted. Review text sources and voice redistribution permissions before publication.
+If you spot a mistake, [open an issue](https://github.com/zhhwang168/Japanese-Vocabulary-9238/issues/new) with the word, Excel row, suggested correction and a source or video timestamp.
+
+如发现读音、词义或例句有误，请在 Issues 中注明单词、Excel 行号、修改建议及参考来源或视频时间点。
