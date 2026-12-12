@@ -1,0 +1,305 @@
+{
+ "duration": 186.66666666666669,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "煩わしい",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5947083333333334,
+   "example_start": 2.9894166666666666,
+   "example_duration": 1.5517083333333332
+  },
+  {
+   "id": "word02",
+   "word": "煩わす",
+   "start": 5.5,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.3947083333333332,
+   "example_start": 2.5894166666666667,
+   "example_duration": 2.748125
+  },
+  {
+   "id": "word03",
+   "word": "忘れ形見",
+   "start": 11.5,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5924166666666668,
+   "example_start": 2.984833333333334,
+   "example_duration": 3.3215
+  },
+  {
+   "id": "word04",
+   "word": "忘れっぽい",
+   "start": 18.46666666666667,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.5029166666666667,
+   "example_start": 2.8058333333333336,
+   "example_duration": 3.151708333333333
+  },
+  {
+   "id": "word05",
+   "word": "忘れ物",
+   "start": 25.1,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4882083333333334,
+   "example_start": 2.7764166666666665,
+   "example_duration": 2.3029166666666665
+  },
+  {
+   "id": "word06",
+   "word": "忘れる",
+   "start": 30.833333333333336,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3469166666666668,
+   "example_start": 2.4938333333333333,
+   "example_duration": 3.5552916666666667
+  },
+  {
+   "id": "word07",
+   "word": "綿",
+   "start": 37.53333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1025416666666668,
+   "example_start": 2.0050833333333333,
+   "example_duration": 2.0858333333333334
+  },
+  {
+   "id": "word08",
+   "word": "話題",
+   "start": 43.03333333333334,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.2365,
+   "example_start": 2.273,
+   "example_duration": 4.153708333333333
+  },
+  {
+   "id": "word09",
+   "word": "蟠り",
+   "start": 50.13333333333334,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.342625,
+   "example_start": 2.48525,
+   "example_duration": 2.369666666666667
+  },
+  {
+   "id": "word10",
+   "word": "蟠る",
+   "start": 55.66666666666667,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.3855,
+   "example_start": 2.571,
+   "example_duration": 3.25475
+  },
+  {
+   "id": "word11",
+   "word": "私",
+   "start": 62.16666666666667,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.292875,
+   "example_start": 2.3857500000000003,
+   "example_duration": 3.63425
+  },
+  {
+   "id": "word12",
+   "word": "私",
+   "start": 68.86666666666667,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.1728333333333334,
+   "example_start": 2.1456666666666666,
+   "example_duration": 3.1803333333333335
+  },
+  {
+   "id": "word13",
+   "word": "渡す",
+   "start": 74.86666666666667,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.19525,
+   "example_start": 2.1905,
+   "example_duration": 3.2710833333333333
+  },
+  {
+   "id": "word14",
+   "word": "渡り",
+   "start": 81.00000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.4760416666666667
+  },
+  {
+   "id": "word15",
+   "word": "渡り鳥",
+   "start": 86.50000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3388333333333333,
+   "example_start": 2.477666666666667,
+   "example_duration": 2.1754166666666666
+  },
+  {
+   "id": "word16",
+   "word": "渡る",
+   "start": 92.00000000000001,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.046791666666667
+  },
+  {
+   "id": "word17",
+   "word": "わっしょい",
+   "start": 98.73333333333335,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1877083333333334,
+   "example_start": 2.1754166666666666,
+   "example_duration": 2.69175
+  },
+  {
+   "id": "word18",
+   "word": "罠",
+   "start": 104.26666666666668,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.8771666666666667
+  },
+  {
+   "id": "word19",
+   "word": "鰐",
+   "start": 110.83333333333334,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0345416666666667,
+   "example_start": 1.8690833333333332,
+   "example_duration": 3.0290833333333333
+  },
+  {
+   "id": "word20",
+   "word": "詫び",
+   "start": 116.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0534166666666667,
+   "example_start": 1.9068333333333332,
+   "example_duration": 2.872
+  },
+  {
+   "id": "word21",
+   "word": "侘しい",
+   "start": 121.9,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.443625,
+   "example_start": 2.68725,
+   "example_duration": 3.5260833333333332
+  },
+  {
+   "id": "word22",
+   "word": "詫びる",
+   "start": 128.76666666666668,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.62575
+  },
+  {
+   "id": "word23",
+   "word": "和風",
+   "start": 136.0666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.208125,
+   "example_start": 2.21625,
+   "example_duration": 1.392
+  },
+  {
+   "id": "word24",
+   "word": "和服",
+   "start": 141.5666666666667,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.1877916666666666,
+   "example_start": 2.1755833333333334,
+   "example_duration": 4.358125
+  },
+  {
+   "id": "word25",
+   "word": "和平",
+   "start": 148.76666666666668,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2532916666666667,
+   "example_start": 2.306583333333333,
+   "example_duration": 4.064958333333333
+  },
+  {
+   "id": "word26",
+   "word": "喚く",
+   "start": 155.8,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2009166666666666,
+   "example_start": 2.2018333333333335,
+   "example_duration": 3.6879583333333334
+  },
+  {
+   "id": "word27",
+   "word": "藁",
+   "start": 162.36666666666667,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0085416666666667,
+   "example_start": 1.8170833333333332,
+   "example_duration": 3.1570416666666667
+  },
+  {
+   "id": "word28",
+   "word": "笑い",
+   "start": 168.0,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0835416666666666,
+   "example_start": 1.9670833333333335,
+   "example_duration": 3.7348333333333334
+  },
+  {
+   "id": "word29",
+   "word": "笑い種",
+   "start": 174.36666666666667,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 2.847916666666667
+  },
+  {
+   "id": "word30",
+   "word": "笑いこける",
+   "start": 180.36666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.448375,
+   "example_start": 2.69675,
+   "example_duration": 2.922
+  }
+ ]
+}

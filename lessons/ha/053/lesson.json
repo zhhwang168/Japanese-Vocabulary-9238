@@ -1,0 +1,1723 @@
+[
+ {
+  "excel_row": 6981,
+  "word": "呆然",
+  "reading": "ぼうぜん",
+  "pos": "形動",
+  "meaning_zh": "茫然",
+  "meaning_en": "dumbfounded; overcome with surprise; in blank amazement; in a daze",
+  "example_ja": "驚いて呆然とする。",
+  "example_zh": "惊讶得目瞪口呆。",
+  "example_en": "To be stunned with surprise.",
+  "no": "6980",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1515610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2792"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6981,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06980",
+  "section": "は行",
+  "section_index": 1561,
+  "section_total": 1827,
+  "global_index": 1561,
+  "global_total": 1827,
+  "global_counter": "ぼ · 1561 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2792"
+  ],
+  "pdf_numbers": [
+   2792
+  ],
+  "pdf_pages": [
+   267
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2792"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おどろいてぼうぜんとする。",
+  "display_word": "呆然",
+  "voice_word": "ぼうぜん。",
+  "voice_example": "驚いて呆然とする。"
+ },
+ {
+  "excel_row": 6982,
+  "word": "包装",
+  "reading": "ほうそう",
+  "pos": "名，サ変",
+  "meaning_zh": "包装、收拾行李；外包装",
+  "meaning_en": "packing; wrapping",
+  "example_ja": "これらの贈り物をいっしょに包装してください。",
+  "example_zh": "请把这些礼物一起包装好。",
+  "example_en": "Please wrap these gifts up together.",
+  "no": "6981",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #55141 (CK) & #217831 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1515510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06981",
+  "section": "は行",
+  "section_index": 1562,
+  "section_total": 1827,
+  "global_index": 1562,
+  "global_total": 1827,
+  "global_counter": "ほ · 1562 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "これらのおくりものをいっしょにほうそうしてください。",
+  "display_word": "包装",
+  "voice_word": "ほうそう。",
+  "voice_example": "これらの贈り物をいっしょに包装してください。"
+ },
+ {
+  "excel_row": 6983,
+  "word": "放送",
+  "reading": "ほうそう",
+  "pos": "名，サ変",
+  "meaning_zh": "广播、播放",
+  "meaning_en": "broadcasting; broadcast; program; announcement",
+  "example_ja": "あのテレビ局は映画だけを放送しているんだ。",
+  "example_zh": "那家电视台只播放电影。",
+  "example_en": "That TV station only broadcasts movies.",
+  "no": "6982",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #68665 (CM) & #231298 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06982",
+  "section": "は行",
+  "section_index": 1563,
+  "section_total": 1827,
+  "global_index": 1563,
+  "global_total": 1827,
+  "global_counter": "ほ · 1563 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あのてれびきょくはえいがだけをほうそうしているんだ。",
+  "display_word": "放送",
+  "voice_word": "ほうそう。",
+  "voice_example": "あのテレビ局は映画だけを放送しているんだ。"
+ },
+ {
+  "excel_row": 6984,
+  "word": "暴走",
+  "reading": "ぼうそう",
+  "pos": "名，サ変",
+  "meaning_zh": "狂奔；（无驾驶员的车辆）失控乱跑；冒进、鲁莽从事",
+  "meaning_en": "acting rashly; running wildly; behaving recklessly; rampaging; runaway (process); reckless baserunning",
+  "example_ja": "彼は危険な運転で暴走した。",
+  "example_zh": "他因危险驾驶而失控。",
+  "example_en": "He went on a rampage due to dangerous driving.",
+  "no": "6983",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1519480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06983",
+  "section": "は行",
+  "section_index": 1564,
+  "section_total": 1827,
+  "global_index": 1564,
+  "global_total": 1827,
+  "global_counter": "ぼ · 1564 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはきけんなうんてんでぼうそうした。",
+  "display_word": "暴走",
+  "voice_word": "ぼうそう。",
+  "voice_example": "彼は危険な運転で暴走した。"
+ },
+ {
+  "excel_row": 6985,
+  "word": "法則",
+  "reading": "ほうそく",
+  "pos": "名",
+  "meaning_zh": "法规、规律",
+  "meaning_en": "law; rule",
+  "example_ja": "自然の法則には逆らえない。",
+  "example_zh": "无法违背自然法则。",
+  "example_en": "You can't go against the laws of nature.",
+  "no": "6984",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #264459 (CK) & #150098 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1517380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06984",
+  "section": "は行",
+  "section_index": 1565,
+  "section_total": 1827,
+  "global_index": 1565,
+  "global_total": 1827,
+  "global_counter": "ほ · 1565 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しぜんのほうそくにはさからえない。",
+  "display_word": "法則",
+  "voice_word": "ほうそく。",
+  "voice_example": "自然の法則には逆らえない。"
+ },
+ {
+  "excel_row": 6986,
+  "word": "包帯",
+  "reading": "ほうたい",
+  "pos": "名",
+  "meaning_zh": "绷带",
+  "meaning_en": "bandage; dressing",
+  "example_ja": "傷に包帯を巻いてあげるよ。",
+  "example_zh": "我来给你包扎伤口吧。",
+  "example_en": "Let me bandage your wounds.",
+  "no": "6985",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #12074941 (CK) & #12460921 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1603360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06985",
+  "section": "は行",
+  "section_index": 1566,
+  "section_total": 1827,
+  "global_index": 1566,
+  "global_total": 1827,
+  "global_counter": "ほ · 1566 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きずにほうたいをまいてあげるよ。",
+  "display_word": "包帯",
+  "voice_word": "ほうたい。",
+  "voice_example": "傷に包帯を巻いてあげるよ。"
+ },
+ {
+  "excel_row": 6987,
+  "word": "放題",
+  "reading": "ほうだい",
+  "pos": "接尾",
+  "meaning_zh": "接在词后，表示自由地、无限制地、随心所欲",
+  "meaning_en": "(doing) as one pleases; to one's heart's content; letting (something) go unchecked; leaving uncontrolled; leaving (something) to take its own course",
+  "example_ja": "彼女はやりたい放題にやるに違いない。",
+  "example_zh": "她肯定会随心所欲地做她想做的事。",
+  "example_en": "She must have everything her own way.",
+  "no": "6986",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #312786 (CK) & #1254617 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06986",
+  "section": "は行",
+  "section_index": 1567,
+  "section_total": 1827,
+  "global_index": 1567,
+  "global_total": 1827,
+  "global_counter": "ほ · 1567 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはやりたいほうだいにやるにちがいない。",
+  "display_word": "放題",
+  "voice_word": "ほうだい。",
+  "voice_example": "彼女はやりたい放題にやるに違いない。"
+ },
+ {
+  "excel_row": 6988,
+  "word": "膨大",
+  "reading": "ぼうだい",
+  "pos": "名，サ変",
+  "meaning_zh": "庞大",
+  "meaning_en": "huge; vast; enormous; colossal; extensive; large; swelling; expansion",
+  "example_ja": "辞書の編纂には膨大な時間がかかる。",
+  "example_zh": "编纂词典需要耗费大量时间。",
+  "example_en": "Compiling a dictionary demands an enormous amount of time.",
+  "no": "6987",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #264908 (Eldad) & #2418232 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1603660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06987",
+  "section": "は行",
+  "section_index": 1568,
+  "section_total": 1827,
+  "global_index": 1568,
+  "global_total": 1827,
+  "global_counter": "ぼ · 1568 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じしょのへんさんにはぼうだいなじかんがかかる。",
+  "display_word": "膨大",
+  "voice_word": "ぼうだい。",
+  "voice_example": "辞書の編纂には膨大な時間がかかる。"
+ },
+ {
+  "excel_row": 6989,
+  "word": "砲弾",
+  "reading": "ほうだん",
+  "pos": "名",
+  "meaning_zh": "炮弹",
+  "meaning_en": "shell; cannonball",
+  "example_ja": "砲弾が壁を貫いて爆発した。",
+  "example_zh": "炮弹穿透了墙壁并爆炸。",
+  "example_en": "The shell pierced the wall and exploded.",
+  "no": "6988",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1517620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06988",
+  "section": "は行",
+  "section_index": 1569,
+  "section_total": 1827,
+  "global_index": 1569,
+  "global_total": 1827,
+  "global_counter": "ほ · 1569 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ほうだんがかべをつらぬいてばくはつした。",
+  "display_word": "砲弾",
+  "voice_word": "ほうだん。",
+  "voice_example": "砲弾が壁を貫いて爆発した。"
+ },
+ {
+  "excel_row": 6990,
+  "word": "報知",
+  "reading": "ほうち",
+  "pos": "名，サ変",
+  "meaning_zh": "报告、报知",
+  "meaning_en": "information; news; intelligence",
+  "example_ja": "事故を報知する。",
+  "example_zh": "报告事故。",
+  "example_en": "Report an accident.",
+  "no": "6989",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1515720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2794"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6990,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06989",
+  "section": "は行",
+  "section_index": 1570,
+  "section_total": 1827,
+  "global_index": 1570,
+  "global_total": 1827,
+  "global_counter": "ほ · 1570 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2794"
+  ],
+  "pdf_numbers": [
+   2794
+  ],
+  "pdf_pages": [
+   267
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2794"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じこをほうちする。",
+  "display_word": "報知",
+  "voice_word": "ほうち。",
+  "voice_example": "事故を報知する。"
+ },
+ {
+  "excel_row": 6991,
+  "word": "放置",
+  "reading": "ほうち",
+  "pos": "名，サ変",
+  "meaning_zh": "放置、置之不理",
+  "meaning_en": "leaving as is; leaving alone; leaving unattended; neglecting; abandoning",
+  "example_ja": "自転車を放置する。",
+  "example_zh": "把自行车丢在那里不管。",
+  "example_en": "Leave the bicycle there unattended.",
+  "no": "6990",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2793"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6991,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06990",
+  "section": "は行",
+  "section_index": 1571,
+  "section_total": 1827,
+  "global_index": 1571,
+  "global_total": 1827,
+  "global_counter": "ほ · 1571 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2793"
+  ],
+  "pdf_numbers": [
+   2793
+  ],
+  "pdf_pages": [
+   267
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2793"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じてんしゃをほうちする。",
+  "display_word": "放置",
+  "voice_word": "ほうち。",
+  "voice_example": "自転車を放置する。"
+ },
+ {
+  "excel_row": 6992,
+  "word": "放逐",
+  "reading": "ほうちく",
+  "pos": "名，サ変",
+  "meaning_zh": "放逐、流放",
+  "meaning_en": "expulsion; ousting; ejection; dismissal; banishment",
+  "example_ja": "彼は政治的理由で国外に放逐された。",
+  "example_zh": "他因政治原因被流放到国外。",
+  "example_en": "He was exiled abroad for political reasons.",
+  "no": "6991",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06991",
+  "section": "は行",
+  "section_index": 1572,
+  "section_total": 1827,
+  "global_index": 1572,
+  "global_total": 1827,
+  "global_counter": "ほ · 1572 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはせいじてきりゆうでこくがいにほうちくされた。",
+  "display_word": "放逐",
+  "voice_word": "ほうちく。",
+  "voice_example": "彼は政治的理由で国外に放逐された。"
+ },
+ {
+  "excel_row": 6993,
+  "word": "包丁",
+  "reading": "ほうちょう",
+  "pos": "名",
+  "meaning_zh": "菜刀",
+  "meaning_en": "kitchen knife; cooking; food",
+  "example_ja": "この包丁は、肉を切るときに使用されるものだ。",
+  "example_zh": "这把刀是用来切肉的。",
+  "example_en": "This knife is used to cut meat.",
+  "no": "6992",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #60760 (CK) & #9946626 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1515530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06992",
+  "section": "は行",
+  "section_index": 1573,
+  "section_total": 1827,
+  "global_index": 1573,
+  "global_total": 1827,
+  "global_counter": "ほ · 1573 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このほうちょうは、にくをきるときにしようされるものだ。",
+  "display_word": "包丁",
+  "voice_word": "ほうちょう。",
+  "voice_example": "この包丁は、肉を切るときに使用されるものだ。"
+ },
+ {
+  "excel_row": 6994,
+  "word": "傍聴",
+  "reading": "ぼうちょう",
+  "pos": "名，サ変",
+  "meaning_zh": "旁听",
+  "meaning_en": "listening (to a lecture, hearing, parliament session, etc.); attending (without participating); sitting in (e.g. on a meeting); observing",
+  "example_ja": "裁判の傍聴には身分証が必要だ。",
+  "example_zh": "旁听审判需要身份证明。",
+  "example_en": "Identification is required to attend the trial as an observer.",
+  "no": "6993",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1518940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06993",
+  "section": "は行",
+  "section_index": 1574,
+  "section_total": 1827,
+  "global_index": 1574,
+  "global_total": 1827,
+  "global_counter": "ぼ · 1574 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいばんのぼうちょうにはみぶんしょうがひつようだ。",
+  "display_word": "傍聴",
+  "voice_word": "ぼうちょう。",
+  "voice_example": "裁判の傍聴には身分証が必要だ。"
+ },
+ {
+  "excel_row": 6995,
+  "word": "膨張",
+  "reading": "ぼうちょう",
+  "pos": "名，サ変",
+  "meaning_zh": "膨胀；增加",
+  "meaning_en": "expansion; swelling; increase; growth",
+  "example_ja": "気体が熱で膨張する。",
+  "example_zh": "气体受热膨胀。",
+  "example_en": "Gas expands when heated.",
+  "no": "6994",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1520010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2795"
+    ],
+    "match_kind": [
+     "related vocabulary"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6995,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06994",
+  "section": "は行",
+  "section_index": 1575,
+  "section_total": 1827,
+  "global_index": 1575,
+  "global_total": 1827,
+  "global_counter": "ぼ · 1575 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2795"
+  ],
+  "pdf_numbers": [
+   2795
+  ],
+  "pdf_pages": [
+   267
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2795"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "related vocabulary"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きたいがねつでぼうちょうする。",
+  "display_word": "膨張",
+  "voice_word": "ぼうちょう。",
+  "voice_example": "気体が熱で膨張する。"
+ },
+ {
+  "excel_row": 6996,
+  "word": "放っておく",
+  "reading": "ほうっておく",
+  "pos": "他五",
+  "meaning_zh": "放置、不加以处理",
+  "meaning_en": "to leave alone; to leave as is; to ignore; to neglect",
+  "example_ja": "その問題は放っておくと悪化する。",
+  "example_zh": "如果不处理那个问题，情况会恶化。",
+  "example_en": "If left alone, that problem will worsen.",
+  "no": "6995",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1907980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06995",
+  "section": "は行",
+  "section_index": 1576,
+  "section_total": 1827,
+  "global_index": 1576,
+  "global_total": 1827,
+  "global_counter": "ほ · 1576 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのもんだいはほうっておくとあっかする。",
+  "display_word": "放っておく",
+  "voice_word": "ほうっておく。",
+  "voice_example": "その問題は放っておくと悪化する。"
+ },
+ {
+  "excel_row": 6997,
+  "word": "法廷",
+  "reading": "ほうてい",
+  "pos": "名",
+  "meaning_zh": "法庭",
+  "meaning_en": "court (of law); courtroom",
+  "example_ja": "法廷に出頭する。",
+  "example_zh": "出庭。",
+  "example_en": "To appear in court.",
+  "no": "6996",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1517400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2797"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6997,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06996",
+  "section": "は行",
+  "section_index": 1577,
+  "section_total": 1827,
+  "global_index": 1577,
+  "global_total": 1827,
+  "global_counter": "ほ · 1577 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2797"
+  ],
+  "pdf_numbers": [
+   2797
+  ],
+  "pdf_pages": [
+   267
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2797"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ほうていにしゅっとうする。",
+  "display_word": "法廷",
+  "voice_word": "ほうてい。",
+  "voice_example": "法廷に出頭する。"
+ },
+ {
+  "excel_row": 6998,
+  "word": "報道",
+  "reading": "ほうどう",
+  "pos": "名，サ変",
+  "meaning_zh": "报道",
+  "meaning_en": "report (of news); reporting; news; information; (media) coverage",
+  "example_ja": "一部の新聞はそのニュースを歪めて報道した。",
+  "example_zh": "一些报纸歪曲报道了那条新闻。",
+  "example_en": "Some newspapers distorted the news.",
+  "no": "6997",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #27234 (CK) & #190078 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1515730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06997",
+  "section": "は行",
+  "section_index": 1578,
+  "section_total": 1827,
+  "global_index": 1578,
+  "global_total": 1827,
+  "global_counter": "ほ · 1578 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いちぶのしんぶんはそのにゅーすをゆがめてほうどうした。",
+  "display_word": "報道",
+  "voice_word": "ほうどう。",
+  "voice_example": "一部の新聞はそのニュースを歪めて報道した。"
+ },
+ {
+  "excel_row": 6999,
+  "word": "暴騰",
+  "reading": "ぼうとう",
+  "pos": "名，サ変",
+  "meaning_zh": "暴涨",
+  "meaning_en": "sudden rise; sharp rise; boom; skyrocketing",
+  "example_ja": "株価が暴騰する。",
+  "example_zh": "股价暴涨。",
+  "example_en": "Stock prices surged.",
+  "no": "6998",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1519510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2799"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6999,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06998",
+  "section": "は行",
+  "section_index": 1579,
+  "section_total": 1827,
+  "global_index": 1579,
+  "global_total": 1827,
+  "global_counter": "ぼ · 1579 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2799"
+  ],
+  "pdf_numbers": [
+   2799
+  ],
+  "pdf_pages": [
+   267
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2799"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぶかがぼうとうする。",
+  "display_word": "暴騰",
+  "voice_word": "ぼうとう。",
+  "voice_example": "株価が暴騰する。"
+ },
+ {
+  "excel_row": 7000,
+  "word": "冒頭",
+  "reading": "ぼうとう",
+  "pos": "名",
+  "meaning_zh": "文章等的开头；开始",
+  "meaning_en": "beginning; opening; start; outset",
+  "example_ja": "小説の冒頭文",
+  "example_zh": "小说的开头段落",
+  "example_en": "The opening paragraph of a novel.",
+  "no": "6999",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1519860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2798"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7000,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06999",
+  "section": "は行",
+  "section_index": 1580,
+  "section_total": 1827,
+  "global_index": 1580,
+  "global_total": 1827,
+  "global_counter": "ぼ · 1580 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2798"
+  ],
+  "pdf_numbers": [
+   2798
+  ],
+  "pdf_pages": [
+   267
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2798"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しょうせつのぼうとうぶん",
+  "display_word": "冒頭",
+  "voice_word": "ぼうとう。",
+  "voice_example": "小説の冒頭文"
+ },
+ {
+  "excel_row": 7001,
+  "word": "放任",
+  "reading": "ほうにん",
+  "pos": "名，サ変",
+  "meaning_zh": "放任",
+  "meaning_en": "noninterference; leaving something to take its own course; giving someone a free hand with something",
+  "example_ja": "親は子供を放任して育てた。",
+  "example_zh": "父母放任地养育了孩子。",
+  "example_en": "The parents raised the child with noninterference.",
+  "no": "7000",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07000",
+  "section": "は行",
+  "section_index": 1581,
+  "section_total": 1827,
+  "global_index": 1581,
+  "global_total": 1827,
+  "global_counter": "ほ · 1581 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おやはこどもをほうにんしてそだてた。",
+  "display_word": "放任",
+  "voice_word": "ほうにん。",
+  "voice_example": "親は子供を放任して育てた。"
+ },
+ {
+  "excel_row": 7002,
+  "word": "豊年",
+  "reading": "ほうねん",
+  "pos": "名",
+  "meaning_zh": "丰年",
+  "meaning_en": "fruitful year",
+  "example_ja": "豊年になると、皆で祝う。",
+  "example_zh": "丰年时，大家会一起庆祝。",
+  "example_en": "When there is a fruitful year, everyone celebrates together.",
+  "no": "7001",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1518170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07001",
+  "section": "は行",
+  "section_index": 1582,
+  "section_total": 1827,
+  "global_index": 1582,
+  "global_total": 1827,
+  "global_counter": "ほ · 1582 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ほうねんになると、みなでいわう。",
+  "display_word": "豊年",
+  "voice_word": "ほうねん。",
+  "voice_example": "豊年になると、皆で祝う。"
+ },
+ {
+  "excel_row": 7003,
+  "word": "奉納",
+  "reading": "ほうのう",
+  "pos": "名，サ変",
+  "meaning_zh": "（向神佛）奉献、献纳；祭祀神佛时举行的比赛",
+  "meaning_en": "dedication; offering; presentation; oblation",
+  "example_ja": "絵馬を神社に奉納した。",
+  "example_zh": "在神社奉献了绘马。",
+  "example_en": "He dedicated an ema at the shrine.",
+  "no": "7002",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07002",
+  "section": "は行",
+  "section_index": 1583,
+  "section_total": 1827,
+  "global_index": 1583,
+  "global_total": 1827,
+  "global_counter": "ほ · 1583 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "えまをじんじゃにほうのうした。",
+  "display_word": "奉納",
+  "voice_word": "ほうのう。",
+  "voice_example": "絵馬を神社に奉納した。"
+ },
+ {
+  "excel_row": 7004,
+  "word": "防波堤",
+  "reading": "ぼうはてい",
+  "pos": "名",
+  "meaning_zh": "防波堤",
+  "meaning_en": "breakwater; mole; seawall; bulwark; shield (e.g. against critcism); protective barrier; measure",
+  "example_ja": "港には高い防波堤がある。",
+  "example_zh": "港口有一座高高的防波堤。",
+  "example_en": "There is a high breakwater in the harbor.",
+  "no": "7003",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1520560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07003",
+  "section": "は行",
+  "section_index": 1584,
+  "section_total": 1827,
+  "global_index": 1584,
+  "global_total": 1827,
+  "global_counter": "ぼ · 1584 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みなとにはたかいぼうはていがある。",
+  "display_word": "防波堤",
+  "voice_word": "ぼうはてい。",
+  "voice_example": "港には高い防波堤がある。"
+ },
+ {
+  "excel_row": 7005,
+  "word": "褒美",
+  "reading": "ほうび",
+  "pos": "名",
+  "meaning_zh": "奖品",
+  "meaning_en": "reward; prize",
+  "example_ja": "褒美にノートパソコンを買ってあげる。",
+  "example_zh": "作为奖品买给他一台笔记本电脑。",
+  "example_en": "To buy him a laptop as a reward.",
+  "no": "7004",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1518050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2801"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7005,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07004",
+  "section": "は行",
+  "section_index": 1585,
+  "section_total": 1827,
+  "global_index": 1585,
+  "global_total": 1827,
+  "global_counter": "ほ · 1585 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2801"
+  ],
+  "pdf_numbers": [
+   2801
+  ],
+  "pdf_pages": [
+   267
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2801"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ほうびにのーとぱそこんをかってあげる。",
+  "display_word": "褒美",
+  "voice_word": "ほうび。",
+  "voice_example": "褒美にノートパソコンを買ってあげる。"
+ },
+ {
+  "excel_row": 7006,
+  "word": "抱負",
+  "reading": "ほうふ",
+  "pos": "名",
+  "meaning_zh": "抱负",
+  "meaning_en": "aspiration; ambition; plan; hopes; wishes",
+  "example_ja": "連年、禁煙の誓いは、新年の抱負ランキングのトップ10にランクインしている。",
+  "example_zh": "多年来，戒烟的誓言一直位居新年愿望排行榜的前十名。",
+  "example_en": "The pledge to stop smoking cigarettes ranks among the top ten New Year's resolutions year after year.",
+  "no": "7005",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3754734 (patgfisher) & #8750568 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07005",
+  "section": "は行",
+  "section_index": 1586,
+  "section_total": 1827,
+  "global_index": 1586,
+  "global_total": 1827,
+  "global_counter": "ほ · 1586 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "れんねん、きんえんのちかいは、しんねんのほうふらんきんぐのとっぷ10にらんくいんしている。",
+  "display_word": "抱負",
+  "voice_word": "ほうふ。",
+  "voice_example": "連年、禁煙の誓いは、新年の抱負ランキングのトップ10にランクインしている。"
+ },
+ {
+  "excel_row": 7007,
+  "word": "豊富",
+  "reading": "ほうふ",
+  "pos": "名，形動",
+  "meaning_zh": "丰富",
+  "meaning_en": "abundant; plentiful; rich; ample",
+  "example_ja": "卵にはタンパク質が豊富に含まれているんですか？",
+  "example_zh": "鸡蛋里含有丰富的蛋白质吗？",
+  "example_en": "Are eggs a good source of protein?",
+  "no": "7006",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4744158 (CK) & #8777264 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1518180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07006",
+  "section": "は行",
+  "section_index": 1587,
+  "section_total": 1827,
+  "global_index": 1587,
+  "global_total": 1827,
+  "global_counter": "ほ · 1587 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たまごにはたんぱくしつがほうふにふくまれているんですか？",
+  "display_word": "豊富",
+  "voice_word": "ほうふ。",
+  "voice_example": "卵にはタンパク質が豊富に含まれているんですか？"
+ },
+ {
+  "excel_row": 7008,
+  "word": "暴風",
+  "reading": "ぼうふう",
+  "pos": "名",
+  "meaning_zh": "暴风",
+  "meaning_en": "storm; windstorm; gale",
+  "example_ja": "暴風が吹き荒れた夜だった。",
+  "example_zh": "那是一个暴风肆虐的夜晚。",
+  "example_en": "It was a night when a storm raged.",
+  "no": "7007",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1519540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07007",
+  "section": "は行",
+  "section_index": 1588,
+  "section_total": 1827,
+  "global_index": 1588,
+  "global_total": 1827,
+  "global_counter": "ぼ · 1588 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぼうふうがふきあれたよるだった。",
+  "display_word": "暴風",
+  "voice_word": "ぼうふう。",
+  "voice_example": "暴風が吹き荒れた夜だった。"
+ },
+ {
+  "excel_row": 7009,
+  "word": "報復",
+  "reading": "ほうふく",
+  "pos": "名，サ変",
+  "meaning_zh": "报复",
+  "meaning_en": "retaliation; revenge; reprisal; retribution; retorsion; retortion",
+  "example_ja": "彼らは攻撃への報復を計画した。",
+  "example_zh": "他们计划对那次攻击进行报复。",
+  "example_en": "They planned retaliation for the attack.",
+  "no": "7008",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1515760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-07008",
+  "section": "は行",
+  "section_index": 1589,
+  "section_total": 1827,
+  "global_index": 1589,
+  "global_total": 1827,
+  "global_counter": "ほ · 1589 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれらはこうげきへのほうふくをけいかくした。",
+  "display_word": "報復",
+  "voice_word": "ほうふく。",
+  "voice_example": "彼らは攻撃への報復を計画した。"
+ },
+ {
+  "excel_row": 7010,
+  "word": "彷彿",
+  "reading": "ほうふつ",
+  "pos": "名，サ変，形動",
+  "meaning_zh": "相似；浮现；模糊、隐约可见",
+  "meaning_en": "(bearing a) close resemblance; vivid reminder (e.g. of the past); dim; faint; vague; blurred",
+  "example_ja": "その景色は幼い頃の彷彿を呼んだ。",
+  "example_zh": "那景色唤起了童年的相似回忆。",
+  "example_en": "That scenery evoked a vivid reminder of childhood.",
+  "no": "7009",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1566710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07009",
+  "section": "は行",
+  "section_index": 1590,
+  "section_total": 1827,
+  "global_index": 1590,
+  "global_total": 1827,
+  "global_counter": "ほ · 1590 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのけしきはおさないころのほうふつをよんだ。",
+  "display_word": "彷彿",
+  "voice_word": "ほうふつ。",
+  "voice_example": "その景色は幼い頃の彷彿を呼んだ。"
+ }
+]

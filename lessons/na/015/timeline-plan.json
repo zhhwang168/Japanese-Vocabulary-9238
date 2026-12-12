@@ -1,0 +1,305 @@
+{
+ "duration": 179.43333333333337,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "寝癖",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2137083333333334,
+   "example_start": 2.2274166666666666,
+   "example_duration": 1.4375833333333334
+  },
+  {
+   "id": "word02",
+   "word": "猫",
+   "start": 5.5,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1686666666666667,
+   "example_start": 2.1373333333333333,
+   "example_duration": 3.562333333333333
+  },
+  {
+   "id": "word03",
+   "word": "猫舌",
+   "start": 11.866666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.431625,
+   "example_start": 2.66325,
+   "example_duration": 2.05975
+  },
+  {
+   "id": "word04",
+   "word": "根こそぎ",
+   "start": 17.366666666666667,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.3827083333333334,
+   "example_start": 2.565416666666667,
+   "example_duration": 2.476
+  },
+  {
+   "id": "word05",
+   "word": "寝言",
+   "start": 23.066666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2438333333333333,
+   "example_start": 2.2876666666666665,
+   "example_duration": 2.51825
+  },
+  {
+   "id": "word06",
+   "word": "値頃",
+   "start": 28.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.249625,
+   "example_start": 2.2992500000000002,
+   "example_duration": 2.146166666666667
+  },
+  {
+   "id": "word07",
+   "word": "寝転ぶ",
+   "start": 34.06666666666666,
+   "duration": 9.6,
+   "word_first": 0.3,
+   "word_second": 1.3755833333333334,
+   "example_start": 2.5511666666666666,
+   "example_duration": 6.381708333333333
+  },
+  {
+   "id": "word08",
+   "word": "値下げ",
+   "start": 43.666666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2145833333333333,
+   "example_start": 2.2291666666666665,
+   "example_duration": 2.10975
+  },
+  {
+   "id": "word09",
+   "word": "根差す",
+   "start": 49.166666666666664,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.089625,
+   "example_start": 1.97925,
+   "example_duration": 3.46575
+  },
+  {
+   "id": "word10",
+   "word": "螺子",
+   "start": 55.266666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0865833333333332,
+   "example_start": 1.9731666666666667,
+   "example_duration": 1.8704166666666666
+  },
+  {
+   "id": "word11",
+   "word": "ねじ回し",
+   "start": 60.766666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5581666666666667,
+   "example_start": 2.9163333333333337,
+   "example_duration": 1.6764583333333334
+  },
+  {
+   "id": "word12",
+   "word": "捩じれる",
+   "start": 66.26666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.30225,
+   "example_start": 2.4045,
+   "example_duration": 1.1580833333333334
+  },
+  {
+   "id": "word13",
+   "word": "拗ける",
+   "start": 71.76666666666667,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.290125,
+   "example_start": 2.38025,
+   "example_duration": 3.6659166666666665
+  },
+  {
+   "id": "word14",
+   "word": "捻じ込む",
+   "start": 78.46666666666667,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3657083333333333,
+   "example_start": 2.531416666666667,
+   "example_duration": 2.3507083333333334
+  },
+  {
+   "id": "word15",
+   "word": "捻じ曲げる",
+   "start": 84.0,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.56275,
+   "example_start": 2.9255,
+   "example_duration": 2.589541666666667
+  },
+  {
+   "id": "word16",
+   "word": "捻る，捩る",
+   "start": 90.16666666666667,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1604583333333334,
+   "example_start": 2.1209166666666666,
+   "example_duration": 2.7897083333333335
+  },
+  {
+   "id": "word17",
+   "word": "捻じれる，捩じれる",
+   "start": 95.73333333333333,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.30225,
+   "example_start": 2.4045,
+   "example_duration": 2.5940416666666666
+  },
+  {
+   "id": "word18",
+   "word": "鼠",
+   "start": 101.4,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1822083333333333,
+   "example_start": 2.164416666666667,
+   "example_duration": 2.849375
+  },
+  {
+   "id": "word19",
+   "word": "ねた",
+   "start": 107.06666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0366666666666666,
+   "example_start": 1.8733333333333335,
+   "example_duration": 2.2105
+  },
+  {
+   "id": "word20",
+   "word": "寝たきり",
+   "start": 112.56666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3227916666666666,
+   "example_start": 2.4455833333333334,
+   "example_duration": 2.0713333333333335
+  },
+  {
+   "id": "word21",
+   "word": "妬ましい",
+   "start": 118.06666666666668,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.527625,
+   "example_start": 2.8552500000000003,
+   "example_duration": 2.3962083333333335
+  },
+  {
+   "id": "word22",
+   "word": "妬む，嫉む",
+   "start": 124.00000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.17425,
+   "example_start": 2.1485,
+   "example_duration": 1.7235416666666667
+  },
+  {
+   "id": "word23",
+   "word": "強請る",
+   "start": 129.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1794166666666666,
+   "example_start": 2.1588333333333334,
+   "example_duration": 1.4216666666666666
+  },
+  {
+   "id": "word24",
+   "word": "値段",
+   "start": 135.0,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.151125,
+   "example_start": 2.10225,
+   "example_duration": 4.563291666666666
+  },
+  {
+   "id": "word25",
+   "word": "熱",
+   "start": 142.33333333333334,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1525833333333333,
+   "example_start": 2.105166666666667,
+   "example_duration": 4.108208333333334
+  },
+  {
+   "id": "word26",
+   "word": "熱意",
+   "start": 149.20000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2780833333333332,
+   "example_start": 2.3561666666666667,
+   "example_duration": 1.5325416666666667
+  },
+  {
+   "id": "word27",
+   "word": "熱気",
+   "start": 154.70000000000002,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2802499999999999,
+   "example_start": 2.3605,
+   "example_duration": 2.94325
+  },
+  {
+   "id": "word28",
+   "word": "熱狂",
+   "start": 160.66666666666669,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3536666666666666,
+   "example_start": 2.5073333333333334,
+   "example_duration": 3.3781666666666665
+  },
+  {
+   "id": "word29",
+   "word": "ネック",
+   "start": 167.23333333333335,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2229583333333334,
+   "example_start": 2.2459166666666666,
+   "example_duration": 3.4499166666666667
+  },
+  {
+   "id": "word30",
+   "word": "根付く",
+   "start": 173.60000000000002,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2274166666666666,
+   "example_start": 2.2548333333333335,
+   "example_duration": 2.923875
+  }
+ ]
+}

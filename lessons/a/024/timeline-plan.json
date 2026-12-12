@@ -1,0 +1,225 @@
+{
+ "duration": 136.13333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "潤う",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3826666666666667,
+   "example_start": 2.5653333333333337,
+   "example_duration": 2.0054583333333333
+  },
+  {
+   "id": "word02",
+   "word": "煩い，五月蝿い",
+   "start": 5.5,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.305125,
+   "example_start": 2.41025,
+   "example_duration": 2.4886666666666666
+  },
+  {
+   "id": "word03",
+   "word": "漆",
+   "start": 11.066666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2729166666666667,
+   "example_start": 2.345833333333333,
+   "example_duration": 2.3095
+  },
+  {
+   "id": "word04",
+   "word": "潤む",
+   "start": 16.566666666666666,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1725,
+   "example_start": 2.145,
+   "example_duration": 3.7622916666666666
+  },
+  {
+   "id": "word05",
+   "word": "麗しい",
+   "start": 23.133333333333333,
+   "duration": 7.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5148333333333333,
+   "example_start": 2.8296666666666668,
+   "example_duration": 4.325458333333334
+  },
+  {
+   "id": "word06",
+   "word": "憂い",
+   "start": 30.966666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.043375,
+   "example_start": 1.8867500000000001,
+   "example_duration": 1.51925
+  },
+  {
+   "id": "word07",
+   "word": "嬉しい",
+   "start": 36.46666666666667,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2980416666666668,
+   "example_start": 2.396083333333334,
+   "example_duration": 3.350791666666667
+  },
+  {
+   "id": "word08",
+   "word": "売れ行き",
+   "start": 42.86666666666667,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3975833333333334,
+   "example_start": 2.595166666666667,
+   "example_duration": 3.441
+  },
+  {
+   "id": "word09",
+   "word": "うろうろ",
+   "start": 49.56666666666667,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4565833333333333,
+   "example_start": 2.7131666666666665,
+   "example_duration": 2.5654583333333334
+  },
+  {
+   "id": "word10",
+   "word": "浮気",
+   "start": 55.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2367916666666667,
+   "example_start": 2.2735833333333333,
+   "example_duration": 1.2565416666666667
+  },
+  {
+   "id": "word11",
+   "word": "噂",
+   "start": 61.0,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2071666666666667,
+   "example_start": 2.2143333333333333,
+   "example_duration": 3.389375
+  },
+  {
+   "id": "word12",
+   "word": "上滑り",
+   "start": 67.26666666666667,
+   "duration": 7.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5570416666666667,
+   "example_start": 2.9140833333333336,
+   "example_duration": 3.991
+  },
+  {
+   "id": "word13",
+   "word": "上手",
+   "start": 74.83333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.95,
+   "example_start": 1.7000000000000002,
+   "example_duration": 2.3709166666666666
+  },
+  {
+   "id": "word14",
+   "word": "運",
+   "start": 80.33333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0487083333333334,
+   "example_start": 1.8974166666666665,
+   "example_duration": 3.755625
+  },
+  {
+   "id": "word15",
+   "word": "運営",
+   "start": 86.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3510416666666667,
+   "example_start": 2.5020833333333337,
+   "example_duration": 1.4815
+  },
+  {
+   "id": "word16",
+   "word": "うんざり",
+   "start": 92.16666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.37625,
+   "example_start": 2.5525,
+   "example_duration": 1.8385416666666667
+  },
+  {
+   "id": "word17",
+   "word": "運送",
+   "start": 97.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4772083333333332,
+   "example_start": 2.7544166666666667,
+   "example_duration": 1.1833333333333333
+  },
+  {
+   "id": "word18",
+   "word": "運転",
+   "start": 103.16666666666666,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2627083333333333,
+   "example_start": 2.325416666666667,
+   "example_duration": 4.280458333333334
+  },
+  {
+   "id": "word19",
+   "word": "運動",
+   "start": 110.43333333333332,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.1876666666666666,
+   "example_start": 2.1753333333333336,
+   "example_duration": 3.94725
+  },
+  {
+   "id": "word20",
+   "word": "運命",
+   "start": 117.23333333333332,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.20825,
+   "example_start": 2.2165,
+   "example_duration": 3.5315416666666666
+  },
+  {
+   "id": "word21",
+   "word": "運輸",
+   "start": 123.63333333333333,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.23775,
+   "example_start": 2.2755,
+   "example_duration": 4.071833333333333
+  },
+  {
+   "id": "word22",
+   "word": "運用",
+   "start": 130.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2520833333333332,
+   "example_start": 2.3041666666666667,
+   "example_duration": 1.4725
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "duration": 186.36666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "呼ぶ",
+   "start": 0,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.21975,
+   "example_start": 2.2395,
+   "example_duration": 3.6061666666666667
+  },
+  {
+   "id": "word02",
+   "word": "夜更かし",
+   "start": 6.5,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2534583333333333,
+   "example_start": 2.3069166666666665,
+   "example_duration": 2.894041666666667
+  },
+  {
+   "id": "word03",
+   "word": "夜更け",
+   "start": 12.366666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1975416666666667,
+   "example_start": 2.1950833333333333,
+   "example_duration": 1.569625
+  },
+  {
+   "id": "word04",
+   "word": "余分",
+   "start": 17.866666666666667,
+   "duration": 8.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.30575,
+   "example_start": 2.4115,
+   "example_duration": 4.981125
+  },
+  {
+   "id": "word05",
+   "word": "予報",
+   "start": 25.933333333333334,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2041666666666666,
+   "example_start": 2.2083333333333335,
+   "example_duration": 3.7379583333333333
+  },
+  {
+   "id": "word06",
+   "word": "予防",
+   "start": 32.53333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3031666666666666,
+   "example_start": 2.4063333333333334,
+   "example_duration": 3.2674166666666666
+  },
+  {
+   "id": "word07",
+   "word": "余程",
+   "start": 38.86666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.1800416666666667,
+   "example_start": 2.1600833333333336,
+   "example_duration": 3.4717083333333334
+  },
+  {
+   "id": "word08",
+   "word": "読み",
+   "start": 45.166666666666664,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.1964166666666667,
+   "example_start": 2.192833333333333,
+   "example_duration": 4.137041666666667
+  },
+  {
+   "id": "word09",
+   "word": "蘇る",
+   "start": 52.166666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4164166666666667,
+   "example_start": 2.6328333333333336,
+   "example_duration": 1.499125
+  },
+  {
+   "id": "word10",
+   "word": "読書き",
+   "start": 57.666666666666664,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.329625,
+   "example_start": 2.4592500000000004,
+   "example_duration": 2.589875
+  },
+  {
+   "id": "word11",
+   "word": "読み方",
+   "start": 63.36666666666667,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1555416666666667,
+   "example_start": 2.111083333333333,
+   "example_duration": 3.065958333333333
+  },
+  {
+   "id": "word12",
+   "word": "黄泉路",
+   "start": 69.2,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2675,
+   "example_start": 2.335,
+   "example_duration": 3.3813333333333335
+  },
+  {
+   "id": "word13",
+   "word": "夜店",
+   "start": 75.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.304375,
+   "example_start": 2.40875,
+   "example_duration": 2.3857083333333335
+  },
+  {
+   "id": "word14",
+   "word": "夜道",
+   "start": 81.06666666666666,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.302875,
+   "example_start": 2.40575,
+   "example_duration": 3.1569166666666666
+  },
+  {
+   "id": "word15",
+   "word": "読み取る",
+   "start": 87.3,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3455,
+   "example_start": 2.491,
+   "example_duration": 3.2038333333333333
+  },
+  {
+   "id": "word16",
+   "word": "読み物",
+   "start": 93.66666666666666,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3969583333333333,
+   "example_start": 2.593916666666667,
+   "example_duration": 2.6428333333333334
+  },
+  {
+   "id": "word17",
+   "word": "読む",
+   "start": 99.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0720416666666666,
+   "example_start": 1.9440833333333334,
+   "example_duration": 2.744083333333333
+  },
+  {
+   "id": "word18",
+   "word": "嫁",
+   "start": 105.06666666666666,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.0817916666666667,
+   "example_start": 1.9635833333333332,
+   "example_duration": 3.855166666666667
+  },
+  {
+   "id": "word19",
+   "word": "嫁入り",
+   "start": 111.56666666666666,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.331875,
+   "example_start": 2.46375,
+   "example_duration": 2.9960416666666667
+  },
+  {
+   "id": "word20",
+   "word": "夜もすがら",
+   "start": 117.7,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4538333333333333,
+   "example_start": 2.707666666666667,
+   "example_duration": 3.404875
+  },
+  {
+   "id": "word21",
+   "word": "四方山話",
+   "start": 124.46666666666667,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.88225,
+   "example_start": 3.5645000000000002,
+   "example_duration": 2.7896666666666667
+  },
+  {
+   "id": "word22",
+   "word": "予約",
+   "start": 131.5,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2132083333333332,
+   "example_start": 2.2264166666666667,
+   "example_duration": 3.517916666666667
+  },
+  {
+   "id": "word23",
+   "word": "余裕",
+   "start": 137.9,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2180416666666667,
+   "example_start": 2.236083333333333,
+   "example_duration": 3.1481666666666666
+  },
+  {
+   "id": "word24",
+   "word": "寄り",
+   "start": 143.96666666666667,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.06825,
+   "example_start": 1.9365,
+   "example_duration": 3.7218333333333335
+  },
+  {
+   "id": "word25",
+   "word": "より",
+   "start": 150.3,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.06825,
+   "example_start": 1.9365,
+   "example_duration": 4.2203333333333335
+  },
+  {
+   "id": "word26",
+   "word": "寄り集まる",
+   "start": 157.13333333333335,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.5815833333333333,
+   "example_start": 2.9631666666666665,
+   "example_duration": 2.4634583333333335
+  },
+  {
+   "id": "word27",
+   "word": "寄り添う",
+   "start": 163.23333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4085,
+   "example_start": 2.6170000000000004,
+   "example_duration": 1.7639583333333333
+  },
+  {
+   "id": "word28",
+   "word": "拠り所",
+   "start": 168.73333333333335,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4097916666666666,
+   "example_start": 2.6195833333333334,
+   "example_duration": 2.2707083333333333
+  },
+  {
+   "id": "word29",
+   "word": "寄道",
+   "start": 174.3,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4455416666666667,
+   "example_start": 2.6910833333333337,
+   "example_duration": 2.6200833333333335
+  },
+  {
+   "id": "word30",
+   "word": "依る，拠る，因る",
+   "start": 180.26666666666668,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.1924583333333334,
+   "example_start": 2.1849166666666666,
+   "example_duration": 3.2472916666666665
+  }
+ ]
+}

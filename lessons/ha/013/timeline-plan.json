@@ -1,0 +1,305 @@
+{
+ "duration": 190.79999999999995,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "張る",
+   "start": 0,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.0659166666666666,
+   "example_start": 1.9318333333333335,
+   "example_duration": 3.513375
+  },
+  {
+   "id": "word02",
+   "word": "貼る",
+   "start": 6.1,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.0659166666666666,
+   "example_start": 1.9318333333333335,
+   "example_duration": 3.285416666666667
+  },
+  {
+   "id": "word03",
+   "word": "遥か",
+   "start": 12.0,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.3240833333333333,
+   "example_start": 2.448166666666667,
+   "example_duration": 3.8774583333333332
+  },
+  {
+   "id": "word04",
+   "word": "春雨",
+   "start": 19.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3184166666666666,
+   "example_start": 2.4368333333333334,
+   "example_duration": 2.0697916666666667
+  },
+  {
+   "id": "word05",
+   "word": "遥遥",
+   "start": 24.5,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3704583333333333,
+   "example_start": 2.5409166666666665,
+   "example_duration": 4.110416666666667
+  },
+  {
+   "id": "word06",
+   "word": "春めく",
+   "start": 31.833333333333332,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.318625,
+   "example_start": 2.43725,
+   "example_duration": 3.4660416666666665
+  },
+  {
+   "id": "word07",
+   "word": "晴れ",
+   "start": 38.4,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.0752916666666668,
+   "example_start": 1.9505833333333333,
+   "example_duration": 3.176083333333333
+  },
+  {
+   "id": "word08",
+   "word": "晴れ着",
+   "start": 44.199999999999996,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.203625,
+   "example_start": 2.20725,
+   "example_duration": 2.908333333333333
+  },
+  {
+   "id": "word09",
+   "word": "晴れ姿",
+   "start": 49.96666666666666,
+   "duration": 7.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4985,
+   "example_start": 2.797,
+   "example_duration": 4.111666666666666
+  },
+  {
+   "id": "word10",
+   "word": "破裂",
+   "start": 57.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.550875
+  },
+  {
+   "id": "word11",
+   "word": "晴れ晴れ",
+   "start": 63.03333333333333,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.51775
+  },
+  {
+   "id": "word12",
+   "word": "腫れ物",
+   "start": 69.56666666666666,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2971666666666666,
+   "example_start": 2.3943333333333334,
+   "example_duration": 3.697416666666667
+  },
+  {
+   "id": "word13",
+   "word": "晴れやか",
+   "start": 76.33333333333333,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3425416666666667,
+   "example_start": 2.4850833333333333,
+   "example_duration": 3.7094583333333335
+  },
+  {
+   "id": "word14",
+   "word": "腫れる",
+   "start": 83.19999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1186666666666667,
+   "example_start": 2.037333333333333,
+   "example_duration": 0.986625
+  },
+  {
+   "id": "word15",
+   "word": "晴れる",
+   "start": 88.69999999999999,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1186666666666667,
+   "example_start": 2.037333333333333,
+   "example_duration": 3.176083333333333
+  },
+  {
+   "id": "word16",
+   "word": "破廉恥",
+   "start": 94.56666666666665,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.3177916666666667,
+   "example_start": 2.435583333333333,
+   "example_duration": 3.7888333333333333
+  },
+  {
+   "id": "word17",
+   "word": "半",
+   "start": 101.46666666666665,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.060375,
+   "example_start": 1.92075,
+   "example_duration": 3.512
+  },
+  {
+   "id": "word18",
+   "word": "反",
+   "start": 107.56666666666665,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.060375,
+   "example_start": 1.92075,
+   "example_duration": 4.085166666666667
+  },
+  {
+   "id": "word19",
+   "word": "範囲",
+   "start": 114.23333333333332,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4350833333333333,
+   "example_start": 2.670166666666667,
+   "example_duration": 3.194541666666667
+  },
+  {
+   "id": "word20",
+   "word": "反映",
+   "start": 120.76666666666665,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.6341666666666668,
+   "example_start": 3.068333333333334,
+   "example_duration": 2.118916666666667
+  },
+  {
+   "id": "word21",
+   "word": "繁栄",
+   "start": 126.63333333333331,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.6341666666666668,
+   "example_start": 3.068333333333334,
+   "example_duration": 3.1787916666666667
+  },
+  {
+   "id": "word22",
+   "word": "繁華",
+   "start": 133.5333333333333,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.2565833333333334,
+   "example_start": 2.3131666666666666,
+   "example_duration": 3.5252083333333335
+  },
+  {
+   "id": "word23",
+   "word": "版画",
+   "start": 140.0333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2598333333333334,
+   "example_start": 2.3196666666666665,
+   "example_duration": 0.7478333333333333
+  },
+  {
+   "id": "word24",
+   "word": "挽回",
+   "start": 145.5333333333333,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.2530416666666666,
+   "example_start": 2.3060833333333335,
+   "example_duration": 3.0140833333333332
+  },
+  {
+   "id": "word25",
+   "word": "反感",
+   "start": 151.5333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.32425,
+   "example_start": 2.4485,
+   "example_duration": 1.1249166666666666
+  },
+  {
+   "id": "word26",
+   "word": "反逆",
+   "start": 157.0333333333333,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3328333333333333,
+   "example_start": 2.465666666666667,
+   "example_duration": 3.7107916666666667
+  },
+  {
+   "id": "word27",
+   "word": "反響",
+   "start": 163.86666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4482083333333333,
+   "example_start": 2.696416666666667,
+   "example_duration": 1.1650416666666668
+  },
+  {
+   "id": "word28",
+   "word": "半径",
+   "start": 169.36666666666665,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.4594166666666666,
+   "example_start": 2.7188333333333334,
+   "example_duration": 3.2123333333333335
+  },
+  {
+   "id": "word29",
+   "word": "判決",
+   "start": 175.96666666666664,
+   "duration": 8.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3914166666666667,
+   "example_start": 2.5828333333333338,
+   "example_duration": 4.97525
+  },
+  {
+   "id": "word30",
+   "word": "版権",
+   "start": 184.19999999999996,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.4485833333333333,
+   "example_start": 2.6971666666666665,
+   "example_duration": 3.2500416666666667
+  }
+ ]
+}

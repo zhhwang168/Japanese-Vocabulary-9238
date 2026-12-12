@@ -1,0 +1,305 @@
+{
+ "duration": 187.46666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "目盛り",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.247125,
+   "example_start": 2.29425,
+   "example_duration": 1.2737916666666667
+  },
+  {
+   "id": "word02",
+   "word": "目安",
+   "start": 5.5,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.161625,
+   "example_start": 2.12325,
+   "example_duration": 3.567625
+  },
+  {
+   "id": "word03",
+   "word": "免疫",
+   "start": 11.866666666666667,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.5060833333333332,
+   "example_start": 2.8121666666666667,
+   "example_duration": 3.134916666666667
+  },
+  {
+   "id": "word04",
+   "word": "面会",
+   "start": 18.46666666666667,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.282375,
+   "example_start": 2.3647500000000004,
+   "example_duration": 3.8110416666666667
+  },
+  {
+   "id": "word05",
+   "word": "免許",
+   "start": 25.3,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1904166666666667,
+   "example_start": 2.180833333333333,
+   "example_duration": 3.6784583333333334
+  },
+  {
+   "id": "word06",
+   "word": "面食い",
+   "start": 31.833333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.367875,
+   "example_start": 2.53575,
+   "example_duration": 1.5132083333333333
+  },
+  {
+   "id": "word07",
+   "word": "面喰う",
+   "start": 37.333333333333336,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3819583333333334,
+   "example_start": 2.563916666666667,
+   "example_duration": 3.4996666666666667
+  },
+  {
+   "id": "word08",
+   "word": "面識",
+   "start": 44.06666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.372125,
+   "example_start": 2.5442500000000003,
+   "example_duration": 2.117208333333333
+  },
+  {
+   "id": "word09",
+   "word": "免職",
+   "start": 49.56666666666667,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3642916666666667,
+   "example_start": 2.528583333333333,
+   "example_duration": 3.2291666666666665
+  },
+  {
+   "id": "word10",
+   "word": "面する",
+   "start": 56.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3049583333333332,
+   "example_start": 2.4099166666666667,
+   "example_duration": 1.5462916666666666
+  },
+  {
+   "id": "word11",
+   "word": "免ずる",
+   "start": 61.5,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4190833333333333,
+   "example_start": 2.6381666666666668,
+   "example_duration": 4.175458333333333
+  },
+  {
+   "id": "word12",
+   "word": "免税",
+   "start": 68.96666666666667,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.413875,
+   "example_start": 2.6277500000000003,
+   "example_duration": 3.609375
+  },
+  {
+   "id": "word13",
+   "word": "面積",
+   "start": 75.86666666666667,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.3202916666666666,
+   "example_start": 2.4405833333333335,
+   "example_duration": 3.9052083333333334
+  },
+  {
+   "id": "word14",
+   "word": "面接",
+   "start": 82.86666666666667,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3692083333333334,
+   "example_start": 2.538416666666667,
+   "example_duration": 3.491041666666667
+  },
+  {
+   "id": "word15",
+   "word": "面談",
+   "start": 89.56666666666668,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2955,
+   "example_start": 2.3910000000000005,
+   "example_duration": 2.7
+  },
+  {
+   "id": "word16",
+   "word": "面倒",
+   "start": 95.33333333333334,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.3680833333333333,
+   "example_start": 2.536166666666667,
+   "example_duration": 4.303083333333333
+  },
+  {
+   "id": "word17",
+   "word": "面倒くさい",
+   "start": 102.83333333333334,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6009166666666668,
+   "example_start": 3.0018333333333334,
+   "example_duration": 3.805125
+  },
+  {
+   "id": "word18",
+   "word": "雌鳥",
+   "start": 110.30000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2439166666666666,
+   "example_start": 2.2878333333333334,
+   "example_duration": 2.442125
+  },
+  {
+   "id": "word19",
+   "word": "面皮",
+   "start": 115.80000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.260375,
+   "example_start": 2.32075,
+   "example_duration": 2.499458333333333
+  },
+  {
+   "id": "word20",
+   "word": "綿棒",
+   "start": 121.30000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3927083333333332,
+   "example_start": 2.5854166666666667,
+   "example_duration": 1.9624166666666667
+  },
+  {
+   "id": "word21",
+   "word": "面貌",
+   "start": 126.80000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3927083333333332,
+   "example_start": 2.5854166666666667,
+   "example_duration": 2.1987916666666667
+  },
+  {
+   "id": "word22",
+   "word": "面目",
+   "start": 132.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.364625,
+   "example_start": 2.52925,
+   "example_duration": 1.3468333333333333
+  },
+  {
+   "id": "word23",
+   "word": "綿密",
+   "start": 137.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.36325,
+   "example_start": 2.5265,
+   "example_duration": 1.866
+  },
+  {
+   "id": "word24",
+   "word": "面々",
+   "start": 143.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3910833333333332,
+   "example_start": 2.5821666666666667,
+   "example_duration": 2.1555833333333334
+  },
+  {
+   "id": "word25",
+   "word": "麺類",
+   "start": 148.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.288625,
+   "example_start": 2.37725,
+   "example_duration": 1.5010416666666666
+  },
+  {
+   "id": "word26",
+   "word": "猛威",
+   "start": 154.3,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3582083333333332,
+   "example_start": 2.5164166666666667,
+   "example_duration": 2.9888333333333335
+  },
+  {
+   "id": "word27",
+   "word": "儲かる",
+   "start": 160.46666666666667,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.342625,
+   "example_start": 2.48525,
+   "example_duration": 2.954125
+  },
+  {
+   "id": "word28",
+   "word": "設ける",
+   "start": 166.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3824583333333333,
+   "example_start": 2.5649166666666665,
+   "example_duration": 1.212625
+  },
+  {
+   "id": "word29",
+   "word": "儲ける",
+   "start": 172.06666666666666,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3824583333333333,
+   "example_start": 2.5649166666666665,
+   "example_duration": 3.5417083333333332
+  },
+  {
+   "id": "word30",
+   "word": "毛細血管",
+   "start": 178.83333333333334,
+   "duration": 8.633333333333333,
+   "word_first": 0.3,
+   "word_second": 1.9913750000000001,
+   "example_start": 3.7827500000000005,
+   "example_duration": 4.192208333333333
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "duration": 181.96666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "蚤",
+   "start": 0,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.059125,
+   "example_start": 1.91825,
+   "example_duration": 3.08375
+  },
+  {
+   "id": "word02",
+   "word": "飲み込む，呑み込む",
+   "start": 5.666666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3904166666666666,
+   "example_start": 2.5808333333333335,
+   "example_duration": 1.150875
+  },
+  {
+   "id": "word03",
+   "word": "飲み干す",
+   "start": 11.166666666666668,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4140416666666666,
+   "example_start": 2.6280833333333335,
+   "example_duration": 2.356375
+  },
+  {
+   "id": "word04",
+   "word": "飲み水",
+   "start": 16.833333333333336,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.4179166666666667,
+   "example_start": 2.6358333333333337,
+   "example_duration": 3.014125
+  },
+  {
+   "id": "word05",
+   "word": "飲み物",
+   "start": 23.133333333333336,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3649583333333333,
+   "example_start": 2.529916666666667,
+   "example_duration": 3.577541666666667
+  },
+  {
+   "id": "word06",
+   "word": "飲む，呑む",
+   "start": 29.900000000000002,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.1874583333333333,
+   "example_start": 2.174916666666667,
+   "example_duration": 3.062333333333333
+  },
+  {
+   "id": "word07",
+   "word": "のめり込む",
+   "start": 35.800000000000004,
+   "duration": 7.7,
+   "word_first": 0.3,
+   "word_second": 1.5172916666666667,
+   "example_start": 2.8345833333333332,
+   "example_duration": 4.188916666666667
+  },
+  {
+   "id": "word08",
+   "word": "野良",
+   "start": 43.50000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0889166666666668,
+   "example_start": 1.9778333333333333,
+   "example_duration": 2.616875
+  },
+  {
+   "id": "word09",
+   "word": "野良犬",
+   "start": 49.00000000000001,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2757916666666667,
+   "example_start": 2.3515833333333336,
+   "example_duration": 2.905875
+  },
+  {
+   "id": "word10",
+   "word": "海苔",
+   "start": 54.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0519583333333333,
+   "example_start": 1.9039166666666665,
+   "example_duration": 2.1212916666666666
+  },
+  {
+   "id": "word11",
+   "word": "糊",
+   "start": 60.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0519583333333333,
+   "example_start": 1.9039166666666665,
+   "example_duration": 2.7634166666666666
+  },
+  {
+   "id": "word12",
+   "word": "乗り換える",
+   "start": 65.93333333333334,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4931666666666668,
+   "example_start": 2.7863333333333338,
+   "example_duration": 3.1755
+  },
+  {
+   "id": "word13",
+   "word": "乗り掛かる",
+   "start": 72.56666666666668,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4040416666666666,
+   "example_start": 2.6080833333333335,
+   "example_duration": 3.7652916666666667
+  },
+  {
+   "id": "word14",
+   "word": "乗り気",
+   "start": 79.60000000000001,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2572916666666667,
+   "example_start": 2.314583333333333,
+   "example_duration": 3.8790833333333334
+  },
+  {
+   "id": "word15",
+   "word": "のりくむ",
+   "start": 86.46666666666667,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.367875,
+   "example_start": 2.53575,
+   "example_duration": 3.765458333333333
+  },
+  {
+   "id": "word16",
+   "word": "のりこえる",
+   "start": 93.43333333333334,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4374166666666666,
+   "example_start": 2.6748333333333334,
+   "example_duration": 4.019958333333333
+  },
+  {
+   "id": "word17",
+   "word": "乗り越す",
+   "start": 100.8,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.256875,
+   "example_start": 2.31375,
+   "example_duration": 3.2483333333333335
+  },
+  {
+   "id": "word18",
+   "word": "乗り込む",
+   "start": 107.03333333333333,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.3665,
+   "example_start": 2.533,
+   "example_duration": 2.80425
+  },
+  {
+   "id": "word19",
+   "word": "乗り出す",
+   "start": 113.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.171,
+   "example_start": 2.142,
+   "example_duration": 1.131625
+  },
+  {
+   "id": "word20",
+   "word": "乗り場",
+   "start": 118.53333333333333,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.181125,
+   "example_start": 2.1622500000000002,
+   "example_duration": 3.1317916666666665
+  },
+  {
+   "id": "word21",
+   "word": "乗物",
+   "start": 124.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2889166666666667,
+   "example_start": 2.3778333333333337,
+   "example_duration": 2.03775
+  },
+  {
+   "id": "word22",
+   "word": "乗る",
+   "start": 130.0,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.029125,
+   "example_start": 1.85825,
+   "example_duration": 3.0547916666666666
+  },
+  {
+   "id": "word23",
+   "word": "載る",
+   "start": 135.56666666666666,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.029125,
+   "example_start": 1.85825,
+   "example_duration": 3.6039583333333334
+  },
+  {
+   "id": "word24",
+   "word": "暖簾",
+   "start": 141.7,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.13125,
+   "example_start": 2.0625,
+   "example_duration": 3.6832083333333334
+  },
+  {
+   "id": "word25",
+   "word": "鈍い",
+   "start": 148.1,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.18925,
+   "example_start": 2.1785,
+   "example_duration": 1.6997083333333334
+  },
+  {
+   "id": "word26",
+   "word": "呪う，詛う",
+   "start": 153.6,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1592083333333334,
+   "example_start": 2.1184166666666666,
+   "example_duration": 2.645166666666667
+  },
+  {
+   "id": "word27",
+   "word": "惚気る",
+   "start": 159.1,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2708333333333333,
+   "example_start": 2.341666666666667,
+   "example_duration": 2.16075
+  },
+  {
+   "id": "word28",
+   "word": "のろのろ",
+   "start": 164.6,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3385833333333332,
+   "example_start": 2.4771666666666667,
+   "example_duration": 2.1365
+  },
+  {
+   "id": "word29",
+   "word": "呪わしい",
+   "start": 170.1,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.47025,
+   "example_start": 2.7405000000000004,
+   "example_duration": 2.9151666666666665
+  },
+  {
+   "id": "word30",
+   "word": "呑気",
+   "start": 176.43333333333334,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3004583333333333,
+   "example_start": 2.400916666666667,
+   "example_duration": 2.47325
+  }
+ ]
+}

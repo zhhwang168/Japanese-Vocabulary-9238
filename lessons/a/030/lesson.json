@@ -1,0 +1,1338 @@
+[
+ {
+  "excel_row": 797,
+  "word": "雄",
+  "reading": "おす",
+  "pos": "名",
+  "meaning_zh": "雄性",
+  "meaning_en": "male (animal, plant); male (connector, part, etc.)",
+  "example_ja": "犬の雄と雌を区別する。",
+  "example_zh": "区分公狗和母狗。",
+  "example_en": "Distinguish between the male and female dogs.",
+  "no": 796,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1589190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00796",
+  "display_word": "雄",
+  "voice_word": "おす。",
+  "voice_example": "犬の雄と雌を区別する。",
+  "example_reading": "いぬのおすとめすをくべつする。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0796 / 0894",
+  "global_index": 796,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 798,
+  "word": "お世辞",
+  "reading": "おせじ",
+  "pos": "名",
+  "meaning_zh": "恭维（话）、奉承（话）",
+  "meaning_en": "flattery; compliment",
+  "example_ja": "若く見えると友達がお世辞を言い始めたら、それは確実に、年をとりはじめた証拠だ。",
+  "example_zh": "如果朋友开始恭维你看起来很年轻，那绝对是变老的铁证。",
+  "example_en": "When your friends begin to flatter you on how young you look, it's a sure sign you're getting old.",
+  "no": 797,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1002250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #667976 (CK) & #3573942 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00797",
+  "display_word": "お世辞",
+  "voice_word": "おせじ。",
+  "voice_example": "若く見えると友達がお世辞を言い始めたら、それは確実に、年をとりはじめた証拠だ。",
+  "example_reading": "わかくみえるとともだちがおせじをいいはじめたら、それはかくじつに、としをとりはじめたしょうこだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0797 / 0894",
+  "global_index": 797,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 799,
+  "word": "汚染",
+  "reading": "おせん",
+  "pos": "名",
+  "meaning_zh": "污染 1",
+  "meaning_en": "pollution; contamination",
+  "example_ja": "環境汚染は、異常な気象状況を引き起こしている。",
+  "example_zh": "环境污染导致了异常的气象状况。",
+  "example_en": "Environmental pollution is causing abnormal weather conditions.",
+  "no": 798,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1179040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21016 (CK) & #183891 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00798",
+  "display_word": "汚染",
+  "voice_word": "おせん。",
+  "voice_example": "環境汚染は、異常な気象状況を引き起こしている。",
+  "example_reading": "かんきょうおせんは、いじょうなきしょうじょうきょうをひきおこしている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0798 / 0894",
+  "global_index": 798,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 800,
+  "word": "遅い",
+  "reading": "おそい",
+  "pos": "形",
+  "meaning_zh": "速度慢、迟缓；夜深；时间湾、迟",
+  "meaning_en": "slow; late; too late",
+  "example_ja": "着いたのが遅すぎて、電車に乗れなかったんだ。",
+  "example_zh": "我来得太晚了，没能赶上电车。",
+  "example_en": "I arrived too late and missed the train.",
+  "no": 799,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1421970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #259434 (CK) & #10578186 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00799",
+  "display_word": "遅い",
+  "voice_word": "おそい。",
+  "voice_example": "着いたのが遅すぎて、電車に乗れなかったんだ。",
+  "example_reading": "ついたのがおそすぎて、でんしゃにのれなかったんだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0799 / 0894",
+  "global_index": 799,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 801,
+  "word": "襲う",
+  "reading": "おそう",
+  "pos": "他五",
+  "meaning_zh": "袭击、侵袭；继承 1",
+  "meaning_en": "to attack; to assail; to make an assault; to strike; to hunt down; to succeed (someone in a post, role, etc.); to make a sudden visit",
+  "example_ja": "大抵、午後になると睡魔に襲われるんだよな。",
+  "example_zh": "大抵到了下午就会被睡意侵袭。",
+  "example_en": "I usually get sleepy in the afternoon.",
+  "no": 800,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1333330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8967747 (CK) & #8969846 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00800",
+  "display_word": "襲う",
+  "voice_word": "おそう。",
+  "voice_example": "大抵、午後になると睡魔に襲われるんだよな。",
+  "example_reading": "たいてい、ごごになるとすいまにおそわれるんだよな。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0800 / 0894",
+  "global_index": 800,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 802,
+  "word": "恐れ入る",
+  "reading": "おそれいる",
+  "pos": "自五",
+  "meaning_zh": "不好意思；折服、佩服",
+  "meaning_en": "to be sorry; to beg someone's pardon; to feel small; to be much obliged; to be grateful; to be thankful; to be amazed; to be greatly impressed; to admire",
+  "example_ja": "恐れ入りますが席をちょっとお詰めください。",
+  "example_zh": "不好意思，麻烦您稍微让一下座位。",
+  "example_en": "Excuse me, but could you scoot over a little bit, please?",
+  "no": 801,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1236680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1251993 (CK) & #180412 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00801",
+  "display_word": "恐れ入る",
+  "voice_word": "おそれいる。",
+  "voice_example": "恐れ入りますが席をちょっとお詰めください。",
+  "example_reading": "おそれいりますがせきをちょっとおつめください。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0801 / 0894",
+  "global_index": 801,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 803,
+  "word": "恐れる",
+  "reading": "おそれる",
+  "pos": "自下一",
+  "meaning_zh": "害怕、畏惧；担心；敬畏",
+  "meaning_en": "to fear; to be afraid of",
+  "example_ja": "彼女は再び病気になるのではないかと恐れている。",
+  "example_zh": "她担心自己会再次生病。",
+  "example_en": "She's afraid of getting sick again.",
+  "no": 802,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1589200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1408612 (CK) & #89946 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00802",
+  "display_word": "恐れる",
+  "voice_word": "おそれる。",
+  "voice_example": "彼女は再び病気になるのではないかと恐れている。",
+  "example_reading": "かのじょはふたたびびょうきになるのではないかとおそれている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0802 / 0894",
+  "global_index": 802,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 804,
+  "word": "恐ろしい",
+  "reading": "おそろしい",
+  "pos": "形",
+  "meaning_zh": "可怕的；惊人的、非常的",
+  "meaning_en": "terrible; dreadful; terrifying; frightening; surprising; startling; tremendous; amazing",
+  "example_ja": "何か恐ろしいことが今にも起ころうとしている。",
+  "example_zh": "似乎有什么可怕的事情即将发生。",
+  "example_en": "Something terrible is about to happen.",
+  "no": 803,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1236690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #25119 (CK) & #187981 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00803",
+  "display_word": "恐ろしい",
+  "voice_word": "おそろしい。",
+  "voice_example": "何か恐ろしいことが今にも起ころうとしている。",
+  "example_reading": "なんかおそろしいことがいまにもおころうとしている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0803 / 0894",
+  "global_index": 803,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 805,
+  "word": "教わる",
+  "reading": "おそわる",
+  "pos": "他五",
+  "meaning_zh": "受教 1",
+  "meaning_en": "to be taught; to learn; to take lessons in",
+  "example_ja": "私は4年間ネイティブの先生に英語を教わった。",
+  "example_zh": "我跟随一位母语人士学习了四年的英语。",
+  "example_en": "I studied English for four years with a native speaker.",
+  "no": 804,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1236940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #953622 (CK) & #2280704 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00804",
+  "display_word": "教わる",
+  "voice_word": "おそわる。",
+  "voice_example": "私は4年間ネイティブの先生に英語を教わった。",
+  "example_reading": "わたくしは4ねんかんねいてぃぶのせんせいにえいごをおそわった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0804 / 0894",
+  "global_index": 804,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 806,
+  "word": "煽てる",
+  "reading": "おだてる",
+  "pos": "他下一",
+  "meaning_zh": "挑唆、煽动；讨好、取悦 1",
+  "meaning_en": "to flatter; to soft-soap; to sweet talk; to cajole; to instigate",
+  "example_ja": "人に煽てられて、 悪いことをする。",
+  "example_zh": "受人怂恿而做坏事。",
+  "example_en": "To be flattered into doing something bad.",
+  "no": 805,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1391600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00805",
+  "display_word": "煽てる",
+  "voice_word": "おだてる。",
+  "voice_example": "人に煽てられて、 悪いことをする。",
+  "example_reading": "ひとにおだてられて、わるいことをする。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "お · 0805 / 0894",
+  "global_index": 805,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0381",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 807,
+  "word": "穏やか",
+  "reading": "おだやか",
+  "pos": "形動",
+  "meaning_zh": "平静、平稳；温和、安详",
+  "meaning_en": "calm; quiet; gentle; peaceful; mild; moderate; reasonable; amicable",
+  "example_ja": "もっと穏やかな生活をしたいと思うことが時々ある。",
+  "example_zh": "有时我会想过上更平静的生活。",
+  "example_en": "Sometimes I feel like living a more peaceful life.",
+  "no": 806,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1183590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #30460 (CM) & #193295 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00806",
+  "display_word": "穏やか",
+  "voice_word": "おだやか。",
+  "voice_example": "もっと穏やかな生活をしたいと思うことが時々ある。",
+  "example_reading": "もっとおだやかなせいかつをしたいとおもうことがときどきある。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0806 / 0894",
+  "global_index": 806,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 808,
+  "word": "陥る",
+  "reading": "おちいる",
+  "pos": "自五",
+  "meaning_zh": "落入、掉进；陷入（不良）状态；中计 1",
+  "meaning_en": "to fall into (e.g. a hole); to fall into (chaos, depression, dilemma, illness, etc.); to fall into (a trap, etc.)",
+  "example_ja": "財政困難に陥る。",
+  "example_zh": "陥人財政因雅 。",
+  "example_en": "Fall into financial difficulties.",
+  "no": 807,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1216120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00807",
+  "display_word": "陥る",
+  "voice_word": "おちいる。",
+  "voice_example": "財政困難に陥る。",
+  "example_reading": "ざいせいこんなんにおちいる。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "お · 0807 / 0894",
+  "global_index": 807,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0382",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 809,
+  "word": "落ち込む",
+  "reading": "おちこむ",
+  "pos": "自五",
+  "meaning_zh": "掉进、落入；塌陷、下陷；消沉、处于不好的状态",
+  "meaning_en": "to feel down; to feel sad; to be depressed; to be in low spirits; to be in a slump (business, economy, etc.); to be in an unfavourable condition; to fall into (e.g. a hole)",
+  "example_ja": "彼女は自身の抱えている問題で落ち込んでいた。",
+  "example_zh": "她因自己面临的问题而情绪低落。",
+  "example_en": "She was depressed by all her problems.",
+  "no": 808,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1548570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #310332 (CK) & #1247884 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00808",
+  "display_word": "落ち込む",
+  "voice_word": "おちこむ。",
+  "voice_example": "彼女は自身の抱えている問題で落ち込んでいた。",
+  "example_reading": "かのじょはじしんのかかえているもんだいでおちこんでいた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0808 / 0894",
+  "global_index": 808,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 810,
+  "word": "落ち着く",
+  "reading": "おちつく",
+  "pos": "自五",
+  "meaning_zh": "镇静、平心静气；稳定、安定；做得稳；有头绪；有头绪、有结果；（颜色、衣服等）淡雅",
+  "meaning_en": "to calm down; to compose oneself; to regain presence of mind; to relax; to settle down; to die down; to become stable; to abate; to settle down (in a location, job, etc.); to settle in",
+  "example_ja": "気持ちを落ち着かせるために目を閉じました。",
+  "example_zh": "我闭上眼睛让自己平静下来。",
+  "example_en": "I closed my eyes to calm down.",
+  "no": 809,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1589220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268983 (CM) & #10367276 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00809",
+  "display_word": "落ち着く",
+  "voice_word": "おちつく。",
+  "voice_example": "気持ちを落ち着かせるために目を閉じました。",
+  "example_reading": "きもちをおちつかせるためにめをとじました。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0809 / 0894",
+  "global_index": 809,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 811,
+  "word": "落ち度",
+  "reading": "おちど",
+  "pos": "名",
+  "meaning_zh": "过失",
+  "meaning_en": "mistake; error; fault; slip; blunder; omission; oversight; lapse",
+  "example_ja": "それはわたしの落ち度ではなかった。",
+  "example_zh": "那并不是我的过失。",
+  "example_en": "It wasn't my fault.",
+  "no": 810,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1548610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1064331 (CK) & #1147156 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00810",
+  "display_word": "落ち度",
+  "voice_word": "おちど。",
+  "voice_example": "それはわたしの落ち度ではなかった。",
+  "example_reading": "それはわたしのおちどではなかった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0810 / 0894",
+  "global_index": 810,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 812,
+  "word": "落ち目",
+  "reading": "おちめ",
+  "pos": "名",
+  "meaning_zh": "败运",
+  "meaning_en": "on the wane (e.g. popularity of something); decline of one's fortunes",
+  "example_ja": "彼の人気は急激に落ち目になった。",
+  "example_zh": "他的声望急剧衰退了。",
+  "example_en": "His popularity declined rapidly.",
+  "no": 811,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1775570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00811",
+  "display_word": "落ち目",
+  "voice_word": "おちめ。",
+  "voice_example": "彼の人気は急激に落ち目になった。",
+  "example_reading": "かれのにんきはきゅうげきにおちめになった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0811 / 0894",
+  "global_index": 811,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 813,
+  "word": "お茶",
+  "reading": "おちゃ",
+  "pos": "名",
+  "meaning_zh": "茶",
+  "meaning_en": "tea (esp. green or barley); tea break; teatime; tea ceremony",
+  "example_ja": "すみません、お茶をもう1杯いただけませんか。",
+  "example_zh": "对不起，可以再给我一杯茶吗？",
+  "example_en": "Excuse me, may I have another cup of tea?",
+  "no": 812,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1002430",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4368135 (corbinjurgens) & #3363976 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00812",
+  "display_word": "お茶",
+  "voice_word": "おちゃ。",
+  "voice_example": "すみません、お茶をもう1杯いただけませんか。",
+  "example_reading": "すみません、おちゃをもう1ばいいただけませんか。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0812 / 0894",
+  "global_index": 812,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 814,
+  "word": "落ちる",
+  "reading": "おちる",
+  "pos": "自上一",
+  "meaning_zh": "落下；崩溃、陷没；下、降；西沉、下山；脱落、褪色；漏掉；钱被用掉；落榜、落选；程度低；处于某种状态；失陷、为人所有；兑现票据；堕落；归根结底；招供",
+  "meaning_en": "to fall; to drop; to come down; to crash; to collapse; to cave in; to give way; to set (of the sun or moon); to sink; to dip; to go down",
+  "example_ja": "勉強しなかったから、試験に落ちちゃったんだ。",
+  "example_zh": "因为没学习，所以考试不及格了。",
+  "example_en": "I failed the exam because I didn't study.",
+  "no": 813,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1548550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #261645 (CK) & #10676141 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00813",
+  "display_word": "落ちる",
+  "voice_word": "おちる。",
+  "voice_example": "勉強しなかったから、試験に落ちちゃったんだ。",
+  "example_reading": "べんきょうしなかったから、しけんにおちちゃったんだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0813 / 0894",
+  "global_index": 813,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 815,
+  "word": "億劫",
+  "reading": "おっくう",
+  "pos": "形動",
+  "meaning_zh": "嫌麻烦、懒得做 1",
+  "meaning_en": "troublesome; bothersome; tiresome; annoying",
+  "example_ja": "出かけるのも億劫で 、 一日中家でごろごろした。",
+  "example_zh": "因力憬得出去， —整天都在家困待着。",
+  "example_en": "I was too lazy to go out, so I just lounged around the house all day.",
+  "no": 814,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1182650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00814",
+  "display_word": "億劫",
+  "voice_word": "おっくう。",
+  "voice_example": "出かけるのも億劫で 、 一日中家でごろごろした。",
+  "example_reading": "でかけるのもおっくうで、いちにっちゅうかでごろごろした。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "お · 0814 / 0894",
+  "global_index": 814,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0385",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 816,
+  "word": "おっしゃる",
+  "reading": "おっしゃる",
+  "pos": "他五",
+  "meaning_zh": "说、称呼（敬语） 1",
+  "meaning_en": "To say; to call (honorific)",
+  "example_ja": "先生は明日来るとおっしゃった。",
+  "example_zh": "老师说明天会来。",
+  "example_en": "The teacher said they would come tomorrow.",
+  "no": 815,
+  "sources": [
+   {
+    "field": "meaning_en/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "word/reading/meaning_en/example_ja/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "word/reading/meaning_en/example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00815",
+  "display_word": "おっしゃる",
+  "voice_word": "おっしゃる。",
+  "voice_example": "先生は明日来るとおっしゃった。",
+  "example_reading": "せんせいはあすくるとおっしゃった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0815 / 0894",
+  "global_index": 815,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 817,
+  "word": "夫",
+  "reading": "おっと",
+  "pos": "名",
+  "meaning_zh": "丈夫 1",
+  "meaning_en": "husband",
+  "example_ja": "彼女は夫の死を受け入れることができなかった。",
+  "example_zh": "她无法接受丈夫去世的事实。",
+  "example_en": "She couldn't accept that her husband died.",
+  "no": 816,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #316746 (CM) & #1142570 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00816",
+  "display_word": "夫",
+  "voice_word": "おっと。",
+  "voice_example": "彼女は夫の死を受け入れることができなかった。",
+  "example_reading": "かのじょはおっとのしをうけいれることができなかった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0816 / 0894",
+  "global_index": 816,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 818,
+  "word": "音",
+  "reading": "おと",
+  "pos": "名",
+  "meaning_zh": "（物体发出的声响）",
+  "meaning_en": "sound; noise; (musical) note; fame",
+  "example_ja": "スープを飲むときに音を立てては駄目だからね。",
+  "example_zh": "喝汤时不要发出声音。",
+  "example_en": "Don't make noises when you eat soup.",
+  "no": 817,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1576900",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #52323 (CK) & #9841957 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00817",
+  "display_word": "音",
+  "voice_word": "おと。",
+  "voice_example": "スープを飲むときに音を立てては駄目だからね。",
+  "example_reading": "すーぷをのむときにおとをたててはだめだからね。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0817 / 0894",
+  "global_index": 817,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 819,
+  "word": "弟",
+  "reading": "おとうと",
+  "pos": "名",
+  "meaning_zh": "弟弟",
+  "meaning_en": "younger brother; little brother; kid brother; brother-in-law (spouse's younger brother or younger sister's husband); pupil; apprentice",
+  "example_ja": "お前の一番下の弟ってさ、背はどれくらいなの？",
+  "example_zh": "你那个最小的弟弟，身高是多少？",
+  "example_en": "How tall is your youngest brother?",
+  "no": 818,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1581930",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #70828 (CK) & #9510704 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00818",
+  "display_word": "弟",
+  "voice_word": "おとうと。",
+  "voice_example": "お前の一番下の弟ってさ、背はどれくらいなの？",
+  "example_reading": "おまえのいちばんかのおとうとってさ、せはどれくらいなの？",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0818 / 0894",
+  "global_index": 818,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 820,
+  "word": "おどおど",
+  "reading": "おどおど",
+  "pos": "副，サ変",
+  "meaning_zh": "心虚、胆怯 1",
+  "meaning_en": "timidly; nervously; hesitantly; trembling (with fear); fearfully; anxiously",
+  "example_ja": "おどおどした目つき",
+  "example_zh": "椋恐不安的眼神",
+  "example_en": "A look of timidity.",
+  "no": 819,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1001400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00819",
+  "display_word": "おどおど",
+  "voice_word": "おどおど。",
+  "voice_example": "おどおどした目つき",
+  "example_reading": "おどおどしためつき",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "お · 0819 / 0894",
+  "global_index": 819,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0390",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 821,
+  "word": "脅かす",
+  "reading": "おどかす",
+  "pos": "他五",
+  "meaning_zh": "威胁、吓唬 1",
+  "meaning_en": "to threaten; to menace; to intimidate; to startle; to frighten; to scare",
+  "example_ja": "不況に脅かされる。",
+  "example_zh": "因経済不景勺，受到威肪。",
+  "example_en": "Threatened by the recession.",
+  "no": 820,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1578070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00820",
+  "display_word": "脅かす",
+  "voice_word": "おどかす。",
+  "voice_example": "不況に脅かされる。",
+  "example_reading": "ふきょうにおびやかされる。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "お · 0820 / 0894",
+  "global_index": 820,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0399",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 822,
+  "word": "男",
+  "reading": "おとこ",
+  "pos": "名",
+  "meaning_zh": "男性、男子汉、大丈夫气质 ",
+  "meaning_en": "man; male; fellow; guy; chap; bloke; male lover; boyfriend",
+  "example_ja": "君はああいった男たちと交際しないほうがいい。",
+  "example_zh": "你最好不要和那种男人来往。",
+  "example_en": "You'd better not associate with those men.",
+  "no": 821,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1419990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9840237 (CK) & #177964 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00821",
+  "display_word": "男",
+  "voice_word": "おとこ。",
+  "voice_example": "君はああいった男たちと交際しないほうがいい。",
+  "example_reading": "きみはああいったおとこたちとこうさいしないほうがいい。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0821 / 0894",
+  "global_index": 821,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 823,
+  "word": "陥れる",
+  "reading": "おとしいれる",
+  "pos": "他下一",
+  "meaning_zh": "使……陷入；陷害 1",
+  "meaning_en": "to trap (into a difficult situation); to put (in a fix); to throw (e.g. into turmoil); to trick (into doing); to lure (into a trap); to frame (for a crime)",
+  "example_ja": "嘘を言って相手を陥れた。",
+  "example_zh": "用谎言陷害了对方。",
+  "example_en": "He lied to trap the other person.",
+  "no": 822,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1216130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00822",
+  "display_word": "陥れる",
+  "voice_word": "おとしいれる。",
+  "voice_example": "嘘を言って相手を陥れた。",
+  "example_reading": "うそをいってあいてをおとしいれた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0822 / 0894",
+  "global_index": 822,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 824,
+  "word": "落とす",
+  "reading": "おとす",
+  "pos": "他五",
+  "meaning_zh": "投下、扔下；弄掉、除掉；丢失、遗漏；减弱、降低；使陷入不好的状态；花钱；使落第；败；处理",
+  "meaning_en": "to drop; to lose; to let fall; to shed (light); to cast (one's gaze); to pour in (liquid); to leave behind; to clean off (dirt, makeup, paint, etc.); to remove (e.g. stains or facial hair)",
+  "example_ja": "乗船していた30人全員が、命を落としました。",
+  "example_zh": "船上的三十人全部遇难。",
+  "example_en": "All thirty people on board died.",
+  "no": 823,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1589260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10841988 (CK) & #10842075 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00823",
+  "display_word": "落とす",
+  "voice_word": "おとす。",
+  "voice_example": "乗船していた30人全員が、命を落としました。",
+  "example_reading": "じょうせんしていた30にんぜんいんが、いのちをおとしました。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0823 / 0894",
+  "global_index": 823,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 825,
+  "word": "脅す",
+  "reading": "おどす",
+  "pos": "他五",
+  "meaning_zh": "威胁 1",
+  "meaning_en": "to threaten; to menace; to frighten (into doing)",
+  "example_ja": "刃物で背す。",
+  "example_zh": "拿刀威肋。",
+  "example_en": "Threatened with a knife.",
+  "no": 824,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1238070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00824",
+  "display_word": "脅す",
+  "voice_word": "おどす。",
+  "voice_example": "刃物で背す。",
+  "example_reading": "はものでせす。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "お · 0824 / 0894",
+  "global_index": 824,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0391",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 826,
+  "word": "訪れる",
+  "reading": "おとずれる",
+  "pos": "自下一",
+  "meaning_zh": "拜访；到来",
+  "meaning_en": "to visit; to call on; to arrive (of a season, situation, etc.); to come; to appear",
+  "example_ja": "彼は私に来月、奈良を訪れるつもりだと言った。",
+  "example_zh": "他说他下个月打算来奈良拜访我。",
+  "example_en": "He told me that he would visit Nara next month.",
+  "no": 825,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1518080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #297730 (CK) & #105956 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00825",
+  "display_word": "訪れる",
+  "voice_word": "おとずれる。",
+  "voice_example": "彼は私に来月、奈良を訪れるつもりだと言った。",
+  "example_reading": "かれはわたくしにらいげつ、ならをおとずれるつもりだといった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "お · 0825 / 0894",
+  "global_index": 825,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ }
+]

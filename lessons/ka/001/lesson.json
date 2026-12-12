@@ -1,0 +1,1763 @@
+[
+ {
+  "excel_row": 896,
+  "word": "貝",
+  "reading": "かい",
+  "pos": "名",
+  "meaning_zh": "贝类",
+  "meaning_en": "shellfish; seashell; shell",
+  "example_ja": "今日はホタテ貝がお買い得ですよ。",
+  "example_zh": "今天扇贝很划算。",
+  "example_en": "Scallops are on sale today.",
+  "no": "895",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4466792 (orcrist) & #8855523 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "source": "Production editorial correction",
+    "fields": [
+     "example_reading"
+    ],
+    "date": "2026-11-25",
+    "note": "Kana disambiguation; for ごんご a new example uses 言語道断 to match the intended reading. Full original database retained."
+   }
+  ],
+  "id": "N1X-00895",
+  "section": "か行",
+  "section_index": 1,
+  "section_total": 1246,
+  "global_index": 1,
+  "global_total": 1246,
+  "global_counter": "か · 0001 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "きょうはほたてがいがおかいどくですよ。",
+  "display_word": "貝",
+  "voice_word": "かい。",
+  "voice_example": "今日はホタテ貝がお買い得ですよ。"
+ },
+ {
+  "excel_row": 897,
+  "word": "甲斐",
+  "reading": "かい",
+  "pos": "名",
+  "meaning_zh": "效果、价值",
+  "meaning_en": "result (that makes an act worthwhile); worth (in doing something); value; effect; use; benefit; avail",
+  "example_ja": "私たちの努力の甲斐なく、結局失敗に終わった。",
+  "example_zh": "我们的努力未能奏效，最终还是失败了。",
+  "example_en": "Despite our efforts, we failed after all.",
+  "no": "896",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #249102 (CK) & #10727469 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1280250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-00896",
+  "section": "か行",
+  "section_index": 2,
+  "section_total": 1246,
+  "global_index": 2,
+  "global_total": 1246,
+  "global_counter": "か · 0002 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "わたくしたちのどりょくのかいなく、けっきょくしっぱいにおわった。",
+  "display_word": "甲斐",
+  "voice_word": "かい。",
+  "voice_example": "私たちの努力の甲斐なく、結局失敗に終わった。"
+ },
+ {
+  "excel_row": 898,
+  "word": "害",
+  "reading": "がい",
+  "pos": "名",
+  "meaning_zh": "害、害处",
+  "meaning_en": "injury; harm; evil influence; damage",
+  "example_ja": "二酸化炭素は人に害を及ぼすこともあります。",
+  "example_zh": "二氧化碳有时也会对人体有害。",
+  "example_en": "Carbon dioxide sometimes harms people.",
+  "no": "897",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #280857 (CK) & #10697453 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1204330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00897",
+  "section": "か行",
+  "section_index": 3,
+  "section_total": 1246,
+  "global_index": 3,
+  "global_total": 1246,
+  "global_counter": "が · 0003 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "にさんかたんそはひとにがいをおよぼすこともあります。",
+  "display_word": "害",
+  "voice_word": "がい。",
+  "voice_example": "二酸化炭素は人に害を及ぼすこともあります。"
+ },
+ {
+  "excel_row": 899,
+  "word": "外貨",
+  "reading": "がいか",
+  "pos": "名",
+  "meaning_zh": "外国的货币；外国产的商品",
+  "meaning_en": "foreign currency; foreign money; foreign exchange; foreign goods; imported goods",
+  "example_ja": "外貨をチェンジする。",
+  "example_zh": "兑换外币。",
+  "example_en": "Exchange foreign currency.",
+  "no": "898",
+  "sources": [
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0443"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 899,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-00898",
+  "section": "か行",
+  "section_index": 4,
+  "section_total": 1246,
+  "global_index": 4,
+  "global_total": 1246,
+  "global_counter": "が · 0004 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0443"
+  ],
+  "pdf_numbers": [
+   443
+  ],
+  "pdf_pages": [
+   48
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0443"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "がいかをちぇんじする。",
+  "display_word": "外貨",
+  "voice_word": "がいか。",
+  "voice_example": "外貨をチェンジする。"
+ },
+ {
+  "excel_row": 900,
+  "word": "開会",
+  "reading": "かいかい",
+  "pos": "名，サ変",
+  "meaning_zh": "开会",
+  "meaning_en": "opening of a meeting",
+  "example_ja": "開会の挨拶だけで１時間もかかった。",
+  "example_zh": "光是开会致辞就花了一个小时。",
+  "example_en": "The opening address alone lasted one hour.",
+  "no": "899",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #22055 (CK) & #184924 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1202560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "source": "Production editorial correction",
+    "fields": [
+     "example_reading"
+    ],
+    "date": "2026-11-25",
+    "note": "Kana disambiguation; for ごんご a new example uses 言語道断 to match the intended reading. Full original database retained."
+   }
+  ],
+  "id": "N1X-00899",
+  "section": "か行",
+  "section_index": 5,
+  "section_total": 1246,
+  "global_index": 5,
+  "global_total": 1246,
+  "global_counter": "か · 0005 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かいかいのあいさつだけでいちじかんもかかった。",
+  "display_word": "開会",
+  "voice_word": "かいかい。",
+  "voice_example": "開会の挨拶だけで１時間もかかった。"
+ },
+ {
+  "excel_row": 901,
+  "word": "海外",
+  "reading": "かいがい",
+  "pos": "名",
+  "meaning_zh": "海外、外国",
+  "meaning_en": "foreign; abroad; overseas",
+  "example_ja": "うちの伯父さん、何年も海外で暮らしてたんだよ。",
+  "example_zh": "我叔叔在国外住了很多年。",
+  "example_en": "My uncle lived abroad for many years.",
+  "no": "900",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #250254 (kebukebu) & #10091844 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1201260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00900",
+  "section": "か行",
+  "section_index": 6,
+  "section_total": 1246,
+  "global_index": 6,
+  "global_total": 1246,
+  "global_counter": "か · 0006 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "うちのおじさん、なんねんもかいがいでくらしてたんだよ。",
+  "display_word": "海外",
+  "voice_word": "かいがい。",
+  "voice_example": "うちの伯父さん、何年も海外で暮らしてたんだよ。"
+ },
+ {
+  "excel_row": 902,
+  "word": "改革",
+  "reading": "かいかく",
+  "pos": "名，サ変",
+  "meaning_zh": "改革",
+  "meaning_en": "reform; reformation; reorganization",
+  "example_ja": "土地改革は人々の暮らしに大きな変化をもたらした。",
+  "example_zh": "土地改革给人们的生活带来了巨大的变化。",
+  "example_en": "Land reform caused a great change in the lives of the people.",
+  "no": "901",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #279508 (CM) & #124486 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00901",
+  "section": "か行",
+  "section_index": 7,
+  "section_total": 1246,
+  "global_index": 7,
+  "global_total": 1246,
+  "global_counter": "か · 0007 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "とちかいかくはひとびとのくらしにおおきなへんかをもたらした。",
+  "display_word": "改革",
+  "voice_word": "かいかく。",
+  "voice_example": "土地改革は人々の暮らしに大きな変化をもたらした。"
+ },
+ {
+  "excel_row": 903,
+  "word": "貝殻",
+  "reading": "かいがら",
+  "pos": "名",
+  "meaning_zh": "贝壳",
+  "meaning_en": "seashell; shell",
+  "example_ja": "あの子は海辺の貝殻売りだ。",
+  "example_zh": "那个女孩在海边卖贝壳。",
+  "example_en": "She sells seashells by the seashore.",
+  "no": "902",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2298111 (Hybrid) & #2748897 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00902",
+  "section": "か行",
+  "section_index": 8,
+  "section_total": 1246,
+  "global_index": 8,
+  "global_total": 1246,
+  "global_counter": "か · 0008 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "あのこはうみべのかいがらうりだ。",
+  "display_word": "貝殻",
+  "voice_word": "かいがら。",
+  "voice_example": "あの子は海辺の貝殻売りだ。"
+ },
+ {
+  "excel_row": 904,
+  "word": "快感",
+  "reading": "かいかん",
+  "pos": "名",
+  "meaning_zh": "快感、愉快",
+  "meaning_en": "pleasant feeling; pleasant sensation; pleasure",
+  "example_ja": "彼は冷たい水で顔を洗い、大きな快感を得た。",
+  "example_zh": "他用冷水洗了脸，感到很大的快感。",
+  "example_en": "He washed his face with cold water and felt a great sense of pleasure.",
+  "no": "903",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00903",
+  "section": "か行",
+  "section_index": 9,
+  "section_total": 1246,
+  "global_index": 9,
+  "global_total": 1246,
+  "global_counter": "か · 0009 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれはつめたいみずでかおをあらい、おおきなかいかんをえた。",
+  "display_word": "快感",
+  "voice_word": "かいかん。",
+  "voice_example": "彼は冷たい水で顔を洗い、大きな快感を得た。"
+ },
+ {
+  "excel_row": 905,
+  "word": "海岸",
+  "reading": "かいがん",
+  "pos": "名",
+  "meaning_zh": "海岸",
+  "meaning_en": "seashore; coast; seaside; waterfront; beach",
+  "example_ja": "我が国の海岸汚染はとても深刻なものである。",
+  "example_zh": "我们国家的海岸污染非常严重。",
+  "example_en": "The pollution of our coasts is very serious.",
+  "no": "904",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #23560 (CK) & #186424 (huizi99)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1201280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00904",
+  "section": "か行",
+  "section_index": 10,
+  "section_total": 1246,
+  "global_index": 10,
+  "global_total": 1246,
+  "global_counter": "か · 0010 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "わがくにのかいがんおせんはとてもしんこくなものである。",
+  "display_word": "海岸",
+  "voice_word": "かいがん。",
+  "voice_example": "我が国の海岸汚染はとても深刻なものである。"
+ },
+ {
+  "excel_row": 906,
+  "word": "会議",
+  "reading": "かいぎ",
+  "pos": "名",
+  "meaning_zh": "会议",
+  "meaning_en": "meeting; conference; session; assembly; council; convention; congress",
+  "example_ja": "私たちはその会議に出席する必要はありません。",
+  "example_zh": "我们不需要参加那个会议。",
+  "example_en": "We don't need to attend that meeting.",
+  "no": "905",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #495640 (CK) & #166780 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00905",
+  "section": "か行",
+  "section_index": 11,
+  "section_total": 1246,
+  "global_index": 11,
+  "global_total": 1246,
+  "global_counter": "か · 0011 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "わたくしたちはそのかいぎにしゅっせきするひつようはありません。",
+  "display_word": "会議",
+  "voice_word": "かいぎ。",
+  "voice_example": "私たちはその会議に出席する必要はありません。"
+ },
+ {
+  "excel_row": 907,
+  "word": "階級",
+  "reading": "かいきゅう",
+  "pos": "名",
+  "meaning_zh": "阶级",
+  "meaning_en": "(social) class; rank; grade",
+  "example_ja": "知識階級",
+  "example_zh": "知识阶级",
+  "example_en": "The intellectual class",
+  "no": "906",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0445"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 907,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-00906",
+  "section": "か行",
+  "section_index": 12,
+  "section_total": 1246,
+  "global_index": 12,
+  "global_total": 1246,
+  "global_counter": "か · 0012 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0445"
+  ],
+  "pdf_numbers": [
+   445
+  ],
+  "pdf_pages": [
+   48
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0445"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ちしきかいきゅう",
+  "display_word": "階級",
+  "voice_word": "かいきゅう。",
+  "voice_example": "知識階級"
+ },
+ {
+  "excel_row": 908,
+  "word": "海峡",
+  "reading": "かいきょう",
+  "pos": "名",
+  "meaning_zh": "海峡",
+  "meaning_en": "channel (e.g. between two land masses); strait",
+  "example_ja": "海峡を越える。",
+  "example_zh": "穿越海峡。",
+  "example_en": "Cross the strait.",
+  "no": "907",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1201320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0446"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 908,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-00907",
+  "section": "か行",
+  "section_index": 13,
+  "section_total": 1246,
+  "global_index": 13,
+  "global_total": 1246,
+  "global_counter": "か · 0013 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0446"
+  ],
+  "pdf_numbers": [
+   446
+  ],
+  "pdf_pages": [
+   48
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0446"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かいきょうをこえる。",
+  "display_word": "海峡",
+  "voice_word": "かいきょう。",
+  "voice_example": "海峡を越える。"
+ },
+ {
+  "excel_row": 909,
+  "word": "開業",
+  "reading": "かいぎょう",
+  "pos": "名，サ変",
+  "meaning_zh": "开业",
+  "meaning_en": "opening a business; opening a practice",
+  "example_ja": "この近辺で私はいつかレストランを開業したいです。",
+  "example_zh": "我想有一天在这附近开一家餐厅。",
+  "example_en": "I'd like to open a restaurant in this neighborhood someday.",
+  "no": "908",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9835518 (CK) & #9836504 (MsFixer)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1202600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00908",
+  "section": "か行",
+  "section_index": 14,
+  "section_total": 1246,
+  "global_index": 14,
+  "global_total": 1246,
+  "global_counter": "か · 0014 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "このきんぺんでわたくしはいつかれすとらんをかいぎょうしたいです。",
+  "display_word": "開業",
+  "voice_word": "かいぎょう。",
+  "voice_example": "この近辺で私はいつかレストランを開業したいです。"
+ },
+ {
+  "excel_row": 910,
+  "word": "会計",
+  "reading": "かいけい",
+  "pos": "名",
+  "meaning_zh": "会计；付款",
+  "meaning_en": "accounting; finance; account; reckoning; bill (at a restaurant); check; accountant; treasurer; paymaster; cashier",
+  "example_ja": "食事が終わって、私は会計を求めた。",
+  "example_zh": "吃完饭，我要求结账。",
+  "example_en": "After the meal, I asked for the bill.",
+  "no": "909",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268707 (CM) & #1023598 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198430",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00909",
+  "section": "か行",
+  "section_index": 15,
+  "section_total": 1246,
+  "global_index": 15,
+  "global_total": 1246,
+  "global_counter": "か · 0015 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "しょくじがおわって、わたくしはかいけいをもとめた。",
+  "display_word": "会計",
+  "voice_word": "かいけい。",
+  "voice_example": "食事が終わって、私は会計を求めた。"
+ },
+ {
+  "excel_row": 911,
+  "word": "解決",
+  "reading": "かいけつ",
+  "pos": "名，サ変",
+  "meaning_zh": "解决",
+  "meaning_en": "settlement; solution; resolution",
+  "example_ja": "もっとシンプルな解決策がないか検討している。",
+  "example_zh": "我正在考虑是否有更简单的解决方案。",
+  "example_en": "I'm looking for a simpler solution.",
+  "no": "910",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7043028 (ljradio) & #8642525 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00910",
+  "section": "か行",
+  "section_index": 16,
+  "section_total": 1246,
+  "global_index": 16,
+  "global_total": 1246,
+  "global_counter": "か · 0016 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "もっとしんぷるなかいけつさくがないかけんとうしている。",
+  "display_word": "解決",
+  "voice_word": "かいけつ。",
+  "voice_example": "もっとシンプルな解決策がないか検討している。"
+ },
+ {
+  "excel_row": 912,
+  "word": "会見",
+  "reading": "かいけん",
+  "pos": "名，サ変",
+  "meaning_zh": "会见",
+  "meaning_en": "interview; audience; meeting; (viewing) party",
+  "example_ja": "記者会見",
+  "example_zh": "记者招待会",
+  "example_en": "Press conference",
+  "no": "911",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0447"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 912,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-00911",
+  "section": "か行",
+  "section_index": 17,
+  "section_total": 1246,
+  "global_index": 17,
+  "global_total": 1246,
+  "global_counter": "か · 0017 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0447"
+  ],
+  "pdf_numbers": [
+   447
+  ],
+  "pdf_pages": [
+   48
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0447"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "きしゃかいけん",
+  "display_word": "会見",
+  "voice_word": "かいけん。",
+  "voice_example": "記者会見"
+ },
+ {
+  "excel_row": 913,
+  "word": "外見",
+  "reading": "がいけん",
+  "pos": "名",
+  "meaning_zh": "外表、外观",
+  "meaning_en": "outward appearance; looks",
+  "example_ja": "外見ではなく、行動で人を判断しなさい。",
+  "example_zh": "不要以貌取人，要看他的行为。",
+  "example_en": "Judge him by what he does, not by his appearance.",
+  "no": "912",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21972 (Swift) & #184842 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00912",
+  "section": "か行",
+  "section_index": 18,
+  "section_total": 1246,
+  "global_index": 18,
+  "global_total": 1246,
+  "global_counter": "が · 0018 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "がいけんではなく、こうどうでひとをはんだんしなさい。",
+  "display_word": "外見",
+  "voice_word": "がいけん。",
+  "voice_example": "外見ではなく、行動で人を判断しなさい。"
+ },
+ {
+  "excel_row": 914,
+  "word": "回顧",
+  "reading": "かいこ",
+  "pos": "名，サ変",
+  "meaning_zh": "回顾",
+  "meaning_en": "recollecting; reminiscing; looking back; retrospection; review",
+  "example_ja": "老人はしばしば若いころのことを回顧する。",
+  "example_zh": "老人经常回忆年轻时的往事。",
+  "example_en": "The old man often looks back on his youth.",
+  "no": "913",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #326433 (CM) & #77286 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00913",
+  "section": "か行",
+  "section_index": 19,
+  "section_total": 1246,
+  "global_index": 19,
+  "global_total": 1246,
+  "global_counter": "か · 0019 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ろうじんはしばしばわかいころのことをかいこする。",
+  "display_word": "回顧",
+  "voice_word": "かいこ。",
+  "voice_example": "老人はしばしば若いころのことを回顧する。"
+ },
+ {
+  "excel_row": 915,
+  "word": "解雇",
+  "reading": "かいこ",
+  "pos": "名，サ変",
+  "meaning_zh": "解雇",
+  "meaning_en": "dismissal (of an employee); discharge; firing; layoff",
+  "example_ja": "その工場はおよそ300人の労働者を解雇した。",
+  "example_zh": "那家工厂解雇了大约 300 名工人。",
+  "example_en": "The factory laid off about 300 workers.",
+  "no": "914",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11179272 (CK) & #10456353 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00914",
+  "section": "か行",
+  "section_index": 20,
+  "section_total": 1246,
+  "global_index": 20,
+  "global_total": 1246,
+  "global_counter": "か · 0020 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "そのこうじょうはおよそ300にんのろうどうしゃをかいこした。",
+  "display_word": "解雇",
+  "voice_word": "かいこ。",
+  "voice_example": "その工場はおよそ300人の労働者を解雇した。"
+ },
+ {
+  "excel_row": 916,
+  "word": "介護",
+  "reading": "かいご",
+  "pos": "名，サ変",
+  "meaning_zh": "照顾病人",
+  "meaning_en": "nursing; care; caregiving; caring",
+  "example_ja": "寝たきりの親を介護する。",
+  "example_zh": "照顾卧床不起的父母。",
+  "example_en": "Care for bedridden parents.",
+  "no": "915",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0448"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 916,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-00915",
+  "section": "か行",
+  "section_index": 21,
+  "section_total": 1246,
+  "global_index": 21,
+  "global_total": 1246,
+  "global_counter": "か · 0021 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0448"
+  ],
+  "pdf_numbers": [
+   448
+  ],
+  "pdf_pages": [
+   48
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0448"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ねたきりのおやをかいごする。",
+  "display_word": "介護",
+  "voice_word": "かいご。",
+  "voice_example": "寝たきりの親を介護する。"
+ },
+ {
+  "excel_row": 917,
+  "word": "会合",
+  "reading": "かいごう",
+  "pos": "名，サ変",
+  "meaning_zh": "集合、集会、聚集",
+  "meaning_en": "meeting; assembly; gathering; association; conjunction",
+  "example_ja": "なぜ会合が延期になったのか私にはわかりません。",
+  "example_zh": "我不明白为什么会议被延期了。",
+  "example_en": "I don't know why the meeting was postponed.",
+  "no": "916",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #22455 (CK) & #1186922 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00916",
+  "section": "か行",
+  "section_index": 22,
+  "section_total": 1246,
+  "global_index": 22,
+  "global_total": 1246,
+  "global_counter": "か · 0022 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "なぜかいごうがえんきになったのかわたくしにはわかりません。",
+  "display_word": "会合",
+  "voice_word": "かいごう。",
+  "voice_example": "なぜ会合が延期になったのか私にはわかりません。"
+ },
+ {
+  "excel_row": 918,
+  "word": "外交",
+  "reading": "がいこう",
+  "pos": "名",
+  "meaning_zh": "外交；推销",
+  "meaning_en": "diplomacy; selling (e.g. door-to-door); canvassing",
+  "example_ja": "日朝間にはまだ外交関係が樹立されていない。",
+  "example_zh": "日本和朝鲜之间尚未建立外交关系。",
+  "example_en": "Diplomatic relations have not yet been established between Japan and North Korea.",
+  "no": "917",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #281154 (CK) & #122848 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00917",
+  "section": "か行",
+  "section_index": 23,
+  "section_total": 1246,
+  "global_index": 23,
+  "global_total": 1246,
+  "global_counter": "が · 0023 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "にっちょうかんにはまだがいこうかんけいがじゅりつされていない。",
+  "display_word": "外交",
+  "voice_word": "がいこう。",
+  "voice_example": "日朝間にはまだ外交関係が樹立されていない。"
+ },
+ {
+  "excel_row": 919,
+  "word": "外向",
+  "reading": "がいこう",
+  "pos": "名",
+  "meaning_zh": "外向",
+  "meaning_en": "extroversion",
+  "example_ja": "トムって外向的だよね。",
+  "example_zh": "汤姆是个外向的人，对吧。",
+  "example_en": "Tom is extroverted, isn't he?",
+  "no": "918",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3417192 (CK) & #8634706 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00918",
+  "section": "か行",
+  "section_index": 24,
+  "section_total": 1246,
+  "global_index": 24,
+  "global_total": 1246,
+  "global_counter": "が · 0024 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "とむってがいこうてきだよね。",
+  "display_word": "外向",
+  "voice_word": "がいこう。",
+  "voice_example": "トムって外向的だよね。"
+ },
+ {
+  "excel_row": 920,
+  "word": "外国",
+  "reading": "がいこく",
+  "pos": "名",
+  "meaning_zh": "外国",
+  "meaning_en": "foreign country",
+  "example_ja": "外国人投資家は資金をアメリカから引き揚げた。",
+  "example_zh": "外国投资者从美国撤回了资金。",
+  "example_en": "Foreign investors withdrew their money from America.",
+  "no": "919",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #804365 (Source_VOA) & #1022302 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "source": "Production editorial correction",
+    "fields": [
+     "example_reading"
+    ],
+    "date": "2026-11-25",
+    "note": "Kana disambiguation; for ごんご a new example uses 言語道断 to match the intended reading. Full original database retained."
+   }
+  ],
+  "id": "N1X-00919",
+  "section": "か行",
+  "section_index": 25,
+  "section_total": 1246,
+  "global_index": 25,
+  "global_total": 1246,
+  "global_counter": "が · 0025 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "がいこくじんとうしかはしきんをあめりかからひきあげた。",
+  "display_word": "外国",
+  "voice_word": "がいこく。",
+  "voice_example": "外国人投資家は資金をアメリカから引き揚げた。"
+ },
+ {
+  "excel_row": 921,
+  "word": "開催",
+  "reading": "かいさい",
+  "pos": "名，サ変",
+  "meaning_zh": "举行",
+  "meaning_en": "holding (a conference, exhibition, etc.); opening; hosting (e.g. the Olympics)",
+  "example_ja": "彼らは貿易問題についての特別総会を開催した。",
+  "example_zh": "他们举行了关于贸易问题的特别大会。",
+  "example_en": "They held a special session on trade problems.",
+  "no": "920",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #317719 (CM) & #1619883 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1202710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00920",
+  "section": "か行",
+  "section_index": 26,
+  "section_total": 1246,
+  "global_index": 26,
+  "global_total": 1246,
+  "global_counter": "か · 0026 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれらはぼうえきもんだいについてのとくべつそうかいをかいさいした。",
+  "display_word": "開催",
+  "voice_word": "かいさい。",
+  "voice_example": "彼らは貿易問題についての特別総会を開催した。"
+ },
+ {
+  "excel_row": 922,
+  "word": "改札",
+  "reading": "かいさつ",
+  "pos": "名，サ変",
+  "meaning_zh": "检票",
+  "meaning_en": "examination of tickets",
+  "example_ja": "改札で切符を提示した。",
+  "example_zh": "在检票口出示了车票。",
+  "example_en": "I showed my ticket at the ticket gate.",
+  "no": "921",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00921",
+  "section": "か行",
+  "section_index": 27,
+  "section_total": 1246,
+  "global_index": 27,
+  "global_total": 1246,
+  "global_counter": "か · 0027 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かいさつできっぷをていじした。",
+  "display_word": "改札",
+  "voice_word": "かいさつ。",
+  "voice_example": "改札で切符を提示した。"
+ },
+ {
+  "excel_row": 923,
+  "word": "解散",
+  "reading": "かいさん",
+  "pos": "名，サ変",
+  "meaning_zh": "解散；组织解体；国会解散",
+  "meaning_en": "breaking up (a meeting, gathering, etc.); dispersal (e.g. of a crowd); dissolution (of a company, organization, etc.); winding-up; disbandment; split-up",
+  "example_ja": "会議が終わり、参加者は解散した。",
+  "example_zh": "会议结束后，与会者解散了。",
+  "example_en": "After the meeting ended, the participants dispersed.",
+  "no": "922",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-00922",
+  "section": "か行",
+  "section_index": 28,
+  "section_total": 1246,
+  "global_index": 28,
+  "global_total": 1246,
+  "global_counter": "か · 0028 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かいぎがおわり、さんかしゃはかいさんした。",
+  "display_word": "解散",
+  "voice_word": "かいさん。",
+  "voice_example": "会議が終わり、参加者は解散した。"
+ },
+ {
+  "excel_row": 924,
+  "word": "開始",
+  "reading": "かいし",
+  "pos": "名，サ変",
+  "meaning_zh": "开始",
+  "meaning_en": "start; commencement; beginning; initiation",
+  "example_ja": "ソ連軍はアフガニスタンからの撤退を開始した。",
+  "example_zh": "苏军开始从阿富汗撤军。",
+  "example_en": "The Soviet troops started to withdraw from Afghanistan.",
+  "no": "923",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #41255 (CM) & #204013 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1202760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00923",
+  "section": "か行",
+  "section_index": 29,
+  "section_total": 1246,
+  "global_index": 29,
+  "global_total": 1246,
+  "global_counter": "か · 0029 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "それんぐんはあふがにすたんからのてったいをかいしした。",
+  "display_word": "開始",
+  "voice_word": "かいし。",
+  "voice_example": "ソ連軍はアフガニスタンからの撤退を開始した。"
+ },
+ {
+  "excel_row": 925,
+  "word": "会社",
+  "reading": "かいしゃ",
+  "pos": "名",
+  "meaning_zh": "公司",
+  "meaning_en": "company; corporation; firm; one's workplace",
+  "example_ja": "私が会社にいるときは電話をかけてこないでよ。",
+  "example_zh": "我上班的时候别给我打电话。",
+  "example_en": "Don't call me when I'm at the office.",
+  "no": "924",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4979520 (AlanF_US) & #9286051 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00924",
+  "section": "か行",
+  "section_index": 30,
+  "section_total": 1246,
+  "global_index": 30,
+  "global_total": 1246,
+  "global_counter": "か · 0030 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "わたくしがかいしゃにいるときはでんわをかけてこないでよ。",
+  "display_word": "会社",
+  "voice_word": "かいしゃ。",
+  "voice_example": "私が会社にいるときは電話をかけてこないでよ。"
+ }
+]

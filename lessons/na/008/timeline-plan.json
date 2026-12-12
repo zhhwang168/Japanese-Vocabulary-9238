@@ -1,0 +1,305 @@
+{
+ "duration": 181.13333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "難色",
+   "start": 0,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.309875,
+   "example_start": 2.41975,
+   "example_duration": 3.7561666666666667
+  },
+  {
+   "id": "word02",
+   "word": "何だか",
+   "start": 6.833333333333333,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3095416666666666,
+   "example_start": 2.4190833333333335,
+   "example_duration": 2.79525
+  },
+  {
+   "id": "word03",
+   "word": "なんだかんだ",
+   "start": 12.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5234583333333334,
+   "example_start": 2.8469166666666665,
+   "example_duration": 1.8635
+  },
+  {
+   "id": "word04",
+   "word": "何だって",
+   "start": 18.2,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3189583333333332,
+   "example_start": 2.4379166666666667,
+   "example_duration": 2.4342083333333333
+  },
+  {
+   "id": "word05",
+   "word": "何て",
+   "start": 23.733333333333334,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.20825,
+   "example_start": 2.2165,
+   "example_duration": 3.07025
+  },
+  {
+   "id": "word06",
+   "word": "何で",
+   "start": 29.700000000000003,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2084166666666667,
+   "example_start": 2.216833333333333,
+   "example_duration": 3.70425
+  },
+  {
+   "id": "word07",
+   "word": "何でも",
+   "start": 36.300000000000004,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3009583333333332,
+   "example_start": 2.4019166666666667,
+   "example_duration": 3.5595
+  },
+  {
+   "id": "word08",
+   "word": "なんでもかんでも",
+   "start": 42.93333333333334,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.7297500000000001,
+   "example_start": 3.2595000000000005,
+   "example_duration": 2.1531666666666665
+  },
+  {
+   "id": "word09",
+   "word": "何でもない",
+   "start": 49.0,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.47375,
+   "example_start": 2.7475,
+   "example_duration": 3.39175
+  },
+  {
+   "id": "word10",
+   "word": "何と",
+   "start": 55.8,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.153,
+   "example_start": 2.106,
+   "example_duration": 4.020166666666666
+  },
+  {
+   "id": "word11",
+   "word": "何か",
+   "start": 62.599999999999994,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1847083333333333,
+   "example_start": 2.1694166666666668,
+   "example_duration": 3.193041666666667
+  },
+  {
+   "id": "word12",
+   "word": "何となく",
+   "start": 68.63333333333333,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.453375,
+   "example_start": 2.70675,
+   "example_duration": 2.2973333333333334
+  },
+  {
+   "id": "word13",
+   "word": "難なく",
+   "start": 74.3,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.319375,
+   "example_start": 2.43875,
+   "example_duration": 3.3132916666666667
+  },
+  {
+   "id": "word14",
+   "word": "なんなりと",
+   "start": 80.73333333333333,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.354625,
+   "example_start": 2.50925,
+   "example_duration": 3.2717916666666667
+  },
+  {
+   "id": "word15",
+   "word": "なんら",
+   "start": 87.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1798333333333333,
+   "example_start": 2.159666666666667,
+   "example_duration": 1.979875
+  },
+  {
+   "id": "word16",
+   "word": "なんらか",
+   "start": 92.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2907916666666666,
+   "example_start": 2.3815833333333334,
+   "example_duration": 1.877
+  },
+  {
+   "id": "word17",
+   "word": "南方",
+   "start": 98.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4247083333333332,
+   "example_start": 2.6494166666666668,
+   "example_duration": 1.9625833333333333
+  },
+  {
+   "id": "word18",
+   "word": "南北",
+   "start": 103.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.344125,
+   "example_start": 2.4882500000000003,
+   "example_duration": 1.8204583333333333
+  },
+  {
+   "id": "word19",
+   "word": "難民",
+   "start": 109.16666666666667,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2056666666666667,
+   "example_start": 2.211333333333333,
+   "example_duration": 3.7099166666666665
+  },
+  {
+   "id": "word20",
+   "word": "難問",
+   "start": 115.76666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.219,
+   "example_start": 2.238,
+   "example_duration": 1.840625
+  },
+  {
+   "id": "word21",
+   "word": "二",
+   "start": 121.26666666666667,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 0.9374166666666667,
+   "example_start": 1.6748333333333334,
+   "example_duration": 3.71575
+  },
+  {
+   "id": "word22",
+   "word": "荷",
+   "start": 127.33333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9374166666666667,
+   "example_start": 1.6748333333333334,
+   "example_duration": 0.986375
+  },
+  {
+   "id": "word23",
+   "word": "似合う",
+   "start": 132.83333333333331,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2529583333333334,
+   "example_start": 2.3059166666666666,
+   "example_duration": 3.049916666666667
+  },
+  {
+   "id": "word24",
+   "word": "兄さん",
+   "start": 138.86666666666665,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3317083333333333,
+   "example_start": 2.463416666666667,
+   "example_duration": 2.809833333333333
+  },
+  {
+   "id": "word25",
+   "word": "新妻",
+   "start": 144.79999999999998,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.3741666666666668,
+   "example_start": 2.5483333333333333,
+   "example_duration": 2.791916666666667
+  },
+  {
+   "id": "word26",
+   "word": "煮える",
+   "start": 150.79999999999998,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1921249999999999,
+   "example_start": 2.18425,
+   "example_duration": 2.6725416666666666
+  },
+  {
+   "id": "word27",
+   "word": "匂い，臭い",
+   "start": 156.33333333333331,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6594583333333335,
+   "example_start": 3.118916666666667,
+   "example_duration": 3.4669166666666666
+  },
+  {
+   "id": "word28",
+   "word": "匂う，臭う",
+   "start": 163.6,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4418333333333333,
+   "example_start": 2.683666666666667,
+   "example_duration": 1.6624166666666667
+  },
+  {
+   "id": "word29",
+   "word": "匂わせる",
+   "start": 169.1,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4865,
+   "example_start": 2.773,
+   "example_duration": 2.387958333333333
+  },
+  {
+   "id": "word30",
+   "word": "苦い",
+   "start": 174.93333333333334,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.258375,
+   "example_start": 2.31675,
+   "example_duration": 3.203666666666667
+  }
+ ]
+}

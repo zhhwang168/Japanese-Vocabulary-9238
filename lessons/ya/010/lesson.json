@@ -1,0 +1,1641 @@
+[
+ {
+  "excel_row": 8421,
+  "word": "行き当たる",
+  "reading": "ゆきあたる",
+  "pos": "自五",
+  "meaning_zh": "走到头；面对；无法进展",
+  "meaning_en": "to hit; to run into; to light on; to strike into; to come against; to deadlock",
+  "example_ja": "細い道を進むと、川に行き当たった。",
+  "example_zh": "沿着小路前行，遇到了一条河。",
+  "example_en": "Following the narrow path, I came to a river.",
+  "no": "8420",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1685910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "ほそいみちをすすむと、かわにゆきあたった。",
+  "id": "N1X-08420",
+  "section": "や行",
+  "section_index": 271,
+  "section_total": 562,
+  "global_index": 271,
+  "global_total": 562,
+  "global_counter": "ゆ · 0271 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "行き当たる",
+  "voice_word": "ゆきあたる。",
+  "voice_example": "細い道を進むと、川に行き当たった。"
+ },
+ {
+  "excel_row": 8422,
+  "word": "雪国",
+  "reading": "ゆきぐに",
+  "pos": "名",
+  "meaning_zh": "雪国、雪多的地方",
+  "meaning_en": "snow country; snowy region",
+  "example_ja": "雪国の冬は長く、雪が積もる。",
+  "example_zh": "雪国的冬天漫长，积雪深厚。",
+  "example_en": "The winter in the snowy region is long, with heavy snow accumulation.",
+  "no": "8421",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08421",
+  "section": "や行",
+  "section_index": 272,
+  "section_total": 562,
+  "global_index": 272,
+  "global_total": 562,
+  "global_counter": "ゆ · 0272 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆきぐにのふゆはながく、ゆきがつもる。",
+  "display_word": "雪国",
+  "voice_word": "ゆきぐに。",
+  "voice_example": "雪国の冬は長く、雪が積もる。"
+ },
+ {
+  "excel_row": 8423,
+  "word": "行き先",
+  "reading": "ゆきさき",
+  "pos": "名",
+  "meaning_zh": "目的地；所到的地方；将来",
+  "meaning_en": "destination; whereabouts; future; prospects",
+  "example_ja": "行き先を間違えて別の駅に着いた。",
+  "example_zh": "走错目的地，到达了另一个车站。",
+  "example_en": "He arrived at a different station by mistake due to the wrong destination.",
+  "no": "8422",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1281720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "ゆきさきをまちがえてべつのえきについた。",
+  "id": "N1X-08422",
+  "section": "や行",
+  "section_index": 273,
+  "section_total": 562,
+  "global_index": 273,
+  "global_total": 562,
+  "global_counter": "ゆ · 0273 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "行き先",
+  "voice_word": "ゆきさき。",
+  "voice_example": "行き先を間違えて別の駅に着いた。"
+ },
+ {
+  "excel_row": 8424,
+  "word": "雪だるま",
+  "reading": "ゆきだるま",
+  "pos": "名",
+  "meaning_zh": "雪人",
+  "meaning_en": "snowman",
+  "example_ja": "もし明日雪が降ったら、雪だるまを作ります。",
+  "example_zh": "如果明天下雪，我就堆个雪人。",
+  "example_en": "If it snows tomorrow, I'll build a snowman.",
+  "no": "8423",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #497947 (CM) & #3080899 (fouafouadougou)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08423",
+  "section": "や行",
+  "section_index": 274,
+  "section_total": 562,
+  "global_index": 274,
+  "global_total": 562,
+  "global_counter": "ゆ · 0274 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もしあすゆきがふったら、ゆきだるまをつくります。",
+  "display_word": "雪だるま",
+  "voice_word": "ゆきだるま。",
+  "voice_example": "もし明日雪が降ったら、雪だるまを作ります。"
+ },
+ {
+  "excel_row": 8425,
+  "word": "雪解け",
+  "reading": "ゆきどけ",
+  "pos": "名",
+  "meaning_zh": "雪融、化雪；（关系）缓和、解冻",
+  "meaning_en": "thawing of snow; thaw; thaw (in relations)",
+  "example_ja": "春になり、山間の雪解けが始まった。",
+  "example_zh": "春天来临，山间的雪开始融化。",
+  "example_en": "With spring arriving, the snow began to melt in the mountains.",
+  "no": "8424",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08424",
+  "section": "や行",
+  "section_index": 275,
+  "section_total": 562,
+  "global_index": 275,
+  "global_total": 562,
+  "global_counter": "ゆ · 0275 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はるになり、さんかんのゆきどけがはじまった。",
+  "display_word": "雪解け",
+  "voice_word": "ゆきどけ。",
+  "voice_example": "春になり、山間の雪解けが始まった。"
+ },
+ {
+  "excel_row": 8426,
+  "word": "行き届く",
+  "reading": "ゆきとどく",
+  "pos": "自五",
+  "meaning_zh": "周到、周密、无微不至",
+  "meaning_en": "to be scrupulous; to be attentive; to be prudent; to be complete; to be thorough",
+  "example_ja": "行き届いたサービス",
+  "example_zh": "周到的服务",
+  "example_en": "Thorough service.",
+  "no": "8425",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1281750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3146"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8426,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "ゆきとどいたさーびす。",
+  "id": "N1X-08425",
+  "section": "や行",
+  "section_index": 276,
+  "section_total": 562,
+  "global_index": 276,
+  "global_total": 562,
+  "global_counter": "ゆ · 0276 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3146"
+  ],
+  "pdf_numbers": [
+   3146
+  ],
+  "pdf_pages": [
+   302
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3146"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "行き届く",
+  "voice_word": "ゆきとどく。",
+  "voice_example": "行き届いたサービス"
+ },
+ {
+  "excel_row": 8427,
+  "word": "行き悩む",
+  "reading": "ゆきなやむ",
+  "pos": "自五",
+  "meaning_zh": "停止、艰难前进、难以进展",
+  "meaning_en": "to reach an impasse; to come to a standstill; to be deadlocked; to make no progress",
+  "example_ja": "交渉が行き悩み、決着がつかない。",
+  "example_zh": "谈判陷入僵局，无法达成结果。",
+  "example_en": "The negotiations have reached an impasse and no conclusion has been reached.",
+  "no": "8426",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1686040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "こうしょうがゆきなやみ、けっちゃくがつかない。",
+  "id": "N1X-08426",
+  "section": "や行",
+  "section_index": 277,
+  "section_total": 562,
+  "global_index": 277,
+  "global_total": 562,
+  "global_counter": "ゆ · 0277 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "行き悩む",
+  "voice_word": "ゆきなやむ。",
+  "voice_example": "交渉が行き悩み、決着がつかない。"
+ },
+ {
+  "excel_row": 8428,
+  "word": "行く",
+  "reading": "ゆく",
+  "pos": "自五",
+  "meaning_zh": "去、往；送到；经过、离开；上学；长大；进展；进行",
+  "meaning_en": "to go; to move (towards); to head (towards); to leave (for); to move through; to travel across; to walk along (e.g. a road); to go (well, badly, etc.); to proceed; to turn out; to get along",
+  "example_ja": "彼は一人で遠い国へ行く。",
+  "example_zh": "他独自前往遥远的国度。",
+  "example_en": "He is going to a distant country alone.",
+  "no": "8427",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1578850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "かれはひとりでとおいくにへゆく。",
+  "id": "N1X-08427",
+  "section": "や行",
+  "section_index": 278,
+  "section_total": 562,
+  "global_index": 278,
+  "global_total": 562,
+  "global_counter": "ゆ · 0278 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "行く",
+  "voice_word": "ゆく。",
+  "voice_example": "彼は一人で遠い国へ行く。"
+ },
+ {
+  "excel_row": 8429,
+  "word": "逝く",
+  "reading": "ゆく",
+  "pos": "自五",
+  "meaning_zh": "死去；流失",
+  "meaning_en": "to die; to pass away",
+  "example_ja": "物語の最後に、主人公は静かに逝く。",
+  "example_zh": "故事最后，主人公安详地离世。",
+  "example_en": "At the end of the story, the protagonist passes away peacefully.",
+  "no": "8428",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2856718",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "ものがたりのさいごに、しゅじんこうはしずかにゆく。",
+  "id": "N1X-08428",
+  "section": "や行",
+  "section_index": 279,
+  "section_total": 562,
+  "global_index": 279,
+  "global_total": 562,
+  "global_counter": "ゆ · 0279 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "逝く",
+  "voice_word": "ゆく。",
+  "voice_example": "物語の最後に、主人公は静かに逝く。"
+ },
+ {
+  "excel_row": 8430,
+  "word": "行方",
+  "reading": "ゆくえ",
+  "pos": "名",
+  "meaning_zh": "去向、行踪；将来、前途",
+  "meaning_en": "(one's) whereabouts; destination; where one is headed; outcome; course (of events); development; direction; tide",
+  "example_ja": "嵐のため行方不明の子供の捜索ができなかった。",
+  "example_zh": "由于暴风雨，无法搜寻失踪的孩子。",
+  "example_en": "The storm kept us from searching for the missing child.",
+  "no": "8429",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1472900 (CK) & #78441 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1282180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08429",
+  "section": "や行",
+  "section_index": 280,
+  "section_total": 562,
+  "global_index": 280,
+  "global_total": 562,
+  "global_counter": "ゆ · 0280 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あらしのためゆくえふめいのこどものそうさくができなかった。",
+  "display_word": "行方",
+  "voice_word": "ゆくえ。",
+  "voice_example": "嵐のため行方不明の子供の捜索ができなかった。"
+ },
+ {
+  "excel_row": 8431,
+  "word": "行く先",
+  "reading": "ゆくさき",
+  "pos": "名",
+  "meaning_zh": "目的地；将来、前途",
+  "meaning_en": "destination; whereabouts; future; prospects",
+  "example_ja": "彼の行く先は、誰も知らない。",
+  "example_zh": "他的去向无人知晓。",
+  "example_en": "No one knows where he is going.",
+  "no": "8430",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1685880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08430",
+  "section": "や行",
+  "section_index": 281,
+  "section_total": 562,
+  "global_index": 281,
+  "global_total": 562,
+  "global_counter": "ゆ · 0281 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのゆくさきは、だれもしらない。",
+  "display_word": "行く先",
+  "voice_word": "ゆくさき。",
+  "voice_example": "彼の行く先は、誰も知らない。"
+ },
+ {
+  "excel_row": 8432,
+  "word": "湯気",
+  "reading": "ゆげ",
+  "pos": "名",
+  "meaning_zh": "蒸汽、热气",
+  "meaning_en": "steam; vapour; vapor",
+  "example_ja": "湯気で眼鏡が曇っちゃった。",
+  "example_zh": "蒸汽把眼镜弄模糊了。",
+  "example_en": "The steam has fogged my glasses.",
+  "no": "8431",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268556 (CK) & #10561262 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1448600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08431",
+  "section": "や行",
+  "section_index": 282,
+  "section_total": 562,
+  "global_index": 282,
+  "global_total": 562,
+  "global_counter": "ゆ · 0282 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆげでめがねがくもっちゃった。",
+  "display_word": "湯気",
+  "voice_word": "ゆげ。",
+  "voice_example": "湯気で眼鏡が曇っちゃった。"
+ },
+ {
+  "excel_row": 8433,
+  "word": "輸血",
+  "reading": "ゆけつ",
+  "pos": "名，サ変",
+  "meaning_zh": "输血",
+  "meaning_en": "blood transfusion",
+  "example_ja": "輸血をしたことはありますか？",
+  "example_zh": "你曾经接受过输血吗？",
+  "example_en": "Have you ever had a blood transfusion?",
+  "no": "8432",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #13481853 (CK) & #9964097 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08432",
+  "section": "や行",
+  "section_index": 283,
+  "section_total": 562,
+  "global_index": 283,
+  "global_total": 562,
+  "global_counter": "ゆ · 0283 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆけつをしたことはありますか？",
+  "display_word": "輸血",
+  "voice_word": "ゆけつ。",
+  "voice_example": "輸血をしたことはありますか？"
+ },
+ {
+  "excel_row": 8434,
+  "word": "輸出",
+  "reading": "ゆしゅつ",
+  "pos": "名，サ変",
+  "meaning_zh": "输出、出口",
+  "meaning_en": "export; exportation; efferent",
+  "example_ja": "アフリカはヨーロッパに牛肉を輸出しています。",
+  "example_zh": "非洲正在向欧洲出口牛肉。",
+  "example_en": "Africa is exporting beef to Europe.",
+  "no": "8433",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #67750 (CK) & #230383 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08433",
+  "section": "や行",
+  "section_index": 284,
+  "section_total": 562,
+  "global_index": 284,
+  "global_total": 562,
+  "global_counter": "ゆ · 0284 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あふりかはよーろっぱにぎゅうにくをゆしゅつしています。",
+  "display_word": "輸出",
+  "voice_word": "ゆしゅつ。",
+  "voice_example": "アフリカはヨーロッパに牛肉を輸出しています。"
+ },
+ {
+  "excel_row": 8435,
+  "word": "柚子",
+  "reading": "ゆず",
+  "pos": "名",
+  "meaning_zh": "柚子",
+  "meaning_en": "yuzu (Citrus ichangensis x C. reticulata)",
+  "example_ja": "柚子の香りが部屋に漂う。",
+  "example_zh": "柚子的香气弥漫在房间里。",
+  "example_en": "The scent of yuzu fills the room.",
+  "no": "8434",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08434",
+  "section": "や行",
+  "section_index": 285,
+  "section_total": 562,
+  "global_index": 285,
+  "global_total": 562,
+  "global_counter": "ゆ · 0285 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆずのかおりがへやにただよう。",
+  "display_word": "柚子",
+  "voice_word": "ゆず。",
+  "voice_example": "柚子の香りが部屋に漂う。"
+ },
+ {
+  "excel_row": 8436,
+  "word": "濯ぐ",
+  "reading": "ゆすぐ",
+  "pos": "他五",
+  "meaning_zh": "洗濯、涮",
+  "meaning_en": "to rinse; to wash out",
+  "example_ja": "服をゆすぐ。",
+  "example_zh": "洗衣服。",
+  "example_en": "Wash clothes.",
+  "no": "8435",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1581550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3149"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8436,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08435",
+  "section": "や行",
+  "section_index": 286,
+  "section_total": 562,
+  "global_index": 286,
+  "global_total": 562,
+  "global_counter": "ゆ · 0286 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3149"
+  ],
+  "pdf_numbers": [
+   3149
+  ],
+  "pdf_pages": [
+   302
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3149"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふくをゆすぐ。",
+  "display_word": "濯ぐ",
+  "voice_word": "ゆすぐ。",
+  "voice_example": "服をゆすぐ。"
+ },
+ {
+  "excel_row": 8437,
+  "word": "揺すぶる",
+  "reading": "ゆすぶる",
+  "pos": "他五",
+  "meaning_zh": "晃动、震撼、摇动",
+  "meaning_en": "to shake; to jolt; to rock; to swing",
+  "example_ja": "風が強く木を揺すぶった。",
+  "example_zh": "风猛烈地摇晃着树木。",
+  "example_en": "The wind shook the trees violently.",
+  "no": "8436",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1545610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08436",
+  "section": "や行",
+  "section_index": 287,
+  "section_total": 562,
+  "global_index": 287,
+  "global_total": 562,
+  "global_counter": "ゆ · 0287 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぜがつよくきをゆすぶった。",
+  "display_word": "揺すぶる",
+  "voice_word": "ゆすぶる。",
+  "voice_example": "風が強く木を揺すぶった。"
+ },
+ {
+  "excel_row": 8438,
+  "word": "強請",
+  "reading": "ゆすり",
+  "pos": "名",
+  "meaning_zh": "敲诈、勒索",
+  "meaning_en": "blackmail; extortion; racketeering; blackmailer; extortionist",
+  "example_ja": "彼は強請で金を奪った。",
+  "example_zh": "他用敲诈勒索抢走了钱。",
+  "example_en": "He robbed money through extortion.",
+  "no": "8437",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2828307",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "かれはゆすりでかねをうばった。",
+  "id": "N1X-08437",
+  "section": "や行",
+  "section_index": 288,
+  "section_total": 562,
+  "global_index": 288,
+  "global_total": 562,
+  "global_counter": "ゆ · 0288 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "強請",
+  "voice_word": "ゆすり。",
+  "voice_example": "彼は強請で金を奪った。"
+ },
+ {
+  "excel_row": 8439,
+  "word": "譲る",
+  "reading": "ゆずる",
+  "pos": "他五",
+  "meaning_zh": "转让；出让；谦让、尊让；让步；延期",
+  "meaning_en": "to hand over; to transfer; to turn over; to assign; to convey; to bequeath; to give up (e.g. one's seat); to give way; to yield; to concede; to give ground; to surrender",
+  "example_ja": "老人に席を譲るとは彼も礼儀をわきまえている。",
+  "example_zh": "给老人让座说明他也懂礼貌。",
+  "example_en": "It was civil of him to offer his seat to the old man.",
+  "no": "8438",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #326421 (CM) & #77298 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1357030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08438",
+  "section": "や行",
+  "section_index": 289,
+  "section_total": 562,
+  "global_index": 289,
+  "global_total": 562,
+  "global_counter": "ゆ · 0289 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ろうじんにせきをゆずるとはかれもれいぎをわきまえている。",
+  "display_word": "譲る",
+  "voice_word": "ゆずる。",
+  "voice_example": "老人に席を譲るとは彼も礼儀をわきまえている。"
+ },
+ {
+  "excel_row": 8440,
+  "word": "輸送",
+  "reading": "ゆそう",
+  "pos": "名，サ変",
+  "meaning_zh": "输送、运输",
+  "meaning_en": "transport; transportation; transit; conveyance",
+  "example_ja": "石油を輸送する船は、オイルタンカーと呼ばれています。",
+  "example_zh": "运输石油的船被称为油轮。",
+  "example_en": "A ship that transports oil is called an oil tanker.",
+  "no": "8439",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #645081 (CK) & #12589063 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08439",
+  "section": "や行",
+  "section_index": 290,
+  "section_total": 562,
+  "global_index": 290,
+  "global_total": 562,
+  "global_counter": "ゆ · 0290 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せきゆをゆそうするふねは、おいるたんかーとよばれています。",
+  "display_word": "輸送",
+  "voice_word": "ゆそう。",
+  "voice_example": "石油を輸送する船は、オイルタンカーと呼ばれています。"
+ },
+ {
+  "excel_row": 8441,
+  "word": "豊か",
+  "reading": "ゆたか",
+  "pos": "形動",
+  "meaning_zh": "富裕；丰富；悠然；足够、十足",
+  "meaning_en": "abundant; plentiful; rich; ample; wealthy; affluent; well-off; open (mind); relaxed; easy",
+  "example_ja": "現在、日本は世界で最も豊かな国だと言われている。",
+  "example_zh": "现在，日本被认为是世界上最富裕的国家。",
+  "example_en": "People say that Japan is the richest country in the world.",
+  "no": "8440",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #239542 (CK) & #174925 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1518130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08440",
+  "section": "や行",
+  "section_index": 291,
+  "section_total": 562,
+  "global_index": 291,
+  "global_total": 562,
+  "global_counter": "ゆ · 0291 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "げんざい、にっぽんはせかいでもっともゆたかなくにだといわれている。",
+  "display_word": "豊か",
+  "voice_word": "ゆたか。",
+  "voice_example": "現在、日本は世界で最も豊かな国だと言われている。"
+ },
+ {
+  "excel_row": 8442,
+  "word": "委ねる",
+  "reading": "ゆだねる",
+  "pos": "他下一",
+  "meaning_zh": "委托；奉献、献身",
+  "meaning_en": "to entrust (a matter) to; to leave to; to abandon oneself to (e.g. pleasure); to yield to (e.g. anger); to devote oneself to",
+  "example_ja": "判断を部下に委ねる。",
+  "example_zh": "将判断权委托给部下。",
+  "example_en": "He entrusted the judgment to his subordinates.",
+  "no": "8441",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1156090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3150"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8442,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08441",
+  "section": "や行",
+  "section_index": 292,
+  "section_total": 562,
+  "global_index": 292,
+  "global_total": 562,
+  "global_counter": "ゆ · 0292 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3150"
+  ],
+  "pdf_numbers": [
+   3150
+  ],
+  "pdf_pages": [
+   302
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3150"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はんだんをぶかにゆだねる。",
+  "display_word": "委ねる",
+  "voice_word": "ゆだねる。",
+  "voice_example": "判断を部下に委ねる。"
+ },
+ {
+  "excel_row": 8443,
+  "word": "油断",
+  "reading": "ゆだん",
+  "pos": "名，サ変",
+  "meaning_zh": "疏忽、麻痹",
+  "meaning_en": "negligence; carelessness; inattention; unpreparedness",
+  "example_ja": "我々は危険に対して油断してはならない。",
+  "example_zh": "我们对危险不可掉以轻心。",
+  "example_en": "We must be alert to dangers.",
+  "no": "8442",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #23056 (Swift) & #185925 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08442",
+  "section": "や行",
+  "section_index": 293,
+  "section_total": 562,
+  "global_index": 293,
+  "global_total": 562,
+  "global_counter": "ゆ · 0293 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "われわれはきけんにたいしてゆだんしてはならない。",
+  "display_word": "油断",
+  "voice_word": "ゆだん。",
+  "voice_example": "我々は危険に対して油断してはならない。"
+ },
+ {
+  "excel_row": 8444,
+  "word": "癒着",
+  "reading": "ゆちゃく",
+  "pos": "名，サ変",
+  "meaning_zh": "粘连；勾结",
+  "meaning_en": "adhesion; conglutination; accretion; collusion; collusive relationship; cozy relationship",
+  "example_ja": "癒着を避けるため、独立した調査を行った。",
+  "example_zh": "为避免勾结，进行了独立的调查。",
+  "example_en": "To avoid collusion, an independent investigation was conducted.",
+  "no": "8443",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08443",
+  "section": "や行",
+  "section_index": 294,
+  "section_total": 562,
+  "global_index": 294,
+  "global_total": 562,
+  "global_counter": "ゆ · 0294 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆちゃくをさけるため、どくりつしたちょうさをおこなった。",
+  "display_word": "癒着",
+  "voice_word": "ゆちゃく。",
+  "voice_example": "癒着を避けるため、独立した調査を行った。"
+ },
+ {
+  "excel_row": 8445,
+  "word": "ゆっくり",
+  "reading": "ゆっくり",
+  "pos": "副，サ変",
+  "meaning_zh": "慢慢；悠闲、充裕；迟迟；宽敞、舒服",
+  "meaning_en": "slowly; unhurriedly; without haste; leisurely; at one's leisure; easily (e.g. in time); well; sufficiently; amply; with time to spare; well (e.g. sleep); comfortably",
+  "example_ja": "彼女はゆっくりとドアの取っ手をまわしました。",
+  "example_zh": "她慢慢地转动了门把手。",
+  "example_en": "She turned the doorknob slowly.",
+  "no": "8444",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #312386 (CK) & #91328 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1013050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08444",
+  "section": "や行",
+  "section_index": 295,
+  "section_total": 562,
+  "global_index": 295,
+  "global_total": 562,
+  "global_counter": "ゆ · 0295 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはゆっくりとどあのとってをまわしました。",
+  "display_word": "ゆっくり",
+  "voice_word": "ゆっくり。",
+  "voice_example": "彼女はゆっくりとドアの取っ手をまわしました。"
+ },
+ {
+  "excel_row": 8446,
+  "word": "ゆったり",
+  "reading": "ゆったり",
+  "pos": "副，サ変",
+  "meaning_zh": "宽敞、舒适；悠闲",
+  "meaning_en": "comfortable; easy; calm; relaxed; loose; spacious",
+  "example_ja": "彼女は長くてゆったりとしたコートを着ていた。",
+  "example_zh": "她穿着一件又长又宽松的 coat。",
+  "example_en": "She wore a long, loose coat.",
+  "no": "8445",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #315864 (xtofu80) & #87843 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2010000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08445",
+  "section": "や行",
+  "section_index": 296,
+  "section_total": 562,
+  "global_index": 296,
+  "global_total": 562,
+  "global_counter": "ゆ · 0296 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはながくてゆったりとしたこーとをきていた。",
+  "display_word": "ゆったり",
+  "voice_word": "ゆったり。",
+  "voice_example": "彼女は長くてゆったりとしたコートを着ていた。"
+ },
+ {
+  "excel_row": 8447,
+  "word": "茹でる",
+  "reading": "ゆでる",
+  "pos": "他下一",
+  "meaning_zh": "烫、煮、蒸",
+  "meaning_en": "to boil (something in hot water); to treat with medicinal steam (a swelling, etc.)",
+  "example_ja": "栗は少なくとも15分は茹でなくてはいけない。",
+  "example_zh": "栗子至少要煮十五分钟。",
+  "example_en": "Chestnuts have to be boiled for at least fifteen minutes.",
+  "no": "8446",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #18077 (Zifre) & #179221 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1571470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08446",
+  "section": "や行",
+  "section_index": 297,
+  "section_total": 562,
+  "global_index": 297,
+  "global_total": 562,
+  "global_counter": "ゆ · 0297 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くりはすくなくとも15ふんはゆでなくてはいけない。",
+  "display_word": "茹でる",
+  "voice_word": "ゆでる。",
+  "voice_example": "栗は少なくとも15分は茹でなくてはいけない。"
+ },
+ {
+  "excel_row": 8448,
+  "word": "ゆとり",
+  "reading": "ゆとり",
+  "pos": "名",
+  "meaning_zh": "（指空间、时间、金钱、精神上的）宽裕、余裕",
+  "meaning_en": "elbowroom; leeway; room; reserve; margin; allowance; latitude; time (to spare)",
+  "example_ja": "私には新車を買うゆとりは無い。",
+  "example_zh": "我还没有买新车的余裕。",
+  "example_en": "I can't afford a new car.",
+  "no": "8447",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #258817 (CK) & #155717 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1013070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08447",
+  "section": "や行",
+  "section_index": 298,
+  "section_total": 562,
+  "global_index": 298,
+  "global_total": 562,
+  "global_counter": "ゆ · 0298 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしにはしんしゃをかうゆとりはない。",
+  "display_word": "ゆとり",
+  "voice_word": "ゆとり。",
+  "voice_example": "私には新車を買うゆとりは無い。"
+ },
+ {
+  "excel_row": 8449,
+  "word": "輸入",
+  "reading": "ゆにゅう",
+  "pos": "名，サ変",
+  "meaning_zh": "进口；引进",
+  "meaning_en": "import; importation; introduction; afferent",
+  "example_ja": "我が国はブラジルからコーヒーを輸入している。",
+  "example_zh": "我国从巴西进口咖啡。",
+  "example_en": "We import coffee from Brazil.",
+  "no": "8448",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #23557 (CK) & #186421 (huizi99)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08448",
+  "section": "や行",
+  "section_index": 299,
+  "section_total": 562,
+  "global_index": 299,
+  "global_total": 562,
+  "global_counter": "ゆ · 0299 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わがくにはぶらじるからこーひーをゆにゅうしている。",
+  "display_word": "輸入",
+  "voice_word": "ゆにゅう。",
+  "voice_example": "我が国はブラジルからコーヒーを輸入している。"
+ },
+ {
+  "excel_row": 8450,
+  "word": "湯飲み",
+  "reading": "ゆのみ",
+  "pos": "名",
+  "meaning_zh": "茶碗",
+  "meaning_en": "teacup",
+  "example_ja": "彼は湯飲みで紅茶を淹れた。",
+  "example_zh": "他用茶杯泡了红茶。",
+  "example_en": "He brewed tea in a teacup.",
+  "no": "8449",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1612130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08449",
+  "section": "や行",
+  "section_index": 300,
+  "section_total": 562,
+  "global_index": 300,
+  "global_total": 562,
+  "global_counter": "ゆ · 0300 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはゆのみでこうちゃをいれた。",
+  "display_word": "湯飲み",
+  "voice_word": "ゆのみ。",
+  "voice_example": "彼は湯飲みで紅茶を淹れた。"
+ }
+]

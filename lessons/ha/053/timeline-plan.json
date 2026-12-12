@@ -1,0 +1,305 @@
+{
+ "duration": 183.43333333333337,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "呆然",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2440416666666667,
+   "example_start": 2.2880833333333332,
+   "example_duration": 1.7829166666666667
+  },
+  {
+   "id": "word02",
+   "word": "包装",
+   "start": 5.5,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.578375,
+   "example_start": 2.95675,
+   "example_duration": 3.101
+  },
+  {
+   "id": "word03",
+   "word": "放送",
+   "start": 12.233333333333334,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.578375,
+   "example_start": 2.95675,
+   "example_duration": 3.5767083333333334
+  },
+  {
+   "id": "word04",
+   "word": "暴走",
+   "start": 19.433333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2619166666666666,
+   "example_start": 2.3238333333333334,
+   "example_duration": 2.5116666666666667
+  },
+  {
+   "id": "word05",
+   "word": "法則",
+   "start": 24.933333333333334,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4036666666666666,
+   "example_start": 2.6073333333333335,
+   "example_duration": 2.304291666666667
+  },
+  {
+   "id": "word06",
+   "word": "包帯",
+   "start": 30.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2930833333333334,
+   "example_start": 2.3861666666666665,
+   "example_duration": 2.2099583333333332
+  },
+  {
+   "id": "word07",
+   "word": "放題",
+   "start": 36.0,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2371666666666667,
+   "example_start": 2.2743333333333333,
+   "example_duration": 2.8867083333333334
+  },
+  {
+   "id": "word08",
+   "word": "膨大",
+   "start": 41.833333333333336,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2976666666666667,
+   "example_start": 2.3953333333333338,
+   "example_duration": 3.2812083333333333
+  },
+  {
+   "id": "word09",
+   "word": "砲弾",
+   "start": 48.16666666666667,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 2.6882916666666667
+  },
+  {
+   "id": "word10",
+   "word": "報知",
+   "start": 54.03333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.3367083333333334
+  },
+  {
+   "id": "word11",
+   "word": "放置",
+   "start": 59.53333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.4732916666666667
+  },
+  {
+   "id": "word12",
+   "word": "放逐",
+   "start": 65.03333333333333,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.4076666666666666,
+   "example_start": 2.6153333333333335,
+   "example_duration": 3.630708333333333
+  },
+  {
+   "id": "word13",
+   "word": "包丁",
+   "start": 71.93333333333334,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4972083333333333,
+   "example_start": 2.7944166666666668,
+   "example_duration": 4.021708333333334
+  },
+  {
+   "id": "word14",
+   "word": "傍聴",
+   "start": 79.4,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4081666666666666,
+   "example_start": 2.6163333333333334,
+   "example_duration": 3.272666666666667
+  },
+  {
+   "id": "word15",
+   "word": "膨張",
+   "start": 85.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4081666666666666,
+   "example_start": 2.6163333333333334,
+   "example_duration": 1.9420833333333334
+  },
+  {
+   "id": "word16",
+   "word": "放っておく",
+   "start": 91.46666666666667,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4786666666666666,
+   "example_start": 2.7573333333333334,
+   "example_duration": 2.9245
+  },
+  {
+   "id": "word17",
+   "word": "法廷",
+   "start": 97.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2629583333333334,
+   "example_start": 2.3259166666666666,
+   "example_duration": 1.534625
+  },
+  {
+   "id": "word18",
+   "word": "報道",
+   "start": 103.3,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.401,
+   "example_start": 2.602,
+   "example_duration": 3.934
+  },
+  {
+   "id": "word19",
+   "word": "暴騰",
+   "start": 110.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.486375
+  },
+  {
+   "id": "word20",
+   "word": "冒頭",
+   "start": 116.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.7375
+  },
+  {
+   "id": "word21",
+   "word": "放任",
+   "start": 121.5,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2440833333333334,
+   "example_start": 2.2881666666666667,
+   "example_duration": 2.76725
+  },
+  {
+   "id": "word22",
+   "word": "豊年",
+   "start": 127.23333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1687916666666667,
+   "example_start": 2.137583333333333,
+   "example_duration": 2.416166666666667
+  },
+  {
+   "id": "word23",
+   "word": "奉納",
+   "start": 132.73333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3895,
+   "example_start": 2.579,
+   "example_duration": 2.0047083333333333
+  },
+  {
+   "id": "word24",
+   "word": "防波堤",
+   "start": 138.23333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3422083333333332,
+   "example_start": 2.4844166666666667,
+   "example_duration": 2.321625
+  },
+  {
+   "id": "word25",
+   "word": "褒美",
+   "start": 143.73333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2092083333333332,
+   "example_start": 2.2184166666666667,
+   "example_duration": 2.458875
+  },
+  {
+   "id": "word26",
+   "word": "抱負",
+   "start": 149.23333333333335,
+   "duration": 9.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.298625,
+   "example_start": 2.39725,
+   "example_duration": 6.46425
+  },
+  {
+   "id": "word27",
+   "word": "豊富",
+   "start": 158.76666666666668,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.298625,
+   "example_start": 2.39725,
+   "example_duration": 3.90425
+  },
+  {
+   "id": "word28",
+   "word": "暴風",
+   "start": 165.73333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4085,
+   "example_start": 2.6170000000000004,
+   "example_duration": 2.0345
+  },
+  {
+   "id": "word29",
+   "word": "報復",
+   "start": 171.23333333333335,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.257125,
+   "example_start": 2.31425,
+   "example_duration": 2.8674166666666667
+  },
+  {
+   "id": "word30",
+   "word": "彷彿",
+   "start": 177.0666666666667,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3182083333333334,
+   "example_start": 2.4364166666666667,
+   "example_duration": 3.274208333333333
+  }
+ ]
+}

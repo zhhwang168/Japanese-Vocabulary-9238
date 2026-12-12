@@ -1,0 +1,1648 @@
+[
+ {
+  "excel_row": 4281,
+  "word": "転転",
+  "reading": "てんてん",
+  "pos": "副，サ変",
+  "meaning_zh": "滚转；辗转",
+  "meaning_en": "moving from place to place; being passed around repeatedly; rolling about",
+  "example_ja": "仕事を探して各地を転々とした。",
+  "example_zh": "为了找工作而辗转各地。",
+  "example_en": "I moved from place to place looking for work.",
+  "no": "4280",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1704220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04280",
+  "section": "た行",
+  "section_index": 841,
+  "section_total": 1348,
+  "global_index": 841,
+  "global_total": 1348,
+  "global_counter": "て · 0841 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しごとをさがしてかくちをてんてんとした。",
+  "display_word": "転転",
+  "voice_word": "てんてん。",
+  "voice_example": "仕事を探して各地を転々とした。"
+ },
+ {
+  "excel_row": 4282,
+  "word": "店頭",
+  "reading": "てんとう",
+  "pos": "名",
+  "meaning_zh": "店头",
+  "meaning_en": "shopfront; storefront; shopwindow; (near the) shop entrance; over-the-counter",
+  "example_ja": "店頭では購入できません。",
+  "example_zh": "不能在店里购买。",
+  "example_en": "You can't buy these in a store.",
+  "no": "4281",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9788523 (CK) & #11455312 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1440740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04281",
+  "section": "た行",
+  "section_index": 842,
+  "section_total": 1348,
+  "global_index": 842,
+  "global_total": 1348,
+  "global_counter": "て · 0842 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てんとうではこうにゅうできません。",
+  "display_word": "店頭",
+  "voice_word": "てんとう。",
+  "voice_example": "店頭では購入できません。"
+ },
+ {
+  "excel_row": 4283,
+  "word": "転倒",
+  "reading": "てんとう",
+  "pos": "名，サ変",
+  "meaning_zh": "跌倒；惊慌失措；颠倒",
+  "meaning_en": "fall; falling down; tumbling; toppling (over); inversion; reversal; turning upside-down; getting upset; losing one's presence of mind",
+  "example_ja": "それって本末転倒だろ。",
+  "example_zh": "这真是本末倒置啊。",
+  "example_en": "You've got your priorities backwards.",
+  "no": "4282",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #43035 (CK) & #205789 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1619700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04282",
+  "section": "た行",
+  "section_index": 843,
+  "section_total": 1348,
+  "global_index": 843,
+  "global_total": 1348,
+  "global_counter": "て · 0843 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "それってほんまつてんとうだろ。",
+  "display_word": "転倒",
+  "voice_word": "てんとう。",
+  "voice_example": "それって本末転倒だろ。"
+ },
+ {
+  "excel_row": 4284,
+  "word": "伝統",
+  "reading": "でんとう",
+  "pos": "名",
+  "meaning_zh": "传统",
+  "meaning_en": "tradition; convention",
+  "example_ja": "我々は伝統に敬意を払わなければならない。",
+  "example_zh": "我们必须尊重传统。",
+  "example_en": "We must have respect for tradition.",
+  "no": "4283",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #22801 (CK) & #185669 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1442260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04283",
+  "section": "た行",
+  "section_index": 844,
+  "section_total": 1348,
+  "global_index": 844,
+  "global_total": 1348,
+  "global_counter": "で · 0844 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "われわれはでんとうにけいいをはらわなければならない。",
+  "display_word": "伝統",
+  "voice_word": "でんとう。",
+  "voice_example": "我々は伝統に敬意を払わなければならない。"
+ },
+ {
+  "excel_row": 4285,
+  "word": "電灯",
+  "reading": "でんとう",
+  "pos": "名",
+  "meaning_zh": "电灯",
+  "meaning_en": "electric light",
+  "example_ja": "この懐中電灯にはバッテリーが2つついてます。",
+  "example_zh": "这个手电筒里装有两节电池。",
+  "example_en": "This flashlight takes two batteries.",
+  "no": "4284",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10055092 (CK) & #12700859 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1443660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04284",
+  "section": "た行",
+  "section_index": 845,
+  "section_total": 1348,
+  "global_index": 845,
+  "global_total": 1348,
+  "global_counter": "で · 0845 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このかいちゅうでんとうにはばってりーが2つついてます。",
+  "display_word": "電灯",
+  "voice_word": "でんとう。",
+  "voice_example": "この懐中電灯にはバッテリーが2つついてます。"
+ },
+ {
+  "excel_row": 4286,
+  "word": "電動",
+  "reading": "でんどう",
+  "pos": "名",
+  "meaning_zh": "电动",
+  "meaning_en": "electrically powered; electric",
+  "example_ja": "電動車椅子って免許要るの？",
+  "example_zh": "电动轮椅需要驾照吗？",
+  "example_en": "Does an electric wheelchair require a driver's license?",
+  "no": "4285",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3590468 (CK) & #3589958 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1443670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04285",
+  "section": "た行",
+  "section_index": 846,
+  "section_total": 1348,
+  "global_index": 846,
+  "global_total": 1348,
+  "global_counter": "で · 0846 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "でんどうしゃいすってめんきょいるの？",
+  "display_word": "電動",
+  "voice_word": "でんどう。",
+  "voice_example": "電動車椅子って免許要るの？"
+ },
+ {
+  "excel_row": 4287,
+  "word": "天丼",
+  "reading": "てんどん",
+  "pos": "名",
+  "meaning_zh": "炸虾盖浇饭",
+  "meaning_en": "tempura donburi; tempura served over a bowl of rice; (in comedy) repeating the same gag or silly line",
+  "example_ja": "彼は天丼を注文して食べた。",
+  "example_zh": "他点了天丼并吃了它。",
+  "example_en": "He ordered and ate a tempura donburi.",
+  "no": "4286",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1440520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04286",
+  "section": "た行",
+  "section_index": 847,
+  "section_total": 1348,
+  "global_index": 847,
+  "global_total": 1348,
+  "global_counter": "て · 0847 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはてんどんをちゅうもんしてたべた。",
+  "display_word": "天丼",
+  "voice_word": "てんどん。",
+  "voice_example": "彼は天丼を注文して食べた。"
+ },
+ {
+  "excel_row": 4288,
+  "word": "転入",
+  "reading": "てんにゅう",
+  "pos": "名，サ変",
+  "meaning_zh": "迁来、搬来",
+  "meaning_en": "moving into (a city, etc.); transfer (to a new school)",
+  "example_ja": "新学期、転入生が来た。",
+  "example_zh": "新学期，转学生来了。",
+  "example_en": "A transfer student came in the new semester.",
+  "no": "4287",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1441300",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04287",
+  "section": "た行",
+  "section_index": 848,
+  "section_total": 1348,
+  "global_index": 848,
+  "global_total": 1348,
+  "global_counter": "て · 0848 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しんがっき、てんにゅうせいがきた。",
+  "display_word": "転入",
+  "voice_word": "てんにゅう。",
+  "voice_example": "新学期、転入生が来た。"
+ },
+ {
+  "excel_row": 4289,
+  "word": "電熱",
+  "reading": "でんねつ",
+  "pos": "名",
+  "meaning_zh": "电热",
+  "meaning_en": "electric heat",
+  "example_ja": "電熱を利用した調理器具を使った。",
+  "example_zh": "使用了利用电热的烹饪器具。",
+  "example_en": "I used a cooking appliance powered by electric heat.",
+  "no": "4288",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1766090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "reading/example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04288",
+  "section": "た行",
+  "section_index": 849,
+  "section_total": 1348,
+  "global_index": 849,
+  "global_total": 1348,
+  "global_counter": "で · 0849 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "でんねつをりようしたちょうりきぐをつかった。",
+  "display_word": "電熱",
+  "voice_word": "でんねつ。",
+  "voice_example": "電熱を利用した調理器具を使った。"
+ },
+ {
+  "excel_row": 4290,
+  "word": "天然",
+  "reading": "てんねん",
+  "pos": "名",
+  "meaning_zh": "天然",
+  "meaning_en": "nature; spontaneity",
+  "example_ja": "オーストラリアは天然資源に恵まれている。",
+  "example_zh": "澳大利亚自然资源丰富。",
+  "example_en": "Australia is rich in natural resources.",
+  "no": "4289",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #65145 (CK) & #1222013 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1439580",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04289",
+  "section": "た行",
+  "section_index": 850,
+  "section_total": 1348,
+  "global_index": 850,
+  "global_total": 1348,
+  "global_counter": "て · 0850 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おーすとらりあはてんねんしげんにめぐまれている。",
+  "display_word": "天然",
+  "voice_word": "てんねん。",
+  "voice_example": "オーストラリアは天然資源に恵まれている。"
+ },
+ {
+  "excel_row": 4291,
+  "word": "天皇",
+  "reading": "てんのう",
+  "pos": "名",
+  "meaning_zh": "天皇",
+  "meaning_en": "Emperor of Japan",
+  "example_ja": "博物館で歴代の天皇について学んだ。",
+  "example_zh": "在博物馆了解了历代天皇。",
+  "example_en": "I learned about successive emperors at the museum.",
+  "no": "4290",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1582030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04290",
+  "section": "た行",
+  "section_index": 851,
+  "section_total": 1348,
+  "global_index": 851,
+  "global_total": 1348,
+  "global_counter": "て · 0851 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はくぶつかんでれきだいのてんのうについてまなんだ。",
+  "display_word": "天皇",
+  "voice_word": "てんのう。",
+  "voice_example": "博物館で歴代の天皇について学んだ。"
+ },
+ {
+  "excel_row": 4292,
+  "word": "伝播",
+  "reading": "でんぱ",
+  "pos": "名，サ変",
+  "meaning_zh": "流传；（物）传播",
+  "meaning_en": "transmission; propagation; spread; circulation; diffusion; dissemination",
+  "example_ja": "噂が町で伝播した。",
+  "example_zh": "传闻在镇上流传了。",
+  "example_en": "Rumors spread in town.",
+  "no": "4291",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1442370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04291",
+  "section": "た行",
+  "section_index": 852,
+  "section_total": 1348,
+  "global_index": 852,
+  "global_total": 1348,
+  "global_counter": "で · 0852 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "うわさがまちででんぱした。",
+  "display_word": "伝播",
+  "voice_word": "でんぱ。",
+  "voice_example": "噂が町で伝播した。"
+ },
+ {
+  "excel_row": 4293,
+  "word": "電波",
+  "reading": "でんぱ",
+  "pos": "名",
+  "meaning_zh": "电波",
+  "meaning_en": "radio wave; reception; signal; saying strange things",
+  "example_ja": "ここは電波が弱く、電話がつながらない。",
+  "example_zh": "这里信号弱，电话接不通。",
+  "example_en": "The signal is weak here, and the phone will not connect.",
+  "no": "4292",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1443720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04292",
+  "section": "た行",
+  "section_index": 853,
+  "section_total": 1348,
+  "global_index": 853,
+  "global_total": 1348,
+  "global_counter": "で · 0853 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ここはでんぱがよわく、でんわがつながらない。",
+  "display_word": "電波",
+  "voice_word": "でんぱ。",
+  "voice_example": "ここは電波が弱く、電話がつながらない。"
+ },
+ {
+  "excel_row": 4294,
+  "word": "天罰",
+  "reading": "てんばつ",
+  "pos": "名",
+  "meaning_zh": "天罚",
+  "meaning_en": "divine punishment; wrath of God; justice of heaven; nemesis; suitable punishment; just deserts; come-uppance",
+  "example_ja": "その悪行は天罰を招いた。",
+  "example_zh": "那种恶行招来了天罚。",
+  "example_en": "That evil act invited divine punishment.",
+  "no": "4293",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1440180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04293",
+  "section": "た行",
+  "section_index": 854,
+  "section_total": 1348,
+  "global_index": 854,
+  "global_total": 1348,
+  "global_counter": "て · 0854 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのあくぎょうはてんばつをまねいた。",
+  "display_word": "天罰",
+  "voice_word": "てんばつ。",
+  "voice_example": "その悪行は天罰を招いた。"
+ },
+ {
+  "excel_row": 4295,
+  "word": "天引き",
+  "reading": "てんびき",
+  "pos": "名，サ変",
+  "meaning_zh": "（发放工资之前）预先扣除",
+  "meaning_en": "deduction in advance (of tax, interest, etc.)",
+  "example_ja": "給与から税金が天引きされた。",
+  "example_zh": "工资被预先扣除了税款。",
+  "example_en": "Tax was deducted in advance from the salary.",
+  "no": "4294",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04294",
+  "section": "た行",
+  "section_index": 855,
+  "section_total": 1348,
+  "global_index": 855,
+  "global_total": 1348,
+  "global_counter": "て · 0855 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きゅうよからぜいきんがてんびきされた。",
+  "display_word": "天引き",
+  "voice_word": "てんびき。",
+  "voice_example": "給与から税金が天引きされた。"
+ },
+ {
+  "excel_row": 4296,
+  "word": "伝票",
+  "reading": "でんぴょう",
+  "pos": "名",
+  "meaning_zh": "（贸易往来的）票据",
+  "meaning_en": "chit; slip; ticket; voucher",
+  "example_ja": "すぐに伝票をお持ちします。",
+  "example_zh": "我马上给您拿来票据。",
+  "example_en": "I'll bring you the bill immediately.",
+  "no": "4295",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2420 (contour) & #5334 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1442410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04295",
+  "section": "た行",
+  "section_index": 856,
+  "section_total": 1348,
+  "global_index": 856,
+  "global_total": 1348,
+  "global_counter": "で · 0856 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すぐにでんぴょうをおもちします。",
+  "display_word": "伝票",
+  "voice_word": "でんぴょう。",
+  "voice_example": "すぐに伝票をお持ちします。"
+ },
+ {
+  "excel_row": 4297,
+  "word": "添付",
+  "reading": "てんぷ",
+  "pos": "名，サ変",
+  "meaning_zh": "附上",
+  "meaning_en": "attaching (documents, etc.); appending; affixing",
+  "example_ja": "あなたの写真を申込書に添付することが必要だ。",
+  "example_zh": "必须将您的照片附在申请书上。",
+  "example_en": "You need to attach your photo to the application form.",
+  "no": "4296",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #483621 (CK) & #483619 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1440880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04296",
+  "section": "た行",
+  "section_index": 857,
+  "section_total": 1348,
+  "global_index": 857,
+  "global_total": 1348,
+  "global_counter": "て · 0857 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あなたのしゃしんをもうしこめしょにてんぷすることがひつようだ。",
+  "display_word": "添付",
+  "voice_word": "てんぷ。",
+  "voice_example": "あなたの写真を申込書に添付することが必要だ。"
+ },
+ {
+  "excel_row": 4298,
+  "word": "転覆",
+  "reading": "てんぷく",
+  "pos": "名，サ変",
+  "meaning_zh": "翻倒；推翻、颠覆",
+  "meaning_en": "overturning; capsizing; overthrow (e.g. of a government)",
+  "example_ja": "船は大海原の真ん中で転覆した。",
+  "example_zh": "船在大海中央翻倒了。",
+  "example_en": "The ship capsized in the middle of the ocean.",
+  "no": "4297",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2727918 (AlanF_US) & #2728078 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1441340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04297",
+  "section": "た行",
+  "section_index": 858,
+  "section_total": 1348,
+  "global_index": 858,
+  "global_total": 1348,
+  "global_counter": "て · 0858 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふねはおおうなばらのまんなかでてんぷくした。",
+  "display_word": "転覆",
+  "voice_word": "てんぷく。",
+  "voice_example": "船は大海原の真ん中で転覆した。"
+ },
+ {
+  "excel_row": 4299,
+  "word": "天麩羅",
+  "reading": "てんぷら",
+  "pos": "名",
+  "meaning_zh": "油炸食品；镀金；假冒",
+  "meaning_en": "tempura; deep-fried fish and vegetables in a light batter",
+  "example_ja": "彼は天麩羅を注文した。",
+  "example_zh": "他点了天妇罗。",
+  "example_en": "He ordered tempura.",
+  "no": "4298",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1440590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04298",
+  "section": "た行",
+  "section_index": 859,
+  "section_total": 1348,
+  "global_index": 859,
+  "global_total": 1348,
+  "global_counter": "て · 0859 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはてんぷらをちゅうもんした。",
+  "display_word": "天麩羅",
+  "voice_word": "てんぷら。",
+  "voice_example": "彼は天麩羅を注文した。"
+ },
+ {
+  "excel_row": 4300,
+  "word": "伝聞",
+  "reading": "でんぶん",
+  "pos": "名，サ変",
+  "meaning_zh": "传闻",
+  "meaning_en": "hearsay; rumor; rumour; report",
+  "example_ja": "その話はただの伝聞だ。",
+  "example_zh": "那只是传闻。",
+  "example_en": "That story is just hearsay.",
+  "no": "4299",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1442420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04299",
+  "section": "た行",
+  "section_index": 860,
+  "section_total": 1348,
+  "global_index": 860,
+  "global_total": 1348,
+  "global_counter": "で · 0860 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのはなしはただのでんぶんだ。",
+  "display_word": "伝聞",
+  "voice_word": "でんぶん。",
+  "voice_example": "その話はただの伝聞だ。"
+ },
+ {
+  "excel_row": 4301,
+  "word": "澱粉",
+  "reading": "でんぷん",
+  "pos": "名",
+  "meaning_zh": "淀粉",
+  "meaning_en": "starch",
+  "example_ja": "パンには澱粉が含まれている。",
+  "example_zh": "面包中含有淀粉。",
+  "example_en": "Bread contains starch.",
+  "no": "4300",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1442710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04300",
+  "section": "た行",
+  "section_index": 861,
+  "section_total": 1348,
+  "global_index": 861,
+  "global_total": 1348,
+  "global_counter": "で · 0861 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぱんにはでんぷんがふくまれている。",
+  "display_word": "澱粉",
+  "voice_word": "でんぷん。",
+  "voice_example": "パンには澱粉が含まれている。"
+ },
+ {
+  "excel_row": 4302,
+  "word": "店舗",
+  "reading": "てんぽ",
+  "pos": "名",
+  "meaning_zh": "店铺",
+  "meaning_en": "shop; store; establishment; restaurant",
+  "example_ja": "この本を売ってるのは一店舗しかないのよ。",
+  "example_zh": "卖这本书的店铺只有一家。",
+  "example_en": "There's only one shop that sells this book.",
+  "no": "4301",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9801813 (helloroto) & #12314093 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1440800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04301",
+  "section": "た行",
+  "section_index": 862,
+  "section_total": 1348,
+  "global_index": 862,
+  "global_total": 1348,
+  "global_counter": "て · 0862 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このほんをうってるのはいちてんぽしかないのよ。",
+  "display_word": "店舗",
+  "voice_word": "てんぽ。",
+  "voice_example": "この本を売ってるのは一店舗しかないのよ。"
+ },
+ {
+  "excel_row": 4303,
+  "word": "展望",
+  "reading": "てんぼう",
+  "pos": "名，サ変",
+  "meaning_zh": "放眼展望；展望",
+  "meaning_en": "view; outlook; prospect",
+  "example_ja": "展望が利く。",
+  "example_zh": "视野开阔，可以远眺。",
+  "example_en": "The view is clear; one can see far ahead.",
+  "no": "4302",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1440640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2155"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4303,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04302",
+  "section": "た行",
+  "section_index": 863,
+  "section_total": 1348,
+  "global_index": 863,
+  "global_total": 1348,
+  "global_counter": "て · 0863 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2155"
+  ],
+  "pdf_numbers": [
+   2155
+  ],
+  "pdf_pages": [
+   208
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2155"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てんぼうがきく。",
+  "display_word": "展望",
+  "voice_word": "てんぼう。",
+  "voice_example": "展望が利く。"
+ },
+ {
+  "excel_row": 4304,
+  "word": "電報",
+  "reading": "でんぽう",
+  "pos": "名",
+  "meaning_zh": "电报",
+  "meaning_en": "telegram",
+  "example_ja": "私はおじが到着したという電報をうけとった。",
+  "example_zh": "我收到了叔叔到达的电报。",
+  "example_en": "I received a telegram saying that my uncle had arrived.",
+  "no": "4303",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #253222 (CM) & #161296 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1443760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04303",
+  "section": "た行",
+  "section_index": 864,
+  "section_total": 1348,
+  "global_index": 864,
+  "global_total": 1348,
+  "global_counter": "で · 0864 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはおじがとうちゃくしたというでんぽうをうけとった。",
+  "display_word": "電報",
+  "voice_word": "でんぽう。",
+  "voice_example": "私はおじが到着したという電報をうけとった。"
+ },
+ {
+  "excel_row": 4305,
+  "word": "顛末",
+  "reading": "てんまつ",
+  "pos": "名",
+  "meaning_zh": "来龙去脉",
+  "meaning_en": "details (of an incident, event, etc.); whole story; course of events; facts; circumstances; particulars",
+  "example_ja": "事件の顛末を詳しく知りたい。",
+  "example_zh": "我想详细了解事件的来龙去脉。",
+  "example_en": "I want to know the details of the incident.",
+  "no": "4304",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1441380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04304",
+  "section": "た行",
+  "section_index": 865,
+  "section_total": 1348,
+  "global_index": 865,
+  "global_total": 1348,
+  "global_counter": "て · 0865 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じけんのてんまつをくわしくしりたい。",
+  "display_word": "顛末",
+  "voice_word": "てんまつ。",
+  "voice_example": "事件の顛末を詳しく知りたい。"
+ },
+ {
+  "excel_row": 4306,
+  "word": "点滅",
+  "reading": "てんめつ",
+  "pos": "名，サ変",
+  "meaning_zh": "忽亮忽灭",
+  "meaning_en": "switching on and off (of a light); flashing; blinking; flickering",
+  "example_ja": "信号は規則正しく点滅している。",
+  "example_zh": "信号灯有规律地闪烁。",
+  "example_en": "The signal is flashing regularly.",
+  "no": "4305",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1441790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04305",
+  "section": "た行",
+  "section_index": 866,
+  "section_total": 1348,
+  "global_index": 866,
+  "global_total": 1348,
+  "global_counter": "て · 0866 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しんごうはきそくただしくてんめつしている。",
+  "display_word": "点滅",
+  "voice_word": "てんめつ。",
+  "voice_example": "信号は規則正しく点滅している。"
+ },
+ {
+  "excel_row": 4307,
+  "word": "天文",
+  "reading": "てんもん",
+  "pos": "名",
+  "meaning_zh": "天文",
+  "meaning_en": "astronomy",
+  "example_ja": "天文学的数字",
+  "example_zh": "天文学的数字",
+  "example_en": "astronomical figures",
+  "no": "4306",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1440260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2156"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4307,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04306",
+  "section": "た行",
+  "section_index": 867,
+  "section_total": 1348,
+  "global_index": 867,
+  "global_total": 1348,
+  "global_counter": "て · 0867 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2156"
+  ],
+  "pdf_numbers": [
+   2156
+  ],
+  "pdf_pages": [
+   208
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2156"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てんもんがくてきすうじ",
+  "display_word": "天文",
+  "voice_word": "てんもん。",
+  "voice_example": "天文学的数字"
+ },
+ {
+  "excel_row": 4308,
+  "word": "転用",
+  "reading": "てんよう",
+  "pos": "名，サ変",
+  "meaning_zh": "转用、改作他用；挪用",
+  "meaning_en": "diversion; putting something to another use",
+  "example_ja": "この建物は転用されて事務所になった。",
+  "example_zh": "这栋建筑被改作办公室了。",
+  "example_en": "This building has been converted into an office.",
+  "no": "4307",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1441360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04307",
+  "section": "た行",
+  "section_index": 868,
+  "section_total": 1348,
+  "global_index": 868,
+  "global_total": 1348,
+  "global_counter": "て · 0868 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このたてものはてんようされてじむしょになった。",
+  "display_word": "転用",
+  "voice_word": "てんよう。",
+  "voice_example": "この建物は転用されて事務所になった。"
+ },
+ {
+  "excel_row": 4309,
+  "word": "伝来",
+  "reading": "でんらい",
+  "pos": "名，サ変",
+  "meaning_zh": "传入；祖传",
+  "meaning_en": "introduction (from abroad); transmission (through successive generations); being handed down (from generation to generation); being passed down",
+  "example_ja": "仏教は六世紀に日本に伝来した。",
+  "example_zh": "佛教在六世纪传入日本。",
+  "example_en": "Buddhism was introduced to Japan in the sixth century.",
+  "no": "4308",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1442450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2157"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4309,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04308",
+  "section": "た行",
+  "section_index": 869,
+  "section_total": 1348,
+  "global_index": 869,
+  "global_total": 1348,
+  "global_counter": "で · 0869 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2157"
+  ],
+  "pdf_numbers": [
+   2157
+  ],
+  "pdf_pages": [
+   208,
+   209
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2157"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぶっきょうはろくせいきににっぽんにでんらいした。",
+  "display_word": "伝来",
+  "voice_word": "でんらい。",
+  "voice_example": "仏教は六世紀に日本に伝来した。"
+ },
+ {
+  "excel_row": 4310,
+  "word": "転落",
+  "reading": "てんらく",
+  "pos": "名，サ変",
+  "meaning_zh": "跌落；堕落",
+  "meaning_en": "fall; tumble; spill; plunge; dive; fall (in position, standing, etc.); downfall; descent; degradation; comedown; demotion",
+  "example_ja": "谷へ転落する。",
+  "example_zh": "跌落到谷中。",
+  "example_en": "fall into a valley.",
+  "no": "4309",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1441370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2158"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4310,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04309",
+  "section": "た行",
+  "section_index": 870,
+  "section_total": 1348,
+  "global_index": 870,
+  "global_total": 1348,
+  "global_counter": "て · 0870 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2158"
+  ],
+  "pdf_numbers": [
+   2158
+  ],
+  "pdf_pages": [
+   209
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2158"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たにへてんらくする。",
+  "display_word": "転落",
+  "voice_word": "てんらく。",
+  "voice_example": "谷へ転落する。"
+ }
+]

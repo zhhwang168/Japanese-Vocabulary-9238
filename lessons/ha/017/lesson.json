@@ -1,0 +1,1626 @@
+[
+ {
+  "excel_row": 5901,
+  "word": "引き摺る",
+  "reading": "ひきずる",
+  "pos": "他五",
+  "meaning_zh": "拖、拽；硬拉；拖延",
+  "meaning_en": "to drag; to trail; to pull along the ground; to lug; to force (someone) along; to drag (along); to prolong; to drag out",
+  "example_ja": "足を引きずる。",
+  "example_zh": "拖着脚走路。",
+  "example_en": "Dragging one's feet.",
+  "no": "5900",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2568"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5901,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05900",
+  "section": "は行",
+  "section_index": 481,
+  "section_total": 1827,
+  "global_index": 481,
+  "global_total": 1827,
+  "global_counter": "ひ · 0481 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2568"
+  ],
+  "pdf_numbers": [
+   2568
+  ],
+  "pdf_pages": [
+   245
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2568"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あしをひきずる。",
+  "display_word": "引き摺る",
+  "voice_word": "ひきずる。",
+  "voice_example": "足を引きずる。"
+ },
+ {
+  "excel_row": 5902,
+  "word": "引出し",
+  "reading": "ひきだし",
+  "pos": "名",
+  "meaning_zh": "抽屉",
+  "meaning_en": "drawer; withdrawal (of money from an account); variety of knowledge and experience useful for handling things impromptu",
+  "example_ja": "ファイルキャビネットの引き出しが開いている。",
+  "example_zh": "文件柜的抽屉开着。",
+  "example_en": "The file cabinet drawers are open.",
+  "no": "5901",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #34420 (CK) & #197238 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05901",
+  "section": "は行",
+  "section_index": 482,
+  "section_total": 1827,
+  "global_index": 482,
+  "global_total": 1827,
+  "global_counter": "ひ · 0482 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふぁいるきゃびねっとのひきだしがひらいている。",
+  "display_word": "引出し",
+  "voice_word": "ひきだし。",
+  "voice_example": "ファイルキャビネットの引き出しが開いている。"
+ },
+ {
+  "excel_row": 5903,
+  "word": "引き出す",
+  "reading": "ひきだす",
+  "pos": "他五",
+  "meaning_zh": "拉出、发挥；提出、提取（存款）",
+  "meaning_en": "to pull out; to take out; to draw out; to lead out (e.g. a horse from a stable); to summon (e.g. to court); to bring (e.g. someone to the negotiating table); to drag; to withdraw (money)",
+  "example_ja": "今日銀行からお金を引き出すことができない。",
+  "example_zh": "今天无法从银行取出钱来。",
+  "example_en": "I can't get my money out of the bank today.",
+  "no": "5902",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1951660 (CK) & #2110150 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05902",
+  "section": "は行",
+  "section_index": 483,
+  "section_total": 1827,
+  "global_index": 483,
+  "global_total": 1827,
+  "global_counter": "ひ · 0483 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こんにちぎんこうからおかねをひきだすことができない。",
+  "display_word": "引き出す",
+  "voice_word": "ひきだす。",
+  "voice_example": "今日銀行からお金を引き出すことができない。"
+ },
+ {
+  "excel_row": 5904,
+  "word": "引き立つ",
+  "reading": "ひきたつ",
+  "pos": "自五",
+  "meaning_zh": "显眼",
+  "meaning_en": "to cheer up; to liven up; to become active; to look better; to improve (in appearance); to stand out",
+  "example_ja": "青い服を着ると、すごく引き立つね。",
+  "example_zh": "穿蓝色的衣服，你显得特别出众。",
+  "example_en": "You're very attractive in blue.",
+  "no": "5903",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9725329 (CK) & #9814382 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05903",
+  "section": "は行",
+  "section_index": 484,
+  "section_total": 1827,
+  "global_index": 484,
+  "global_total": 1827,
+  "global_counter": "ひ · 0484 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あおいふくをきると、すごくひきたつね。",
+  "display_word": "引き立つ",
+  "voice_word": "ひきたつ。",
+  "voice_example": "青い服を着ると、すごく引き立つね。"
+ },
+ {
+  "excel_row": 5905,
+  "word": "引き立てる",
+  "reading": "ひきたてる",
+  "pos": "他下一",
+  "meaning_zh": "强行拉走；关闭（拉门）；鼓励；关照；衬托、使……显得好看",
+  "meaning_en": "to set off to advantage; to bring into prominence; to enhance; to support; to favor; to favour; to promote; to patronize; to rouse (spirits)",
+  "example_ja": "毎度お引き立てありがとうございます。",
+  "example_zh": "每次都承蒙您的关照，非常感谢。",
+  "example_en": "We really thank you for your patronage.",
+  "no": "5904",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #281130 (CK) & #3465151 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05904",
+  "section": "は行",
+  "section_index": 485,
+  "section_total": 1827,
+  "global_index": 485,
+  "global_total": 1827,
+  "global_counter": "ひ · 0485 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まいどおひきたてありがとうございます。",
+  "display_word": "引き立てる",
+  "voice_word": "ひきたてる。",
+  "voice_example": "毎度お引き立てありがとうございます。"
+ },
+ {
+  "excel_row": 5906,
+  "word": "引き続き",
+  "reading": "ひきつづき",
+  "pos": "副",
+  "meaning_zh": "继续",
+  "meaning_en": "continuously; continually; without a break; next; then; after that",
+  "example_ja": "引き続きのご支援を感謝いたします。",
+  "example_zh": "感谢您的持续支持。",
+  "example_en": "We appreciate your continued support.",
+  "no": "5905",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #27146 (CK) & #189990 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05905",
+  "section": "は行",
+  "section_index": 486,
+  "section_total": 1827,
+  "global_index": 486,
+  "global_total": 1827,
+  "global_counter": "ひ · 0486 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひきつづきのごしえんをかんしゃいたします。",
+  "display_word": "引き続き",
+  "voice_word": "ひきつづき。",
+  "voice_example": "引き続きのご支援を感謝いたします。"
+ },
+ {
+  "excel_row": 5907,
+  "word": "引き攣る",
+  "reading": "ひきつる",
+  "pos": "自五",
+  "meaning_zh": "（烧、烫伤等）结伤疤；痉挛、抽筋；僵硬、发僵",
+  "meaning_en": "to have a cramp; to twitch; to spasm; to stiffen (of a face, expression); to freeze; to grow tight (e.g. of a voice); to shrink (of skin, due to a scar); to tauten",
+  "example_ja": "火傷した肌は引き攣って硬くなった。",
+  "example_zh": "烧伤的皮肤结痂变硬了。",
+  "example_en": "The burned skin tightened and hardened.",
+  "no": "5906",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05906",
+  "section": "は行",
+  "section_index": 487,
+  "section_total": 1827,
+  "global_index": 487,
+  "global_total": 1827,
+  "global_counter": "ひ · 0487 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やけどしたはだはひきつってかたくなった。",
+  "display_word": "引き攣る",
+  "voice_word": "ひきつる。",
+  "voice_example": "火傷した肌は引き攣って硬くなった。"
+ },
+ {
+  "excel_row": 5908,
+  "word": "引き止める",
+  "reading": "ひきとめる",
+  "pos": "他下一",
+  "meaning_zh": "留、挽留",
+  "meaning_en": "to detain; to check; to restrain; to stop",
+  "example_ja": "彼は泣いて別れを引止めた。",
+  "example_zh": "他哭着挽留了离别。",
+  "example_en": "He stopped the parting by crying.",
+  "no": "5907",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05907",
+  "section": "は行",
+  "section_index": 488,
+  "section_total": 1827,
+  "global_index": 488,
+  "global_total": 1827,
+  "global_counter": "ひ · 0488 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはないてわかれをひきとめた。",
+  "display_word": "引き止める",
+  "voice_word": "ひきとめる。",
+  "voice_example": "彼は泣いて別れを引止めた。"
+ },
+ {
+  "excel_row": 5909,
+  "word": "引き取る",
+  "reading": "ひきとる",
+  "pos": "自他五",
+  "meaning_zh": "领取、领回；收养；死；退出、离去",
+  "meaning_en": "to take into one's possession; to receive; to accept; to collect; to claim; to take into one's care (e.g. person, pet); to take custody of; to adopt; to leave; to go away; to withdraw",
+  "example_ja": "どうかもうお引き取りください。",
+  "example_zh": "请您现在离开吧。",
+  "example_en": "Please leave now.",
+  "no": "5908",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1168960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2570"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5909,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05908",
+  "section": "は行",
+  "section_index": 489,
+  "section_total": 1827,
+  "global_index": 489,
+  "global_total": 1827,
+  "global_counter": "ひ · 0489 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2570"
+  ],
+  "pdf_numbers": [
+   2570
+  ],
+  "pdf_pages": [
+   245
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2570"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "どうかもうおひきとりください。",
+  "display_word": "引き取る",
+  "voice_word": "ひきとる。",
+  "voice_example": "どうかもうお引き取りください。"
+ },
+ {
+  "excel_row": 5910,
+  "word": "挽肉",
+  "reading": "ひきにく",
+  "pos": "名",
+  "meaning_zh": "肉末",
+  "meaning_en": "minced meat; ground meat",
+  "example_ja": "挽肉を炒めてお弁当に詰める。",
+  "example_zh": "将肉末炒好装进便当。",
+  "example_en": "Stir-fry minced meat and pack it in a bento.",
+  "no": "5909",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1611330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05909",
+  "section": "は行",
+  "section_index": 490,
+  "section_total": 1827,
+  "global_index": 490,
+  "global_total": 1827,
+  "global_counter": "ひ · 0490 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひきにくをいためておべんとうにつめる。",
+  "display_word": "挽肉",
+  "voice_word": "ひきにく。",
+  "voice_example": "挽肉を炒めてお弁当に詰める。"
+ },
+ {
+  "excel_row": 5911,
+  "word": "引き抜く",
+  "reading": "ひきぬく",
+  "pos": "他五",
+  "meaning_zh": "拔出；拉拢过来",
+  "meaning_en": "to extract; to pull out; to draw out; to uproot; to headhunt; to lure away; to poach; to entice",
+  "example_ja": "彼は敵の陣地から弾丸を引き抜いた。",
+  "example_zh": "他从敌方阵地拔出了子弹。",
+  "example_en": "He pulled out bullets from the enemy base.",
+  "no": "5910",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05910",
+  "section": "は行",
+  "section_index": 491,
+  "section_total": 1827,
+  "global_index": 491,
+  "global_total": 1827,
+  "global_counter": "ひ · 0491 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはてきのじんちからだんがんをひきぬいた。",
+  "display_word": "引き抜く",
+  "voice_word": "ひきぬく。",
+  "voice_example": "彼は敵の陣地から弾丸を引き抜いた。"
+ },
+ {
+  "excel_row": 5912,
+  "word": "引き伸ばす",
+  "reading": "ひきのばす",
+  "pos": "他五",
+  "meaning_zh": "拉长、抻长；（相片）放大",
+  "meaning_en": "to stretch larger; to enlarge (photos); to delay (e.g. the end of a meeting)",
+  "example_ja": "写真を引き伸ばして壁に掛ける。",
+  "example_zh": "放大照片挂在墙上。",
+  "example_en": "Enlarge the photo and hang it on the wall.",
+  "no": "5911",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05911",
+  "section": "は行",
+  "section_index": 492,
+  "section_total": 1827,
+  "global_index": 492,
+  "global_total": 1827,
+  "global_counter": "ひ · 0492 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しゃしんをひきのばしてかべにかける。",
+  "display_word": "引き伸ばす",
+  "voice_word": "ひきのばす。",
+  "voice_example": "写真を引き伸ばして壁に掛ける。"
+ },
+ {
+  "excel_row": 5913,
+  "word": "引き延ばす",
+  "reading": "ひきのばす",
+  "pos": "他五",
+  "meaning_zh": "延长、拖长",
+  "meaning_en": "to stretch larger; to enlarge (photos); to delay (e.g. the end of a meeting)",
+  "example_ja": "会議は終わりを引き延ばした。",
+  "example_zh": "会议拖长了结束时间。",
+  "example_en": "The meeting was delayed in ending.",
+  "no": "5912",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05912",
+  "section": "は行",
+  "section_index": 493,
+  "section_total": 1827,
+  "global_index": 493,
+  "global_total": 1827,
+  "global_counter": "ひ · 0493 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいぎはおわりをひきのばした。",
+  "display_word": "引き延ばす",
+  "voice_word": "ひきのばす。",
+  "voice_example": "会議は終わりを引き延ばした。"
+ },
+ {
+  "excel_row": 5914,
+  "word": "卑怯",
+  "reading": "ひきょう",
+  "pos": "名，形動",
+  "meaning_zh": "懦弱、卑鄙",
+  "meaning_en": "cowardly; craven; unfair; mean; sneaky; dirty; dastardly",
+  "example_ja": "私、卑怯者じゃないもん。",
+  "example_zh": "我可不是懦夫。",
+  "example_en": "I'm not a coward.",
+  "no": "5913",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2417725 (AlanF_US) & #9035009 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1482710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05913",
+  "section": "は行",
+  "section_index": 494,
+  "section_total": 1827,
+  "global_index": 494,
+  "global_total": 1827,
+  "global_counter": "ひ · 0494 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくし、ひきょうしゃじゃないもん。",
+  "display_word": "卑怯",
+  "voice_word": "ひきょう。",
+  "voice_example": "私、卑怯者じゃないもん。"
+ },
+ {
+  "excel_row": 5915,
+  "word": "卑近",
+  "reading": "ひきん",
+  "pos": "名，形動",
+  "meaning_zh": "浅近、浅显",
+  "meaning_en": "common; simple",
+  "example_ja": "その話は卑近すぎて退屈だ。",
+  "example_zh": "那个话题太浅显而无聊。",
+  "example_en": "That topic is too simple and boring.",
+  "no": "5914",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1482720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05914",
+  "section": "は行",
+  "section_index": 495,
+  "section_total": 1827,
+  "global_index": 495,
+  "global_total": 1827,
+  "global_counter": "ひ · 0495 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのはなしはひきんすぎてたいくつだ。",
+  "display_word": "卑近",
+  "voice_word": "ひきん。",
+  "voice_example": "その話は卑近すぎて退屈だ。"
+ },
+ {
+  "excel_row": 5916,
+  "word": "引く",
+  "reading": "ひく",
+  "pos": "自他五",
+  "meaning_zh": "拉、拽；拔出、抽（签）；收回、缩回；搭拉、拖；引导、领；消减、扣除；引进、安装（电灯、自来水等）；划线；拉长；涂上；吸引、引诱；作用；查（字典等）；继承；吸入、进入体内；消退、减退；后退；辞去、退出",
+  "meaning_en": "to pull; to tug; to lead (e.g. a horse); to draw (attention, sympathy, etc.); to attract (e.g. interest); to draw back (e.g. one's hand); to draw in (one's chin, stomach, etc.); to pull in",
+  "example_ja": "風邪を引いた時は、ゆっくり休むといいんだよ。",
+  "example_zh": "感冒的时候，好好休息比较好。",
+  "example_en": "If you have a cold, you should get plenty of rest.",
+  "no": "5915",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #319751 (CK) & #9280312 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "pos",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05915",
+  "section": "は行",
+  "section_index": 496,
+  "section_total": 1827,
+  "global_index": 496,
+  "global_total": 1827,
+  "global_counter": "ひ · 0496 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぜをひいたときは、ゆっくりやすむといいんだよ。",
+  "display_word": "引く",
+  "voice_word": "ひく。",
+  "voice_example": "風邪を引いた時は、ゆっくり休むといいんだよ。"
+ },
+ {
+  "excel_row": 5917,
+  "word": "碾く",
+  "reading": "ひく",
+  "pos": "他五",
+  "meaning_zh": "磨碎",
+  "meaning_en": "to grind (e.g. coffee beans); to mill",
+  "example_ja": "コーヒー豆を丁寧に碾いて粉にした。",
+  "example_zh": "他仔细地将咖啡豆碾成粉末。",
+  "example_en": "He carefully ground the coffee beans into powder.",
+  "no": "5916",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1482080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05916",
+  "section": "は行",
+  "section_index": 497,
+  "section_total": 1827,
+  "global_index": 497,
+  "global_total": 1827,
+  "global_counter": "ひ · 0497 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こーひーまめをていねいにひいてこなにした。",
+  "display_word": "碾く",
+  "voice_word": "ひく。",
+  "voice_example": "コーヒー豆を丁寧に碾いて粉にした。"
+ },
+ {
+  "excel_row": 5918,
+  "word": "轢く",
+  "reading": "ひく",
+  "pos": "自五",
+  "meaning_zh": "碾、压",
+  "meaning_en": "to run over (with a vehicle); to knock down",
+  "example_ja": "私はもう少しでトラックに轢かれるところだった。",
+  "example_zh": "我差点就被卡车碾到了。",
+  "example_en": "I almost got hit by a truck.",
+  "no": "5917",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4665803 (CK) & #158749 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1612920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05917",
+  "section": "は行",
+  "section_index": 498,
+  "section_total": 1827,
+  "global_index": 498,
+  "global_total": 1827,
+  "global_counter": "ひ · 0498 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはもうすこしでとらっくにひかれるところだった。",
+  "display_word": "轢く",
+  "voice_word": "ひく。",
+  "voice_example": "私はもう少しでトラックに轢かれるところだった。"
+ },
+ {
+  "excel_row": 5919,
+  "word": "弾く",
+  "reading": "ひく",
+  "pos": "他五",
+  "meaning_zh": "弹奏、拉",
+  "meaning_en": "to play (a stringed or keyboard instrument)",
+  "example_ja": "彼女がピアノを弾いているのを想像できないよ。",
+  "example_zh": "我无法想象她在弹钢琴。",
+  "example_en": "I can't picture her playing the piano.",
+  "no": "5918",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #261018 (CK) & #153526 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1419370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05918",
+  "section": "は行",
+  "section_index": 499,
+  "section_total": 1827,
+  "global_index": 499,
+  "global_total": 1827,
+  "global_counter": "ひ · 0499 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょがぴあのをひいているのをそうぞうできないよ。",
+  "display_word": "弾く",
+  "voice_word": "ひく。",
+  "voice_example": "彼女がピアノを弾いているのを想像できないよ。"
+ },
+ {
+  "excel_row": 5920,
+  "word": "低い",
+  "reading": "ひくい",
+  "pos": "形",
+  "meaning_zh": "低、矮；低贱；低微",
+  "meaning_en": "low (rank, degree, value, content, quality, etc.); low (position); close to the ground; short (height)",
+  "example_ja": "彼女は背が低すぎて塀の向こうがみえなかった。",
+  "example_zh": "她个子太矮了，看不见墙那边。",
+  "example_en": "She was too short to see over the fence.",
+  "no": "5919",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #316147 (CK) & #87561 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1434180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05919",
+  "section": "は行",
+  "section_index": 500,
+  "section_total": 1827,
+  "global_index": 500,
+  "global_total": 1827,
+  "global_counter": "ひ · 0500 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはせがひくすぎてへいのむこうがみえなかった。",
+  "display_word": "低い",
+  "voice_word": "ひくい。",
+  "voice_example": "彼女は背が低すぎて塀の向こうがみえなかった。"
+ },
+ {
+  "excel_row": 5921,
+  "word": "卑屈",
+  "reading": "ひくつ",
+  "pos": "名，形動",
+  "meaning_zh": "卑躬屈膝",
+  "meaning_en": "servile; subservient; obsequious; slavish; self-abasing; grovelling; spineless",
+  "example_ja": "彼は卑屈な態度で謝罪した。",
+  "example_zh": "他以卑躬屈膝的态度道歉了。",
+  "example_en": "He apologized with a servile attitude.",
+  "no": "5920",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1482740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05920",
+  "section": "は行",
+  "section_index": 501,
+  "section_total": 1827,
+  "global_index": 501,
+  "global_total": 1827,
+  "global_counter": "ひ · 0501 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはひくつなたいどでしゃざいした。",
+  "display_word": "卑屈",
+  "voice_word": "ひくつ。",
+  "voice_example": "彼は卑屈な態度で謝罪した。"
+ },
+ {
+  "excel_row": 5922,
+  "word": "びくとも",
+  "reading": "びくとも",
+  "pos": "副",
+  "meaning_zh": "（下接否定语）一动不动、处之泰然",
+  "meaning_en": "(not) even a little bit; (not) in the slightest; (not) one bit",
+  "example_ja": "びくともしない。",
+  "example_zh": "纹丝不动。",
+  "example_en": "Not moving an inch.",
+  "no": "5921",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2869880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2571"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5922,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05921",
+  "section": "は行",
+  "section_index": 502,
+  "section_total": 1827,
+  "global_index": 502,
+  "global_total": 1827,
+  "global_counter": "び · 0502 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2571"
+  ],
+  "pdf_numbers": [
+   2571
+  ],
+  "pdf_pages": [
+   245
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2571"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "びくともしない。",
+  "display_word": "びくとも",
+  "voice_word": "びくとも。",
+  "voice_example": "びくともしない。"
+ },
+ {
+  "excel_row": 5923,
+  "word": "比丘尼",
+  "reading": "びくに",
+  "pos": "名",
+  "meaning_zh": "尼姑",
+  "meaning_en": "Buddhist nun; fully ordained Buddhist nun (bhikkhuni)",
+  "example_ja": "寺院には比丘尼が住み着いている。",
+  "example_zh": "寺庙里住着比丘尼。",
+  "example_en": "A bhikkhuni lives in the temple.",
+  "no": "5922",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1731700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05922",
+  "section": "は行",
+  "section_index": 503,
+  "section_total": 1827,
+  "global_index": 503,
+  "global_total": 1827,
+  "global_counter": "び · 0503 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じいんにはびくにがすみついている。",
+  "display_word": "比丘尼",
+  "voice_word": "びくに。",
+  "voice_example": "寺院には比丘尼が住み着いている。"
+ },
+ {
+  "excel_row": 5924,
+  "word": "びくびく",
+  "reading": "びくびく",
+  "pos": "副，サ変",
+  "meaning_zh": "（吓得）发抖、提心吊胆",
+  "meaning_en": "being afraid of; being fearful; being timid; being nervous; trembling; shivering",
+  "example_ja": "少しびくびくしていました。",
+  "example_zh": "我有点害怕得发抖。",
+  "example_en": "I was a little afraid.",
+  "no": "5923",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #267730 (CK) & #146831 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1010730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05923",
+  "section": "は行",
+  "section_index": 504,
+  "section_total": 1827,
+  "global_index": 504,
+  "global_total": 1827,
+  "global_counter": "び · 0504 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すこしびくびくしていました。",
+  "display_word": "びくびく",
+  "voice_word": "びくびく。",
+  "voice_example": "少しびくびくしていました。"
+ },
+ {
+  "excel_row": 5925,
+  "word": "低める",
+  "reading": "ひくめる",
+  "pos": "他下一",
+  "meaning_zh": "降低",
+  "meaning_en": "to lower; to be lowered",
+  "example_ja": "音量を低めて静かに話した。",
+  "example_zh": "他降低了音量，轻声说话。",
+  "example_en": "He lowered the volume and spoke quietly.",
+  "no": "5924",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1434200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05924",
+  "section": "は行",
+  "section_index": 505,
+  "section_total": 1827,
+  "global_index": 505,
+  "global_total": 1827,
+  "global_counter": "ひ · 0505 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おんりょうをひくめてしずかにはなした。",
+  "display_word": "低める",
+  "voice_word": "ひくめる。",
+  "voice_example": "音量を低めて静かに話した。"
+ },
+ {
+  "excel_row": 5926,
+  "word": "日暮れ",
+  "reading": "ひぐれ",
+  "pos": "名",
+  "meaning_zh": "日暮、黄昏",
+  "meaning_en": "twilight; sunset; dusk; evening",
+  "example_ja": "日暮れ前に帰る準備をした。",
+  "example_zh": "在黄昏前做好了回家的准备。",
+  "example_en": "I prepared to return before dusk.",
+  "no": "5925",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1464420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05925",
+  "section": "は行",
+  "section_index": 506,
+  "section_total": 1827,
+  "global_index": 506,
+  "global_total": 1827,
+  "global_counter": "ひ · 0506 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひぐれまえにかえるじゅんびをした。",
+  "display_word": "日暮れ",
+  "voice_word": "ひぐれ。",
+  "voice_example": "日暮れ前に帰る準備をした。"
+ },
+ {
+  "excel_row": 5927,
+  "word": "卑下",
+  "reading": "ひげ",
+  "pos": "名，サ変",
+  "meaning_zh": "自卑",
+  "meaning_en": "self-abasement; self-depreciation; humility",
+  "example_ja": "彼は自分を卑下して謙虚になった。",
+  "example_zh": "他自卑起来，变得谦虚了。",
+  "example_en": "He humbled himself and became modest.",
+  "no": "5926",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1482700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05926",
+  "section": "は行",
+  "section_index": 507,
+  "section_total": 1827,
+  "global_index": 507,
+  "global_total": 1827,
+  "global_counter": "ひ · 0507 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはじぶんをひげしてけんきょになった。",
+  "display_word": "卑下",
+  "voice_word": "ひげ。",
+  "voice_example": "彼は自分を卑下して謙虚になった。"
+ },
+ {
+  "excel_row": 5928,
+  "word": "髭",
+  "reading": "ひげ",
+  "pos": "名",
+  "meaning_zh": "胡须；（动物的）须",
+  "meaning_en": "moustache; mustache; beard; whiskers; sideburns; facial hair; whiskers (on a cat, etc.); feelers (on an insect, etc.); (chin) tuft; shadow (on a candlestick chart)",
+  "example_ja": "今朝、髭を剃ってて、顔を切ってしまった。",
+  "example_zh": "今天早上刮胡子时，不小心割伤了脸。",
+  "example_en": "I cut myself shaving this morning.",
+  "no": "5927",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #253423 (CK) & #161095 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05927",
+  "section": "は行",
+  "section_index": 508,
+  "section_total": 1827,
+  "global_index": 508,
+  "global_total": 1827,
+  "global_counter": "ひ · 0508 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "けさ、ひげをそってて、かおをきってしまった。",
+  "display_word": "髭",
+  "voice_word": "ひげ。",
+  "voice_example": "今朝、髭を剃ってて、顔を切ってしまった。"
+ },
+ {
+  "excel_row": 5929,
+  "word": "悲劇",
+  "reading": "ひげき",
+  "pos": "名",
+  "meaning_zh": "（戏剧）悲剧",
+  "meaning_en": "tragedy; tragic drama; tragic play; calamity; disaster",
+  "example_ja": "一人の人間の死は悲劇であるが、百万人の死は統計値である。",
+  "example_zh": "一个人的死是悲剧，但百万人的死只是统计数据。",
+  "example_en": "The death of one man is a tragedy. The death of millions is a statistic.",
+  "no": "5928",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #778907 (CK) & #875408 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1483280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05928",
+  "section": "は行",
+  "section_index": 509,
+  "section_total": 1827,
+  "global_index": 509,
+  "global_total": 1827,
+  "global_counter": "ひ · 0509 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひとりのにんげんのしはひげきであるが、ひゃくまんにんのしはとうけいちである。",
+  "display_word": "悲劇",
+  "voice_word": "ひげき。",
+  "voice_example": "一人の人間の死は悲劇であるが、百万人の死は統計値である。"
+ },
+ {
+  "excel_row": 5930,
+  "word": "否決",
+  "reading": "ひけつ",
+  "pos": "名，サ変",
+  "meaning_zh": "否决",
+  "meaning_en": "rejection; negation; voting down",
+  "example_ja": "議案が否決される。",
+  "example_zh": "议案被否决了。",
+  "example_en": "The motion was rejected.",
+  "no": "5929",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1482980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2572"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5930,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05929",
+  "section": "は行",
+  "section_index": 510,
+  "section_total": 1827,
+  "global_index": 510,
+  "global_total": 1827,
+  "global_counter": "ひ · 0510 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2572"
+  ],
+  "pdf_numbers": [
+   2572
+  ],
+  "pdf_pages": [
+   245
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2572"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぎあんがひけつされる。",
+  "display_word": "否決",
+  "voice_word": "ひけつ。",
+  "voice_example": "議案が否決される。"
+ }
+]

@@ -1,0 +1,305 @@
+{
+ "duration": 188.13333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "胃",
+   "start": 0,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.2135416666666667,
+   "example_start": 2.2270833333333333,
+   "example_duration": 4.010791666666667
+  },
+  {
+   "id": "word02",
+   "word": "良い，好い",
+   "start": 6.9,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2129583333333334,
+   "example_start": 2.2259166666666665,
+   "example_duration": 3.6605
+  },
+  {
+   "id": "word03",
+   "word": "言い返す",
+   "start": 13.466666666666667,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4622083333333333,
+   "example_start": 2.724416666666667,
+   "example_duration": 3.6803333333333335
+  },
+  {
+   "id": "word04",
+   "word": "言い換える",
+   "start": 20.53333333333333,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.7281666666666666,
+   "example_start": 3.2563333333333335,
+   "example_duration": 3.1601666666666666
+  },
+  {
+   "id": "word05",
+   "word": "いい加減",
+   "start": 27.599999999999998,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.5554583333333334,
+   "example_start": 2.9109166666666666,
+   "example_duration": 3.5156666666666667
+  },
+  {
+   "id": "word06",
+   "word": "言い損なう",
+   "start": 34.699999999999996,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5979166666666667,
+   "example_start": 2.995833333333333,
+   "example_duration": 3.193583333333333
+  },
+  {
+   "id": "word07",
+   "word": "言いつける",
+   "start": 41.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3775833333333334,
+   "example_start": 2.555166666666667,
+   "example_duration": 1.7982916666666666
+  },
+  {
+   "id": "word08",
+   "word": "言い直す",
+   "start": 47.06666666666666,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.7510833333333333,
+   "example_start": 3.302166666666667,
+   "example_duration": 2.8322083333333334
+  },
+  {
+   "id": "word09",
+   "word": "許嫁",
+   "start": 53.86666666666666,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4880833333333334,
+   "example_start": 2.776166666666667,
+   "example_duration": 2.2139166666666665
+  },
+  {
+   "id": "word10",
+   "word": "言い残す",
+   "start": 59.533333333333324,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.6909166666666666,
+   "example_start": 3.181833333333333,
+   "example_duration": 2.5677083333333335
+  },
+  {
+   "id": "word11",
+   "word": "言い訳",
+   "start": 65.93333333333332,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2707916666666668,
+   "example_start": 2.3415833333333333,
+   "example_duration": 3.4160416666666666
+  },
+  {
+   "id": "word12",
+   "word": "医院",
+   "start": 72.36666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0334166666666667,
+   "example_start": 1.8668333333333331,
+   "example_duration": 2.7315416666666668
+  },
+  {
+   "id": "word13",
+   "word": "委員",
+   "start": 77.86666666666666,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.0334166666666667,
+   "example_start": 1.8668333333333331,
+   "example_duration": 3.554
+  },
+  {
+   "id": "word14",
+   "word": "言う",
+   "start": 83.96666666666665,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1102916666666667,
+   "example_start": 2.020583333333333,
+   "example_duration": 3.738208333333333
+  },
+  {
+   "id": "word15",
+   "word": "家",
+   "start": 90.39999999999999,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1705833333333333,
+   "example_start": 2.141166666666667,
+   "example_duration": 4.055958333333334
+  },
+  {
+   "id": "word16",
+   "word": "家柄",
+   "start": 97.26666666666665,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2069166666666666,
+   "example_start": 2.2138333333333335,
+   "example_duration": 2.956166666666667
+  },
+  {
+   "id": "word17",
+   "word": "硫黄",
+   "start": 103.09999999999998,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.237875,
+   "example_start": 2.27575,
+   "example_duration": 2.1337916666666668
+  },
+  {
+   "id": "word18",
+   "word": "以下",
+   "start": 108.59999999999998,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0854583333333334,
+   "example_start": 1.9709166666666667,
+   "example_duration": 3.28925
+  },
+  {
+   "id": "word19",
+   "word": "以外",
+   "start": 114.53333333333332,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.303375,
+   "example_start": 2.40675,
+   "example_duration": 4.017708333333333
+  },
+  {
+   "id": "word20",
+   "word": "意外",
+   "start": 121.63333333333331,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.303375,
+   "example_start": 2.40675,
+   "example_duration": 2.738916666666667
+  },
+  {
+   "id": "word21",
+   "word": "如何",
+   "start": 127.43333333333331,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2042916666666668,
+   "example_start": 2.2085833333333333,
+   "example_duration": 2.358
+  },
+  {
+   "id": "word22",
+   "word": "医学",
+   "start": 132.9333333333333,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3515833333333334,
+   "example_start": 2.5031666666666665,
+   "example_duration": 3.6080833333333335
+  },
+  {
+   "id": "word23",
+   "word": "生かす",
+   "start": 139.7,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2415416666666668,
+   "example_start": 2.2830833333333334,
+   "example_duration": 2.5917083333333335
+  },
+  {
+   "id": "word24",
+   "word": "如何に",
+   "start": 145.23333333333332,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 4.213625
+  },
+  {
+   "id": "word25",
+   "word": "いかにも",
+   "start": 151.96666666666664,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.2756666666666667,
+   "example_start": 2.3513333333333333,
+   "example_duration": 2.787375
+  },
+  {
+   "id": "word26",
+   "word": "厳しい",
+   "start": 157.76666666666665,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3577083333333333,
+   "example_start": 2.515416666666667,
+   "example_duration": 3.5933333333333333
+  },
+  {
+   "id": "word27",
+   "word": "錨",
+   "start": 164.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.847375
+  },
+  {
+   "id": "word28",
+   "word": "怒る",
+   "start": 170.03333333333333,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.2067083333333333,
+   "example_start": 2.213416666666667,
+   "example_duration": 3.021625
+  },
+  {
+   "id": "word29",
+   "word": "遺憾",
+   "start": 175.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2061666666666666,
+   "example_start": 2.2123333333333335,
+   "example_duration": 1.55375
+  },
+  {
+   "id": "word30",
+   "word": "息",
+   "start": 181.43333333333334,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.059125,
+   "example_start": 1.91825,
+   "example_duration": 4.1117083333333335
+  }
+ ]
+}

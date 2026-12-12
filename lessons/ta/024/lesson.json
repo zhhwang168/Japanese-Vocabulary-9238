@@ -1,0 +1,1725 @@
+[
+ {
+  "excel_row": 4131,
+  "word": "出しゃばる",
+  "reading": "でしゃばる",
+  "pos": "自五",
+  "meaning_zh": "多管闲事、插嘴；显耀自己",
+  "meaning_en": "to intrude; to butt in; to meddle; to be forward; to be self-assertive; to show off; to be pushy",
+  "example_ja": "会議ででしゃばりすぎたと反省した。",
+  "example_zh": "我反省自己在会上太爱出风头了。",
+  "example_en": "I reflected that I had been too pushy in the meeting.",
+  "no": "4130",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1623900",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04130",
+  "section": "た行",
+  "section_index": 691,
+  "section_total": 1348,
+  "global_index": 691,
+  "global_total": 1348,
+  "global_counter": "で · 0691 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいぎででしゃばりすぎたとはんせいした。",
+  "display_word": "出しゃばる",
+  "voice_word": "でしゃばる。",
+  "voice_example": "会議ででしゃばりすぎたと反省した。"
+ },
+ {
+  "excel_row": 4132,
+  "word": "手順",
+  "reading": "てじゅん",
+  "pos": "名",
+  "meaning_zh": "顺序、安排",
+  "meaning_en": "process; procedure; sequence; protocol; instruction",
+  "example_ja": "手順を踏む。",
+  "example_zh": "按照步骤操作。",
+  "example_en": "Follow the procedure.",
+  "no": "4131",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1327810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2107"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4132,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04131",
+  "section": "た行",
+  "section_index": 692,
+  "section_total": 1348,
+  "global_index": 692,
+  "global_total": 1348,
+  "global_counter": "て · 0692 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2107"
+  ],
+  "pdf_numbers": [
+   2107
+  ],
+  "pdf_pages": [
+   202
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2107"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てじゅんをふむ。",
+  "display_word": "手順",
+  "voice_word": "てじゅん。",
+  "voice_example": "手順を踏む。"
+ },
+ {
+  "excel_row": 4133,
+  "word": "手数",
+  "reading": "てすう",
+  "pos": "名",
+  "meaning_zh": "费事、麻烦、费心",
+  "meaning_en": "trouble; bother; number of liberties",
+  "example_ja": "手数がかかる。",
+  "example_zh": "这事很费事。",
+  "example_en": "It requires a lot of effort.",
+  "no": "4132",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1327970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2109"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4133,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04132",
+  "section": "た行",
+  "section_index": 693,
+  "section_total": 1348,
+  "global_index": 693,
+  "global_total": 1348,
+  "global_counter": "て · 0693 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2109"
+  ],
+  "pdf_numbers": [
+   2109
+  ],
+  "pdf_pages": [
+   202
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2109"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てすうがかかる。",
+  "display_word": "手数",
+  "voice_word": "てすう。",
+  "voice_example": "手数がかかる。"
+ },
+ {
+  "excel_row": 4134,
+  "word": "手隙",
+  "reading": "てすき",
+  "pos": "名",
+  "meaning_zh": "有空时、闲时",
+  "meaning_en": "not busy; unengaged; being free; leisure",
+  "example_ja": "手隙を見つけて連絡した。",
+  "example_zh": "我趁有空时联系了对方。",
+  "example_en": "I contacted him when I had a free moment.",
+  "no": "4133",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1621440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04133",
+  "section": "た行",
+  "section_index": 694,
+  "section_total": 1348,
+  "global_index": 694,
+  "global_total": 1348,
+  "global_counter": "て · 0694 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てすきをみつけてれんらくした。",
+  "display_word": "手隙",
+  "voice_word": "てすき。",
+  "voice_example": "手隙を見つけて連絡した。"
+ },
+ {
+  "excel_row": 4135,
+  "word": "出鱈目",
+  "reading": "でたらめ",
+  "pos": "名，形動",
+  "meaning_zh": "荒唐、胡说；胡闹、乱七八糟",
+  "meaning_en": "nonsense; irresponsible remark; codswallop; hogwash; rubbish; random; haphazard; unsystematic",
+  "example_ja": "彼の説明は出鱈目だった。",
+  "example_zh": "他的说明是一派胡言。",
+  "example_en": "His explanation was complete nonsense.",
+  "no": "4134",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1339630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04134",
+  "section": "た行",
+  "section_index": 695,
+  "section_total": 1348,
+  "global_index": 695,
+  "global_total": 1348,
+  "global_counter": "で · 0695 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのせつめいはでたらめだった。",
+  "display_word": "出鱈目",
+  "voice_word": "でたらめ。",
+  "voice_example": "彼の説明は出鱈目だった。"
+ },
+ {
+  "excel_row": 4136,
+  "word": "手違い",
+  "reading": "てちがい",
+  "pos": "名",
+  "meaning_zh": "错误、漏子",
+  "meaning_en": "mistake; blunder; slipup",
+  "example_ja": "手違いで別の商品が届いた。",
+  "example_zh": "由于差错，送来了另一件商品。",
+  "example_en": "A different product arrived because of a mix-up.",
+  "no": "4135",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1327320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04135",
+  "section": "た行",
+  "section_index": 696,
+  "section_total": 1348,
+  "global_index": 696,
+  "global_total": 1348,
+  "global_counter": "て · 0696 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てちがいでべつのしょうひんがとどいた。",
+  "display_word": "手違い",
+  "voice_word": "てちがい。",
+  "voice_example": "手違いで別の商品が届いた。"
+ },
+ {
+  "excel_row": 4137,
+  "word": "手帳",
+  "reading": "てちょう",
+  "pos": "名",
+  "meaning_zh": "记事本",
+  "meaning_en": "notebook; memo pad; (pocket) diary",
+  "example_ja": "トムはメアリーの電話番号を彼の秘密の手帳に書き留めた。",
+  "example_zh": "汤姆把玛丽电话号码记在他秘密的记事本上。",
+  "example_en": "Tom wrote Mary's phone number in his little black book.",
+  "no": "4136",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1193928 (CK) & #1195625 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04136",
+  "section": "た行",
+  "section_index": 697,
+  "section_total": 1348,
+  "global_index": 697,
+  "global_total": 1348,
+  "global_counter": "て · 0697 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむはめありーのでんわばんごうをかれのひみつのてちょうにかきとめた。",
+  "display_word": "手帳",
+  "voice_word": "てちょう。",
+  "voice_example": "トムはメアリーの電話番号を彼の秘密の手帳に書き留めた。"
+ },
+ {
+  "excel_row": 4138,
+  "word": "鉄",
+  "reading": "てつ",
+  "pos": "名",
+  "meaning_zh": "铁；坚定的、坚强的",
+  "meaning_en": "iron (Fe); steel; iron (will, discipline, lady, etc.)",
+  "example_ja": "毎朝の地下鉄があんなに混雑しなかったらなあ。",
+  "example_zh": "要是每天早上的地下铁不那么拥挤就好了。",
+  "example_en": "I wish the subway wasn't so crowded every morning.",
+  "no": "4137",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #242257 (CK) & #81334 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04137",
+  "section": "た行",
+  "section_index": 698,
+  "section_total": 1348,
+  "global_index": 698,
+  "global_total": 1348,
+  "global_counter": "て · 0698 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まいあさのちかてつがあんなにこんざつしなかったらなあ。",
+  "display_word": "鉄",
+  "voice_word": "てつ。",
+  "voice_example": "毎朝の地下鉄があんなに混雑しなかったらなあ。"
+ },
+ {
+  "excel_row": 4139,
+  "word": "撤回",
+  "reading": "てっかい",
+  "pos": "名，サ変",
+  "meaning_zh": "撤回",
+  "meaning_en": "withdrawal; retraction; revocation; repeal",
+  "example_ja": "前言撤回するよ。",
+  "example_zh": "我要收回刚才说的话。",
+  "example_en": "I'll take back what I said.",
+  "no": "4138",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1225403 (CK) & #11083997 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04138",
+  "section": "た行",
+  "section_index": 699,
+  "section_total": 1348,
+  "global_index": 699,
+  "global_total": 1348,
+  "global_counter": "て · 0699 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぜんげんてっかいするよ。",
+  "display_word": "撤回",
+  "voice_word": "てっかい。",
+  "voice_example": "前言撤回するよ。"
+ },
+ {
+  "excel_row": 4140,
+  "word": "哲学",
+  "reading": "てつがく",
+  "pos": "名",
+  "meaning_zh": "哲学；想法、观点、主张",
+  "meaning_en": "philosophy",
+  "example_ja": "宗教と哲学の違いはどこにあるのですか？",
+  "example_zh": "宗教和哲学的区别在哪里？",
+  "example_en": "What's the difference between religion and philosophy?",
+  "no": "4139",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2921288 (AlanF_US) & #2864053 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04139",
+  "section": "た行",
+  "section_index": 700,
+  "section_total": 1348,
+  "global_index": 700,
+  "global_total": 1348,
+  "global_counter": "て · 0700 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しゅうきょうとてつがくのちがいはどこにあるのですか？",
+  "display_word": "哲学",
+  "voice_word": "てつがく。",
+  "voice_example": "宗教と哲学の違いはどこにあるのですか？"
+ },
+ {
+  "excel_row": 4141,
+  "word": "手付き",
+  "reading": "てつき",
+  "pos": "名",
+  "meaning_zh": "手的姿势、动作",
+  "meaning_en": "manner of using one's hands",
+  "example_ja": "彼は丁寧な手付きで茶碗を運んだ。",
+  "example_zh": "他小心翼翼地端着茶碗。",
+  "example_en": "He carried the tea bowl with careful hand movements.",
+  "no": "4140",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1698480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04140",
+  "section": "た行",
+  "section_index": 701,
+  "section_total": 1348,
+  "global_index": 701,
+  "global_total": 1348,
+  "global_counter": "て · 0701 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはていねいなてつきでちゃわんをはこんだ。",
+  "display_word": "手付き",
+  "voice_word": "てつき。",
+  "voice_example": "彼は丁寧な手付きで茶碗を運んだ。"
+ },
+ {
+  "excel_row": 4142,
+  "word": "撤去",
+  "reading": "てっきょ",
+  "pos": "名，サ変",
+  "meaning_zh": "拆掉、撤去、撤除",
+  "meaning_en": "removal; taking away; dismantling (a building, facilities, etc.); withdrawal (of troops)",
+  "example_ja": "ポスターは即刻壁から撤去された。",
+  "example_zh": "海报被立即从墙上拆除了。",
+  "example_en": "The posters were immediately removed from the wall.",
+  "no": "4141",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #33458 (CM) & #196279 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04141",
+  "section": "た行",
+  "section_index": 702,
+  "section_total": 1348,
+  "global_index": 702,
+  "global_total": 1348,
+  "global_counter": "て · 0702 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぽすたーはそっこくかべからてっきょされた。",
+  "display_word": "撤去",
+  "voice_word": "てっきょ。",
+  "voice_example": "ポスターは即刻壁から撤去された。"
+ },
+ {
+  "excel_row": 4143,
+  "word": "鉄筋",
+  "reading": "てっきん",
+  "pos": "名",
+  "meaning_zh": "钢筋",
+  "meaning_en": "rebar; (iron) reinforcing bar; reinforcing steel",
+  "example_ja": "鉄筋コンクリ ー ト",
+  "example_zh": "钢筋混凝土",
+  "example_en": "reinforced concrete",
+  "no": "4142",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2113"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4143,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04142",
+  "section": "た行",
+  "section_index": 703,
+  "section_total": 1348,
+  "global_index": 703,
+  "global_total": 1348,
+  "global_counter": "て · 0703 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2113"
+  ],
+  "pdf_numbers": [
+   2113
+  ],
+  "pdf_pages": [
+   206
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2113"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てっきんこんくりーと",
+  "display_word": "鉄筋",
+  "voice_word": "てっきん。",
+  "voice_example": "鉄筋コンクリ ー ト"
+ },
+ {
+  "excel_row": 4144,
+  "word": "手作り",
+  "reading": "てづくり",
+  "pos": "名",
+  "meaning_zh": "手工制作、自己做",
+  "meaning_en": "handmade; handcrafted; homemade; homegrown",
+  "example_ja": "服を手作りすれば、お金の節約になります。",
+  "example_zh": "如果自己做衣服，就能省钱了。",
+  "example_en": "If you make your own clothes, it will save you money.",
+  "no": "4143",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #264615 (CK) & #1585471 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04143",
+  "section": "た行",
+  "section_index": 704,
+  "section_total": 1348,
+  "global_index": 704,
+  "global_total": 1348,
+  "global_counter": "て · 0704 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふくをてづくりすれば、おかねのせつやくになります。",
+  "display_word": "手作り",
+  "voice_word": "てづくり。",
+  "voice_example": "服を手作りすれば、お金の節約になります。"
+ },
+ {
+  "excel_row": 4145,
+  "word": "鉄鉱",
+  "reading": "てっこう",
+  "pos": "名",
+  "meaning_zh": "铁矿",
+  "meaning_en": "iron ore",
+  "example_ja": "この鉱山では鉄鉱を採掘している。",
+  "example_zh": "这座矿山开采铁矿石。",
+  "example_en": "Iron ore is mined at this mine.",
+  "no": "4144",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04144",
+  "section": "た行",
+  "section_index": 705,
+  "section_total": 1348,
+  "global_index": 705,
+  "global_total": 1348,
+  "global_counter": "て · 0705 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このこうざんではてっこうをさいくつしている。",
+  "display_word": "鉄鉱",
+  "voice_word": "てっこう。",
+  "voice_example": "この鉱山では鉄鉱を採掘している。"
+ },
+ {
+  "excel_row": 4146,
+  "word": "鉄鋼",
+  "reading": "てっこう",
+  "pos": "名",
+  "meaning_zh": "钢铁",
+  "meaning_en": "iron and steel",
+  "example_ja": "今年の鉄鋼生産は１億トンに達するものと見積もられている。",
+  "example_zh": "预计今年的钢铁产量将达到一亿吨。",
+  "example_en": "Steel production is estimated to reach 100 million tons this year.",
+  "no": "4145",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #243103 (CK) & #171372 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04145",
+  "section": "た行",
+  "section_index": 706,
+  "section_total": 1348,
+  "global_index": 706,
+  "global_total": 1348,
+  "global_counter": "て · 0706 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ことしのてっこうせいさんは１おくとんにたっするものとみつもられている。",
+  "display_word": "鉄鋼",
+  "voice_word": "てっこう。",
+  "voice_example": "今年の鉄鋼生産は１億トンに達するものと見積もられている。"
+ },
+ {
+  "excel_row": 4147,
+  "word": "徹する",
+  "reading": "てっする",
+  "pos": "サ変",
+  "meaning_zh": "彻底贯彻；专心致志；通宵、彻夜",
+  "meaning_en": "to penetrate; to sink in; to devote oneself (to); to do intently and exclusively; to do throughout (e.g. the night)",
+  "example_ja": "金儲けに徹する。",
+  "example_zh": "一心一意地赚钱。",
+  "example_en": "Devote oneself to making money.",
+  "no": "4146",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2115"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4147,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   },
+   {
+    "field": "word/meaning_zh/example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04146",
+  "section": "た行",
+  "section_index": 707,
+  "section_total": 1348,
+  "global_index": 707,
+  "global_total": 1348,
+  "global_counter": "て · 0707 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2115"
+  ],
+  "pdf_numbers": [
+   2115
+  ],
+  "pdf_pages": [
+   206
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2115"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かねもうけにてっする。",
+  "display_word": "徹する",
+  "voice_word": "てっする。",
+  "voice_example": "金儲けに徹する。"
+ },
+ {
+  "excel_row": 4148,
+  "word": "鉄則",
+  "reading": "てっそく",
+  "pos": "名",
+  "meaning_zh": "铁的法则、严格的规定",
+  "meaning_en": "ironclad rule; inviolable rule; invariable principle; iron law",
+  "example_ja": "守るべき鉄則を全員が理解した。",
+  "example_zh": "每个人都理解了必须遵守的铁则。",
+  "example_en": "Everyone understood the rules that must be followed.",
+  "no": "4147",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04147",
+  "section": "た行",
+  "section_index": 708,
+  "section_total": 1348,
+  "global_index": 708,
+  "global_total": 1348,
+  "global_counter": "て · 0708 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まもるべきてっそくをぜんいんがりかいした。",
+  "display_word": "鉄則",
+  "voice_word": "てっそく。",
+  "voice_example": "守るべき鉄則を全員が理解した。"
+ },
+ {
+  "excel_row": 4149,
+  "word": "手伝う",
+  "reading": "てつだう",
+  "pos": "自他五",
+  "meaning_zh": "帮助；加上",
+  "meaning_en": "to help; to assist; to aid; to contribute to; to be a factor in",
+  "example_ja": "父さんがネクタイを結ぶの手伝ってくれたんだ。",
+  "example_zh": "爸爸帮我系领带。",
+  "example_en": "My dad helped with my tie.",
+  "no": "4148",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9192908 (DJ_Saidez) & #10212649 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1328190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04148",
+  "section": "た行",
+  "section_index": 709,
+  "section_total": 1348,
+  "global_index": 709,
+  "global_total": 1348,
+  "global_counter": "て · 0709 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ちちさんがねくたいをむすぶのてつだってくれたんだ。",
+  "display_word": "手伝う",
+  "voice_word": "てつだう。",
+  "voice_example": "父さんがネクタイを結ぶの手伝ってくれたんだ。"
+ },
+ {
+  "excel_row": 4150,
+  "word": "でっち上げる",
+  "reading": "でっちあげる",
+  "pos": "他下一",
+  "meaning_zh": "捏造",
+  "meaning_en": "to fabricate; to invent; to make up (a story); to cook up; to trump up (a charge); to concoct; to cobble together; to put together (in a slapdash manner)",
+  "example_ja": "僕はパーティーに行けなかった理由をでっち上げた。",
+  "example_zh": "我编造了不能参加聚会的理由。",
+  "example_en": "I concocted an excuse for missing the party.",
+  "no": "4149",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #327237 (CM) & #11184218 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1847240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04149",
+  "section": "た行",
+  "section_index": 710,
+  "section_total": 1348,
+  "global_index": 710,
+  "global_total": 1348,
+  "global_counter": "で · 0710 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぼくはぱーてぃーにいけなかったりゆうをでっちあげた。",
+  "display_word": "でっち上げる",
+  "voice_word": "でっちあげる。",
+  "voice_example": "僕はパーティーに行けなかった理由をでっち上げた。"
+ },
+ {
+  "excel_row": 4151,
+  "word": "手続",
+  "reading": "てつづき",
+  "pos": "名",
+  "meaning_zh": "手续",
+  "meaning_en": "procedure; process; proceedings; formalities",
+  "example_ja": "手続きを説明していただけますか。",
+  "example_zh": "请说明一下手续。",
+  "example_en": "Please explain the procedure.",
+  "no": "4150",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2280393 (CK) & #2552498 (OrangeTart)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04150",
+  "section": "た行",
+  "section_index": 711,
+  "section_total": 1348,
+  "global_index": 711,
+  "global_total": 1348,
+  "global_counter": "て · 0711 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てつづきをせつめいしていただけますか。",
+  "display_word": "手続",
+  "voice_word": "てつづき。",
+  "voice_example": "手続きを説明していただけますか。"
+ },
+ {
+  "excel_row": 4152,
+  "word": "徹底",
+  "reading": "てってい",
+  "pos": "名，サ変",
+  "meaning_zh": "彻底",
+  "meaning_en": "thoroughness; completeness; consistency; thorough enforcement; seeing to it that a policy, etc. is carried out without exception",
+  "example_ja": "警察はその家を徹底的に捜索した。",
+  "example_zh": "警察彻底搜查了那所房子。",
+  "example_en": "The police thoroughly searched the house.",
+  "no": "4151",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #238214 (CK) & #176250 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04151",
+  "section": "た行",
+  "section_index": 712,
+  "section_total": 1348,
+  "global_index": 712,
+  "global_total": 1348,
+  "global_counter": "て · 0712 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "けいさつはそのいえをてっていてきにそうさくした。",
+  "display_word": "徹底",
+  "voice_word": "てってい。",
+  "voice_example": "警察はその家を徹底的に捜索した。"
+ },
+ {
+  "excel_row": 4153,
+  "word": "鉄道",
+  "reading": "てつどう",
+  "pos": "名",
+  "meaning_zh": "铁路",
+  "meaning_en": "railroad; railway; rail transport",
+  "example_ja": "飛行機より、鉄道で旅するのが好きなんだ。",
+  "example_zh": "比起坐飞机，我更喜欢坐火车旅行。",
+  "example_en": "I prefer traveling by train to flying.",
+  "no": "4152",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #28935 (CK) & #9811961 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04152",
+  "section": "た行",
+  "section_index": 713,
+  "section_total": 1348,
+  "global_index": 713,
+  "global_total": 1348,
+  "global_counter": "て · 0713 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひこうきより、てつどうでたびするのがすきなんだ。",
+  "display_word": "鉄道",
+  "voice_word": "てつどう。",
+  "voice_example": "飛行機より、鉄道で旅するのが好きなんだ。"
+ },
+ {
+  "excel_row": 4154,
+  "word": "撤廃",
+  "reading": "てっぱい",
+  "pos": "名，サ変",
+  "meaning_zh": "撤销、废除",
+  "meaning_en": "annulment; abolition; repeal; rescission",
+  "example_ja": "こうした古い規則は撤廃しなければなりません。",
+  "example_zh": "必须废除这些陈旧的规则。",
+  "example_en": "We must do away with these old rules.",
+  "no": "4153",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #55225 (Zifre) & #10984790 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04153",
+  "section": "た行",
+  "section_index": 714,
+  "section_total": 1348,
+  "global_index": 714,
+  "global_total": 1348,
+  "global_counter": "て · 0714 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こうしたふるいきそくはてっぱいしなければなりません。",
+  "display_word": "撤廃",
+  "voice_word": "てっぱい。",
+  "voice_example": "こうした古い規則は撤廃しなければなりません。"
+ },
+ {
+  "excel_row": 4155,
+  "word": "撤兵",
+  "reading": "てっぺい",
+  "pos": "名，サ変",
+  "meaning_zh": "撤兵",
+  "meaning_en": "withdrawal of troops",
+  "example_ja": "敵の攻撃を避けるため、彼は即座に撤兵した。",
+  "example_zh": "为了避开敌人的攻击，他立即撤军了。",
+  "example_en": "To avoid the enemy's attack, he immediately withdrew his troops.",
+  "no": "4154",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04154",
+  "section": "た行",
+  "section_index": 715,
+  "section_total": 1348,
+  "global_index": 715,
+  "global_total": 1348,
+  "global_counter": "て · 0715 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てきのこうげきをさけるため、かれはそくざにてっぺいした。",
+  "display_word": "撤兵",
+  "voice_word": "てっぺい。",
+  "voice_example": "敵の攻撃を避けるため、彼は即座に撤兵した。"
+ },
+ {
+  "excel_row": 4156,
+  "word": "鉄棒",
+  "reading": "てつぼう",
+  "pos": "名",
+  "meaning_zh": "铁棒；单杠",
+  "meaning_en": "iron rod; iron bar; iron club; horizontal bar (gymnastics)",
+  "example_ja": "鉄棒にぶら下がって遊ぶ。",
+  "example_zh": "吊在单杠上玩耍。",
+  "example_en": "Swing from the horizontal bar to play.",
+  "no": "4155",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1438030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2117"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4156,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04155",
+  "section": "た行",
+  "section_index": 716,
+  "section_total": 1348,
+  "global_index": 716,
+  "global_total": 1348,
+  "global_counter": "て · 0716 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2117"
+  ],
+  "pdf_numbers": [
+   2117
+  ],
+  "pdf_pages": [
+   206
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2117"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てつぼうにぶらさがってあそぶ。",
+  "display_word": "鉄棒",
+  "voice_word": "てつぼう。",
+  "voice_example": "鉄棒にぶら下がって遊ぶ。"
+ },
+ {
+  "excel_row": 4157,
+  "word": "鉄砲",
+  "reading": "てっぽう",
+  "pos": "名",
+  "meaning_zh": "枪支；火枪、步枪",
+  "meaning_en": "gun; firearm; wooden pole that wrestlers strike in practice; puffer fish",
+  "example_ja": "博物館で古い鉄砲を見た。",
+  "example_zh": "在博物馆看到了古老的火枪。",
+  "example_en": "I saw an old firearm at the museum.",
+  "no": "4156",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1438010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04156",
+  "section": "た行",
+  "section_index": 717,
+  "section_total": 1348,
+  "global_index": 717,
+  "global_total": 1348,
+  "global_counter": "て · 0717 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はくぶつかんでふるいてっぽうをみた。",
+  "display_word": "鉄砲",
+  "voice_word": "てっぽう。",
+  "voice_example": "博物館で古い鉄砲を見た。"
+ },
+ {
+  "excel_row": 4158,
+  "word": "徹夜",
+  "reading": "てつや",
+  "pos": "名，サ変",
+  "meaning_zh": "彻夜",
+  "meaning_en": "staying up all night",
+  "example_ja": "兄はよく徹夜で小説を読んでいた。",
+  "example_zh": "哥哥经常彻夜读小说。",
+  "example_en": "My brother would often stay up all night reading novels.",
+  "no": "4157",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #278551 (CK) & #2806579 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1437700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04157",
+  "section": "た行",
+  "section_index": 718,
+  "section_total": 1348,
+  "global_index": 718,
+  "global_total": 1348,
+  "global_counter": "て · 0718 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あにはよくてつやでしょうせつをよんでいた。",
+  "display_word": "徹夜",
+  "voice_word": "てつや。",
+  "voice_example": "兄はよく徹夜で小説を読んでいた。"
+ },
+ {
+  "excel_row": 4159,
+  "word": "出所",
+  "reading": "でどころ",
+  "pos": "名",
+  "meaning_zh": "出所、出处；出口",
+  "meaning_en": "source; origin; exit; way out; (appropriate) moment to come out; (right) time to appear; time to go into action",
+  "example_ja": "この言葉の出所は、古い歴史書に記されている。",
+  "example_zh": "这句话的出处记载在古老的历史书中。",
+  "example_en": "The source of this phrase is recorded in an old historical book.",
+  "no": "4158",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2855748",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "このことばのでどころは、ふるいれきししょにしるされている。",
+  "id": "N1X-04158",
+  "section": "た行",
+  "section_index": 719,
+  "section_total": 1348,
+  "global_index": 719,
+  "global_total": 1348,
+  "global_counter": "で · 0719 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "出所",
+  "voice_word": "でどころ。",
+  "voice_example": "この言葉の出所は、古い歴史書に記されている。"
+ },
+ {
+  "excel_row": 4160,
+  "word": "手取り",
+  "reading": "てどり",
+  "pos": "名",
+  "meaning_zh": "纯收入",
+  "meaning_en": "after tax income; net income",
+  "example_ja": "毎月の給料は手取りで二十万円だ。",
+  "example_zh": "每月工资的到手金额是二十万日元。",
+  "example_en": "My monthly take-home pay is 200,000 yen.",
+  "no": "4159",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1327760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04159",
+  "section": "た行",
+  "section_index": 720,
+  "section_total": 1348,
+  "global_index": 720,
+  "global_total": 1348,
+  "global_counter": "て · 0720 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まいつきのきゅうりょうはてどりでにじゅうまんえんだ。",
+  "display_word": "手取り",
+  "voice_word": "てどり。",
+  "voice_example": "毎月の給料は手取りで二十万円だ。"
+ }
+]

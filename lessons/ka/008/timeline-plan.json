@@ -1,0 +1,305 @@
+{
+ "duration": 181.53333333333336,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "偏る，片寄る",
+   "start": 0,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2647083333333333,
+   "example_start": 2.3294166666666665,
+   "example_duration": 4.031625
+  },
+  {
+   "id": "word02",
+   "word": "語る",
+   "start": 7.033333333333333,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.742125
+  },
+  {
+   "id": "word03",
+   "word": "傍ら",
+   "start": 13.466666666666667,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2635833333333333,
+   "example_start": 2.327166666666667,
+   "example_duration": 2.599083333333333
+  },
+  {
+   "id": "word04",
+   "word": "価値",
+   "start": 19.066666666666666,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.0678333333333334,
+   "example_start": 1.9356666666666666,
+   "example_duration": 3.4085833333333335
+  },
+  {
+   "id": "word05",
+   "word": "家畜",
+   "start": 25.066666666666666,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.23775,
+   "example_start": 2.2755,
+   "example_duration": 3.8691666666666666
+  },
+  {
+   "id": "word06",
+   "word": "勝つ",
+   "start": 31.866666666666667,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0529166666666667,
+   "example_start": 1.9058333333333333,
+   "example_duration": 3.567
+  },
+  {
+   "id": "word07",
+   "word": "且つ",
+   "start": 38.0,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.0529166666666667,
+   "example_start": 1.9058333333333333,
+   "example_duration": 3.0353333333333334
+  },
+  {
+   "id": "word08",
+   "word": "学科",
+   "start": 43.6,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2422083333333334,
+   "example_start": 2.2844166666666665,
+   "example_duration": 3.972166666666667
+  },
+  {
+   "id": "word09",
+   "word": "がっかり",
+   "start": 50.53333333333333,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1921249999999999,
+   "example_start": 2.18425,
+   "example_duration": 3.627291666666667
+  },
+  {
+   "id": "word10",
+   "word": "活気",
+   "start": 57.0,
+   "duration": 7.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2651666666666666,
+   "example_start": 2.3303333333333334,
+   "example_duration": 4.651791666666667
+  },
+  {
+   "id": "word11",
+   "word": "楽器",
+   "start": 64.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2409999999999999,
+   "example_start": 2.282,
+   "example_duration": 2.3274166666666667
+  },
+  {
+   "id": "word12",
+   "word": "学期",
+   "start": 70.13333333333334,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.2409999999999999,
+   "example_start": 2.282,
+   "example_duration": 3.1494583333333335
+  },
+  {
+   "id": "word13",
+   "word": "画期的",
+   "start": 76.23333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.338875,
+   "example_start": 2.47775,
+   "example_duration": 1.6340833333333333
+  },
+  {
+   "id": "word14",
+   "word": "担ぐ",
+   "start": 81.73333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2326666666666666,
+   "example_start": 2.2653333333333334,
+   "example_duration": 2.062291666666667
+  },
+  {
+   "id": "word15",
+   "word": "括弧",
+   "start": 87.23333333333333,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2480833333333332,
+   "example_start": 2.2961666666666667,
+   "example_duration": 2.7089166666666666
+  },
+  {
+   "id": "word16",
+   "word": "格好",
+   "start": 92.9,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3725416666666665,
+   "example_start": 2.5450833333333334,
+   "example_duration": 3.019375
+  },
+  {
+   "id": "word17",
+   "word": "学校",
+   "start": 99.13333333333334,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4651666666666667,
+   "example_start": 2.7303333333333337,
+   "example_duration": 3.8753333333333333
+  },
+  {
+   "id": "word18",
+   "word": "活字",
+   "start": 106.4,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2019166666666667,
+   "example_start": 2.2038333333333333,
+   "example_duration": 2.7148333333333334
+  },
+  {
+   "id": "word19",
+   "word": "合唱",
+   "start": 112.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2880416666666668,
+   "example_start": 2.3760833333333333,
+   "example_duration": 1.998125
+  },
+  {
+   "id": "word20",
+   "word": "合戦",
+   "start": 117.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2929166666666667,
+   "example_start": 2.3858333333333337,
+   "example_duration": 2.1515416666666667
+  },
+  {
+   "id": "word21",
+   "word": "かつて",
+   "start": 123.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1869583333333333,
+   "example_start": 2.1739166666666665,
+   "example_duration": 1.75675
+  },
+  {
+   "id": "word22",
+   "word": "勝手",
+   "start": 128.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1564583333333334,
+   "example_start": 2.1129166666666666,
+   "example_duration": 1.2425
+  },
+  {
+   "id": "word23",
+   "word": "活動",
+   "start": 134.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2519166666666666,
+   "example_start": 2.3038333333333334,
+   "example_duration": 2.366375
+  },
+  {
+   "id": "word24",
+   "word": "活発",
+   "start": 139.5,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.3183333333333334,
+   "example_start": 2.436666666666667,
+   "example_duration": 3.701416666666667
+  },
+  {
+   "id": "word25",
+   "word": "合併",
+   "start": 146.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2654166666666666,
+   "example_start": 2.3308333333333335,
+   "example_duration": 1.4134166666666668
+  },
+  {
+   "id": "word26",
+   "word": "活躍",
+   "start": 151.8,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3328333333333333,
+   "example_start": 2.465666666666667,
+   "example_duration": 2.7728333333333333
+  },
+  {
+   "id": "word27",
+   "word": "活用",
+   "start": 157.70000000000002,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.32,
+   "example_start": 2.44,
+   "example_duration": 3.1765
+  },
+  {
+   "id": "word28",
+   "word": "糧",
+   "start": 163.9666666666667,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.016375
+  },
+  {
+   "id": "word29",
+   "word": "過程",
+   "start": 169.66666666666669,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.21275,
+   "example_start": 2.2255,
+   "example_duration": 2.8620833333333335
+  },
+  {
+   "id": "word30",
+   "word": "家庭",
+   "start": 175.43333333333337,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.21275,
+   "example_start": 2.2255,
+   "example_duration": 3.194125
+  }
+ ]
+}

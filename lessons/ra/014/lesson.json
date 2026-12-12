@@ -1,0 +1,494 @@
+[
+ {
+  "excel_row": 9103,
+  "word": "論",
+  "reading": "ろん",
+  "pos": "名",
+  "meaning_zh": "理论；；意见、见解；讨论、争辩",
+  "meaning_en": "argument; discussion; dispute; controversy; discourse; debate; theory (e.g. of evolution); doctrine; essay; treatise; comment",
+  "example_ja": "我々はダーウィンといえば進化論を想像する。",
+  "example_zh": "提到达尔文，我们就会想到进化论。",
+  "example_en": "We associate Darwin with the theory of evolution.",
+  "no": "9102",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #23153 (Swift) & #236937 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1957110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-09102",
+  "section": "ら行",
+  "section_index": 391,
+  "section_total": 399,
+  "global_index": 391,
+  "global_total": 399,
+  "global_counter": "ろ · 0391 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "われわれはだーうぃんといえばしんかろんをそうぞうする。",
+  "display_word": "論",
+  "voice_word": "ろん。",
+  "voice_example": "我々はダーウィンといえば進化論を想像する。"
+ },
+ {
+  "excel_row": 9104,
+  "word": "論外",
+  "reading": "ろんがい",
+  "pos": "名",
+  "meaning_zh": "论题之外、议论范围之外",
+  "meaning_en": "out of the question; outrageous; impossible; irrelevant; not pertinent",
+  "example_ja": "パスポートがなければ、出国など論外だ。",
+  "example_zh": "如果没有护照，出国之类的事就完全不可能了。",
+  "example_en": "Without a passport, leaving a country is out of the question.",
+  "no": "9103",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #35286 (CK) & #198097 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1561650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-09103",
+  "section": "ら行",
+  "section_index": 392,
+  "section_total": 399,
+  "global_index": 392,
+  "global_total": 399,
+  "global_counter": "ろ · 0392 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぱすぽーとがなければ、しゅっこくなどろんがいだ。",
+  "display_word": "論外",
+  "voice_word": "ろんがい。",
+  "voice_example": "パスポートがなければ、出国など論外だ。"
+ },
+ {
+  "excel_row": 9105,
+  "word": "論議",
+  "reading": "ろんぎ",
+  "pos": "名，サ変",
+  "meaning_zh": "讨论、争论",
+  "meaning_en": "discussion; argument; debate",
+  "example_ja": "論議を呼ぶ。",
+  "example_zh": "引起讨论。",
+  "example_en": "To provoke discussion.",
+  "no": "9104",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1561660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3303"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 9105,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-09104",
+  "section": "ら行",
+  "section_index": 393,
+  "section_total": 399,
+  "global_index": 393,
+  "global_total": 399,
+  "global_counter": "ろ · 0393 / 399",
+  "pdf_entry_ids": [
+   "N1PDF-3303"
+  ],
+  "pdf_numbers": [
+   3303
+  ],
+  "pdf_pages": [
+   313
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3303"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ろんぎをよぶ。",
+  "display_word": "論議",
+  "voice_word": "ろんぎ。",
+  "voice_example": "論議を呼ぶ。"
+ },
+ {
+  "excel_row": 9106,
+  "word": "論語",
+  "reading": "ろんご",
+  "pos": "名",
+  "meaning_zh": "论语",
+  "meaning_en": "the Analects of Confucius (one of the Four Books)",
+  "example_ja": "論語は儒教の重要な古典である。",
+  "example_zh": "《论语》是儒家的重要经典。",
+  "example_en": "The Analects is an important classic of Confucianism.",
+  "no": "9105",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1738760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-09105",
+  "section": "ら行",
+  "section_index": 394,
+  "section_total": 399,
+  "global_index": 394,
+  "global_total": 399,
+  "global_counter": "ろ · 0394 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ろんごはじゅきょうのじゅうようなこてんである。",
+  "display_word": "論語",
+  "voice_word": "ろんご。",
+  "voice_example": "論語は儒教の重要な古典である。"
+ },
+ {
+  "excel_row": 9107,
+  "word": "論じる",
+  "reading": "ろんじる",
+  "pos": "他上一",
+  "meaning_zh": "论述、阐述；争论、辩论",
+  "meaning_en": "to discuss; to talk about; to deal with (a topic); to argue; to dispute; to take into consideration; to make an issue of",
+  "example_ja": "論じるまでもなく基本的人権は尊重されなければならない。",
+  "example_zh": "无需多言，基本人权必须得到尊重。",
+  "example_en": "Needless to say, fundamental human rights should be respected.",
+  "no": "9106",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #326489 (CM) & #77230 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1561620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-09106",
+  "section": "ら行",
+  "section_index": 395,
+  "section_total": 399,
+  "global_index": 395,
+  "global_total": 399,
+  "global_counter": "ろ · 0395 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ろんじるまでもなくきほんてきじんけんはそんちょうされなければならない。",
+  "display_word": "論じる",
+  "voice_word": "ろんじる。",
+  "voice_example": "論じるまでもなく基本的人権は尊重されなければならない。"
+ },
+ {
+  "excel_row": 9108,
+  "word": "論説",
+  "reading": "ろんせつ",
+  "pos": "名，サ変",
+  "meaning_zh": "评论、社论",
+  "meaning_en": "article; discourse; dissertation; (written) argument; commentary; editorial; leading article; leader",
+  "example_ja": "新聞の論説は社会問題を深く分析する。",
+  "example_zh": "报纸的社论深入分析社会问题。",
+  "example_en": "The newspaper editorial deeply analyzes social issues.",
+  "no": "9107",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1561740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-09107",
+  "section": "ら行",
+  "section_index": 396,
+  "section_total": 399,
+  "global_index": 396,
+  "global_total": 399,
+  "global_counter": "ろ · 0396 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しんぶんのろんせつはしゃかいもんだいをふかくぶんせきする。",
+  "display_word": "論説",
+  "voice_word": "ろんせつ。",
+  "voice_example": "新聞の論説は社会問題を深く分析する。"
+ },
+ {
+  "excel_row": 9109,
+  "word": "論争",
+  "reading": "ろんそう",
+  "pos": "名，サ変",
+  "meaning_zh": "辩论、论战、争论、论争",
+  "meaning_en": "dispute; controversy; debate; argument; taking issue",
+  "example_ja": "新しい学校の建設地については論争があった。",
+  "example_zh": "关于新学校的建设地点曾有过争论。",
+  "example_en": "There was a controversy about the location of the new school.",
+  "no": "9108",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #269117 (CM) & #145446 (Blanka_Meduzo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1561760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-09108",
+  "section": "ら行",
+  "section_index": 397,
+  "section_total": 399,
+  "global_index": 397,
+  "global_total": 399,
+  "global_counter": "ろ · 0397 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あたらしいがっこうのけんせつちについてはろんそうがあった。",
+  "display_word": "論争",
+  "voice_word": "ろんそう。",
+  "voice_example": "新しい学校の建設地については論争があった。"
+ },
+ {
+  "excel_row": 9110,
+  "word": "論文",
+  "reading": "ろんぶん",
+  "pos": "名",
+  "meaning_zh": "论说文；论文",
+  "meaning_en": "thesis; essay; treatise; paper; article",
+  "example_ja": "彼の小論文は簡潔で要点をきちんと押さえていた。",
+  "example_zh": "他的短文简洁明了，要点把握得很准确。",
+  "example_en": "His essay was concise and to the point.",
+  "no": "9109",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #286743 (CM) & #116924 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1561840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-09109",
+  "section": "ら行",
+  "section_index": 398,
+  "section_total": 399,
+  "global_index": 398,
+  "global_total": 399,
+  "global_counter": "ろ · 0398 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのしょうろんぶんはかんけつでようてんをきちんとおさえていた。",
+  "display_word": "論文",
+  "voice_word": "ろんぶん。",
+  "voice_example": "彼の小論文は簡潔で要点をきちんと押さえていた。"
+ },
+ {
+  "excel_row": 9111,
+  "word": "論理",
+  "reading": "ろんり",
+  "pos": "名",
+  "meaning_zh": "伦理、逻辑；规律、道理",
+  "meaning_en": "logic",
+  "example_ja": "とりわけ、論理学には正確な定義が要求される。",
+  "example_zh": "尤其是逻辑学，要求有准确的定义。",
+  "example_en": "Above all, logic requires precise definitions.",
+  "no": "9110",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #36899 (Zifre) & #199697 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1561850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-09110",
+  "section": "ら行",
+  "section_index": 399,
+  "section_total": 399,
+  "global_index": 399,
+  "global_total": 399,
+  "global_counter": "ろ · 0399 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とりわけ、ろんりがくにはせいかくなていぎがようきゅうされる。",
+  "display_word": "論理",
+  "voice_word": "ろんり。",
+  "voice_example": "とりわけ、論理学には正確な定義が要求される。"
+ }
+]

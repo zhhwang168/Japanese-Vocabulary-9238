@@ -1,0 +1,305 @@
+{
+ "duration": 184.33333333333334,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "放課",
+   "start": 0,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.1677916666666666,
+   "example_start": 2.1355833333333334,
+   "example_duration": 3.7877916666666667
+  },
+  {
+   "id": "word02",
+   "word": "放火",
+   "start": 6.6,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1677916666666666,
+   "example_start": 2.1355833333333334,
+   "example_duration": 1.648375
+  },
+  {
+   "id": "word03",
+   "word": "砲火",
+   "start": 12.1,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1677916666666666,
+   "example_start": 2.1355833333333334,
+   "example_duration": 3.878
+  },
+  {
+   "id": "word04",
+   "word": "邦画",
+   "start": 18.766666666666666,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.913375
+  },
+  {
+   "id": "word05",
+   "word": "崩壊",
+   "start": 25.366666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2512083333333333,
+   "example_start": 2.302416666666667,
+   "example_duration": 1.5007083333333333
+  },
+  {
+   "id": "word06",
+   "word": "法外",
+   "start": 30.866666666666667,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4707083333333333,
+   "example_start": 2.741416666666667,
+   "example_duration": 2.817375
+  },
+  {
+   "id": "word07",
+   "word": "妨害",
+   "start": 37.1,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2987916666666666,
+   "example_start": 2.3975833333333334,
+   "example_duration": 1.4890416666666666
+  },
+  {
+   "id": "word08",
+   "word": "方角",
+   "start": 42.6,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 2.783166666666667
+  },
+  {
+   "id": "word09",
+   "word": "邦楽",
+   "start": 48.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.6765416666666666
+  },
+  {
+   "id": "word10",
+   "word": "包括",
+   "start": 53.9,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.4039583333333334,
+   "example_start": 2.6079166666666667,
+   "example_duration": 2.826125
+  },
+  {
+   "id": "word11",
+   "word": "砲丸",
+   "start": 60.0,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3335,
+   "example_start": 2.467,
+   "example_duration": 3.5959166666666667
+  },
+  {
+   "id": "word12",
+   "word": "包含",
+   "start": 66.73333333333333,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3335,
+   "example_start": 2.467,
+   "example_duration": 4.006375
+  },
+  {
+   "id": "word13",
+   "word": "放棄",
+   "start": 73.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.38925,
+   "example_start": 2.5785000000000005,
+   "example_duration": 1.394125
+  },
+  {
+   "id": "word14",
+   "word": "法規",
+   "start": 79.36666666666667,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.38925,
+   "example_start": 2.5785000000000005,
+   "example_duration": 3.3204166666666666
+  },
+  {
+   "id": "word15",
+   "word": "蜂起",
+   "start": 85.93333333333334,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.38925,
+   "example_start": 2.5785000000000005,
+   "example_duration": 2.74025
+  },
+  {
+   "id": "word16",
+   "word": "帚",
+   "start": 91.93333333333334,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.38925,
+   "example_start": 2.5785000000000005,
+   "example_duration": 2.8575
+  },
+  {
+   "id": "word17",
+   "word": "忘却",
+   "start": 98.03333333333333,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3425,
+   "example_start": 2.485,
+   "example_duration": 3.07825
+  },
+  {
+   "id": "word18",
+   "word": "防御",
+   "start": 104.26666666666667,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.159625,
+   "example_start": 2.11925,
+   "example_duration": 4.553833333333333
+  },
+  {
+   "id": "word19",
+   "word": "砲撃",
+   "start": 111.6,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.317,
+   "example_start": 2.434,
+   "example_duration": 2.4623333333333335
+  },
+  {
+   "id": "word20",
+   "word": "封建",
+   "start": 117.16666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.353375,
+   "example_start": 2.50675,
+   "example_duration": 1.164125
+  },
+  {
+   "id": "word21",
+   "word": "方言",
+   "start": 122.66666666666666,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.31825,
+   "example_start": 2.4365,
+   "example_duration": 3.53075
+  },
+  {
+   "id": "word22",
+   "word": "冒険",
+   "start": 129.29999999999998,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3425,
+   "example_start": 2.485,
+   "example_duration": 3.22775
+  },
+  {
+   "id": "word23",
+   "word": "奉公",
+   "start": 135.66666666666666,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3170416666666667,
+   "example_start": 2.434083333333333,
+   "example_duration": 3.0620833333333333
+  },
+  {
+   "id": "word24",
+   "word": "方向",
+   "start": 141.83333333333331,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3170416666666667,
+   "example_start": 2.434083333333333,
+   "example_duration": 2.7253333333333334
+  },
+  {
+   "id": "word25",
+   "word": "芳香",
+   "start": 147.66666666666666,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3170416666666667,
+   "example_start": 2.434083333333333,
+   "example_duration": 2.9654583333333333
+  },
+  {
+   "id": "word26",
+   "word": "暴行",
+   "start": 153.73333333333332,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5072916666666667,
+   "example_start": 2.8145833333333337,
+   "example_duration": 2.8544583333333335
+  },
+  {
+   "id": "word27",
+   "word": "報告",
+   "start": 160.06666666666666,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.254375,
+   "example_start": 2.30875,
+   "example_duration": 4.395416666666667
+  },
+  {
+   "id": "word28",
+   "word": "防災",
+   "start": 167.43333333333334,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3073333333333332,
+   "example_start": 2.4146666666666667,
+   "example_duration": 2.68475
+  },
+  {
+   "id": "word29",
+   "word": "豊作",
+   "start": 173.20000000000002,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.259,
+   "example_start": 2.318,
+   "example_duration": 2.63225
+  },
+  {
+   "id": "word30",
+   "word": "忙殺",
+   "start": 178.83333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3967916666666667,
+   "example_start": 2.5935833333333336,
+   "example_duration": 2.0330833333333334
+  }
+ ]
+}

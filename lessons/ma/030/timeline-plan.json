@@ -1,0 +1,305 @@
+{
+ "duration": 180.70000000000005,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "腿",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0587083333333334,
+   "example_start": 1.9174166666666665,
+   "example_duration": 0.7662083333333334
+  },
+  {
+   "id": "word02",
+   "word": "桃",
+   "start": 5.5,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0587083333333334,
+   "example_start": 1.9174166666666665,
+   "example_duration": 4.197583333333333
+  },
+  {
+   "id": "word03",
+   "word": "桃色",
+   "start": 12.266666666666666,
+   "duration": 7.6,
+   "word_first": 0.3,
+   "word_second": 1.2504166666666667,
+   "example_start": 2.3008333333333333,
+   "example_duration": 4.624583333333334
+  },
+  {
+   "id": "word04",
+   "word": "靄",
+   "start": 19.866666666666667,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.0578333333333334,
+   "example_start": 1.9156666666666666,
+   "example_duration": 3.2030416666666666
+  },
+  {
+   "id": "word05",
+   "word": "萌やし",
+   "start": 25.666666666666668,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1814583333333333,
+   "example_start": 2.162916666666667,
+   "example_duration": 3.4982083333333334
+  },
+  {
+   "id": "word06",
+   "word": "燃やす",
+   "start": 32.0,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.9120416666666666
+  },
+  {
+   "id": "word07",
+   "word": "もやもや",
+   "start": 37.766666666666666,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.3758333333333332,
+   "example_start": 2.5516666666666667,
+   "example_duration": 2.3817916666666665
+  },
+  {
+   "id": "word08",
+   "word": "模様",
+   "start": 43.36666666666667,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1055,
+   "example_start": 2.011,
+   "example_duration": 3.7915
+  },
+  {
+   "id": "word09",
+   "word": "催す",
+   "start": 49.833333333333336,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3734583333333332,
+   "example_start": 2.5469166666666667,
+   "example_duration": 2.3524583333333333
+  },
+  {
+   "id": "word10",
+   "word": "最寄",
+   "start": 55.400000000000006,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.194625,
+   "example_start": 2.18925,
+   "example_duration": 1.195375
+  },
+  {
+   "id": "word11",
+   "word": "貰う",
+   "start": 60.900000000000006,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.1060833333333333,
+   "example_start": 2.012166666666667,
+   "example_duration": 3.037375
+  },
+  {
+   "id": "word12",
+   "word": "洩らす",
+   "start": 66.60000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1635416666666667,
+   "example_start": 2.127083333333333,
+   "example_duration": 2.5941666666666667
+  },
+  {
+   "id": "word13",
+   "word": "漏らす",
+   "start": 72.10000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1635416666666667,
+   "example_start": 2.127083333333333,
+   "example_duration": 1.2591666666666668
+  },
+  {
+   "id": "word14",
+   "word": "森",
+   "start": 77.60000000000001,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.0594583333333334,
+   "example_start": 1.9189166666666666,
+   "example_duration": 3.630708333333333
+  },
+  {
+   "id": "word15",
+   "word": "盛り上がる",
+   "start": 83.80000000000001,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4719583333333333,
+   "example_start": 2.743916666666667,
+   "example_duration": 3.322041666666667
+  },
+  {
+   "id": "word16",
+   "word": "盛り上げる",
+   "start": 90.53333333333335,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 2.7925416666666667
+  },
+  {
+   "id": "word17",
+   "word": "盛り込む",
+   "start": 96.66666666666669,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3734166666666667,
+   "example_start": 2.5468333333333333,
+   "example_duration": 3.463041666666667
+  },
+  {
+   "id": "word18",
+   "word": "盛る",
+   "start": 103.33333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0372916666666667,
+   "example_start": 1.8745833333333333,
+   "example_duration": 2.6685416666666666
+  },
+  {
+   "id": "word19",
+   "word": "漏る",
+   "start": 108.83333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0372916666666667,
+   "example_start": 1.8745833333333333,
+   "example_duration": 0.977125
+  },
+  {
+   "id": "word20",
+   "word": "漏れる",
+   "start": 114.33333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.007625
+  },
+  {
+   "id": "word21",
+   "word": "脆い",
+   "start": 119.83333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1460833333333333,
+   "example_start": 2.0921666666666665,
+   "example_duration": 0.9265416666666667
+  },
+  {
+   "id": "word22",
+   "word": "諸手",
+   "start": 125.33333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2339583333333333,
+   "example_start": 2.267916666666667,
+   "example_duration": 2.2682083333333334
+  },
+  {
+   "id": "word23",
+   "word": "諸刃",
+   "start": 130.83333333333337,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1729166666666666,
+   "example_start": 2.1458333333333335,
+   "example_duration": 2.507416666666667
+  },
+  {
+   "id": "word24",
+   "word": "文句",
+   "start": 136.33333333333337,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2374583333333333,
+   "example_start": 2.2749166666666665,
+   "example_duration": 2.9907916666666665
+  },
+  {
+   "id": "word25",
+   "word": "門限",
+   "start": 142.2666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.7868333333333333
+  },
+  {
+   "id": "word26",
+   "word": "門戸",
+   "start": 147.7666666666667,
+   "duration": 10.3,
+   "word_first": 0.3,
+   "word_second": 1.1847083333333333,
+   "example_start": 2.1694166666666668,
+   "example_duration": 7.455791666666666
+  },
+  {
+   "id": "word27",
+   "word": "紋章",
+   "start": 158.06666666666672,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3148333333333333,
+   "example_start": 2.429666666666667,
+   "example_duration": 2.2355833333333335
+  },
+  {
+   "id": "word28",
+   "word": "門前",
+   "start": 163.56666666666672,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2453333333333334,
+   "example_start": 2.2906666666666666,
+   "example_duration": 2.0410833333333334
+  },
+  {
+   "id": "word29",
+   "word": "問題",
+   "start": 169.06666666666672,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2388333333333332,
+   "example_start": 2.2776666666666667,
+   "example_duration": 3.0914166666666665
+  },
+  {
+   "id": "word30",
+   "word": "悶着",
+   "start": 175.10000000000005,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.753625
+  }
+ ]
+}

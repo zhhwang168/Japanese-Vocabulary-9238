@@ -1,0 +1,305 @@
+{
+ "duration": 180.36666666666665,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "手元",
+   "start": 0,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.1837916666666666,
+   "example_start": 2.1675833333333334,
+   "example_duration": 3.2772916666666667
+  },
+  {
+   "id": "word02",
+   "word": "寺",
+   "start": 6.1,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0179166666666666,
+   "example_start": 1.8358333333333334,
+   "example_duration": 3.275333333333333
+  },
+  {
+   "id": "word03",
+   "word": "衒う",
+   "start": 11.866666666666667,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.013,
+   "example_start": 1.826,
+   "example_duration": 3.2026666666666666
+  },
+  {
+   "id": "word04",
+   "word": "照らし合わせる",
+   "start": 17.566666666666666,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.7994583333333334,
+   "example_start": 3.398916666666667,
+   "example_duration": 3.228375
+  },
+  {
+   "id": "word05",
+   "word": "照らす",
+   "start": 24.866666666666667,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1865833333333333,
+   "example_start": 2.1731666666666665,
+   "example_duration": 2.9920833333333334
+  },
+  {
+   "id": "word06",
+   "word": "照り付ける",
+   "start": 30.7,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 4.063291666666666
+  },
+  {
+   "id": "word07",
+   "word": "手料理",
+   "start": 37.766666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3702083333333333,
+   "example_start": 2.5404166666666668,
+   "example_duration": 2.067375
+  },
+  {
+   "id": "word08",
+   "word": "照る",
+   "start": 43.266666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0069166666666667,
+   "example_start": 1.8138333333333332,
+   "example_duration": 2.652
+  },
+  {
+   "id": "word09",
+   "word": "出る",
+   "start": 48.766666666666666,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.8830416666666667
+  },
+  {
+   "id": "word10",
+   "word": "照照坊主",
+   "start": 54.33333333333333,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.730625,
+   "example_start": 3.26125,
+   "example_duration": 3.4425416666666666
+  },
+  {
+   "id": "word11",
+   "word": "照れ臭い",
+   "start": 61.699999999999996,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3399583333333334,
+   "example_start": 2.4799166666666665,
+   "example_duration": 1.4367083333333333
+  },
+  {
+   "id": "word12",
+   "word": "照れる",
+   "start": 67.19999999999999,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.062875,
+   "example_start": 1.9257499999999999,
+   "example_duration": 4.001666666666667
+  },
+  {
+   "id": "word13",
+   "word": "手練手管",
+   "start": 73.79999999999998,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.476,
+   "example_start": 2.7520000000000002,
+   "example_duration": 2.975125
+  },
+  {
+   "id": "word14",
+   "word": "手渡す",
+   "start": 80.19999999999999,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.3165833333333334
+  },
+  {
+   "id": "word15",
+   "word": "電圧",
+   "start": 86.36666666666666,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3962083333333333,
+   "example_start": 2.592416666666667,
+   "example_duration": 3.097
+  },
+  {
+   "id": "word16",
+   "word": "転移",
+   "start": 92.73333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1519166666666667,
+   "example_start": 2.103833333333333,
+   "example_duration": 2.723125
+  },
+  {
+   "id": "word17",
+   "word": "天衣無縫",
+   "start": 98.23333333333332,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.541625,
+   "example_start": 2.88325,
+   "example_duration": 3.1082916666666667
+  },
+  {
+   "id": "word18",
+   "word": "店員",
+   "start": 104.89999999999999,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2617083333333334,
+   "example_start": 2.3234166666666667,
+   "example_duration": 3.5397083333333335
+  },
+  {
+   "id": "word19",
+   "word": "田園",
+   "start": 111.43333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.254125,
+   "example_start": 2.30825,
+   "example_duration": 1.3639583333333334
+  },
+  {
+   "id": "word20",
+   "word": "天下",
+   "start": 116.93333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1825833333333333,
+   "example_start": 2.165166666666667,
+   "example_duration": 1.12
+  },
+  {
+   "id": "word21",
+   "word": "添加",
+   "start": 122.43333333333332,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1825833333333333,
+   "example_start": 2.165166666666667,
+   "example_duration": 2.805458333333333
+  },
+  {
+   "id": "word22",
+   "word": "転化",
+   "start": 128.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1825833333333333,
+   "example_start": 2.165166666666667,
+   "example_duration": 2.0557916666666665
+  },
+  {
+   "id": "word23",
+   "word": "転嫁",
+   "start": 133.56666666666666,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1825833333333333,
+   "example_start": 2.165166666666667,
+   "example_duration": 2.7356666666666665
+  },
+  {
+   "id": "word24",
+   "word": "点火",
+   "start": 139.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1825833333333333,
+   "example_start": 2.165166666666667,
+   "example_duration": 1.5772916666666668
+  },
+  {
+   "id": "word25",
+   "word": "殿下",
+   "start": 144.63333333333333,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.2327083333333335
+  },
+  {
+   "id": "word26",
+   "word": "展開",
+   "start": 150.7,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.237875,
+   "example_start": 2.27575,
+   "example_duration": 2.7386666666666666
+  },
+  {
+   "id": "word27",
+   "word": "転回",
+   "start": 156.36666666666665,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.237875,
+   "example_start": 2.27575,
+   "example_duration": 3.4275416666666665
+  },
+  {
+   "id": "word28",
+   "word": "天外",
+   "start": 162.73333333333332,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.21875,
+   "example_start": 2.2375,
+   "example_duration": 2.7420833333333334
+  },
+  {
+   "id": "word29",
+   "word": "天涯",
+   "start": 168.36666666666665,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.21875,
+   "example_start": 2.2375,
+   "example_duration": 2.7118333333333333
+  },
+  {
+   "id": "word30",
+   "word": "電解",
+   "start": 173.96666666666664,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.3382083333333332,
+   "example_start": 2.4764166666666667,
+   "example_duration": 3.257875
+  }
+ ]
+}

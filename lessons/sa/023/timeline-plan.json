@@ -1,0 +1,305 @@
+{
+ "duration": 189.29999999999998,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "正体",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3097083333333333,
+   "example_start": 2.4194166666666668,
+   "example_duration": 1.5275
+  },
+  {
+   "id": "word02",
+   "word": "状態",
+   "start": 5.5,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.28825,
+   "example_start": 2.3765,
+   "example_duration": 4.019708333333333
+  },
+  {
+   "id": "word03",
+   "word": "承諾",
+   "start": 12.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 2.08275
+  },
+  {
+   "id": "word04",
+   "word": "上達",
+   "start": 18.066666666666666,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.347375,
+   "example_start": 2.4947500000000002,
+   "example_duration": 3.428916666666667
+  },
+  {
+   "id": "word05",
+   "word": "冗談",
+   "start": 24.666666666666664,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.2414166666666666,
+   "example_start": 2.2828333333333335,
+   "example_duration": 2.7493333333333334
+  },
+  {
+   "id": "word06",
+   "word": "承知",
+   "start": 30.366666666666664,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.39825
+  },
+  {
+   "id": "word07",
+   "word": "情緒",
+   "start": 36.599999999999994,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3234166666666667,
+   "example_start": 2.4468333333333336,
+   "example_duration": 1.6678333333333333
+  },
+  {
+   "id": "word08",
+   "word": "象徴",
+   "start": 42.099999999999994,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3885,
+   "example_start": 2.5770000000000004,
+   "example_duration": 2.919625
+  },
+  {
+   "id": "word09",
+   "word": "商店",
+   "start": 48.26666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.4589583333333334
+  },
+  {
+   "id": "word10",
+   "word": "焦点",
+   "start": 53.76666666666666,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.7559583333333335
+  },
+  {
+   "id": "word11",
+   "word": "衝動",
+   "start": 59.36666666666666,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2644166666666667,
+   "example_start": 2.3288333333333333,
+   "example_duration": 3.41275
+  },
+  {
+   "id": "word12",
+   "word": "上等",
+   "start": 65.76666666666667,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3210416666666667,
+   "example_start": 2.442083333333333,
+   "example_duration": 3.4105833333333333
+  },
+  {
+   "id": "word13",
+   "word": "消毒",
+   "start": 72.3,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.194,
+   "example_start": 2.188,
+   "example_duration": 2.6667916666666667
+  },
+  {
+   "id": "word14",
+   "word": "衝突",
+   "start": 77.83333333333333,
+   "duration": 7.9,
+   "word_first": 0.3,
+   "word_second": 1.4127916666666667,
+   "example_start": 2.6255833333333336,
+   "example_duration": 4.610833333333333
+  },
+  {
+   "id": "word15",
+   "word": "承認",
+   "start": 85.73333333333333,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3424583333333333,
+   "example_start": 2.484916666666667,
+   "example_duration": 3.3020833333333335
+  },
+  {
+   "id": "word16",
+   "word": "証人",
+   "start": 92.2,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3424583333333333,
+   "example_start": 2.484916666666667,
+   "example_duration": 2.6174166666666667
+  },
+  {
+   "id": "word17",
+   "word": "商人",
+   "start": 97.96666666666667,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3424583333333333,
+   "example_start": 2.484916666666667,
+   "example_duration": 3.38325
+  },
+  {
+   "id": "word18",
+   "word": "情熱",
+   "start": 104.5,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.3788333333333334,
+   "example_start": 2.5576666666666665,
+   "example_duration": 3.1835416666666667
+  },
+  {
+   "id": "word19",
+   "word": "少年",
+   "start": 110.9,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.176625,
+   "example_start": 2.15325,
+   "example_duration": 3.509916666666667
+  },
+  {
+   "id": "word20",
+   "word": "勝敗",
+   "start": 117.23333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4414166666666666,
+   "example_start": 2.6828333333333334,
+   "example_duration": 1.8405
+  },
+  {
+   "id": "word21",
+   "word": "商売",
+   "start": 122.73333333333333,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4354166666666666,
+   "example_start": 2.6708333333333334,
+   "example_duration": 3.1134166666666667
+  },
+  {
+   "id": "word22",
+   "word": "蒸発",
+   "start": 129.2,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3184166666666666,
+   "example_start": 2.4368333333333334,
+   "example_duration": 3.6054583333333334
+  },
+  {
+   "id": "word23",
+   "word": "消費",
+   "start": 135.89999999999998,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 4.285583333333333
+  },
+  {
+   "id": "word24",
+   "word": "賞品",
+   "start": 143.0333333333333,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.256,
+   "example_start": 2.312,
+   "example_duration": 3.4019166666666667
+  },
+  {
+   "id": "word25",
+   "word": "商品",
+   "start": 149.39999999999998,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.256,
+   "example_start": 2.312,
+   "example_duration": 4.243791666666667
+  },
+  {
+   "id": "word26",
+   "word": "上品",
+   "start": 156.6333333333333,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4095,
+   "example_start": 2.619,
+   "example_duration": 4.149583333333333
+  },
+  {
+   "id": "word27",
+   "word": "勝負",
+   "start": 164.06666666666663,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.3850416666666667,
+   "example_start": 2.5700833333333333,
+   "example_duration": 3.567
+  },
+  {
+   "id": "word28",
+   "word": "丈夫",
+   "start": 170.86666666666665,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1883333333333332,
+   "example_start": 2.1766666666666667,
+   "example_duration": 3.6137083333333333
+  },
+  {
+   "id": "word29",
+   "word": "譲歩",
+   "start": 177.33333333333331,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2435,
+   "example_start": 2.287,
+   "example_duration": 1.36
+  },
+  {
+   "id": "word30",
+   "word": "消防",
+   "start": 182.83333333333331,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.29875,
+   "example_start": 2.3975000000000004,
+   "example_duration": 3.3922916666666665
+  }
+ ]
+}

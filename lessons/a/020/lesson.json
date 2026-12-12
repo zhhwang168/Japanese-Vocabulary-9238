@@ -1,0 +1,815 @@
+[
+ {
+  "excel_row": 521,
+  "word": "衣類",
+  "reading": "いるい",
+  "pos": "名",
+  "meaning_zh": "衣类（衣服的总称）",
+  "meaning_en": "clothes; clothing; garments",
+  "example_ja": "私たちは洪水の被災者に食べ物と衣類を提供した。",
+  "example_zh": "我们为洪水受灾者提供了食物和衣物。",
+  "example_en": "We provided the flood victims with food and clothing.",
+  "no": 520,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1613280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #22874 (CK) & #1568258 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00520",
+  "display_word": "衣類",
+  "voice_word": "いるい。",
+  "voice_example": "私たちは洪水の被災者に食べ物と衣類を提供した。",
+  "example_reading": "わたくしたちはこうずいのひさいしゃにたべものといるいをていきょうした。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0520 / 0894",
+  "global_index": 520,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 522,
+  "word": "入れる",
+  "reading": "いれる",
+  "pos": "他下一",
+  "meaning_zh": "装、放入；让入、让进；容纳；镶嵌；购进、输入；雇用、采用；添、加；承认、容忍；加入；入校、住院；包含；交钱；投票；想、记住；集中；倒（茶、咖啡等）；使起作用；听",
+  "meaning_en": "to put in; to let in; to take in; to bring in; to insert; to install (e.g. software); to set (a jewel, etc.); to ink in (e.g. tattoo); to admit; to accept; to employ; to hire; to comply",
+  "example_ja": "どこでチケットを手に入れることができますか。",
+  "example_zh": "您可以在哪里买到票？",
+  "example_en": "Where can you get tickets?",
+  "no": 521,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1465610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2403395 (CM) & #2117388 (Blanka_Meduzo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00521",
+  "display_word": "入れる",
+  "voice_word": "いれる。",
+  "voice_example": "どこでチケットを手に入れることができますか。",
+  "example_reading": "どこでちけっとをてにいれることができますか。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0521 / 0894",
+  "global_index": 521,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 523,
+  "word": "色",
+  "reading": "いろ",
+  "pos": "名",
+  "meaning_zh": "色彩；肤色；表情；景象、样子；种类；恋爱、女色",
+  "meaning_en": "colour; color; hue; tint; tinge; shade; complexion; skin colour; skin color; look (on one's face); expression",
+  "example_ja": "どちらでもあなたの好きな色を選んでいいです。",
+  "example_zh": "你可以选择任何你喜欢的颜色。",
+  "example_en": "You can choose whichever color you like.",
+  "no": 522,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1357600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #37995 (CK) & #200792 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00522",
+  "display_word": "色",
+  "voice_word": "いろ。",
+  "voice_example": "どちらでもあなたの好きな色を選んでいいです。",
+  "example_reading": "どちらでもあなたのすきないろをえらんでいいです。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0522 / 0894",
+  "global_index": 522,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 524,
+  "word": "色色",
+  "reading": "いろいろ",
+  "pos": "名，副，形動",
+  "meaning_zh": "各种各样",
+  "meaning_en": "various; a variety of; all sorts of; many (different); variously; in various ways; in many ways; various things; this and that",
+  "example_ja": "色色の本が棚に並んでいた。",
+  "example_zh": "各种各样的书整齐地排列在书架上。",
+  "example_en": "Various kinds of books were lined up on the shelf.",
+  "no": 523,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1587850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00523",
+  "display_word": "色色",
+  "voice_word": "いろいろ。",
+  "voice_example": "色色の本が棚に並んでいた。",
+  "example_reading": "いろいろのほんがたなにならんでいた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0523 / 0894",
+  "global_index": 523,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 525,
+  "word": "色気",
+  "reading": "いろけ",
+  "pos": "名",
+  "meaning_zh": "魅力；春心；野心",
+  "meaning_en": "colouring; coloring; shade of colour (color); sex appeal (esp. of women); sexiness; sexual allure; seductiveness; interest in the opposite sex; sexual feelings; sexual urge",
+  "example_ja": "彼女は抜群の色気で周囲を魅了した。",
+  "example_zh": "她出众的魅力迷住了周围的人。",
+  "example_en": "She charmed everyone around her with her outstanding charm.",
+  "no": 524,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1357670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00524",
+  "display_word": "色気",
+  "voice_word": "いろけ。",
+  "voice_example": "彼女は抜群の色気で周囲を魅了した。",
+  "example_reading": "かのじょはばつぐんのいろけでしゅういをみりょうした。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0524 / 0894",
+  "global_index": 524,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 526,
+  "word": "彩る",
+  "reading": "いろどる",
+  "pos": "他五",
+  "meaning_zh": "着色；装饰 1",
+  "meaning_en": "to colour; to color; to paint; to apply make-up; to decorate; to garnish; to adorn; to add flair",
+  "example_ja": "秋の紅葉が山々を彩っている。",
+  "example_zh": "秋天的红叶染红了群山。",
+  "example_en": "The autumn leaves color the mountains red.",
+  "no": 525,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1294400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00525",
+  "display_word": "彩る",
+  "voice_word": "いろどる。",
+  "voice_example": "秋の紅葉が山々を彩っている。",
+  "example_reading": "あきのこうようがやまやまをいろどっている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0525 / 0894",
+  "global_index": 525,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 527,
+  "word": "岩",
+  "reading": "いわ",
+  "pos": "名",
+  "meaning_zh": "岩石",
+  "meaning_en": "rock; boulder; crag",
+  "example_ja": "離れて見ると、その岩は人の顔のように見える。",
+  "example_zh": "远远看去，那块岩石看起来像一张人脸。",
+  "example_en": "Seen from a distance, that rock looks like a human face.",
+  "no": 526,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1217270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1428040 (CK) & #236970 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00526",
+  "display_word": "岩",
+  "voice_word": "いわ。",
+  "voice_example": "離れて見ると、その岩は人の顔のように見える。",
+  "example_reading": "はなれてみると、そのいわはひとのかおのようにみえる。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0526 / 0894",
+  "global_index": 526,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 528,
+  "word": "祝う",
+  "reading": "いわう",
+  "pos": "他五",
+  "meaning_zh": "庆祝；祝贺、贺礼",
+  "meaning_en": "to celebrate; to congratulate; to observe (a festival); to present (a gift) in celebration; to drink in celebration; to wish for (a happy future, good fortune, etc.); to pray for",
+  "example_ja": "私たちは昨日、十年目の結婚記念日を祝った。",
+  "example_zh": "我们昨天庆祝了十周年结婚纪念日。",
+  "example_en": "We celebrated our tenth wedding anniversary yesterday.",
+  "no": 527,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1337390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #244595 (CK) & #1652606 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00527",
+  "display_word": "祝う",
+  "voice_word": "いわう。",
+  "voice_example": "私たちは昨日、十年目の結婚記念日を祝った。",
+  "example_reading": "わたくしたちはきのう、じゅうねんめのけっこんきねんひをいわった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0527 / 0894",
+  "global_index": 527,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 529,
+  "word": "言わば",
+  "reading": "いわば",
+  "pos": "副",
+  "meaning_zh": "说起来、可以说 1",
+  "meaning_en": "so to speak; so to call it; as it were; in a sense",
+  "example_ja": "彼は私の最も親しい友人で、言わば兄弟だ。",
+  "example_zh": "他是我最好的朋友，可以说是我的兄弟。",
+  "example_en": "He's my best friend. We're like brothers.",
+  "no": 528,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1264380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #525812 (CK) & #105832 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00528",
+  "display_word": "言わば",
+  "voice_word": "いわば。",
+  "voice_example": "彼は私の最も親しい友人で、言わば兄弟だ。",
+  "example_reading": "かれはわたくしのもっともしたしいゆうじんで、いわばきょうだいだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0528 / 0894",
+  "global_index": 528,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 530,
+  "word": "所謂",
+  "reading": "いわゆる",
+  "pos": "連体",
+  "meaning_zh": "所谓的",
+  "meaning_en": "what is called; what you call; what they call; so-called",
+  "example_ja": "いわゆる名門校に通っている。",
+  "example_zh": "就读于所谓的名门学校。",
+  "example_en": "I attend what is called a prestigious school.",
+  "no": 529,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1343150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00529",
+  "display_word": "所謂",
+  "voice_word": "いわゆる。",
+  "voice_example": "いわゆる名門校に通っている。",
+  "example_reading": "いわゆるめいもんこうにかよっている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0529 / 0894",
+  "global_index": 529,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 531,
+  "word": "因果",
+  "reading": "いんが",
+  "pos": "名",
+  "meaning_zh": "因果；不幸 1",
+  "meaning_en": "cause and effect; causality; karma; fate; unfortunate; unlucky; ill-fated",
+  "example_ja": "物事の因果関係を調べる。",
+  "example_zh": "调查事物之间的因果关系。",
+  "example_en": "Investigate the cause-and-effect relationship between events.",
+  "no": 530,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1168680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00530",
+  "display_word": "因果",
+  "voice_word": "いんが。",
+  "voice_example": "物事の因果関係を調べる。",
+  "example_reading": "ものごとのいんがかんけいをしらべる。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0530 / 0894",
+  "global_index": 530,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 532,
+  "word": "印刷",
+  "reading": "いんさつ",
+  "pos": "名，サ変",
+  "meaning_zh": "印刷 ",
+  "meaning_en": "printing",
+  "example_ja": "この機械は１分間に６０ページ印刷できる。",
+  "example_zh": "这台机器每分钟可以印刷六十页。",
+  "example_en": "This machine can print sixty pages a minute.",
+  "no": 531,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1168190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #59814 (CM) & #222485 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00531",
+  "display_word": "印刷",
+  "voice_word": "いんさつ。",
+  "voice_example": "この機械は１分間に６０ページ印刷できる。",
+  "example_reading": "このきかいは１ふんかんに６０ぺーじいんさつできる。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0531 / 0894",
+  "global_index": 531,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 533,
+  "word": "印象",
+  "reading": "いんしょう",
+  "pos": "名",
+  "meaning_zh": "印象 1",
+  "meaning_en": "impression",
+  "example_ja": "アメリカについてのあなたの印象はどうですか。",
+  "example_zh": "你对美国的印象如何？",
+  "example_en": "What's your impression of the United States?",
+  "no": 532,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1168390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #67548 (CK) & #411475 (qahwa)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00532",
+  "display_word": "印象",
+  "voice_word": "いんしょう。",
+  "voice_example": "アメリカについてのあなたの印象はどうですか。",
+  "example_reading": "あめりかについてのあなたのいんしょうはどうですか。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0532 / 0894",
+  "global_index": 532,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 534,
+  "word": "引退",
+  "reading": "いんたい",
+  "pos": "名，サ変",
+  "meaning_zh": "引退",
+  "meaning_en": "retirement",
+  "example_ja": "彼が引退を決めたことにわたしたちは皆驚いた。",
+  "example_zh": "他决定引退的消息让我们大家都很惊讶。",
+  "example_en": "His decision to retire surprised all of us.",
+  "no": 533,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #283375 (CM) & #1151852 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00533",
+  "display_word": "引退",
+  "voice_word": "いんたい。",
+  "voice_example": "彼が引退を決めたことにわたしたちは皆驚いた。",
+  "example_reading": "かれがいんたいをきめたことにわたしたちはみなおどろいた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0533 / 0894",
+  "global_index": 533,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 535,
+  "word": "いんちき",
+  "reading": "いんちき",
+  "pos": "名，形動",
+  "meaning_zh": "骗人、捣鬼、假货 1",
+  "meaning_en": "cheating; fraud; trickery; deception; fake; bogus; quack; sham; counterfeit",
+  "example_ja": "あの商品は明らかにいんちきだ。",
+  "example_zh": "那件商品显然是骗人的。",
+  "example_en": "That product is clearly fake.",
+  "no": 534,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1023340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00534",
+  "display_word": "いんちき",
+  "voice_word": "いんちき。",
+  "voice_example": "あの商品は明らかにいんちきだ。",
+  "example_reading": "あのしょうひんはあきらかにいんちきだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0534 / 0894",
+  "global_index": 534,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 536,
+  "word": "陰謀",
+  "reading": "いんぼう",
+  "pos": "名",
+  "meaning_zh": "阴谋 1",
+  "meaning_en": "plot; intrigue; scheme; conspiracy",
+  "example_ja": "彼らは秘密の陰謀を企てた。",
+  "example_zh": "他们策划了秘密阴谋。",
+  "example_en": "They hatched a secret conspiracy.",
+  "no": 535,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1170500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00535",
+  "display_word": "陰謀",
+  "voice_word": "いんぼう。",
+  "voice_example": "彼らは秘密の陰謀を企てた。",
+  "example_reading": "かれらはひみつのいんぼうをくわだてた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0535 / 0894",
+  "global_index": 535,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 537,
+  "word": "引用",
+  "reading": "いんよう",
+  "pos": "名，サ変",
+  "meaning_zh": "引用",
+  "meaning_en": "quotation; citation; reference",
+  "example_ja": "飲用水",
+  "example_zh": "炊用水",
+  "example_en": "Drinking water",
+  "no": 536,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00536",
+  "display_word": "引用",
+  "voice_word": "いんよう。",
+  "voice_example": "飲用水",
+  "example_reading": "いんようすい",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0536 / 0894",
+  "global_index": 536,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0232",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 538,
+  "word": "引力",
+  "reading": "いんりょく",
+  "pos": "名",
+  "meaning_zh": "引力",
+  "meaning_en": "attraction (e.g. magnetic, gravitation); affinity; gravitational pull; attractiveness; magnetism",
+  "example_ja": "潮の満ち干は月の引力によって起こる。",
+  "example_zh": "潮汐是由月球的引力引起的。",
+  "example_en": "Tides are caused by the moon's gravity.",
+  "no": 537,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2609640 (WestofEden) & #2497845 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00537",
+  "display_word": "引力",
+  "voice_word": "いんりょく。",
+  "voice_example": "潮の満ち干は月の引力によって起こる。",
+  "example_reading": "しおのみちひはつきのいんりょくによっておこる。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0537 / 0894",
+  "global_index": 537,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ }
+]

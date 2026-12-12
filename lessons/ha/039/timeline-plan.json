@@ -1,0 +1,305 @@
+{
+ "duration": 194.09999999999997,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "父母",
+   "start": 0,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.173375,
+   "example_start": 2.14675,
+   "example_duration": 3.8527916666666666
+  },
+  {
+   "id": "word02",
+   "word": "不法",
+   "start": 6.666666666666667,
+   "duration": 9.666666666666666,
+   "word_first": 0.3,
+   "word_second": 1.336875,
+   "example_start": 2.4737500000000003,
+   "example_duration": 6.518916666666667
+  },
+  {
+   "id": "word03",
+   "word": "訃報",
+   "start": 16.333333333333332,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.336875,
+   "example_start": 2.4737500000000003,
+   "example_duration": 3.45225
+  },
+  {
+   "id": "word04",
+   "word": "踏まえる",
+   "start": 22.93333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2689166666666667,
+   "example_start": 2.337833333333333,
+   "example_duration": 1.34325
+  },
+  {
+   "id": "word05",
+   "word": "不満",
+   "start": 28.43333333333333,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.178625,
+   "example_start": 2.15725,
+   "example_duration": 3.9167083333333332
+  },
+  {
+   "id": "word06",
+   "word": "踏み切り",
+   "start": 35.166666666666664,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.2432916666666667,
+   "example_start": 2.286583333333333,
+   "example_duration": 3.0454583333333334
+  },
+  {
+   "id": "word07",
+   "word": "踏み切る",
+   "start": 41.166666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.26,
+   "example_start": 2.32,
+   "example_duration": 2.4988333333333332
+  },
+  {
+   "id": "word08",
+   "word": "踏み込む",
+   "start": 46.666666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3485833333333332,
+   "example_start": 2.4971666666666668,
+   "example_duration": 1.4375
+  },
+  {
+   "id": "word09",
+   "word": "踏み台",
+   "start": 52.166666666666664,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.238375,
+   "example_start": 2.27675,
+   "example_duration": 2.9917083333333334
+  },
+  {
+   "id": "word10",
+   "word": "踏み出す",
+   "start": 58.099999999999994,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2524583333333332,
+   "example_start": 2.3049166666666667,
+   "example_duration": 3.099833333333333
+  },
+  {
+   "id": "word11",
+   "word": "踏みにじる",
+   "start": 64.16666666666666,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4035833333333334,
+   "example_start": 2.6071666666666666,
+   "example_duration": 2.508208333333333
+  },
+  {
+   "id": "word12",
+   "word": "踏み外す",
+   "start": 69.93333333333332,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.6163750000000001,
+   "example_start": 3.0327500000000005,
+   "example_duration": 2.6535
+  },
+  {
+   "id": "word13",
+   "word": "不眠",
+   "start": 76.29999999999998,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1664166666666667,
+   "example_start": 2.132833333333333,
+   "example_duration": 3.6257916666666667
+  },
+  {
+   "id": "word14",
+   "word": "踏む",
+   "start": 82.73333333333332,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.077,
+   "example_start": 1.9540000000000002,
+   "example_duration": 4.631458333333334
+  },
+  {
+   "id": "word15",
+   "word": "不向き",
+   "start": 89.99999999999999,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.28825,
+   "example_start": 2.3765,
+   "example_duration": 3.6065833333333335
+  },
+  {
+   "id": "word16",
+   "word": "不明",
+   "start": 96.63333333333333,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2432916666666667,
+   "example_start": 2.286583333333333,
+   "example_duration": 3.886625
+  },
+  {
+   "id": "word17",
+   "word": "不名誉",
+   "start": 103.46666666666665,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4036666666666666,
+   "example_start": 2.6073333333333335,
+   "example_duration": 3.105583333333333
+  },
+  {
+   "id": "word18",
+   "word": "不滅",
+   "start": 109.83333333333331,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2384166666666667,
+   "example_start": 2.2768333333333333,
+   "example_duration": 3.4505416666666666
+  },
+  {
+   "id": "word19",
+   "word": "不面目",
+   "start": 116.23333333333332,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4200416666666666,
+   "example_start": 2.6400833333333336,
+   "example_duration": 3.4522916666666665
+  },
+  {
+   "id": "word20",
+   "word": "不毛",
+   "start": 122.99999999999999,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2586666666666666,
+   "example_start": 2.3173333333333335,
+   "example_duration": 2.631125
+  },
+  {
+   "id": "word21",
+   "word": "麓",
+   "start": 128.6,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.234625,
+   "example_start": 2.26925,
+   "example_duration": 3.709208333333333
+  },
+  {
+   "id": "word22",
+   "word": "部門",
+   "start": 135.23333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1520833333333333,
+   "example_start": 2.1041666666666665,
+   "example_duration": 2.6141666666666667
+  },
+  {
+   "id": "word23",
+   "word": "増やす，殖やす",
+   "start": 140.73333333333332,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1815833333333334,
+   "example_start": 2.1631666666666667,
+   "example_duration": 3.7915
+  },
+  {
+   "id": "word24",
+   "word": "冬",
+   "start": 147.36666666666665,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.043125
+  },
+  {
+   "id": "word25",
+   "word": "浮遊",
+   "start": 154.09999999999997,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2607083333333333,
+   "example_start": 2.321416666666667,
+   "example_duration": 2.65325
+  },
+  {
+   "id": "word26",
+   "word": "不愉快",
+   "start": 159.7333333333333,
+   "duration": 8.3,
+   "word_first": 0.3,
+   "word_second": 1.280625,
+   "example_start": 2.36125,
+   "example_duration": 5.282
+  },
+  {
+   "id": "word27",
+   "word": "不行き届き",
+   "start": 168.0333333333333,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.6244583333333333,
+   "example_start": 3.0489166666666665,
+   "example_duration": 3.7292083333333332
+  },
+  {
+   "id": "word28",
+   "word": "冬物",
+   "start": 175.46666666666664,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3876666666666666,
+   "example_start": 2.5753333333333335,
+   "example_duration": 3.45825
+  },
+  {
+   "id": "word29",
+   "word": "付与，附よ",
+   "start": 182.16666666666663,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0753333333333333,
+   "example_start": 1.9506666666666668,
+   "example_duration": 2.7020416666666667
+  },
+  {
+   "id": "word30",
+   "word": "扶養",
+   "start": 187.66666666666663,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2727083333333333,
+   "example_start": 2.3454166666666665,
+   "example_duration": 3.4189166666666666
+  }
+ ]
+}

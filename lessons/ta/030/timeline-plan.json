@@ -1,0 +1,305 @@
+{
+ "duration": 180.8666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "展覧",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1497916666666665,
+   "example_start": 2.0995833333333334,
+   "example_duration": 2.495833333333333
+  },
+  {
+   "id": "word02",
+   "word": "電流",
+   "start": 5.5,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 3.4724166666666667
+  },
+  {
+   "id": "word03",
+   "word": "電力",
+   "start": 12.3,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.3470416666666667,
+   "example_start": 2.4940833333333337,
+   "example_duration": 4.14725
+  },
+  {
+   "id": "word04",
+   "word": "電路",
+   "start": 19.6,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2145,
+   "example_start": 2.229,
+   "example_duration": 3.1811666666666665
+  },
+  {
+   "id": "word05",
+   "word": "電話",
+   "start": 25.666666666666668,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.4383333333333332,
+   "example_start": 2.6766666666666667,
+   "example_duration": 3.1714583333333333
+  },
+  {
+   "id": "word06",
+   "word": "戸",
+   "start": 32.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.79,
+   "example_start": 1.38,
+   "example_duration": 3.2245
+  },
+  {
+   "id": "word07",
+   "word": "度",
+   "start": 37.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.003625,
+   "example_start": 1.8072499999999998,
+   "example_duration": 2.9218333333333333
+  },
+  {
+   "id": "word08",
+   "word": "問い",
+   "start": 43.16666666666667,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 0.9445416666666666,
+   "example_start": 1.6890833333333335,
+   "example_duration": 3.5267916666666665
+  },
+  {
+   "id": "word09",
+   "word": "問い合わせる",
+   "start": 49.03333333333334,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.5136666666666667,
+   "example_start": 2.8273333333333333,
+   "example_duration": 3.9076666666666666
+  },
+  {
+   "id": "word10",
+   "word": "吐息",
+   "start": 56.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1927916666666667,
+   "example_start": 2.185583333333333,
+   "example_duration": 2.2707083333333333
+  },
+  {
+   "id": "word11",
+   "word": "問う",
+   "start": 61.93333333333334,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0368333333333333,
+   "example_start": 1.8736666666666668,
+   "example_duration": 4.27975
+  },
+  {
+   "id": "word12",
+   "word": "どう",
+   "start": 68.76666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.075,
+   "example_start": 1.9500000000000002,
+   "example_duration": 2.349625
+  },
+  {
+   "id": "word13",
+   "word": "堂",
+   "start": 74.26666666666667,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.075,
+   "example_start": 1.9500000000000002,
+   "example_duration": 3.2147083333333333
+  },
+  {
+   "id": "word14",
+   "word": "同",
+   "start": 80.1,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.075,
+   "example_start": 1.9500000000000002,
+   "example_duration": 4.116208333333334
+  },
+  {
+   "id": "word15",
+   "word": "答案",
+   "start": 86.83333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.37725,
+   "example_start": 2.5545000000000004,
+   "example_duration": 3.102625
+  },
+  {
+   "id": "word16",
+   "word": "同意",
+   "start": 93.16666666666666,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2440833333333334,
+   "example_start": 2.2881666666666667,
+   "example_duration": 3.6489166666666666
+  },
+  {
+   "id": "word17",
+   "word": "統一",
+   "start": 99.76666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3518333333333332,
+   "example_start": 2.5036666666666667,
+   "example_duration": 1.87
+  },
+  {
+   "id": "word18",
+   "word": "同一",
+   "start": 105.26666666666665,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.3424583333333333,
+   "example_start": 2.484916666666667,
+   "example_duration": 4.264458333333334
+  },
+  {
+   "id": "word19",
+   "word": "動員",
+   "start": 112.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.248375,
+   "example_start": 2.29675,
+   "example_duration": 1.5547083333333334
+  },
+  {
+   "id": "word20",
+   "word": "動因",
+   "start": 118.16666666666666,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.248375,
+   "example_start": 2.29675,
+   "example_duration": 2.674166666666667
+  },
+  {
+   "id": "word21",
+   "word": "投影",
+   "start": 123.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1635416666666667,
+   "example_start": 2.127083333333333,
+   "example_duration": 2.499041666666667
+  },
+  {
+   "id": "word22",
+   "word": "投下",
+   "start": 129.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.5170416666666666
+  },
+  {
+   "id": "word23",
+   "word": "どうか",
+   "start": 134.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1967916666666667,
+   "example_start": 2.193583333333333,
+   "example_duration": 2.4640416666666667
+  },
+  {
+   "id": "word24",
+   "word": "動画",
+   "start": 140.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.7200416666666665
+  },
+  {
+   "id": "word25",
+   "word": "当該",
+   "start": 145.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1939166666666667,
+   "example_start": 2.1878333333333333,
+   "example_duration": 2.1495416666666665
+  },
+  {
+   "id": "word26",
+   "word": "等外",
+   "start": 151.3,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.1939166666666667,
+   "example_start": 2.1878333333333333,
+   "example_duration": 3.0502083333333334
+  },
+  {
+   "id": "word27",
+   "word": "導火線",
+   "start": 157.20000000000002,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.44575,
+   "example_start": 2.6915,
+   "example_duration": 3.0316666666666667
+  },
+  {
+   "id": "word28",
+   "word": "統轄",
+   "start": 163.60000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2952916666666667,
+   "example_start": 2.3905833333333333,
+   "example_duration": 2.1679166666666667
+  },
+  {
+   "id": "word29",
+   "word": "唐辛子",
+   "start": 169.10000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3882083333333333,
+   "example_start": 2.576416666666667,
+   "example_duration": 1.8899583333333334
+  },
+  {
+   "id": "word30",
+   "word": "同感",
+   "start": 174.60000000000002,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3240833333333333,
+   "example_start": 2.448166666666667,
+   "example_duration": 3.1515416666666667
+  }
+ ]
+}

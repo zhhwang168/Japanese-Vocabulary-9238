@@ -1,0 +1,55 @@
+{
+ "duration": 30.5,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "ああ",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.064,
+   "example_start": 1.928,
+   "example_duration": 2.053375
+  },
+  {
+   "id": "word02",
+   "word": "愛",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9821666666666666,
+   "example_start": 1.764333333333333,
+   "example_duration": 3.023125
+  },
+  {
+   "id": "word03",
+   "word": "藍",
+   "start": 11.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9821666666666666,
+   "example_start": 1.764333333333333,
+   "example_duration": 2.3252916666666668
+  },
+  {
+   "id": "word04",
+   "word": "相容れない",
+   "start": 16.5,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5635416666666666,
+   "example_start": 2.9270833333333335,
+   "example_duration": 3.6689583333333333
+  },
+  {
+   "id": "word05",
+   "word": "相打つ，相搏つ",
+   "start": 23.766666666666666,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.355375,
+   "example_start": 2.5107500000000003,
+   "example_duration": 3.542708333333333
+  }
+ ]
+}

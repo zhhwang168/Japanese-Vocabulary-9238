@@ -1,0 +1,305 @@
+{
+ "duration": 186.1,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "主権",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3029583333333332,
+   "example_start": 2.4059166666666667,
+   "example_duration": 1.48825
+  },
+  {
+   "id": "word02",
+   "word": "受験",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.79925
+  },
+  {
+   "id": "word03",
+   "word": "主催",
+   "start": 11.0,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.2143333333333333,
+   "example_start": 2.228666666666667,
+   "example_duration": 4.488583333333334
+  },
+  {
+   "id": "word04",
+   "word": "取材",
+   "start": 18.4,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.315125,
+   "example_start": 2.4302500000000005,
+   "example_duration": 2.613916666666667
+  },
+  {
+   "id": "word05",
+   "word": "趣旨",
+   "start": 24.099999999999998,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1545,
+   "example_start": 2.109,
+   "example_duration": 4.597208333333334
+  },
+  {
+   "id": "word06",
+   "word": "主旨",
+   "start": 31.466666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1545,
+   "example_start": 2.109,
+   "example_duration": 2.7405
+  },
+  {
+   "id": "word07",
+   "word": "種種",
+   "start": 36.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.241625,
+   "example_start": 2.2832500000000002,
+   "example_duration": 1.5097916666666666
+  },
+  {
+   "id": "word08",
+   "word": "手術",
+   "start": 42.46666666666667,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.6940416666666667,
+   "example_start": 3.1880833333333336,
+   "example_duration": 3.3946666666666667
+  },
+  {
+   "id": "word09",
+   "word": "首相",
+   "start": 49.7,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.259375,
+   "example_start": 2.31875,
+   "example_duration": 4.132
+  },
+  {
+   "id": "word10",
+   "word": "主食",
+   "start": 56.833333333333336,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.395125,
+   "example_start": 2.59025,
+   "example_duration": 2.521541666666667
+  },
+  {
+   "id": "word11",
+   "word": "主人",
+   "start": 62.6,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3509166666666668,
+   "example_start": 2.5018333333333334,
+   "example_duration": 3.541166666666667
+  },
+  {
+   "id": "word12",
+   "word": "受診",
+   "start": 69.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.40475,
+   "example_start": 2.6095,
+   "example_duration": 1.8595416666666666
+  },
+  {
+   "id": "word13",
+   "word": "受信",
+   "start": 74.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.40475,
+   "example_start": 2.6095,
+   "example_duration": 1.9460416666666667
+  },
+  {
+   "id": "word14",
+   "word": "主体",
+   "start": 80.3,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.26025,
+   "example_start": 2.3205,
+   "example_duration": 3.20775
+  },
+  {
+   "id": "word15",
+   "word": "主題",
+   "start": 86.5,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2385833333333334,
+   "example_start": 2.2771666666666666,
+   "example_duration": 2.9830833333333335
+  },
+  {
+   "id": "word16",
+   "word": "手段",
+   "start": 92.43333333333334,
+   "duration": 7.6,
+   "word_first": 0.3,
+   "word_second": 1.3295416666666666,
+   "example_start": 2.4590833333333335,
+   "example_duration": 4.487416666666666
+  },
+  {
+   "id": "word17",
+   "word": "主張",
+   "start": 100.03333333333333,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.3365,
+   "example_start": 2.4730000000000003,
+   "example_duration": 3.3564583333333333
+  },
+  {
+   "id": "word18",
+   "word": "術",
+   "start": 106.53333333333333,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 2.6274166666666665
+  },
+  {
+   "id": "word19",
+   "word": "出演",
+   "start": 112.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4144583333333334,
+   "example_start": 2.6289166666666666,
+   "example_duration": 1.705875
+  },
+  {
+   "id": "word20",
+   "word": "出荷",
+   "start": 117.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3339583333333334,
+   "example_start": 2.467916666666667,
+   "example_duration": 1.4044166666666666
+  },
+  {
+   "id": "word21",
+   "word": "出火",
+   "start": 123.16666666666667,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3339583333333334,
+   "example_start": 2.467916666666667,
+   "example_duration": 2.6351666666666667
+  },
+  {
+   "id": "word22",
+   "word": "出勤",
+   "start": 128.93333333333334,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.4125,
+   "example_start": 2.6250000000000004,
+   "example_duration": 2.90325
+  },
+  {
+   "id": "word23",
+   "word": "出家",
+   "start": 135.13333333333333,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2915416666666666,
+   "example_start": 2.3830833333333334,
+   "example_duration": 3.1178333333333335
+  },
+  {
+   "id": "word24",
+   "word": "出産",
+   "start": 141.29999999999998,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.353,
+   "example_start": 2.5060000000000002,
+   "example_duration": 1.4685833333333334
+  },
+  {
+   "id": "word25",
+   "word": "出資",
+   "start": 146.79999999999998,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2964166666666666,
+   "example_start": 2.3928333333333334,
+   "example_duration": 4.35975
+  },
+  {
+   "id": "word26",
+   "word": "出場",
+   "start": 154.23333333333332,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5239166666666666,
+   "example_start": 2.8478333333333334,
+   "example_duration": 2.7267083333333333
+  },
+  {
+   "id": "word27",
+   "word": "出身",
+   "start": 160.46666666666664,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.4087916666666667,
+   "example_start": 2.6175833333333336,
+   "example_duration": 2.9243333333333332
+  },
+  {
+   "id": "word28",
+   "word": "出世",
+   "start": 166.66666666666663,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.2566249999999999,
+   "example_start": 2.31325,
+   "example_duration": 2.910375
+  },
+  {
+   "id": "word29",
+   "word": "出生",
+   "start": 172.56666666666663,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4414166666666666,
+   "example_start": 2.6828333333333334,
+   "example_duration": 2.9171666666666667
+  },
+  {
+   "id": "word30",
+   "word": "出席",
+   "start": 178.83333333333331,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.394875,
+   "example_start": 2.58975,
+   "example_duration": 4.017541666666666
+  }
+ ]
+}

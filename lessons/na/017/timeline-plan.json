@@ -1,0 +1,305 @@
+{
+ "duration": 185.16666666666669,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "狙いどころ",
+   "start": 0,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.4949583333333334,
+   "example_start": 2.789916666666667,
+   "example_duration": 3.5284583333333335
+  },
+  {
+   "id": "word02",
+   "word": "狙う",
+   "start": 7.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1577916666666666,
+   "example_start": 2.1155833333333334,
+   "example_duration": 2.6521666666666666
+  },
+  {
+   "id": "word03",
+   "word": "練り歯磨き",
+   "start": 12.5,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.7483333333333333,
+   "example_start": 3.2966666666666664,
+   "example_duration": 3.529333333333333
+  },
+  {
+   "id": "word04",
+   "word": "寝る",
+   "start": 20.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0425416666666667,
+   "example_start": 1.8850833333333332,
+   "example_duration": 2.66225
+  },
+  {
+   "id": "word05",
+   "word": "練る，煉る",
+   "start": 25.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0425416666666667,
+   "example_start": 1.8850833333333332,
+   "example_duration": 1.1487083333333334
+  },
+  {
+   "id": "word06",
+   "word": "練れる",
+   "start": 31.0,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1647916666666667,
+   "example_start": 2.129583333333333,
+   "example_duration": 3.824875
+  },
+  {
+   "id": "word07",
+   "word": "念",
+   "start": 37.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.066,
+   "example_start": 1.932,
+   "example_duration": 1.9551666666666667
+  },
+  {
+   "id": "word08",
+   "word": "年",
+   "start": 43.13333333333333,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.066,
+   "example_start": 1.932,
+   "example_duration": 4.585375
+  },
+  {
+   "id": "word09",
+   "word": "念入り",
+   "start": 50.333333333333336,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3534583333333334,
+   "example_start": 2.5069166666666667,
+   "example_duration": 2.3977916666666665
+  },
+  {
+   "id": "word10",
+   "word": "年賀",
+   "start": 55.900000000000006,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.209,
+   "example_start": 2.218,
+   "example_duration": 1.1029583333333333
+  },
+  {
+   "id": "word11",
+   "word": "年がら年中",
+   "start": 61.400000000000006,
+   "duration": 7.9,
+   "word_first": 0.3,
+   "word_second": 1.9549166666666666,
+   "example_start": 3.7098333333333335,
+   "example_duration": 3.51225
+  },
+  {
+   "id": "word12",
+   "word": "年間",
+   "start": 69.30000000000001,
+   "duration": 7.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4135,
+   "example_start": 2.6270000000000002,
+   "example_duration": 4.537583333333333
+  },
+  {
+   "id": "word13",
+   "word": "年鑑",
+   "start": 77.13333333333334,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.4135,
+   "example_start": 2.6270000000000002,
+   "example_duration": 2.9159166666666665
+  },
+  {
+   "id": "word14",
+   "word": "念願",
+   "start": 83.33333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1708749999999999,
+   "example_start": 2.14175,
+   "example_duration": 1.8922083333333333
+  },
+  {
+   "id": "word15",
+   "word": "年忌",
+   "start": 88.83333333333334,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1970833333333333,
+   "example_start": 2.194166666666667,
+   "example_duration": 2.870416666666667
+  },
+  {
+   "id": "word16",
+   "word": "年季",
+   "start": 94.56666666666668,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1970833333333333,
+   "example_start": 2.194166666666667,
+   "example_duration": 4.392083333333333
+  },
+  {
+   "id": "word17",
+   "word": "年貢",
+   "start": 101.83333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.22025,
+   "example_start": 2.2405,
+   "example_duration": 2.417666666666667
+  },
+  {
+   "id": "word18",
+   "word": "年功",
+   "start": 107.33333333333334,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.4477916666666666,
+   "example_start": 2.6955833333333334,
+   "example_duration": 2.444916666666667
+  },
+  {
+   "id": "word19",
+   "word": "年功序列",
+   "start": 113.13333333333334,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.7074166666666668,
+   "example_start": 3.2148333333333334,
+   "example_duration": 2.32525
+  },
+  {
+   "id": "word20",
+   "word": "懇ろ",
+   "start": 119.33333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2697916666666667,
+   "example_start": 2.3395833333333336,
+   "example_duration": 2.43175
+  },
+  {
+   "id": "word21",
+   "word": "年始",
+   "start": 124.83333333333334,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2633333333333334,
+   "example_start": 2.3266666666666667,
+   "example_duration": 3.6679583333333334
+  },
+  {
+   "id": "word22",
+   "word": "年次",
+   "start": 131.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2819166666666666,
+   "example_start": 2.3638333333333335,
+   "example_duration": 1.1643333333333334
+  },
+  {
+   "id": "word23",
+   "word": "年中",
+   "start": 137.0,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.373625,
+   "example_start": 2.5472500000000005,
+   "example_duration": 3.3108333333333335
+  },
+  {
+   "id": "word24",
+   "word": "捻出",
+   "start": 143.53333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4017083333333333,
+   "example_start": 2.6034166666666665,
+   "example_duration": 3.0616666666666665
+  },
+  {
+   "id": "word25",
+   "word": "年少",
+   "start": 149.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3834166666666667,
+   "example_start": 2.5668333333333337,
+   "example_duration": 1.3874166666666667
+  },
+  {
+   "id": "word26",
+   "word": "燃焼",
+   "start": 155.36666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3834166666666667,
+   "example_start": 2.5668333333333337,
+   "example_duration": 1.96225
+  },
+  {
+   "id": "word27",
+   "word": "念ずる",
+   "start": 160.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3270833333333334,
+   "example_start": 2.454166666666667,
+   "example_duration": 2.3516666666666666
+  },
+  {
+   "id": "word28",
+   "word": "年代",
+   "start": 166.36666666666667,
+   "duration": 7.8,
+   "word_first": 0.3,
+   "word_second": 1.3122916666666666,
+   "example_start": 2.4245833333333335,
+   "example_duration": 4.7019166666666665
+  },
+  {
+   "id": "word29",
+   "word": "粘着",
+   "start": 174.16666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3290416666666667,
+   "example_start": 2.458083333333333,
+   "example_duration": 1.7075
+  },
+  {
+   "id": "word30",
+   "word": "年長",
+   "start": 179.66666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5066249999999999,
+   "example_start": 2.81325,
+   "example_duration": 1.5607083333333334
+  }
+ ]
+}

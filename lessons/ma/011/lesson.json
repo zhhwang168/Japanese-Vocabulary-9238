@@ -1,0 +1,1620 @@
+[
+ {
+  "excel_row": 7548,
+  "word": "惨め",
+  "reading": "みじめ",
+  "pos": "形動",
+  "meaning_zh": "悲惨、凄惨",
+  "meaning_en": "miserable; wretched; unhappy; sad; pitiable",
+  "example_ja": "彼はみじめな生活を送っている。",
+  "example_zh": "他过着悲惨的生活。",
+  "example_en": "He is living a miserable life.",
+  "no": "7547",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1303280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07547",
+  "section": "ま行",
+  "section_index": 301,
+  "section_total": 903,
+  "global_index": 301,
+  "global_total": 903,
+  "global_counter": "み · 0301 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはみじめなせいかつをおくっている。",
+  "display_word": "惨め",
+  "voice_word": "みじめ。",
+  "voice_example": "彼はみじめな生活を送っている。"
+ },
+ {
+  "excel_row": 7549,
+  "word": "未熟",
+  "reading": "みじゅく",
+  "pos": "名，形動",
+  "meaning_zh": "尚未成熟；不熟练",
+  "meaning_en": "unripe; green; immature; inexperienced; unskilled",
+  "example_ja": "未熟な果物。",
+  "example_zh": "未成熟的水果。",
+  "example_en": "Unripe fruit.",
+  "no": "7548",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1527560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2939"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7549,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07548",
+  "section": "ま行",
+  "section_index": 302,
+  "section_total": 903,
+  "global_index": 302,
+  "global_total": 903,
+  "global_counter": "み · 0302 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2939"
+  ],
+  "pdf_numbers": [
+   2939
+  ],
+  "pdf_pages": [
+   278
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2939"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みじゅくなくだもの。",
+  "display_word": "未熟",
+  "voice_word": "みじゅく。",
+  "voice_example": "未熟な果物。"
+ },
+ {
+  "excel_row": 7550,
+  "word": "未詳",
+  "reading": "みしょう",
+  "pos": "名",
+  "meaning_zh": "不详",
+  "meaning_en": "unknown; unidentified",
+  "example_ja": "犯人の正体は未詳です。",
+  "example_zh": "罪犯的身份不详。",
+  "example_en": "The identity of the criminal is unknown.",
+  "no": "7549",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1527620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07549",
+  "section": "ま行",
+  "section_index": 303,
+  "section_total": 903,
+  "global_index": 303,
+  "global_total": 903,
+  "global_counter": "み · 0303 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はんにんのしょうたいはみしょうです。",
+  "display_word": "未詳",
+  "voice_word": "みしょう。",
+  "voice_example": "犯人の正体は未詳です。"
+ },
+ {
+  "excel_row": 7551,
+  "word": "身知らず",
+  "reading": "みしらず",
+  "pos": "名，形動",
+  "meaning_zh": "不自量",
+  "meaning_en": "self-conceit; neglecting one's health",
+  "example_ja": "彼は身知らずで失敗した。",
+  "example_zh": "他因不自量而失败。",
+  "example_en": "He failed due to self-conceit.",
+  "no": "7550",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1705930",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07550",
+  "section": "ま行",
+  "section_index": 304,
+  "section_total": 903,
+  "global_index": 304,
+  "global_total": 903,
+  "global_counter": "み · 0304 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはみしらずでしっぱいした。",
+  "display_word": "身知らず",
+  "voice_word": "みしらず。",
+  "voice_example": "彼は身知らずで失敗した。"
+ },
+ {
+  "excel_row": 7552,
+  "word": "見知る",
+  "reading": "みしる",
+  "pos": "他五",
+  "meaning_zh": "见过、认识",
+  "meaning_en": "to recognise; to recognize; to know by sight; to become acquainted with",
+  "example_ja": "バスの中で、見知らぬ人が私に話しかけてきた。",
+  "example_zh": "在公交车上，一个陌生人跟我搭话了。",
+  "example_en": "A stranger spoke to me on the bus.",
+  "no": "7551",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #435798 (CK) & #198157 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1633190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07551",
+  "section": "ま行",
+  "section_index": 305,
+  "section_total": 903,
+  "global_index": 305,
+  "global_total": 903,
+  "global_counter": "み · 0305 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ばすのなかで、みしらぬひとがわたくしにはなしかけてきた。",
+  "display_word": "見知る",
+  "voice_word": "みしる。",
+  "voice_example": "バスの中で、見知らぬ人が私に話しかけてきた。"
+ },
+ {
+  "excel_row": 7553,
+  "word": "微塵",
+  "reading": "みじん",
+  "pos": "名",
+  "meaning_zh": "微小、细微；碎末、切碎的东西",
+  "meaning_en": "particle; atom; little piece; not at all; not the slightest",
+  "example_ja": "微塵に砕ける。",
+  "example_zh": "粉碎成微尘。",
+  "example_en": "Crush into dust.",
+  "no": "7552",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1486050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2940"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7553,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07552",
+  "section": "ま行",
+  "section_index": 306,
+  "section_total": 903,
+  "global_index": 306,
+  "global_total": 903,
+  "global_counter": "み · 0306 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2940"
+  ],
+  "pdf_numbers": [
+   2940
+  ],
+  "pdf_pages": [
+   278
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2940"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みじんにくだける。",
+  "display_word": "微塵",
+  "voice_word": "みじん。",
+  "voice_example": "微塵に砕ける。"
+ },
+ {
+  "excel_row": 7554,
+  "word": "水",
+  "reading": "みず",
+  "pos": "名",
+  "meaning_zh": "水；洪水；（相扑）比赛暂停",
+  "meaning_en": "water (esp. cool or cold); fluid (esp. in an animal tissue); liquid; flood; floodwaters",
+  "example_ja": "もっと水を飲んだ方がいいと先生に言われたよ。",
+  "example_zh": "医生说，我最好多喝水。",
+  "example_en": "My doctor told me I should drink more water.",
+  "no": "7553",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #12219328 (CK) & #12018756 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07553",
+  "section": "ま行",
+  "section_index": 307,
+  "section_total": 903,
+  "global_index": 307,
+  "global_total": 903,
+  "global_counter": "み · 0307 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もっとみずをのんだほうがいいとせんせいにいわれたよ。",
+  "display_word": "水",
+  "voice_word": "みず。",
+  "voice_example": "もっと水を飲んだ方がいいと先生に言われたよ。"
+ },
+ {
+  "excel_row": 7555,
+  "word": "水揚げ",
+  "reading": "みずあげ",
+  "pos": "名，サ変",
+  "meaning_zh": "（船）卸货；收入；让花草吸收水分",
+  "meaning_en": "landing; unloading (e.g. a ship); catch (of fish); takings; sales (of a shop)",
+  "example_ja": "船の水揚げが完了した。",
+  "example_zh": "船的卸货已完成。",
+  "example_en": "The ship's unloading is complete.",
+  "no": "7554",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07554",
+  "section": "ま行",
+  "section_index": 308,
+  "section_total": 903,
+  "global_index": 308,
+  "global_total": 903,
+  "global_counter": "み · 0308 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふねのみずあげがかんりょうした。",
+  "display_word": "水揚げ",
+  "voice_word": "みずあげ。",
+  "voice_example": "船の水揚げが完了した。"
+ },
+ {
+  "excel_row": 7556,
+  "word": "未遂",
+  "reading": "みすい",
+  "pos": "名",
+  "meaning_zh": "未遂",
+  "meaning_en": "failed attempt (at a crime, suicide, etc.)",
+  "example_ja": "彼は窃盗未遂で逮捕された。",
+  "example_zh": "他因盗窃未遂被捕。",
+  "example_en": "He was arrested for attempted theft.",
+  "no": "7555",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1527650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-07555",
+  "section": "ま行",
+  "section_index": 309,
+  "section_total": 903,
+  "global_index": 309,
+  "global_total": 903,
+  "global_counter": "み · 0309 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはせっとうみすいでたいほされた。",
+  "display_word": "未遂",
+  "voice_word": "みすい。",
+  "voice_example": "彼は窃盗未遂で逮捕された。"
+ },
+ {
+  "excel_row": 7557,
+  "word": "水入らず",
+  "reading": "みずいらず",
+  "pos": "連語",
+  "meaning_zh": "无外人",
+  "meaning_en": "(being) among close family or friends only; private (gathering of intimates)",
+  "example_ja": "彼らは水入らずで集まった。",
+  "example_zh": "他们与亲友私下聚会。",
+  "example_en": "They gathered among close friends only.",
+  "no": "7556",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1611710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "かれらはみずいらずであつまった。",
+  "id": "N1X-07556",
+  "section": "ま行",
+  "section_index": 310,
+  "section_total": 903,
+  "global_index": 310,
+  "global_total": 903,
+  "global_counter": "み · 0310 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "水入らず",
+  "voice_word": "みずいらず。",
+  "voice_example": "彼らは水入らずで集まった。"
+ },
+ {
+  "excel_row": 7558,
+  "word": "水色",
+  "reading": "みずいろ",
+  "pos": "名",
+  "meaning_zh": "浅蓝色",
+  "meaning_en": "light blue; pale blue; aqua",
+  "example_ja": "空は美しい水色だった。",
+  "example_zh": "天空是美丽的浅蓝色。",
+  "example_en": "The sky was beautiful light blue.",
+  "no": "7557",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07557",
+  "section": "ま行",
+  "section_index": 311,
+  "section_total": 903,
+  "global_index": 311,
+  "global_total": 903,
+  "global_counter": "み · 0311 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そらはうつくしいみずいろだった。",
+  "display_word": "水色",
+  "voice_word": "みずいろ。",
+  "voice_example": "空は美しい水色だった。"
+ },
+ {
+  "excel_row": 7559,
+  "word": "湖",
+  "reading": "みずうみ",
+  "pos": "名",
+  "meaning_zh": "湖",
+  "meaning_en": "lake",
+  "example_ja": "私たちは湖の周りをぐるっと一周歩いてきた。",
+  "example_zh": "我们绕着湖走了一圈。",
+  "example_en": "We've walked all around the lake.",
+  "no": "7558",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1396370 (CK) & #1132992 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1267280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07558",
+  "section": "ま行",
+  "section_index": 312,
+  "section_total": 903,
+  "global_index": 312,
+  "global_total": 903,
+  "global_counter": "み · 0312 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちはみずうみのまわりをぐるっといちしゅうあるいてきた。",
+  "display_word": "湖",
+  "voice_word": "みずうみ。",
+  "voice_example": "私たちは湖の周りをぐるっと一周歩いてきた。"
+ },
+ {
+  "excel_row": 7560,
+  "word": "見据える",
+  "reading": "みすえる",
+  "pos": "他下一",
+  "meaning_zh": "定睛而视；看准",
+  "meaning_en": "to stare fixedly at; to fix one's gaze on; to make sure of; to set one's eyes on (e.g. the future); to focus on",
+  "example_ja": "彼は未来を見据えて行動した。",
+  "example_zh": "他着眼于未来而行动。",
+  "example_en": "He acted by focusing on the future.",
+  "no": "7559",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1259750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07559",
+  "section": "ま行",
+  "section_index": 313,
+  "section_total": 903,
+  "global_index": 313,
+  "global_total": 903,
+  "global_counter": "み · 0313 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはみらいをみすえてこうどうした。",
+  "display_word": "見据える",
+  "voice_word": "みすえる。",
+  "voice_example": "彼は未来を見据えて行動した。"
+ },
+ {
+  "excel_row": 7561,
+  "word": "水掻き，蹼",
+  "reading": "みずかき",
+  "pos": "名",
+  "meaning_zh": "蹼",
+  "meaning_en": "web (between fingers or toes); paddle; paddle blade",
+  "example_ja": "カモの足には水掻きがある。",
+  "example_zh": "鸭子的脚上有蹼。",
+  "example_en": "Webbed feet are found on ducks.",
+  "no": "7560",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1737660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07560",
+  "section": "ま行",
+  "section_index": 314,
+  "section_total": 903,
+  "global_index": 314,
+  "global_total": 903,
+  "global_counter": "み · 0314 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かものあしにはみずかきがある。",
+  "display_word": "水掻き",
+  "voice_word": "みずかき。",
+  "voice_example": "カモの足には水掻きがある。"
+ },
+ {
+  "excel_row": 7562,
+  "word": "見透かす",
+  "reading": "みすかす",
+  "pos": "他五",
+  "meaning_zh": "看透、看穿",
+  "meaning_en": "to see through (a lie, scheme, etc.); to see into (someone's mind); to read (someone's true feelings); to penetrate",
+  "example_ja": "嘘は見透かされるものだ。",
+  "example_zh": "谎言终会被看穿。",
+  "example_en": "Lies are bound to be seen through.",
+  "no": "7561",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1259960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07561",
+  "section": "ま行",
+  "section_index": 315,
+  "section_total": 903,
+  "global_index": 315,
+  "global_total": 903,
+  "global_counter": "み · 0315 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "うそはみすかされるものだ。",
+  "display_word": "見透かす",
+  "voice_word": "みすかす。",
+  "voice_example": "嘘は見透かされるものだ。"
+ },
+ {
+  "excel_row": 7563,
+  "word": "自ら",
+  "reading": "みずから",
+  "pos": "名，副",
+  "meaning_zh": "自身；亲自",
+  "meaning_en": "oneself; for oneself; personally; in person",
+  "example_ja": "彼女は自らが訪ねた人々のことを本にしたためた。",
+  "example_zh": "她亲自拜访了那些人，并为此写了一本书。",
+  "example_en": "She wrote the book about people she visited.",
+  "no": "7562",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #316978 (CM) & #1143265 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1317340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07562",
+  "section": "ま行",
+  "section_index": 316,
+  "section_total": 903,
+  "global_index": 316,
+  "global_total": 903,
+  "global_counter": "み · 0316 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはみずからがたずねたひとびとのことをほんにしたためた。",
+  "display_word": "自ら",
+  "voice_word": "みずから。",
+  "voice_example": "彼女は自らが訪ねた人々のことを本にしたためた。"
+ },
+ {
+  "excel_row": 7564,
+  "word": "水着",
+  "reading": "みずぎ",
+  "pos": "名",
+  "meaning_zh": "游泳衣",
+  "meaning_en": "bathing suit; swimsuit; swimmers",
+  "example_ja": "彼らは彼女の水着を驚きの目でじろじろと見た。",
+  "example_zh": "他们惊讶地盯着她的泳衣看。",
+  "example_en": "They stared at her swimming suit in amazement.",
+  "no": "7563",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #307441 (CM) & #96264 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07563",
+  "section": "ま行",
+  "section_index": 317,
+  "section_total": 903,
+  "global_index": 317,
+  "global_total": 903,
+  "global_counter": "み · 0317 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれらはかのじょのみずぎをおどろきのめでじろじろとみた。",
+  "display_word": "水着",
+  "voice_word": "みずぎ。",
+  "voice_example": "彼らは彼女の水着を驚きの目でじろじろと見た。"
+ },
+ {
+  "excel_row": 7565,
+  "word": "水際",
+  "reading": "みずぎわ",
+  "pos": "名",
+  "meaning_zh": "水边；上岸前、在进入之前",
+  "meaning_en": "water's edge; waterside; shore; before coming ashore; before entering the country; (at the) border",
+  "example_ja": "船は水際で停船した。",
+  "example_zh": "船在水边停泊了。",
+  "example_en": "The ship stopped at the water's edge.",
+  "no": "7564",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07564",
+  "section": "ま行",
+  "section_index": 318,
+  "section_total": 903,
+  "global_index": 318,
+  "global_total": 903,
+  "global_counter": "み · 0318 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふねはみずぎわでていせんした。",
+  "display_word": "水際",
+  "voice_word": "みずぎわ。",
+  "voice_example": "船は水際で停船した。"
+ },
+ {
+  "excel_row": 7566,
+  "word": "水臭い",
+  "reading": "みずくさい",
+  "pos": "形",
+  "meaning_zh": "水多味不浓；见外、生分",
+  "meaning_en": "stand-offish; distant; not frank; reserved; watery (alcohol, coffee, etc.)",
+  "example_ja": "この酒は水臭い味がする。",
+  "example_zh": "这酒味道水多味淡。",
+  "example_en": "This wine has a watery taste.",
+  "no": "7565",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1611720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07565",
+  "section": "ま行",
+  "section_index": 319,
+  "section_total": 903,
+  "global_index": 319,
+  "global_total": 903,
+  "global_counter": "み · 0319 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このさけはみずくさいあじがする。",
+  "display_word": "水臭い",
+  "voice_word": "みずくさい。",
+  "voice_example": "この酒は水臭い味がする。"
+ },
+ {
+  "excel_row": 7567,
+  "word": "見過ごす",
+  "reading": "みすごす",
+  "pos": "他五",
+  "meaning_zh": "视而不见；漏看、看漏",
+  "meaning_en": "to let go by; to let pass; to overlook; to miss",
+  "example_ja": "この手のミスは見過ごされがちだ。",
+  "example_zh": "这种错误容易被忽视。",
+  "example_en": "Mistakes like these are easily overlooked.",
+  "no": "7566",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #60429 (CK) & #2275604 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1612560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07566",
+  "section": "ま行",
+  "section_index": 320,
+  "section_total": 903,
+  "global_index": 320,
+  "global_total": 903,
+  "global_counter": "み · 0320 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このてのみすはみすごされがちだ。",
+  "display_word": "見過ごす",
+  "voice_word": "みすごす。",
+  "voice_example": "この手のミスは見過ごされがちだ。"
+ },
+ {
+  "excel_row": 7568,
+  "word": "水差し",
+  "reading": "みずさし",
+  "pos": "名",
+  "meaning_zh": "水壶、水罐",
+  "meaning_en": "pitcher; water jug; watering can; container of fresh water for replenishing the kettle and rinsing bowls (tea ceremony)",
+  "example_ja": "茶道具には水差しがある。",
+  "example_zh": "茶具中有水壶。",
+  "example_en": "A water pitcher is among the tea utensils.",
+  "no": "7567",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1657100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07567",
+  "section": "ま行",
+  "section_index": 321,
+  "section_total": 903,
+  "global_index": 321,
+  "global_total": 903,
+  "global_counter": "み · 0321 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ちゃどうぐにはみずさしがある。",
+  "display_word": "水差し",
+  "voice_word": "みずさし。",
+  "voice_example": "茶道具には水差しがある。"
+ },
+ {
+  "excel_row": 7569,
+  "word": "水商売",
+  "reading": "みずしょうばい",
+  "pos": "名",
+  "meaning_zh": "不稳定职业，主要指酒馆、舞厅等行业",
+  "meaning_en": "chancy trade or business with uncertain profitability; night entertainment business (e.g. hostess bar); nightlife business",
+  "example_ja": "彼は水商売に身を投じた。",
+  "example_zh": "他投身于不稳定职业。",
+  "example_en": "He entered the chancy trade.",
+  "no": "7568",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07568",
+  "section": "ま行",
+  "section_index": 322,
+  "section_total": 903,
+  "global_index": 322,
+  "global_total": 903,
+  "global_counter": "み · 0322 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはみずしょうばいにみをとうじた。",
+  "display_word": "水商売",
+  "voice_word": "みずしょうばい。",
+  "voice_example": "彼は水商売に身を投じた。"
+ },
+ {
+  "excel_row": 7570,
+  "word": "見ず知らず",
+  "reading": "みずしらず",
+  "pos": "連語",
+  "meaning_zh": "素昧平生",
+  "meaning_en": "strange; unfamiliar; unknown; new; unfamiliarity; strangeness; stranger",
+  "example_ja": "見ず知らずの男に注意せよ。",
+  "example_zh": "注意陌生男人。",
+  "example_en": "Be wary of a stranger.",
+  "no": "7569",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1611730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07569",
+  "section": "ま行",
+  "section_index": 323,
+  "section_total": 903,
+  "global_index": 323,
+  "global_total": 903,
+  "global_counter": "み · 0323 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みずしらずのおとこにちゅういせよ。",
+  "display_word": "見ず知らず",
+  "voice_word": "みずしらず。",
+  "voice_example": "見ず知らずの男に注意せよ。"
+ },
+ {
+  "excel_row": 7571,
+  "word": "水溜",
+  "reading": "みずたまり",
+  "pos": "名",
+  "meaning_zh": "水洼",
+  "meaning_en": "puddle; pool of water",
+  "example_ja": "水溜りができる。",
+  "example_zh": "会形成水洼。",
+  "example_en": "A puddle forms.",
+  "no": "7570",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2944"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7571,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07570",
+  "section": "ま行",
+  "section_index": 324,
+  "section_total": 903,
+  "global_index": 324,
+  "global_total": 903,
+  "global_counter": "み · 0324 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2944"
+  ],
+  "pdf_numbers": [
+   2944
+  ],
+  "pdf_pages": [
+   278
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2944"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みずたまりができる。",
+  "display_word": "水溜",
+  "voice_word": "みずたまり。",
+  "voice_example": "水溜りができる。"
+ },
+ {
+  "excel_row": 7572,
+  "word": "水っぽい",
+  "reading": "みずっぽい",
+  "pos": "形",
+  "meaning_zh": "水分多而味淡",
+  "meaning_en": "watery; soggy; racy; titillating; sexy; suggestive",
+  "example_ja": "このスープは水っぽい。",
+  "example_zh": "这汤水分多而味淡。",
+  "example_en": "This soup is watery.",
+  "no": "7571",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1637530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07571",
+  "section": "ま行",
+  "section_index": 325,
+  "section_total": 903,
+  "global_index": 325,
+  "global_total": 903,
+  "global_counter": "み · 0325 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このすーぷはみずっぽい。",
+  "display_word": "水っぽい",
+  "voice_word": "みずっぽい。",
+  "voice_example": "このスープは水っぽい。"
+ },
+ {
+  "excel_row": 7573,
+  "word": "見捨てる",
+  "reading": "みすてる",
+  "pos": "他五",
+  "meaning_zh": "抛弃、不理睬",
+  "meaning_en": "to abandon; to fail; to desert; to forsake",
+  "example_ja": "私は君を見捨てたりは決してしない。",
+  "example_zh": "我绝不会抛弃你。",
+  "example_en": "I'll never fail you.",
+  "no": "7572",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #257135 (CK) & #157398 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1259660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07572",
+  "section": "ま行",
+  "section_index": 326,
+  "section_total": 903,
+  "global_index": 326,
+  "global_total": 903,
+  "global_counter": "み · 0326 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはきみをみすてたりはけっしてしない。",
+  "display_word": "見捨てる",
+  "voice_word": "みすてる。",
+  "voice_example": "私は君を見捨てたりは決してしない。"
+ },
+ {
+  "excel_row": 7574,
+  "word": "水の泡",
+  "reading": "みずのあわ",
+  "pos": "名",
+  "meaning_zh": "水泡；（努力）白费",
+  "meaning_en": "bubble on the surface of water; (coming to) nothing; naught; something short-lived",
+  "example_ja": "彼は自分のやったことがすべて水の泡になったことに気づいた。",
+  "example_zh": "他意识到自己所做的一切都付诸东流了。",
+  "example_en": "He found all his efforts of no avail.",
+  "no": "7573",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #298618 (CM) & #105071 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2011660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07573",
+  "section": "ま行",
+  "section_index": 327,
+  "section_total": 903,
+  "global_index": 327,
+  "global_total": 903,
+  "global_counter": "み · 0327 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはじぶんのやったことがすべてみずのあわになったことにきづいた。",
+  "display_word": "水の泡",
+  "voice_word": "みずのあわ。",
+  "voice_example": "彼は自分のやったことがすべて水の泡になったことに気づいた。"
+ },
+ {
+  "excel_row": 7575,
+  "word": "水辺",
+  "reading": "みずべ",
+  "pos": "名",
+  "meaning_zh": "水边",
+  "meaning_en": "water's edge; waterside; shore",
+  "example_ja": "もし水辺にすむのなら子供たちに泳ぎを教えられるよ。",
+  "example_zh": "如果住在水边，你就可以教孩子们游泳了。",
+  "example_en": "If you live near water, you should teach your children to swim.",
+  "no": "7574",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10550212 (CK) & #10550235 (Ninja)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1649910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07574",
+  "section": "ま行",
+  "section_index": 328,
+  "section_total": 903,
+  "global_index": 328,
+  "global_total": 903,
+  "global_counter": "み · 0328 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もしみずべにすむのならこどもたちにおよぎをおしえられるよ。",
+  "display_word": "水辺",
+  "voice_word": "みずべ。",
+  "voice_example": "もし水辺にすむのなら子供たちに泳ぎを教えられるよ。"
+ },
+ {
+  "excel_row": 7576,
+  "word": "みすぼらしい",
+  "reading": "みすぼらしい",
+  "pos": "形",
+  "meaning_zh": "寒碜、简陋",
+  "meaning_en": "shabby; unsightly; unkempt",
+  "example_ja": "トム、みすぼらしい服を着てたわ。",
+  "example_zh": "汤姆穿着寒碜的衣服。",
+  "example_en": "Tom was wearing shabby clothes.",
+  "no": "7575",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9637226 (CK) & #9943144 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1259180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07575",
+  "section": "ま行",
+  "section_index": 329,
+  "section_total": 903,
+  "global_index": 329,
+  "global_total": 903,
+  "global_counter": "み · 0329 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむ、みすぼらしいふくをきてたわ。",
+  "display_word": "みすぼらしい",
+  "voice_word": "みすぼらしい。",
+  "voice_example": "トム、みすぼらしい服を着てたわ。"
+ },
+ {
+  "excel_row": 7577,
+  "word": "水増し",
+  "reading": "みずまし",
+  "pos": "名，サ変",
+  "meaning_zh": "掺水充数；虚报",
+  "meaning_en": "dilution; watering down; inflation (of budget, claim, etc.); padding",
+  "example_ja": "水増ししたお酒",
+  "example_zh": "掺了水的酒",
+  "example_en": "Watered-down sake",
+  "no": "7576",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2947"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7577,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07576",
+  "section": "ま行",
+  "section_index": 330,
+  "section_total": 903,
+  "global_index": 330,
+  "global_total": 903,
+  "global_counter": "み · 0330 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2947"
+  ],
+  "pdf_numbers": [
+   2947
+  ],
+  "pdf_pages": [
+   278
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2947"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みずまししたおさけ",
+  "display_word": "水増し",
+  "voice_word": "みずまし。",
+  "voice_example": "水増ししたお酒"
+ }
+]

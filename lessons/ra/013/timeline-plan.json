@@ -1,0 +1,305 @@
+{
+ "duration": 179.83333333333334,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "老年",
+   "start": 0,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2530416666666666,
+   "example_start": 2.3060833333333335,
+   "example_duration": 3.369875
+  },
+  {
+   "id": "word02",
+   "word": "狼狽",
+   "start": 6.333333333333333,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.2147083333333333,
+   "example_start": 2.229416666666667,
+   "example_duration": 3.60225
+  },
+  {
+   "id": "word03",
+   "word": "蝋梅",
+   "start": 12.833333333333332,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2147083333333333,
+   "example_start": 2.229416666666667,
+   "example_duration": 3.9379166666666667
+  },
+  {
+   "id": "word04",
+   "word": "浪費",
+   "start": 19.666666666666664,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.287125,
+   "example_start": 2.3742500000000004,
+   "example_duration": 3.1120833333333335
+  },
+  {
+   "id": "word05",
+   "word": "朗報",
+   "start": 25.833333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5407916666666666,
+   "example_start": 2.8815833333333334,
+   "example_duration": 1.3937083333333333
+  },
+  {
+   "id": "word06",
+   "word": "浪漫",
+   "start": 31.333333333333332,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 3.41375
+  },
+  {
+   "id": "word07",
+   "word": "牢屋",
+   "start": 38.06666666666666,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2102083333333333,
+   "example_start": 2.2204166666666665,
+   "example_duration": 3.6523333333333334
+  },
+  {
+   "id": "word08",
+   "word": "労力",
+   "start": 44.599999999999994,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4844583333333332,
+   "example_start": 2.7689166666666667,
+   "example_duration": 1.4301666666666666
+  },
+  {
+   "id": "word09",
+   "word": "朗々",
+   "start": 50.099999999999994,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2635833333333333,
+   "example_start": 2.327166666666667,
+   "example_duration": 3.470125
+  },
+  {
+   "id": "word10",
+   "word": "濾過",
+   "start": 56.56666666666666,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1298333333333332,
+   "example_start": 2.0596666666666668,
+   "example_duration": 3.24575
+  },
+  {
+   "id": "word11",
+   "word": "録音",
+   "start": 62.53333333333333,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4984583333333332,
+   "example_start": 2.7969166666666667,
+   "example_duration": 3.9635833333333332
+  },
+  {
+   "id": "word12",
+   "word": "録画",
+   "start": 69.96666666666667,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.2199583333333333,
+   "example_start": 2.239916666666667,
+   "example_duration": 2.784375
+  },
+  {
+   "id": "word13",
+   "word": "六月",
+   "start": 75.66666666666667,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.5354583333333334,
+   "example_start": 2.8709166666666666,
+   "example_duration": 2.912125
+  },
+  {
+   "id": "word14",
+   "word": "碌な",
+   "start": 82.10000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.28875,
+   "example_start": 2.3775,
+   "example_duration": 2.3506666666666667
+  },
+  {
+   "id": "word15",
+   "word": "碌に",
+   "start": 87.60000000000001,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2527916666666667,
+   "example_start": 2.3055833333333333,
+   "example_duration": 2.549625
+  },
+  {
+   "id": "word16",
+   "word": "露見",
+   "start": 93.13333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.2277916666666666
+  },
+  {
+   "id": "word17",
+   "word": "露骨",
+   "start": 98.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4783333333333333,
+   "example_start": 2.756666666666667,
+   "example_duration": 1.5193333333333334
+  },
+  {
+   "id": "word18",
+   "word": "濾紙",
+   "start": 104.13333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.205875,
+   "example_start": 2.21175,
+   "example_duration": 1.7819166666666666
+  },
+  {
+   "id": "word19",
+   "word": "路地",
+   "start": 109.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0039166666666666,
+   "example_start": 1.8078333333333334,
+   "example_duration": 1.2704583333333332
+  },
+  {
+   "id": "word20",
+   "word": "露出",
+   "start": 115.13333333333334,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.380125,
+   "example_start": 2.5602500000000004,
+   "example_duration": 3.2003333333333335
+  },
+  {
+   "id": "word21",
+   "word": "路線",
+   "start": 121.56666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1717083333333334,
+   "example_start": 2.1434166666666665,
+   "example_duration": 2.297041666666667
+  },
+  {
+   "id": "word22",
+   "word": "露台",
+   "start": 127.06666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1815833333333334,
+   "example_start": 2.1631666666666667,
+   "example_duration": 2.1260416666666666
+  },
+  {
+   "id": "word23",
+   "word": "肋骨",
+   "start": 132.56666666666666,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.511,
+   "example_start": 2.822,
+   "example_duration": 2.197
+  },
+  {
+   "id": "word24",
+   "word": "露天",
+   "start": 138.26666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.16125
+  },
+  {
+   "id": "word25",
+   "word": "露店",
+   "start": 143.76666666666665,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.4545416666666666
+  },
+  {
+   "id": "word26",
+   "word": "路頭",
+   "start": 149.89999999999998,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2049166666666666,
+   "example_start": 2.2098333333333335,
+   "example_duration": 2.942375
+  },
+  {
+   "id": "word27",
+   "word": "驢馬",
+   "start": 155.73333333333332,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.0835,
+   "example_start": 1.967,
+   "example_duration": 3.266625
+  },
+  {
+   "id": "word28",
+   "word": "炉端",
+   "start": 161.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2299583333333333,
+   "example_start": 2.259916666666667,
+   "example_duration": 2.531375
+  },
+  {
+   "id": "word29",
+   "word": "路面",
+   "start": 167.13333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.1676666666666666,
+   "example_start": 2.1353333333333335,
+   "example_duration": 3.485625
+  },
+  {
+   "id": "word30",
+   "word": "呂律",
+   "start": 173.43333333333334,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2510416666666666,
+   "example_start": 2.3020833333333335,
+   "example_duration": 3.4338333333333333
+  }
+ ]
+}

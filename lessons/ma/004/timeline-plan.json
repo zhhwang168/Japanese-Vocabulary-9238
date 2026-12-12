@@ -1,0 +1,305 @@
+{
+ "duration": 183.33333333333334,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "老成る",
+   "start": 0,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3240416666666666,
+   "example_start": 2.4480833333333334,
+   "example_duration": 2.6668333333333334
+  },
+  {
+   "id": "word02",
+   "word": "交ぜる，混ぜる",
+   "start": 5.766666666666667,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3312916666666668,
+   "example_start": 2.4625833333333333,
+   "example_duration": 2.451875
+  },
+  {
+   "id": "word03",
+   "word": "叉",
+   "start": 11.333333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0424166666666665,
+   "example_start": 1.8848333333333334,
+   "example_duration": 2.3444166666666666
+  },
+  {
+   "id": "word04",
+   "word": "股",
+   "start": 16.833333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0424166666666665,
+   "example_start": 1.8848333333333334,
+   "example_duration": 2.16025
+  },
+  {
+   "id": "word05",
+   "word": "又",
+   "start": 22.333333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0424166666666665,
+   "example_start": 1.8848333333333334,
+   "example_duration": 1.9533333333333334
+  },
+  {
+   "id": "word06",
+   "word": "未だ",
+   "start": 27.833333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9810416666666666,
+   "example_start": 1.7620833333333334,
+   "example_duration": 2.3865
+  },
+  {
+   "id": "word07",
+   "word": "跨る",
+   "start": 33.33333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3505833333333332,
+   "example_start": 2.5011666666666668,
+   "example_duration": 1.034875
+  },
+  {
+   "id": "word08",
+   "word": "跨ぐ",
+   "start": 38.83333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2727916666666668,
+   "example_start": 2.3455833333333334,
+   "example_duration": 1.4567083333333333
+  },
+  {
+   "id": "word09",
+   "word": "瞬く",
+   "start": 44.33333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4119166666666667,
+   "example_start": 2.6238333333333332,
+   "example_duration": 1.2633333333333334
+  },
+  {
+   "id": "word10",
+   "word": "又は",
+   "start": 49.83333333333333,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1768333333333334,
+   "example_start": 2.1536666666666666,
+   "example_duration": 4.1415
+  },
+  {
+   "id": "word11",
+   "word": "又又",
+   "start": 56.8,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.4557083333333334,
+   "example_start": 2.711416666666667,
+   "example_duration": 3.420541666666667
+  },
+  {
+   "id": "word12",
+   "word": "未だ未だ",
+   "start": 63.599999999999994,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.35575,
+   "example_start": 2.5115000000000003,
+   "example_duration": 2.6730416666666668
+  },
+  {
+   "id": "word13",
+   "word": "斑",
+   "start": 69.46666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1035833333333334,
+   "example_start": 2.0071666666666665,
+   "example_duration": 2.80675
+  },
+  {
+   "id": "word14",
+   "word": "街，町",
+   "start": 74.96666666666665,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0705416666666667,
+   "example_start": 1.9410833333333333,
+   "example_duration": 3.9149583333333333
+  },
+  {
+   "id": "word15",
+   "word": "待ち合わせる",
+   "start": 81.49999999999999,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.7115,
+   "example_start": 3.2230000000000003,
+   "example_duration": 1.6719166666666667
+  },
+  {
+   "id": "word16",
+   "word": "間近",
+   "start": 87.06666666666665,
+   "duration": 7.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 5.085916666666667
+  },
+  {
+   "id": "word17",
+   "word": "間違い",
+   "start": 94.83333333333331,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.358875,
+   "example_start": 2.51775,
+   "example_duration": 3.7070416666666666
+  },
+  {
+   "id": "word18",
+   "word": "間違う",
+   "start": 101.73333333333332,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.2494583333333333,
+   "example_start": 2.2989166666666665,
+   "example_duration": 3.738208333333333
+  },
+  {
+   "id": "word19",
+   "word": "間違える",
+   "start": 108.43333333333332,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.43275,
+   "example_start": 2.6655,
+   "example_duration": 3.6903333333333332
+  },
+  {
+   "id": "word20",
+   "word": "街角，町角",
+   "start": 115.46666666666665,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.25775,
+   "example_start": 2.3155,
+   "example_duration": 4.197666666666667
+  },
+  {
+   "id": "word21",
+   "word": "待ち兼ねる",
+   "start": 122.63333333333333,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.447375,
+   "example_start": 2.6947500000000004,
+   "example_duration": 3.0155833333333333
+  },
+  {
+   "id": "word22",
+   "word": "町並",
+   "start": 129.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2439166666666666,
+   "example_start": 2.2878333333333334,
+   "example_duration": 2.0057916666666666
+  },
+  {
+   "id": "word23",
+   "word": "待ち望む",
+   "start": 134.5,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.5685833333333334,
+   "example_start": 2.9371666666666667,
+   "example_duration": 2.1886666666666668
+  },
+  {
+   "id": "word24",
+   "word": "待ち惚け",
+   "start": 140.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5565,
+   "example_start": 2.913,
+   "example_duration": 1.755375
+  },
+  {
+   "id": "word25",
+   "word": "区区",
+   "start": 145.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3400416666666666,
+   "example_start": 2.4800833333333334,
+   "example_duration": 1.407875
+  },
+  {
+   "id": "word26",
+   "word": "真っ",
+   "start": 151.3,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1505,
+   "example_start": 2.101,
+   "example_duration": 4.615
+  },
+  {
+   "id": "word27",
+   "word": "松",
+   "start": 158.66666666666669,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.109875,
+   "example_start": 2.01975,
+   "example_duration": 4.4210416666666665
+  },
+  {
+   "id": "word28",
+   "word": "待つ",
+   "start": 165.76666666666668,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.109875,
+   "example_start": 2.01975,
+   "example_duration": 3.1481666666666666
+  },
+  {
+   "id": "word29",
+   "word": "末裔",
+   "start": 171.60000000000002,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.4425,
+   "example_start": 2.685,
+   "example_duration": 2.83175
+  },
+  {
+   "id": "word30",
+   "word": "真っ赤",
+   "start": 177.8,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1517916666666665,
+   "example_start": 2.1035833333333334,
+   "example_duration": 2.7729583333333334
+  }
+ ]
+}

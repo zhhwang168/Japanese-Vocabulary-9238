@@ -1,0 +1,1634 @@
+[
+ {
+  "excel_row": 7968,
+  "word": "目盛り",
+  "reading": "めもり",
+  "pos": "名",
+  "meaning_zh": "计算器上的刻度",
+  "meaning_en": "graduations (on a ruler, thermometer, etc.); gradations; division; scale",
+  "example_ja": "目盛りを刻む。",
+  "example_zh": "在计算器上刻下刻度。",
+  "example_en": "Mark the scale on the calculator.",
+  "no": "7967",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3033"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7968,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07967",
+  "section": "ま行",
+  "section_index": 721,
+  "section_total": 903,
+  "global_index": 721,
+  "global_total": 903,
+  "global_counter": "め · 0721 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3033"
+  ],
+  "pdf_numbers": [
+   3033
+  ],
+  "pdf_pages": [
+   289
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3033"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "めもりをきざむ。",
+  "display_word": "目盛り",
+  "voice_word": "めもり。",
+  "voice_example": "目盛りを刻む。"
+ },
+ {
+  "excel_row": 7969,
+  "word": "目安",
+  "reading": "めやす",
+  "pos": "名",
+  "meaning_zh": "目标、基准",
+  "meaning_en": "criterion; standard; yardstick; reference; aim; rough estimate; approximation",
+  "example_ja": "予算の目安として、100万円を計画した。",
+  "example_zh": "作为预算的基准，我们计划了100万日元。",
+  "example_en": "We planned a budget of 1 million yen as a reference.",
+  "no": "7968",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07968",
+  "section": "ま行",
+  "section_index": 722,
+  "section_total": 903,
+  "global_index": 722,
+  "global_total": 903,
+  "global_counter": "め · 0722 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "よさんのめやすとして、100まんえんをけいかくした。",
+  "display_word": "目安",
+  "voice_word": "めやす。",
+  "voice_example": "予算の目安として、100万円を計画した。"
+ },
+ {
+  "excel_row": 7970,
+  "word": "免疫",
+  "reading": "めんえき",
+  "pos": "名",
+  "meaning_zh": "免疫；司空见惯、习以为常",
+  "meaning_en": "immunity; immunization; immunisation; being hardened (to); being unaffected (by); being accustomed (to)",
+  "example_ja": "私は天然痘に免疫があります。",
+  "example_zh": "我对天花有免疫力。",
+  "example_en": "I'm immune to smallpox.",
+  "no": "7969",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6873202 (CK) & #9814381 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07969",
+  "section": "ま行",
+  "section_index": 723,
+  "section_total": 903,
+  "global_index": 723,
+  "global_total": 903,
+  "global_counter": "め · 0723 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはてんねんとうにめんえきがあります。",
+  "display_word": "免疫",
+  "voice_word": "めんえき。",
+  "voice_example": "私は天然痘に免疫があります。"
+ },
+ {
+  "excel_row": 7971,
+  "word": "面会",
+  "reading": "めんかい",
+  "pos": "名，サ変",
+  "meaning_zh": "会见、见面、会面",
+  "meaning_en": "meeting (face-to-face); seeing; visit; interview",
+  "example_ja": "（病院で）長時間にわたる面会はご遠慮ください。",
+  "example_zh": "请勿在医院长时间逗留探视。",
+  "example_en": "Please refrain from long visits at the hospital.",
+  "no": "7970",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3036"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7971,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07970",
+  "section": "ま行",
+  "section_index": 724,
+  "section_total": 903,
+  "global_index": 724,
+  "global_total": 903,
+  "global_counter": "め · 0724 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3036"
+  ],
+  "pdf_numbers": [
+   3036
+  ],
+  "pdf_pages": [
+   290
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3036"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "（びょういんで）ちょうじかんにわたるめんかいはごえんりょください。",
+  "display_word": "面会",
+  "voice_word": "めんかい。",
+  "voice_example": "（病院で）長時間にわたる面会はご遠慮ください。"
+ },
+ {
+  "excel_row": 7972,
+  "word": "免許",
+  "reading": "めんきょ",
+  "pos": "名，サ変",
+  "meaning_zh": "许可、批准；许可证、执照",
+  "meaning_en": "license; licence; permission; permit; certificate",
+  "example_ja": "僕はまだ運転免許を取れる年齢じゃないんだよ。",
+  "example_zh": "我还不到可以考取驾照的年龄。",
+  "example_en": "I'm not old enough to get a driver's license.",
+  "no": "7971",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1241202 (xellugis) & #11621841 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07971",
+  "section": "ま行",
+  "section_index": 725,
+  "section_total": 903,
+  "global_index": 725,
+  "global_total": 903,
+  "global_counter": "め · 0725 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぼくはまだうんてんめんきょをとれるねんれいじゃないんだよ。",
+  "display_word": "免許",
+  "voice_word": "めんきょ。",
+  "voice_example": "僕はまだ運転免許を取れる年齢じゃないんだよ。"
+ },
+ {
+  "excel_row": 7973,
+  "word": "面食い",
+  "reading": "めんくい",
+  "pos": "名",
+  "meaning_zh": "以貌取人、挑长相",
+  "meaning_en": "being attracted by physical looks only; person who puts much store by good looks",
+  "example_ja": "トムは面食いだ。",
+  "example_zh": "汤姆是个以貌取人的人。",
+  "example_en": "Tom is only interested in good-looking girls.",
+  "no": "7972",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2457504 (CK) & #2313015 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07972",
+  "section": "ま行",
+  "section_index": 726,
+  "section_total": 903,
+  "global_index": 726,
+  "global_total": 903,
+  "global_counter": "め · 0726 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむはめんくいだ。",
+  "display_word": "面食い",
+  "voice_word": "めんくい。",
+  "voice_example": "トムは面食いだ。"
+ },
+ {
+  "excel_row": 7974,
+  "word": "面喰う",
+  "reading": "めんくらう",
+  "pos": "自五",
+  "meaning_zh": "惊慌失措、不知所措",
+  "meaning_en": "to be confused; to be bewildered; to be taken aback",
+  "example_ja": "突然の質問に面喰って、答えられなかった。",
+  "example_zh": "面对突如其来的提问，他惊慌失措，无法回答。",
+  "example_en": "He was taken aback by the sudden question and couldn't answer.",
+  "no": "7973",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07973",
+  "section": "ま行",
+  "section_index": 727,
+  "section_total": 903,
+  "global_index": 727,
+  "global_total": 903,
+  "global_counter": "め · 0727 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とつぜんのしつもんにめんくって、こたえられなかった。",
+  "display_word": "面喰う",
+  "voice_word": "めんくらう。",
+  "voice_example": "突然の質問に面喰って、答えられなかった。"
+ },
+ {
+  "excel_row": 7975,
+  "word": "面識",
+  "reading": "めんしき",
+  "pos": "名",
+  "meaning_zh": "认识、相识",
+  "meaning_en": "acquaintance",
+  "example_ja": "私は彼に面識がない。",
+  "example_zh": "我不认识他。",
+  "example_en": "I am not acquainted with him.",
+  "no": "7974",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #260497 (CK) & #154045 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1641450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07974",
+  "section": "ま行",
+  "section_index": 728,
+  "section_total": 903,
+  "global_index": 728,
+  "global_total": 903,
+  "global_counter": "め · 0728 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはかれにめんしきがない。",
+  "display_word": "面識",
+  "voice_word": "めんしき。",
+  "voice_example": "私は彼に面識がない。"
+ },
+ {
+  "excel_row": 7976,
+  "word": "免職",
+  "reading": "めんしょく",
+  "pos": "名，サ変",
+  "meaning_zh": "免职",
+  "meaning_en": "dismissal; sacking; discharge",
+  "example_ja": "重大な過失により、彼は免職になった。",
+  "example_zh": "由于严重过失，他被免职了。",
+  "example_en": "He was dismissed due to a serious mistake.",
+  "no": "7975",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07975",
+  "section": "ま行",
+  "section_index": 729,
+  "section_total": 903,
+  "global_index": 729,
+  "global_total": 903,
+  "global_counter": "め · 0729 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じゅうだいなかしつにより、かれはめんしょくになった。",
+  "display_word": "免職",
+  "voice_word": "めんしょく。",
+  "voice_example": "重大な過失により、彼は免職になった。"
+ },
+ {
+  "excel_row": 7977,
+  "word": "面する",
+  "reading": "めんする",
+  "pos": "サ変",
+  "meaning_zh": "面向、面对；面临、直对",
+  "meaning_en": "to face on; to look out on to",
+  "example_ja": "大通りに面した家",
+  "example_zh": "面向大街的房子",
+  "example_en": "A house facing the main street.",
+  "no": "7976",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3039"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7977,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07976",
+  "section": "ま行",
+  "section_index": 730,
+  "section_total": 903,
+  "global_index": 730,
+  "global_total": 903,
+  "global_counter": "め · 0730 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3039"
+  ],
+  "pdf_numbers": [
+   3039
+  ],
+  "pdf_pages": [
+   290
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3039"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おおどおりにめんしたいえ",
+  "display_word": "面する",
+  "voice_word": "めんする。",
+  "voice_example": "大通りに面した家"
+ },
+ {
+  "excel_row": 7978,
+  "word": "免ずる",
+  "reading": "めんずる",
+  "pos": "サ変",
+  "meaning_zh": "免除、免去；看在……的份上、看在……的情面上；解职",
+  "meaning_en": "to dismiss (from a position); to exempt; to excuse from; to forgive",
+  "example_ja": "年老いた彼を、会社は特別に免ずることにした。",
+  "example_zh": "公司决定看在年迈的他份上，免除他的职务。",
+  "example_en": "The company decided to exempt him from his position due to his old age.",
+  "no": "7977",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07977",
+  "section": "ま行",
+  "section_index": 731,
+  "section_total": 903,
+  "global_index": 731,
+  "global_total": 903,
+  "global_counter": "め · 0731 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "としおいたかれを、かいしゃはとくべつにめんずることにした。",
+  "display_word": "免ずる",
+  "voice_word": "めんずる。",
+  "voice_example": "年老いた彼を、会社は特別に免ずることにした。"
+ },
+ {
+  "excel_row": 7979,
+  "word": "免税",
+  "reading": "めんぜい",
+  "pos": "名，サ変",
+  "meaning_zh": "免税",
+  "meaning_en": "tax exemption; duty exemption",
+  "example_ja": "煙草はどのくらいまで免税で持ち帰れますか。",
+  "example_zh": "烟草可以免税携带多少支？",
+  "example_en": "How many cigarettes am I allowed to take back duty free?",
+  "no": "7978",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #25892 (CK) & #188746 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07978",
+  "section": "ま行",
+  "section_index": 732,
+  "section_total": 903,
+  "global_index": 732,
+  "global_total": 903,
+  "global_counter": "め · 0732 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たばこはどのくらいまでめんぜいでもちかえれますか。",
+  "display_word": "免税",
+  "voice_word": "めんぜい。",
+  "voice_example": "煙草はどのくらいまで免税で持ち帰れますか。"
+ },
+ {
+  "excel_row": 7980,
+  "word": "面積",
+  "reading": "めんせき",
+  "pos": "名",
+  "meaning_zh": "面积",
+  "meaning_en": "area (measurement); square measure; size (of land); floor space",
+  "example_ja": "この部屋の面積は、約20平方メートルある。",
+  "example_zh": "这个房间的面积约为20平方米。",
+  "example_en": "The area of this room is about 20 square meters.",
+  "no": "7979",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07979",
+  "section": "ま行",
+  "section_index": 733,
+  "section_total": 903,
+  "global_index": 733,
+  "global_total": 903,
+  "global_counter": "め · 0733 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このへやのめんせきは、やく20へいほうめーとるある。",
+  "display_word": "面積",
+  "voice_word": "めんせき。",
+  "voice_example": "この部屋の面積は、約20平方メートルある。"
+ },
+ {
+  "excel_row": 7981,
+  "word": "面接",
+  "reading": "めんせつ",
+  "pos": "名，サ変",
+  "meaning_zh": "接见、会面、面试",
+  "meaning_en": "interview (e.g. for a job)",
+  "example_ja": "彼女は明日の面接への準備ができている。",
+  "example_zh": "她为明天的面试做好了准备。",
+  "example_en": "She is prepared for the interview tomorrow.",
+  "no": "7980",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #905091 (jessie0422) & #905808 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07980",
+  "section": "ま行",
+  "section_index": 734,
+  "section_total": 903,
+  "global_index": 734,
+  "global_total": 903,
+  "global_counter": "め · 0734 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはあすのめんせつへのじゅんびができている。",
+  "display_word": "面接",
+  "voice_word": "めんせつ。",
+  "voice_example": "彼女は明日の面接への準備ができている。"
+ },
+ {
+  "excel_row": 7982,
+  "word": "面談",
+  "reading": "めんだん",
+  "pos": "名，サ変",
+  "meaning_zh": "面谈、面洽",
+  "meaning_en": "interview",
+  "example_ja": "先生と面談の時間を予約した。",
+  "example_zh": "预约了与老师的面谈时间。",
+  "example_en": "I made an appointment for an interview with the teacher.",
+  "no": "7981",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1612940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07981",
+  "section": "ま行",
+  "section_index": 735,
+  "section_total": 903,
+  "global_index": 735,
+  "global_total": 903,
+  "global_counter": "め · 0735 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せんせいとめんだんのじかんをよやくした。",
+  "display_word": "面談",
+  "voice_word": "めんだん。",
+  "voice_example": "先生と面談の時間を予約した。"
+ },
+ {
+  "excel_row": 7983,
+  "word": "面倒",
+  "reading": "めんどう",
+  "pos": "名，形動",
+  "meaning_zh": "费事、麻烦；困难、棘手；照顾、照料",
+  "meaning_en": "trouble; bother; difficulty; care; attention",
+  "example_ja": "私が外出している間、犬の面倒を見てくれない？",
+  "example_zh": "在我外出期间，你能帮我照顾一下狗吗？",
+  "example_en": "Will you look after my dog while I'm out?",
+  "no": "7982",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #246662 (CK) & #167836 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07982",
+  "section": "ま行",
+  "section_index": 736,
+  "section_total": 903,
+  "global_index": 736,
+  "global_total": 903,
+  "global_counter": "め · 0736 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしががいしゅつしているあいだ、いぬのめんどうをみてくれない？",
+  "display_word": "面倒",
+  "voice_word": "めんどう。",
+  "voice_example": "私が外出している間、犬の面倒を見てくれない？"
+ },
+ {
+  "excel_row": 7984,
+  "word": "面倒くさい",
+  "reading": "めんどうくさい",
+  "pos": "形",
+  "meaning_zh": "非常费事、极其麻烦",
+  "meaning_en": "bothersome; tiresome; bother to do",
+  "example_ja": "パーティーに着てく服を決めるのって、面倒くさいな。",
+  "example_zh": "决定穿什么去参加派对真是一件麻烦事。",
+  "example_en": "It's a hassle trying to decide what to wear to the party.",
+  "no": "7983",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #35670 (CK) & #10638303 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07983",
+  "section": "ま行",
+  "section_index": 737,
+  "section_total": 903,
+  "global_index": 737,
+  "global_total": 903,
+  "global_counter": "め · 0737 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぱーてぃーにきてくふくをきめるのって、めんどうくさいな。",
+  "display_word": "面倒くさい",
+  "voice_word": "めんどうくさい。",
+  "voice_example": "パーティーに着てく服を決めるのって、面倒くさいな。"
+ },
+ {
+  "excel_row": 7985,
+  "word": "雌鳥",
+  "reading": "めんどり",
+  "pos": "名",
+  "meaning_zh": "雌鸟、母鸡",
+  "meaning_en": "female bird; hen (female chicken)",
+  "example_ja": "雌鳥が巣に卵を産んだ。",
+  "example_zh": "雌鸟在巢里产下了蛋。",
+  "example_en": "The female bird laid an egg in the nest.",
+  "no": "7984",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1608640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07984",
+  "section": "ま行",
+  "section_index": 738,
+  "section_total": 903,
+  "global_index": 738,
+  "global_total": 903,
+  "global_counter": "め · 0738 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "めんどりがすにたまごをうんだ。",
+  "display_word": "雌鳥",
+  "voice_word": "めんどり。",
+  "voice_example": "雌鳥が巣に卵を産んだ。"
+ },
+ {
+  "excel_row": 7986,
+  "word": "面皮",
+  "reading": "めんぴ",
+  "pos": "名",
+  "meaning_zh": "脸皮",
+  "meaning_en": "face",
+  "example_ja": "彼は厚い面皮で嘘をついた。",
+  "example_zh": "他用厚脸皮说了谎。",
+  "example_en": "He lied with a thick skin.",
+  "no": "7985",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1812060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07985",
+  "section": "ま行",
+  "section_index": 739,
+  "section_total": 903,
+  "global_index": 739,
+  "global_total": 903,
+  "global_counter": "め · 0739 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはあついめんぴでうそをついた。",
+  "display_word": "面皮",
+  "voice_word": "めんぴ。",
+  "voice_example": "彼は厚い面皮で嘘をついた。"
+ },
+ {
+  "excel_row": 7987,
+  "word": "綿棒",
+  "reading": "めんぼう",
+  "pos": "名",
+  "meaning_zh": "棉签",
+  "meaning_en": "cotton swab",
+  "example_ja": "耳鼻科で綿棒をもらった。",
+  "example_zh": "在耳鼻喉科得到了棉签。",
+  "example_en": "I received a cotton swab at the ENT department.",
+  "no": "7986",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1812830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07986",
+  "section": "ま行",
+  "section_index": 740,
+  "section_total": 903,
+  "global_index": 740,
+  "global_total": 903,
+  "global_counter": "め · 0740 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じびかでめんぼうをもらった。",
+  "display_word": "綿棒",
+  "voice_word": "めんぼう。",
+  "voice_example": "耳鼻科で綿棒をもらった。"
+ },
+ {
+  "excel_row": 7988,
+  "word": "面貌",
+  "reading": "めんぼう",
+  "pos": "名",
+  "meaning_zh": "面貌、容貌",
+  "meaning_en": "looks",
+  "example_ja": "彼の面貌は若く見える。",
+  "example_zh": "他的面貌看起来很年轻。",
+  "example_en": "His looks appear young.",
+  "no": "7987",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1812320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07987",
+  "section": "ま行",
+  "section_index": 741,
+  "section_total": 903,
+  "global_index": 741,
+  "global_total": 903,
+  "global_counter": "め · 0741 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのめんぼうはわかくみえる。",
+  "display_word": "面貌",
+  "voice_word": "めんぼう。",
+  "voice_example": "彼の面貌は若く見える。"
+ },
+ {
+  "excel_row": 7989,
+  "word": "面目",
+  "reading": "めんぼく",
+  "pos": "名",
+  "meaning_zh": "名誉、面子；体面、面目",
+  "meaning_en": "face; honour; honor; reputation; prestige; dignity; credit; appearance; look",
+  "example_ja": "面目丸つぶれだ。",
+  "example_zh": "真是颜面扫地。",
+  "example_en": "I have lost face completely.",
+  "no": "7988",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #31752 (CM) & #80187 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07988",
+  "section": "ま行",
+  "section_index": 742,
+  "section_total": 903,
+  "global_index": 742,
+  "global_total": 903,
+  "global_counter": "め · 0742 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "めんぼくまるつぶれだ。",
+  "display_word": "面目",
+  "voice_word": "めんぼく。",
+  "voice_example": "面目丸つぶれだ。"
+ },
+ {
+  "excel_row": 7990,
+  "word": "綿密",
+  "reading": "めんみつ",
+  "pos": "名，形動",
+  "meaning_zh": "周密、详尽、绵密",
+  "meaning_en": "minute; detailed; careful; scrupulous; thorough",
+  "example_ja": "綿密な計画を立てる。",
+  "example_zh": "制定周密的计划。",
+  "example_en": "Make a detailed plan.",
+  "no": "7989",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3041"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7990,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07989",
+  "section": "ま行",
+  "section_index": 743,
+  "section_total": 903,
+  "global_index": 743,
+  "global_total": 903,
+  "global_counter": "め · 0743 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3041"
+  ],
+  "pdf_numbers": [
+   3041
+  ],
+  "pdf_pages": [
+   290
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3041"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "めんみつなけいかくをたてる。",
+  "display_word": "綿密",
+  "voice_word": "めんみつ。",
+  "voice_example": "綿密な計画を立てる。"
+ },
+ {
+  "excel_row": 7991,
+  "word": "面々",
+  "reading": "めんめん",
+  "pos": "名",
+  "meaning_zh": "各自、每个人、各位",
+  "meaning_en": "every person; each one; everybody",
+  "example_ja": "面々が会議室に入った。",
+  "example_zh": "各位进入了会议室。",
+  "example_en": "Everyone entered the conference room.",
+  "no": "7990",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07990",
+  "section": "ま行",
+  "section_index": 744,
+  "section_total": 903,
+  "global_index": 744,
+  "global_total": 903,
+  "global_counter": "め · 0744 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "めんめんがかいぎしつにはいった。",
+  "display_word": "面々",
+  "voice_word": "めんめん。",
+  "voice_example": "面々が会議室に入った。"
+ },
+ {
+  "excel_row": 7992,
+  "word": "麺類",
+  "reading": "めんるい",
+  "pos": "名",
+  "meaning_zh": "面食、面类",
+  "meaning_en": "noodles; vermicelli",
+  "example_ja": "麺類は消化に良い。",
+  "example_zh": "面食容易消化。",
+  "example_en": "Noodles are easy to digest.",
+  "no": "7991",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07991",
+  "section": "ま行",
+  "section_index": 745,
+  "section_total": 903,
+  "global_index": 745,
+  "global_total": 903,
+  "global_counter": "め · 0745 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "めんるいはしょうかによい。",
+  "display_word": "麺類",
+  "voice_word": "めんるい。",
+  "voice_example": "麺類は消化に良い。"
+ },
+ {
+  "excel_row": 7993,
+  "word": "猛威",
+  "reading": "もうい",
+  "pos": "名",
+  "meaning_zh": "来势凶猛、猛烈",
+  "meaning_en": "fury; power; menace",
+  "example_ja": "その組織は社会に猛威を振るった。",
+  "example_zh": "该组织在社会上肆虐。",
+  "example_en": "That organization wreaked havoc on society.",
+  "no": "7992",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07992",
+  "section": "ま行",
+  "section_index": 746,
+  "section_total": 903,
+  "global_index": 746,
+  "global_total": 903,
+  "global_counter": "も · 0746 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのそしきはしゃかいにもういをふるった。",
+  "display_word": "猛威",
+  "voice_word": "もうい。",
+  "voice_example": "その組織は社会に猛威を振るった。"
+ },
+ {
+  "excel_row": 7994,
+  "word": "儲かる",
+  "reading": "もうかる",
+  "pos": "自五",
+  "meaning_zh": "得利、赚钱；得便宜、拣便宜",
+  "meaning_en": "to be profitable; to yield a profit",
+  "example_ja": "先生って、あまり儲からないよ。",
+  "example_zh": "老师啊，不太赚钱呢。",
+  "example_en": "Teachers don't make much money.",
+  "no": "7993",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10901063 (ddnktr) & #11851907 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1534490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07993",
+  "section": "ま行",
+  "section_index": 747,
+  "section_total": 903,
+  "global_index": 747,
+  "global_total": 903,
+  "global_counter": "も · 0747 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せんせいって、あまりもうからないよ。",
+  "display_word": "儲かる",
+  "voice_word": "もうかる。",
+  "voice_example": "先生って、あまり儲からないよ。"
+ },
+ {
+  "excel_row": 7995,
+  "word": "設ける",
+  "reading": "もうける",
+  "pos": "他下一",
+  "meaning_zh": "预备、准备；设立、建立、制定",
+  "meaning_en": "to prepare; to provide; to set up; to establish; to organize; to lay down (rules); to make (an excuse)",
+  "example_ja": "機会を設ける。",
+  "example_zh": "创造机会。",
+  "example_en": "Create an opportunity.",
+  "no": "7994",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3044"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7995,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07994",
+  "section": "ま行",
+  "section_index": 748,
+  "section_total": 903,
+  "global_index": 748,
+  "global_total": 903,
+  "global_counter": "も · 0748 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3044"
+  ],
+  "pdf_numbers": [
+   3044
+  ],
+  "pdf_pages": [
+   290
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3044"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きかいをもうける。",
+  "display_word": "設ける",
+  "voice_word": "もうける。",
+  "voice_example": "機会を設ける。"
+ },
+ {
+  "excel_row": 7996,
+  "word": "儲ける",
+  "reading": "もうける",
+  "pos": "他下一",
+  "meaning_zh": "得利、赚钱；生、得；占便宜、拣便宜",
+  "meaning_en": "to profit; to get; to earn; to gain; to have (bear, beget) a child; to have a stroke of luck",
+  "example_ja": "良いビジネスマンは金の儲けかたを知っている。",
+  "example_zh": "优秀的商人懂得如何赚钱。",
+  "example_en": "A good businessman knows how to make money.",
+  "no": "7995",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #325822 (CK) & #77896 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1534500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07995",
+  "section": "ま行",
+  "section_index": 749,
+  "section_total": 903,
+  "global_index": 749,
+  "global_total": 903,
+  "global_counter": "も · 0749 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "よいびじねすまんはかねのもうけかたをしっている。",
+  "display_word": "儲ける",
+  "voice_word": "もうける。",
+  "voice_example": "良いビジネスマンは金の儲けかたを知っている。"
+ },
+ {
+  "excel_row": 7997,
+  "word": "毛細血管",
+  "reading": "もうさいけっかん",
+  "pos": "名",
+  "meaning_zh": "毛细血管",
+  "meaning_en": "capillary; capillary vessel",
+  "example_ja": "酸素は毛細血管を通じて全身へ運ばれる。",
+  "example_zh": "氧气通过毛细血管输送到全身。",
+  "example_en": "Oxygen is transported throughout the body via capillaries.",
+  "no": "7996",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1642160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07996",
+  "section": "ま行",
+  "section_index": 750,
+  "section_total": 903,
+  "global_index": 750,
+  "global_total": 903,
+  "global_counter": "も · 0750 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さんそはもうさいけっかんをつうじてぜんしんへはこばれる。",
+  "display_word": "毛細血管",
+  "voice_word": "もうさいけっかん。",
+  "voice_example": "酸素は毛細血管を通じて全身へ運ばれる。"
+ }
+]

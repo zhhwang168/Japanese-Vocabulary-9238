@@ -1,0 +1,305 @@
+{
+ "duration": 192.3,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "情報",
+   "start": 0,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.383375,
+   "example_start": 2.5667500000000003,
+   "example_duration": 3.6157083333333335
+  },
+  {
+   "id": "word02",
+   "word": "賞味",
+   "start": 6.833333333333333,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1440416666666666,
+   "example_start": 2.0880833333333335,
+   "example_duration": 2.8095833333333333
+  },
+  {
+   "id": "word03",
+   "word": "正味",
+   "start": 12.399999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1440416666666666,
+   "example_start": 2.0880833333333335,
+   "example_duration": 2.706625
+  },
+  {
+   "id": "word04",
+   "word": "静脈",
+   "start": 17.9,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3719583333333334,
+   "example_start": 2.5439166666666666,
+   "example_duration": 3.1119166666666667
+  },
+  {
+   "id": "word05",
+   "word": "証明",
+   "start": 24.23333333333333,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.462,
+   "example_start": 2.724,
+   "example_duration": 3.21375
+  },
+  {
+   "id": "word06",
+   "word": "照明",
+   "start": 30.83333333333333,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.462,
+   "example_start": 2.724,
+   "example_duration": 3.4230416666666668
+  },
+  {
+   "id": "word07",
+   "word": "正面",
+   "start": 37.633333333333326,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.2587083333333333,
+   "example_start": 2.317416666666667,
+   "example_duration": 3.22725
+  },
+  {
+   "id": "word08",
+   "word": "消耗",
+   "start": 43.83333333333333,
+   "duration": 7.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4079166666666667,
+   "example_start": 2.6158333333333332,
+   "example_duration": 4.281666666666666
+  },
+  {
+   "id": "word09",
+   "word": "条約",
+   "start": 51.39999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.5449166666666667
+  },
+  {
+   "id": "word10",
+   "word": "将来",
+   "start": 56.89999999999999,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2405833333333334,
+   "example_start": 2.2811666666666666,
+   "example_duration": 3.656
+  },
+  {
+   "id": "word11",
+   "word": "勝利",
+   "start": 63.49999999999999,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1657083333333333,
+   "example_start": 2.1314166666666665,
+   "example_duration": 3.2604583333333332
+  },
+  {
+   "id": "word12",
+   "word": "省略",
+   "start": 69.56666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.4774166666666666,
+   "example_start": 2.7548333333333335,
+   "example_duration": 2.7763333333333335
+  },
+  {
+   "id": "word13",
+   "word": "上流",
+   "start": 75.76666666666667,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2984166666666666,
+   "example_start": 2.3968333333333334,
+   "example_duration": 3.4737916666666666
+  },
+  {
+   "id": "word14",
+   "word": "浄瑠璃",
+   "start": 82.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2475,
+   "example_start": 2.295,
+   "example_duration": 2.4619166666666668
+  },
+  {
+   "id": "word15",
+   "word": "奨励",
+   "start": 87.8,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.58125,
+   "example_start": 2.9625,
+   "example_duration": 3.6370416666666667
+  },
+  {
+   "id": "word16",
+   "word": "除外",
+   "start": 95.06666666666666,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.24625,
+   "example_start": 2.2925,
+   "example_duration": 3.2107083333333333
+  },
+  {
+   "id": "word17",
+   "word": "書簡",
+   "start": 101.23333333333333,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.210916666666667
+  },
+  {
+   "id": "word18",
+   "word": "初期",
+   "start": 107.13333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1035416666666666,
+   "example_start": 2.0070833333333336,
+   "example_duration": 1.396
+  },
+  {
+   "id": "word19",
+   "word": "暑気",
+   "start": 112.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1035416666666666,
+   "example_start": 2.0070833333333336,
+   "example_duration": 2.0597083333333335
+  },
+  {
+   "id": "word20",
+   "word": "初級",
+   "start": 118.13333333333334,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.266,
+   "example_start": 2.332,
+   "example_duration": 2.5684583333333335
+  },
+  {
+   "id": "word21",
+   "word": "職員",
+   "start": 123.7,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6804166666666667,
+   "example_start": 3.160833333333333,
+   "example_duration": 3.432875
+  },
+  {
+   "id": "word22",
+   "word": "職業",
+   "start": 130.96666666666667,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4953333333333334,
+   "example_start": 2.790666666666667,
+   "example_duration": 3.602
+  },
+  {
+   "id": "word23",
+   "word": "食事",
+   "start": 138.03333333333333,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.3382916666666667,
+   "example_start": 2.4765833333333336,
+   "example_duration": 3.2707916666666668
+  },
+  {
+   "id": "word24",
+   "word": "織女",
+   "start": 144.43333333333334,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.268375,
+   "example_start": 2.33675,
+   "example_duration": 3.2804583333333333
+  },
+  {
+   "id": "word25",
+   "word": "食堂",
+   "start": 150.73333333333335,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.437,
+   "example_start": 2.674,
+   "example_duration": 3.4970416666666666
+  },
+  {
+   "id": "word26",
+   "word": "職人",
+   "start": 157.5666666666667,
+   "duration": 7.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4575416666666667,
+   "example_start": 2.7150833333333337,
+   "example_duration": 4.264
+  },
+  {
+   "id": "word27",
+   "word": "職場",
+   "start": 165.20000000000002,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2105416666666666,
+   "example_start": 2.2210833333333335,
+   "example_duration": 3.653125
+  },
+  {
+   "id": "word28",
+   "word": "食品",
+   "start": 171.73333333333335,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4657916666666666,
+   "example_start": 2.7315833333333335,
+   "example_duration": 3.6660833333333334
+  },
+  {
+   "id": "word29",
+   "word": "植物",
+   "start": 178.8,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.5315,
+   "example_start": 2.863,
+   "example_duration": 3.364708333333333
+  },
+  {
+   "id": "word30",
+   "word": "職務",
+   "start": 185.70000000000002,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.3609166666666666,
+   "example_start": 2.5218333333333334,
+   "example_duration": 3.3974166666666665
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<template><style>
+#root{position:absolute;inset:0;font-family:'Lesson Sans',sans-serif;color:#172D3E}
+.scene{position:absolute;inset:0;background:#F5F6F8}
+.header{position:absolute;left:192px;right:192px;top:108px;height:60px;border-bottom:2px solid #CAD3DC;display:flex;justify-content:space-between;font-size:30px}
+.counter{font-size:30px;color:#526574}
+.reading{position:absolute;left:192px;top:210px;z-index:2;font-size:48px;letter-spacing:.08em;color:#526574}
+.word{position:absolute;left:192px;top:278px;font-family:'Lesson Mincho',serif;font-size:180px;line-height:1.12;letter-spacing:.015em}
+.mark{background-image:linear-gradient(#BFE4D9,#BFE4D9);background-repeat:no-repeat;background-position:left 95%;background-size:calc(var(--reveal,0)*100%) .15em}
+.pos{position:absolute;left:192px;top:499px;font-size:30px;color:#526574}
+.alias{margin-left:44px}
+.meanings{position:absolute;left:192px;right:192px;top:551px}
+.zh{font-size:36px;line-height:1.45;color:#172D3E}
+.en{font-size:32px;line-height:1.45;color:#526574;text-wrap:pretty}
+.example{position:absolute;left:192px;right:192px;top:688px}
+.sentence{font-size:52px;line-height:1.5;white-space:nowrap}
+.sentence-reading{font-size:30px;line-height:1.5;color:#526574;margin-top:5px}
+.example-meaning{position:absolute;left:192px;right:192px;top:852px}
+.phase{position:absolute;left:1360px;top:235px;width:368px;color:#1C6A62}
+.phase-cn{font-size:38px;line-height:1.5}
+.phase-en{font-size:30px;line-height:1.5;letter-spacing:.03em}
+.progress{position:absolute;left:192px;right:192px;top:990px;height:6px;background:#D4DFDE;overflow:hidden}
+.progress-fill{width:100%;height:100%;background:#1C6A62;transform-origin:left center}
+.meanings .zh{font-size:36px}.meanings .en{font-size:32px}.example-meaning .zh{font-size:36px}.example-meaning .en{font-size:32px}</style><div id="root" data-composition-id="word22" data-width="1920" data-height="1080">
+<div id="word22-scene" class="scene clip" data-start="0" data-duration="6.566667" data-track-index="0">
+<div class="header"><span style="color:#172D3E;font-weight:400">日语常用词汇 / EVERYDAY JAPANESE VOCABULARY</span><span class="counter">し · 0202 / 1299</span></div>
+<div class="reading">し</div>
+<div class="word"><span id="word22-word-mark" class="mark">詩</span></div>
+<div class="pos">名词 / noun</div>
+<div class="meanings"><div class="zh">诗、诗歌</div><div class="en">poem; poetry; verse; Chinese poem</div></div>
+<div class="example"><div class="sentence"><span id="word22-example-mark" class="mark">私はこの詩を自分に出来うる最上の翻訳にした。</span></div><div class="sentence-reading">わたくしはこのしをじぶんにできうるさいじょうのほんやくにした。</div></div>
+<div class="example-meaning"><div class="zh">我把这首诗翻译成了我认为最好的版本。</div><div class="en">I translated the poem the best I could.</div></div>
+<div class="progress"><div id="word22-progress" class="progress-fill"></div></div>
+</div><div id="word22-word-phase" class="phase clip" data-start="0.000000" data-duration="1.936083" data-track-index="3"><div class="phase-cn">单词</div><div class="phase-en">WORD</div></div><div id="word22-example-phase" class="phase clip" data-start="1.936083" data-duration="4.630583" data-track-index="3"><div class="phase-cn">例句</div><div class="phase-en">EXAMPLE</div></div></div><script>
+const variables=window.__hyperframes?.getVariables?.()||{};
+document.getElementById('word22-scene').dataset.translation='both';
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#word22-word-mark',{'--reveal':0},{'--reveal':1,duration:.3,ease:'power2.out'},0.3);
+tl.fromTo('#word22-example-mark',{'--reveal':0},{'--reveal':1,duration:3.979375,ease:'none'},1.936083);
+tl.fromTo('#word22-progress',{scaleX:0},{scaleX:1,duration:6.566667,ease:'none'},0);
+window.__timelines['word22']=tl;
+</script></template>

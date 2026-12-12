@@ -1,0 +1,305 @@
+{
+ "duration": 182.66666666666663,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "申し上げる",
+   "start": 0,
+   "duration": 7.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.7963333333333333,
+   "example_start": 3.3926666666666665,
+   "example_duration": 3.7840833333333332
+  },
+  {
+   "id": "word02",
+   "word": "申し合わせる",
+   "start": 7.833333333333333,
+   "duration": 7.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.757875,
+   "example_start": 3.31575,
+   "example_duration": 3.6875416666666667
+  },
+  {
+   "id": "word03",
+   "word": "申し入れる",
+   "start": 15.5,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.6445,
+   "example_start": 3.089,
+   "example_duration": 2.1329583333333333
+  },
+  {
+   "id": "word04",
+   "word": "申し込む",
+   "start": 21.4,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.5285833333333334,
+   "example_start": 2.8571666666666666,
+   "example_duration": 3.2668333333333335
+  },
+  {
+   "id": "word05",
+   "word": "申し立てる",
+   "start": 28.2,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.53075,
+   "example_start": 2.8615,
+   "example_duration": 3.041875
+  },
+  {
+   "id": "word06",
+   "word": "申し付ける",
+   "start": 34.766666666666666,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5399583333333333,
+   "example_start": 2.879916666666667,
+   "example_duration": 2.9291666666666667
+  },
+  {
+   "id": "word07",
+   "word": "申し出る",
+   "start": 41.233333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4372916666666666,
+   "example_start": 2.6745833333333335,
+   "example_duration": 1.9790416666666666
+  },
+  {
+   "id": "word08",
+   "word": "申し分",
+   "start": 46.733333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4634166666666666,
+   "example_start": 2.7268333333333334,
+   "example_duration": 1.69225
+  },
+  {
+   "id": "word09",
+   "word": "亡者",
+   "start": 52.233333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3745,
+   "example_start": 2.549,
+   "example_duration": 1.9133333333333333
+  },
+  {
+   "id": "word10",
+   "word": "猛獣",
+   "start": 57.733333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3424583333333333,
+   "example_start": 2.484916666666667,
+   "example_duration": 2.21575
+  },
+  {
+   "id": "word11",
+   "word": "猛暑",
+   "start": 63.233333333333334,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.3680833333333333,
+   "example_start": 2.536166666666667,
+   "example_duration": 2.607458333333333
+  },
+  {
+   "id": "word12",
+   "word": "申し訳",
+   "start": 69.03333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 2.9894583333333333
+  },
+  {
+   "id": "word13",
+   "word": "申す",
+   "start": 75.33333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.6340833333333333,
+   "example_start": 3.068166666666667,
+   "example_duration": 1.771375
+  },
+  {
+   "id": "word14",
+   "word": "妄想",
+   "start": 80.83333333333333,
+   "duration": 8.1,
+   "word_first": 0.3,
+   "word_second": 1.6074583333333334,
+   "example_start": 3.0149166666666667,
+   "example_duration": 4.420833333333333
+  },
+  {
+   "id": "word15",
+   "word": "盲腸",
+   "start": 88.93333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3405,
+   "example_start": 2.4810000000000003,
+   "example_duration": 1.5662083333333334
+  },
+  {
+   "id": "word16",
+   "word": "詣でる",
+   "start": 94.43333333333332,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.36975,
+   "example_start": 2.5395,
+   "example_duration": 2.662333333333333
+  },
+  {
+   "id": "word17",
+   "word": "盲点",
+   "start": 100.29999999999998,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3915,
+   "example_start": 2.583,
+   "example_duration": 2.5221666666666667
+  },
+  {
+   "id": "word18",
+   "word": "毛頭",
+   "start": 106.06666666666665,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5118333333333334,
+   "example_start": 2.8236666666666665,
+   "example_duration": 2.1699166666666665
+  },
+  {
+   "id": "word19",
+   "word": "盲導犬",
+   "start": 111.73333333333332,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.6245833333333333,
+   "example_start": 3.049166666666667,
+   "example_duration": 2.9800833333333334
+  },
+  {
+   "id": "word20",
+   "word": "毛髪",
+   "start": 118.43333333333332,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.5017916666666666,
+   "example_start": 2.8035833333333335,
+   "example_duration": 2.47675
+  },
+  {
+   "id": "word21",
+   "word": "毛布",
+   "start": 124.36666666666666,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4839166666666666,
+   "example_start": 2.7678333333333334,
+   "example_duration": 3.0261666666666667
+  },
+  {
+   "id": "word22",
+   "word": "盲目",
+   "start": 130.83333333333331,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.465375,
+   "example_start": 2.73075,
+   "example_duration": 2.5457916666666667
+  },
+  {
+   "id": "word23",
+   "word": "網羅",
+   "start": 136.76666666666665,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.139375,
+   "example_start": 2.07875,
+   "example_duration": 3.152083333333333
+  },
+  {
+   "id": "word24",
+   "word": "猛烈",
+   "start": 142.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4078333333333333,
+   "example_start": 2.615666666666667,
+   "example_duration": 1.5560416666666668
+  },
+  {
+   "id": "word25",
+   "word": "朦朧",
+   "start": 148.16666666666666,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4877916666666666,
+   "example_start": 2.7755833333333335,
+   "example_duration": 2.801041666666667
+  },
+  {
+   "id": "word26",
+   "word": "燃え上がる",
+   "start": 154.39999999999998,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4660416666666667,
+   "example_start": 2.732083333333333,
+   "example_duration": 2.1552083333333334
+  },
+  {
+   "id": "word27",
+   "word": "燃える",
+   "start": 159.96666666666664,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.1639583333333334,
+   "example_start": 2.1279166666666667,
+   "example_duration": 3.3922916666666665
+  },
+  {
+   "id": "word28",
+   "word": "萌える",
+   "start": 166.16666666666663,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1639583333333334,
+   "example_start": 2.1279166666666667,
+   "example_duration": 2.30325
+  },
+  {
+   "id": "word29",
+   "word": "踠く",
+   "start": 171.66666666666663,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2670833333333333,
+   "example_start": 2.3341666666666665,
+   "example_duration": 1.855375
+  },
+  {
+   "id": "word30",
+   "word": "模擬",
+   "start": 177.16666666666663,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0587083333333334,
+   "example_start": 1.9174166666666665,
+   "example_duration": 2.113958333333333
+  }
+ ]
+}

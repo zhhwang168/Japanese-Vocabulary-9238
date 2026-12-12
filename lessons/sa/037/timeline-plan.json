@@ -1,0 +1,305 @@
+{
+ "duration": 186.1333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "世相",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2663333333333333,
+   "example_start": 2.332666666666667,
+   "example_duration": 1.5834166666666667
+  },
+  {
+   "id": "word02",
+   "word": "世帯",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2419583333333333,
+   "example_start": 2.283916666666667,
+   "example_duration": 2.3910833333333334
+  },
+  {
+   "id": "word03",
+   "word": "世代",
+   "start": 11.0,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.1492499999999999,
+   "example_start": 2.0985,
+   "example_duration": 3.6397916666666665
+  },
+  {
+   "id": "word04",
+   "word": "折角",
+   "start": 17.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.241125,
+   "example_start": 2.28225,
+   "example_duration": 2.3357916666666667
+  },
+  {
+   "id": "word05",
+   "word": "せっかち",
+   "start": 22.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.459041666666667
+  },
+  {
+   "id": "word06",
+   "word": "積極",
+   "start": 28.4,
+   "duration": 7.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3855416666666667,
+   "example_start": 2.5710833333333336,
+   "example_duration": 4.5304166666666665
+  },
+  {
+   "id": "word07",
+   "word": "接近",
+   "start": 36.166666666666664,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.9477083333333334
+  },
+  {
+   "id": "word08",
+   "word": "設計",
+   "start": 43.13333333333333,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4115833333333334,
+   "example_start": 2.6231666666666666,
+   "example_duration": 2.892125
+  },
+  {
+   "id": "word09",
+   "word": "絶好",
+   "start": 49.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.540625,
+   "example_start": 2.88125,
+   "example_duration": 1.756625
+  },
+  {
+   "id": "word10",
+   "word": "絶交",
+   "start": 54.8,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.540625,
+   "example_start": 2.88125,
+   "example_duration": 3.25975
+  },
+  {
+   "id": "word11",
+   "word": "切実",
+   "start": 61.599999999999994,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 1.3117083333333333
+  },
+  {
+   "id": "word12",
+   "word": "摂取",
+   "start": 67.1,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2096666666666667,
+   "example_start": 2.219333333333333,
+   "example_duration": 1.53125
+  },
+  {
+   "id": "word13",
+   "word": "折衝",
+   "start": 72.6,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2834166666666667,
+   "example_start": 2.3668333333333336,
+   "example_duration": 2.804291666666667
+  },
+  {
+   "id": "word14",
+   "word": "接触",
+   "start": 78.43333333333332,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.3575,
+   "example_start": 2.515,
+   "example_duration": 3.1253333333333333
+  },
+  {
+   "id": "word15",
+   "word": "接する",
+   "start": 84.73333333333332,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.274375,
+   "example_start": 2.34875,
+   "example_duration": 3.716458333333333
+  },
+  {
+   "id": "word16",
+   "word": "接続",
+   "start": 91.46666666666665,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4086666666666667,
+   "example_start": 2.6173333333333333,
+   "example_duration": 2.967125
+  },
+  {
+   "id": "word17",
+   "word": "絶対",
+   "start": 97.73333333333332,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2732916666666667,
+   "example_start": 2.3465833333333332,
+   "example_duration": 3.806208333333333
+  },
+  {
+   "id": "word18",
+   "word": "設置",
+   "start": 104.56666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3204583333333333,
+   "example_start": 2.440916666666667,
+   "example_duration": 2.129
+  },
+  {
+   "id": "word19",
+   "word": "設定",
+   "start": 110.06666666666665,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2888333333333333,
+   "example_start": 2.377666666666667,
+   "example_duration": 3.0080416666666667
+  },
+  {
+   "id": "word20",
+   "word": "説得",
+   "start": 116.13333333333331,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.29575,
+   "example_start": 2.3915,
+   "example_duration": 4.347
+  },
+  {
+   "id": "word21",
+   "word": "切ない",
+   "start": 123.53333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.340625,
+   "example_start": 2.48125,
+   "example_duration": 1.5864166666666666
+  },
+  {
+   "id": "word22",
+   "word": "切迫",
+   "start": 129.0333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2490416666666666,
+   "example_start": 2.2980833333333335,
+   "example_duration": 1.46325
+  },
+  {
+   "id": "word23",
+   "word": "設備",
+   "start": 134.5333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2530416666666666,
+   "example_start": 2.3060833333333335,
+   "example_duration": 2.2870416666666666
+  },
+  {
+   "id": "word24",
+   "word": "絶望",
+   "start": 140.0333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4435833333333332,
+   "example_start": 2.6871666666666667,
+   "example_duration": 2.091083333333333
+  },
+  {
+   "id": "word25",
+   "word": "説明",
+   "start": 145.5333333333333,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3364583333333333,
+   "example_start": 2.472916666666667,
+   "example_duration": 3.2410833333333335
+  },
+  {
+   "id": "word26",
+   "word": "節約",
+   "start": 151.89999999999998,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4036666666666666,
+   "example_start": 2.6073333333333335,
+   "example_duration": 3.8009583333333334
+  },
+  {
+   "id": "word27",
+   "word": "設立",
+   "start": 158.96666666666664,
+   "duration": 8.0,
+   "word_first": 0.3,
+   "word_second": 1.435125,
+   "example_start": 2.6702500000000002,
+   "example_duration": 4.656208333333334
+  },
+  {
+   "id": "word28",
+   "word": "瀬戸際",
+   "start": 166.96666666666664,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4165416666666666,
+   "example_start": 2.6330833333333334,
+   "example_duration": 3.2725
+  },
+  {
+   "id": "word29",
+   "word": "背中",
+   "start": 173.5333333333333,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.5545833333333334
+  },
+  {
+   "id": "word30",
+   "word": "是非",
+   "start": 179.9333333333333,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.525708333333333
+  }
+ ]
+}

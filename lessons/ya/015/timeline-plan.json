@@ -1,0 +1,305 @@
+{
+ "duration": 183.10000000000002,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "容量",
+   "start": 0,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6836250000000001,
+   "example_start": 3.1672500000000006,
+   "example_duration": 2.820375
+  },
+  {
+   "id": "word02",
+   "word": "用量",
+   "start": 6.666666666666667,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6836250000000001,
+   "example_start": 3.1672500000000006,
+   "example_duration": 2.633208333333333
+  },
+  {
+   "id": "word03",
+   "word": "要領",
+   "start": 13.133333333333333,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.6836250000000001,
+   "example_start": 3.1672500000000006,
+   "example_duration": 1.7772083333333333
+  },
+  {
+   "id": "word04",
+   "word": "用例",
+   "start": 18.733333333333334,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.4082083333333333,
+   "example_start": 2.616416666666667,
+   "example_duration": 2.3036666666666665
+  },
+  {
+   "id": "word05",
+   "word": "予科",
+   "start": 24.333333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.190625,
+   "example_start": 2.18125,
+   "example_duration": 2.582
+  },
+  {
+   "id": "word06",
+   "word": "余暇",
+   "start": 29.833333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.190625,
+   "example_start": 2.18125,
+   "example_duration": 2.366125
+  },
+  {
+   "id": "word07",
+   "word": "良かれ悪しかれ",
+   "start": 35.333333333333336,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.6857916666666668,
+   "example_start": 3.171583333333334,
+   "example_duration": 2.74075
+  },
+  {
+   "id": "word08",
+   "word": "予感",
+   "start": 41.900000000000006,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.215625,
+   "example_start": 2.23125,
+   "example_duration": 1.6605416666666666
+  },
+  {
+   "id": "word09",
+   "word": "予期",
+   "start": 47.400000000000006,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.078625,
+   "example_start": 1.9572500000000002,
+   "example_duration": 2.848708333333333
+  },
+  {
+   "id": "word10",
+   "word": "余儀ない",
+   "start": 52.900000000000006,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.41375,
+   "example_start": 2.6275,
+   "example_duration": 2.9617916666666666
+  },
+  {
+   "id": "word11",
+   "word": "余興",
+   "start": 59.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3238333333333334,
+   "example_start": 2.447666666666667,
+   "example_duration": 1.7200416666666667
+  },
+  {
+   "id": "word12",
+   "word": "預金",
+   "start": 64.66666666666667,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2735416666666666,
+   "example_start": 2.3470833333333334,
+   "example_duration": 3.6136666666666666
+  },
+  {
+   "id": "word13",
+   "word": "欲",
+   "start": 71.30000000000001,
+   "duration": 7.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2067083333333333,
+   "example_start": 2.213416666666667,
+   "example_duration": 4.674375
+  },
+  {
+   "id": "word14",
+   "word": "よく",
+   "start": 78.86666666666667,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2067083333333333,
+   "example_start": 2.213416666666667,
+   "example_duration": 3.3829166666666666
+  },
+  {
+   "id": "word15",
+   "word": "翌朝",
+   "start": 85.13333333333334,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.3983333333333334,
+   "example_start": 2.596666666666667,
+   "example_duration": 4.236291666666666
+  },
+  {
+   "id": "word16",
+   "word": "抑圧",
+   "start": 92.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1620833333333334,
+   "example_start": 2.1241666666666665,
+   "example_duration": 2.1704166666666667
+  },
+  {
+   "id": "word17",
+   "word": "抑止",
+   "start": 98.13333333333334,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.2505,
+   "example_start": 2.301,
+   "example_duration": 3.1229583333333335
+  },
+  {
+   "id": "word18",
+   "word": "浴室",
+   "start": 104.23333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.4277916666666666,
+   "example_start": 2.6555833333333334,
+   "example_duration": 2.9837083333333334
+  },
+  {
+   "id": "word19",
+   "word": "翌日",
+   "start": 110.53333333333333,
+   "duration": 7.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4432083333333334,
+   "example_start": 2.6864166666666667,
+   "example_duration": 4.227833333333334
+  },
+  {
+   "id": "word20",
+   "word": "抑制",
+   "start": 118.1,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3274166666666667,
+   "example_start": 2.4548333333333336,
+   "example_duration": 2.8379166666666666
+  },
+  {
+   "id": "word21",
+   "word": "浴槽",
+   "start": 124.06666666666666,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3729583333333333,
+   "example_start": 2.545916666666667,
+   "example_duration": 3.1108333333333333
+  },
+  {
+   "id": "word22",
+   "word": "欲張る",
+   "start": 130.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3929583333333333,
+   "example_start": 2.585916666666667,
+   "example_duration": 1.7928333333333333
+  },
+  {
+   "id": "word23",
+   "word": "欲望",
+   "start": 135.9,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4590833333333333,
+   "example_start": 2.718166666666667,
+   "example_duration": 3.991791666666667
+  },
+  {
+   "id": "word24",
+   "word": "抑揚",
+   "start": 143.26666666666668,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3135416666666666,
+   "example_start": 2.4270833333333335,
+   "example_duration": 2.9495833333333334
+  },
+  {
+   "id": "word25",
+   "word": "よくよく",
+   "start": 149.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4603333333333333,
+   "example_start": 2.720666666666667,
+   "example_duration": 2.0292083333333335
+  },
+  {
+   "id": "word26",
+   "word": "翌々",
+   "start": 154.8,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4603333333333333,
+   "example_start": 2.720666666666667,
+   "example_duration": 2.4479166666666665
+  },
+  {
+   "id": "word27",
+   "word": "翼々",
+   "start": 160.63333333333335,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4603333333333333,
+   "example_start": 2.720666666666667,
+   "example_duration": 2.581
+  },
+  {
+   "id": "word28",
+   "word": "余計",
+   "start": 166.60000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.317,
+   "example_start": 2.434,
+   "example_duration": 2.3905416666666666
+  },
+  {
+   "id": "word29",
+   "word": "避ける",
+   "start": 172.10000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2729166666666667,
+   "example_start": 2.345833333333333,
+   "example_duration": 1.7111666666666667
+  },
+  {
+   "id": "word30",
+   "word": "預言",
+   "start": 177.60000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2395833333333333,
+   "example_start": 2.279166666666667,
+   "example_duration": 2.527791666666667
+  }
+ ]
+}

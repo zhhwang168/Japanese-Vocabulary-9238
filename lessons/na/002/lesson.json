@@ -1,0 +1,1714 @@
+[
+ {
+  "excel_row": 4819,
+  "word": "尚，猶",
+  "reading": "なお",
+  "pos": "副",
+  "meaning_zh": "尚、仍然；更",
+  "meaning_en": "still; yet; more; still more; greater; further; furthermore; in addition; moreover; note that ...",
+  "example_ja": "雨はまだ降り、なお寒かった。",
+  "example_zh": "雨还在下，而且很冷。",
+  "example_en": "It was still raining and even colder.",
+  "no": "31",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1349300",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04818",
+  "section": "な行",
+  "section_index": 31,
+  "section_total": 632,
+  "global_index": 31,
+  "global_total": 632,
+  "global_counter": "な · 0031 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あめはまだふり、なおさむかった。",
+  "display_word": "尚",
+  "voice_word": "なお。",
+  "voice_example": "雨はまだ降り、なお寒かった。"
+ },
+ {
+  "excel_row": 4820,
+  "word": "尚且つ",
+  "reading": "なおかつ",
+  "pos": "副",
+  "meaning_zh": "更、而且还、仍然",
+  "meaning_en": "besides; furthermore; on top of that; and yet; nevertheless; even so",
+  "example_ja": "この店は安く、なおかつ料理がおいしい。",
+  "example_zh": "这家店价格便宜，而且菜也好吃。",
+  "example_en": "This restaurant is inexpensive, and the food is delicious too.",
+  "no": "32",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1349310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04819",
+  "section": "な行",
+  "section_index": 32,
+  "section_total": 632,
+  "global_index": 32,
+  "global_total": 632,
+  "global_counter": "な · 0032 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このみせはやすく、なおかつりょうりがおいしい。",
+  "display_word": "尚且つ",
+  "voice_word": "なおかつ。",
+  "voice_example": "この店は安く、なおかつ料理がおいしい。"
+ },
+ {
+  "excel_row": 4821,
+  "word": "なおさら",
+  "reading": "なおさら",
+  "pos": "副",
+  "meaning_zh": "更加，越发",
+  "meaning_en": "still more; even more; all the more; still less; even less",
+  "example_ja": "風がないので、なおさら暑く感じる",
+  "example_zh": "因为没有风，感觉更加炎热。",
+  "example_en": "It feels even hotter because there is no wind",
+  "no": "33",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1349320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2288"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4821,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "pos",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04820",
+  "section": "な行",
+  "section_index": 33,
+  "section_total": 632,
+  "global_index": 33,
+  "global_total": 632,
+  "global_counter": "な · 0033 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2288"
+  ],
+  "pdf_numbers": [
+   2288
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2288"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぜがないので、なおさらあつくかんじる",
+  "display_word": "なおさら",
+  "voice_word": "なおさら。",
+  "voice_example": "風がないので、なおさら暑く感じる"
+ },
+ {
+  "excel_row": 4822,
+  "word": "治す，直す",
+  "reading": "なおす",
+  "pos": "他五",
+  "meaning_zh": "修改、订正；治疗；更改、变更；（在动词的连用形后）重做、改作",
+  "meaning_en": "to cure; to heal",
+  "example_ja": "どうか発音で誤りがあったら直してください。",
+  "example_zh": "如果发音有误，请一定改正。",
+  "example_en": "Please correct my pronunciation.",
+  "no": "34",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #38823 (CK) & #201614 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2856318",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04821",
+  "section": "な行",
+  "section_index": 34,
+  "section_total": 632,
+  "global_index": 34,
+  "global_total": 632,
+  "global_counter": "な · 0034 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "どうかはつおんであやまりがあったらなおしてください。",
+  "display_word": "治す",
+  "voice_word": "なおす。",
+  "voice_example": "どうか発音で誤りがあったら直してください。"
+ },
+ {
+  "excel_row": 4823,
+  "word": "直る，治る",
+  "reading": "なおる",
+  "pos": "自五",
+  "meaning_zh": "改正、矫正、修理；痊愈；（向更高一级）转变、升格",
+  "meaning_en": "to get mended; to be repaired; to be fixed; to return to normal; to recover (e.g. one's temper); to be restored; to improve; to rally; to come right; to be corrected; to get put right",
+  "example_ja": "その切り傷は2、3日したら完全に治るでしょう。",
+  "example_zh": "那道伤口两三天后应该就能完全痊愈。",
+  "example_en": "The cut will heal in a few days.",
+  "no": "35",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10290462 (CK) & #208563 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2846390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04822",
+  "section": "な行",
+  "section_index": 35,
+  "section_total": 632,
+  "global_index": 35,
+  "global_total": 632,
+  "global_counter": "な · 0035 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのきりきずは2、3にちしたらかんぜんになおるでしょう。",
+  "display_word": "直る",
+  "voice_word": "なおる。",
+  "voice_example": "その切り傷は2、3日したら完全に治るでしょう。"
+ },
+ {
+  "excel_row": 4824,
+  "word": "中",
+  "reading": "なか",
+  "pos": "名",
+  "meaning_zh": "内部、里面；（事物）进行中；（顺序）中等、中级",
+  "meaning_en": "inside; interior; among; within; middle; center; centre",
+  "example_ja": "エレベーターの中でぎゅうぎゅう詰めになった。",
+  "example_zh": "在电梯里挤得水泄不通。",
+  "example_en": "We were packed tightly inside the elevator.",
+  "no": "36",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #65242 (CM) & #10798117 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1423310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04823",
+  "section": "な行",
+  "section_index": 36,
+  "section_total": 632,
+  "global_index": 36,
+  "global_total": 632,
+  "global_counter": "な · 0036 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "えれべーたーのなかでぎゅうぎゅうつめになった。",
+  "display_word": "中",
+  "voice_word": "なか。",
+  "voice_example": "エレベーターの中でぎゅうぎゅう詰めになった。"
+ },
+ {
+  "excel_row": 4825,
+  "word": "仲",
+  "reading": "なか",
+  "pos": "名",
+  "meaning_zh": "关系、交情",
+  "meaning_en": "relation; relationship",
+  "example_ja": "お母さんとお父さん、どちらと仲がいいですか？",
+  "example_zh": "妈妈和爸爸，你和谁的关系更好？",
+  "example_en": "Are you closer to your mother or to your father?",
+  "no": "37",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #953100 (CK) & #998182 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1425710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04824",
+  "section": "な行",
+  "section_index": 37,
+  "section_total": 632,
+  "global_index": 37,
+  "global_total": 632,
+  "global_counter": "な · 0037 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おははさんとおちちさん、どちらとなかがいいですか？",
+  "display_word": "仲",
+  "voice_word": "なか。",
+  "voice_example": "お母さんとお父さん、どちらと仲がいいですか？"
+ },
+ {
+  "excel_row": 4826,
+  "word": "長雨",
+  "reading": "ながあめ",
+  "pos": "名",
+  "meaning_zh": "连日下雨；持续的阴雨",
+  "meaning_en": "long spell of rain",
+  "example_ja": "長雨で洗濯物がなかなか乾かない。",
+  "example_zh": "连日下雨，洗好的衣服总是晾不干。",
+  "example_en": "The prolonged rain keeps the laundry from drying.",
+  "no": "38",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1797640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04825",
+  "section": "な行",
+  "section_index": 38,
+  "section_total": 632,
+  "global_index": 38,
+  "global_total": 632,
+  "global_counter": "な · 0038 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ながあめでせんたくぶつがなかなかかわかない。",
+  "display_word": "長雨",
+  "voice_word": "ながあめ。",
+  "voice_example": "長雨で洗濯物がなかなか乾かない。"
+ },
+ {
+  "excel_row": 4827,
+  "word": "長い,永い",
+  "reading": "ながい",
+  "pos": "形",
+  "meaning_zh": "距离远的、长的；（时间）长；永别；耐性好",
+  "meaning_en": "long (distance, length); long (time); protracted; prolonged",
+  "example_ja": "彼女は長くてゆったりとしたコートを着ていた。",
+  "example_zh": "她穿着一件又长又宽松的外套。",
+  "example_en": "She wore a long, loose coat.",
+  "no": "39",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #315864 (xtofu80) & #87843 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1429750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04826",
+  "section": "な行",
+  "section_index": 39,
+  "section_total": 632,
+  "global_index": 39,
+  "global_total": 632,
+  "global_counter": "な · 0039 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはながくてゆったりとしたこーとをきていた。",
+  "display_word": "長い",
+  "voice_word": "ながい。",
+  "voice_example": "彼女は長くてゆったりとしたコートを着ていた。"
+ },
+ {
+  "excel_row": 4828,
+  "word": "長居",
+  "reading": "ながい",
+  "pos": "名，サ変",
+  "meaning_zh": "久坐，长久呆着",
+  "meaning_en": "long visit; overstaying",
+  "example_ja": "長居をする",
+  "example_zh": "久坐不动",
+  "example_en": "stay long",
+  "no": "40",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1429920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4828,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "word/pos",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04827",
+  "section": "な行",
+  "section_index": 40,
+  "section_total": 632,
+  "global_index": 40,
+  "global_total": 632,
+  "global_counter": "な · 0040 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ながいをする",
+  "display_word": "長居",
+  "voice_word": "ながい。",
+  "voice_example": "長居をする"
+ },
+ {
+  "excel_row": 4829,
+  "word": "長生き",
+  "reading": "ながいき",
+  "pos": "名，サ変",
+  "meaning_zh": "长寿",
+  "meaning_en": "longevity; long life",
+  "example_ja": "女性が男性よりも長生きするのはなぜだろう。",
+  "example_zh": "为什么女性通常比男性更长寿呢？",
+  "example_en": "I wonder why women outlive men.",
+  "no": "41",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1474247 (CK) & #147273 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1610940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04828",
+  "section": "な行",
+  "section_index": 41,
+  "section_total": 632,
+  "global_index": 41,
+  "global_total": 632,
+  "global_counter": "な · 0041 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じょせいがだんせいよりもながいきするのはなぜだろう。",
+  "display_word": "長生き",
+  "voice_word": "ながいき。",
+  "voice_example": "女性が男性よりも長生きするのはなぜだろう。"
+ },
+ {
+  "excel_row": 4830,
+  "word": "流し",
+  "reading": "ながし",
+  "pos": "名",
+  "meaning_zh": "冲、流；厨房水池、澡堂冲澡处；流动、串街（卖唱、揽客）",
+  "meaning_en": "sink (e.g. in a kitchen); cruising (e.g. taxi); strolling (entertainer, musician, etc.); washing area (in a Japanese-style bath)",
+  "example_ja": "流しでタオルを洗う",
+  "example_zh": "在水槽里冲洗毛巾",
+  "example_en": "wash the towels in the sink",
+  "no": "42",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1552100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2290"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4830,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04829",
+  "section": "な行",
+  "section_index": 42,
+  "section_total": 632,
+  "global_index": 42,
+  "global_total": 632,
+  "global_counter": "な · 0042 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2290"
+  ],
+  "pdf_numbers": [
+   2290
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2290"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ながしでたおるをあらう",
+  "display_word": "流し",
+  "voice_word": "ながし。",
+  "voice_example": "流しでタオルを洗う"
+ },
+ {
+  "excel_row": 4831,
+  "word": "流す",
+  "reading": "ながす",
+  "pos": "他五",
+  "meaning_zh": "使液体流动；冲；冲洗；播放（声音、音乐等）；传播；流放；（艺人、出租车等）串街揽客；（典当东西）当死；（聚会、集会等）停止、作罢",
+  "meaning_en": "to drain; to pour; to run; to let flow; to flush; to shed (blood, tears); to spill; to float (e.g. logs down a river); to set adrift; to wash away; to carry away; to sweep away",
+  "example_ja": "その映画を見て彼女は感動のあまり涙を流した。",
+  "example_zh": "她看完那部电影，感动得流下了眼泪。",
+  "example_en": "The movie moved her to tears.",
+  "no": "43",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #49509 (CK) & #212229 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1552120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04830",
+  "section": "な行",
+  "section_index": 43,
+  "section_total": 632,
+  "global_index": 43,
+  "global_total": 632,
+  "global_counter": "な · 0043 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのえいがをみてかのじょはかんどうのあまりなみだをながした。",
+  "display_word": "流す",
+  "voice_word": "ながす。",
+  "voice_example": "その映画を見て彼女は感動のあまり涙を流した。"
+ },
+ {
+  "excel_row": 4832,
+  "word": "長袖",
+  "reading": "ながそで",
+  "pos": "名",
+  "meaning_zh": "长袖",
+  "meaning_en": "long sleeves",
+  "example_ja": "これらは長袖です。",
+  "example_zh": "这些都是长袖衣服。",
+  "example_en": "These blouses are long sleeved.",
+  "no": "44",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #55016 (CM) & #217706 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1430060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04831",
+  "section": "な行",
+  "section_index": 44,
+  "section_total": 632,
+  "global_index": 44,
+  "global_total": 632,
+  "global_counter": "な · 0044 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "これらはながそでです。",
+  "display_word": "長袖",
+  "voice_word": "ながそで。",
+  "voice_example": "これらは長袖です。"
+ },
+ {
+  "excel_row": 4833,
+  "word": "長続き",
+  "reading": "ながつづき",
+  "pos": "名，サ変",
+  "meaning_zh": "持久",
+  "meaning_en": "lasting long; continuation; keeping at (something); sticking to (something)",
+  "example_ja": "ハリウッドスターの結婚は、大抵長続きしない。",
+  "example_zh": "好莱坞明星的婚姻大多难以持久。",
+  "example_en": "Hollywood marriages rarely last.",
+  "no": "45",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #729864 (darinmex) & #875888 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1430050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04832",
+  "section": "な行",
+  "section_index": 45,
+  "section_total": 632,
+  "global_index": 45,
+  "global_total": 632,
+  "global_counter": "な · 0045 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はりうっどすたーのけっこんは、たいていながつづきしない。",
+  "display_word": "長続き",
+  "voice_word": "ながつづき。",
+  "voice_example": "ハリウッドスターの結婚は、大抵長続きしない。"
+ },
+ {
+  "excel_row": 4834,
+  "word": "中でも",
+  "reading": "なかでも",
+  "pos": "副",
+  "meaning_zh": "其中、有气",
+  "meaning_en": "among (other things); especially; particularly; inter alia; above all (else)",
+  "example_ja": "世界神話の中でも、大洪水の話はとても有名だ。",
+  "example_zh": "在世界神话中，大洪水的故事非常有名。",
+  "example_en": "The story of a great flood is very common in world mythology.",
+  "no": "46",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #578849 (darinmex) & #869740 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2009290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04833",
+  "section": "な行",
+  "section_index": 46,
+  "section_total": 632,
+  "global_index": 46,
+  "global_total": 632,
+  "global_counter": "な · 0046 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せかいしんわのなかでも、だいこうずいのはなしはとてもゆうめいだ。",
+  "display_word": "中でも",
+  "voice_word": "なかでも。",
+  "voice_example": "世界神話の中でも、大洪水の話はとても有名だ。"
+ },
+ {
+  "excel_row": 4835,
+  "word": "ながなが",
+  "reading": "ながなが",
+  "pos": "副",
+  "meaning_zh": "长久，冗长，长长的",
+  "meaning_en": "for a long time; at (great) length; lengthily; long-windedly; tediously; (extending) far; (stretching) out; (lying down) at full length",
+  "example_ja": "ながながと演説する",
+  "example_zh": "发表冗长的演讲",
+  "example_en": "give a long speech",
+  "no": "47",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1599440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2291"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4835,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "pos",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04834",
+  "section": "な行",
+  "section_index": 47,
+  "section_total": 632,
+  "global_index": 47,
+  "global_total": 632,
+  "global_counter": "な · 0047 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2291"
+  ],
+  "pdf_numbers": [
+   2291
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2291"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ながながとえんぜつする",
+  "display_word": "ながなが",
+  "voice_word": "ながなが。",
+  "voice_example": "ながながと演説する"
+ },
+ {
+  "excel_row": 4836,
+  "word": "中中",
+  "reading": "なかなか",
+  "pos": "副，形動",
+  "meaning_zh": "非常、相当（下接否定）轻易、容易",
+  "meaning_en": "very; considerably; easily; readily; fairly; quite; highly; rather; by no means; not readily; middle; half-way point",
+  "example_ja": "中々、その問題を解決できない。",
+  "example_zh": "很难解决那个问题。",
+  "example_en": "We can't solve that problem easily.",
+  "no": "48",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1599420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04835",
+  "section": "な行",
+  "section_index": 48,
+  "section_total": 632,
+  "global_index": 48,
+  "global_total": 632,
+  "global_counter": "な · 0048 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なかなか、そのもんだいをかいけつできない。",
+  "display_word": "中中",
+  "voice_word": "なかなか。",
+  "voice_example": "中々、その問題を解決できない。"
+ },
+ {
+  "excel_row": 4837,
+  "word": "なかほど",
+  "reading": "なかほど",
+  "pos": "名",
+  "meaning_zh": "中间，半途，中央；中途",
+  "meaning_en": "(about) middle; midway",
+  "example_ja": "湖のなかほどに楼閣がある",
+  "example_zh": "湖的中央有一座楼阁。",
+  "example_en": "There is a pavilion in the middle of the lake",
+  "no": "49",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1424990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2292"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4837,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "pos",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04836",
+  "section": "な行",
+  "section_index": 49,
+  "section_total": 632,
+  "global_index": 49,
+  "global_total": 632,
+  "global_counter": "な · 0049 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2292"
+  ],
+  "pdf_numbers": [
+   2292
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2292"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みずうみのなかほどにろうかくがある",
+  "display_word": "なかほど",
+  "voice_word": "なかほど。",
+  "voice_example": "湖のなかほどに楼閣がある"
+ },
+ {
+  "excel_row": 4838,
+  "word": "長年，永年",
+  "reading": "ながねん",
+  "pos": "名",
+  "meaning_zh": "多年、长年累月",
+  "meaning_en": "many years; a long time",
+  "example_ja": "インドは長年にわたって英国に支配されていた。",
+  "example_zh": "印度被英国统治了许多年。",
+  "example_en": "India was governed by Great Britain for many years.",
+  "no": "50",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #65722 (CM) & #228366 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1430100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04837",
+  "section": "な行",
+  "section_index": 50,
+  "section_total": 632,
+  "global_index": 50,
+  "global_total": 632,
+  "global_counter": "な · 0050 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いんどはながねんにわたってえいこくにしはいされていた。",
+  "display_word": "長年",
+  "voice_word": "ながねん。",
+  "voice_example": "インドは長年にわたって英国に支配されていた。"
+ },
+ {
+  "excel_row": 4839,
+  "word": "半ば",
+  "reading": "なかば",
+  "pos": "名，副",
+  "meaning_zh": "一半；中途；正中间",
+  "meaning_en": "middle; halfway; midway; half (of); one half; half (e.g. done, jokingly); partly; in part; partially",
+  "example_ja": "滑り出しが好調なら事は半ば成就したのに等しい。",
+  "example_zh": "如果开端顺利，事情就等于完成了一半。",
+  "example_en": "Well begun is half done.",
+  "no": "51",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21231 (CK) & #184103 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1478780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04838",
+  "section": "な行",
+  "section_index": 51,
+  "section_total": 632,
+  "global_index": 51,
+  "global_total": 632,
+  "global_counter": "な · 0051 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すべりだしがこうちょうならことはなかばじょうじゅしたのにひとしい。",
+  "display_word": "半ば",
+  "voice_word": "なかば。",
+  "voice_example": "滑り出しが好調なら事は半ば成就したのに等しい。"
+ },
+ {
+  "excel_row": 4840,
+  "word": "長引く",
+  "reading": "ながびく",
+  "pos": "自五",
+  "meaning_zh": "拖延",
+  "meaning_en": "to be prolonged; to drag on; to take a long time; to persist; to linger",
+  "example_ja": "今年の梅雨は長引きそうですね。",
+  "example_zh": "今年的梅雨季看来要拖得很长了。",
+  "example_en": "This year's rainy season is going to be a long one.",
+  "no": "52",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10576636 (CK) & #3024524 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1610950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04839",
+  "section": "な行",
+  "section_index": 52,
+  "section_total": 632,
+  "global_index": 52,
+  "global_total": 632,
+  "global_counter": "な · 0052 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ことしのつゆはながびきそうですね。",
+  "display_word": "長引く",
+  "voice_word": "ながびく。",
+  "voice_example": "今年の梅雨は長引きそうですね。"
+ },
+ {
+  "excel_row": 4841,
+  "word": "仲間",
+  "reading": "なかま",
+  "pos": "名",
+  "meaning_zh": "伙伴、同事、朋友；同类",
+  "meaning_en": "companion; fellow; friend; mate; comrade; partner; colleague; coworker; associate; group; company; circle; set; gang; member of the same category (family, class)",
+  "example_ja": "付き合う仲間を見れば、その人がわかるものだ。",
+  "example_zh": "看一个人交往的朋友，就能了解他这个人。",
+  "example_en": "A man is known by the company he keeps.",
+  "no": "53",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #270051 (CK) & #85024 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1425790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04840",
+  "section": "な行",
+  "section_index": 53,
+  "section_total": 632,
+  "global_index": 53,
+  "global_total": 632,
+  "global_counter": "な · 0053 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "つきあうなかまをみれば、そのひとがわかるものだ。",
+  "display_word": "仲間",
+  "voice_word": "なかま。",
+  "voice_example": "付き合う仲間を見れば、その人がわかるものだ。"
+ },
+ {
+  "excel_row": 4842,
+  "word": "中身",
+  "reading": "なかみ",
+  "pos": "名",
+  "meaning_zh": "装在容器里的东西、内容",
+  "meaning_en": "contents; interior; filling; substance; content; (sword) blade",
+  "example_ja": "この箱、すごく重いな。中身は何なの？",
+  "example_zh": "这个箱子很重啊。里面装的是什么？",
+  "example_en": "This box weighs a ton. What's inside?",
+  "no": "54",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #57522 (CK) & #12609829 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1599430",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04841",
+  "section": "な行",
+  "section_index": 54,
+  "section_total": 632,
+  "global_index": 54,
+  "global_total": 632,
+  "global_counter": "な · 0054 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このばこ、すごくおもいな。なかみはなんなの？",
+  "display_word": "中身",
+  "voice_word": "なかみ。",
+  "voice_example": "この箱、すごく重いな。中身は何なの？"
+ },
+ {
+  "excel_row": 4843,
+  "word": "眺める",
+  "reading": "ながめる",
+  "pos": "他下一",
+  "meaning_zh": "眺望、凝视",
+  "meaning_en": "to look at; to gaze at; to watch; to stare at; to look out over; to get a view of; to admire (e.g. the scenery); to look on (from the sidelines); to stand by and watch; to observe",
+  "example_ja": "子どもたちが遊ぶのを眺めるのは楽しいよ。",
+  "example_zh": "看着孩子们玩耍真有趣。",
+  "example_en": "I enjoy watching children play.",
+  "no": "55",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #245680 (CK) & #9983878 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1428830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04842",
+  "section": "な行",
+  "section_index": 55,
+  "section_total": 632,
+  "global_index": 55,
+  "global_total": 632,
+  "global_counter": "な · 0055 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こどもたちがあそぶのをながめるのはたのしいよ。",
+  "display_word": "眺める",
+  "voice_word": "ながめる。",
+  "voice_example": "子どもたちが遊ぶのを眺めるのは楽しいよ。"
+ },
+ {
+  "excel_row": 4844,
+  "word": "長持ち",
+  "reading": "ながもち",
+  "pos": "名，サ変",
+  "meaning_zh": "经久耐用",
+  "meaning_en": "long-lasting; long-wearing; wears well; nagamochi; large oblong chest (for clothing, personal effects, etc.)",
+  "example_ja": "塩は食べ物を腐らせず長持ちさせるのに役立つ。",
+  "example_zh": "盐能防止食物腐烂，使其长久保存。",
+  "example_en": "Salt helps to preserve food from decay.",
+  "no": "56",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #25752 (CK) & #188608 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1429980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04843",
+  "section": "な行",
+  "section_index": 56,
+  "section_total": 632,
+  "global_index": 56,
+  "global_total": 632,
+  "global_counter": "な · 0056 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しおはたべものをくさらせずながもちさせるのにやくだつ。",
+  "display_word": "長持ち",
+  "voice_word": "ながもち。",
+  "voice_example": "塩は食べ物を腐らせず長持ちさせるのに役立つ。"
+ },
+ {
+  "excel_row": 4845,
+  "word": "中休み",
+  "reading": "なかやすみ",
+  "pos": "名，サ変",
+  "meaning_zh": "中间休息",
+  "meaning_en": "break (from work, etc.); recess",
+  "example_ja": "仕事の中休みに、みんなでコーヒーを飲んだ。",
+  "example_zh": "工作间歇，大家一起喝了咖啡。",
+  "example_en": "We had coffee together during a break from work.",
+  "no": "57",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1423850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04844",
+  "section": "な行",
+  "section_index": 57,
+  "section_total": 632,
+  "global_index": 57,
+  "global_total": 632,
+  "global_counter": "な · 0057 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しごとのなかやすみに、みんなでこーひーをのんだ。",
+  "display_word": "中休み",
+  "voice_word": "なかやすみ。",
+  "voice_example": "仕事の中休みに、みんなでコーヒーを飲んだ。"
+ },
+ {
+  "excel_row": 4846,
+  "word": "仲良し",
+  "reading": "なかよし",
+  "pos": "名",
+  "meaning_zh": "友好、好朋友",
+  "meaning_en": "close friendship; close friend; good friend; bosom buddy; chum; pal; intimate relations; sexual intercourse; sex",
+  "example_ja": "私のクラスの生徒はみんな仲良しです。",
+  "example_zh": "我班的同学都很友好。",
+  "example_en": "All the students in my class are friendly.",
+  "no": "58",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #250301 (CK) & #164208 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1426100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04845",
+  "section": "な行",
+  "section_index": 58,
+  "section_total": 632,
+  "global_index": 58,
+  "global_total": 632,
+  "global_counter": "な · 0058 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしのくらすのせいとはみんななかよしです。",
+  "display_word": "仲良し",
+  "voice_word": "なかよし。",
+  "voice_example": "私のクラスの生徒はみんな仲良しです。"
+ },
+ {
+  "excel_row": 4847,
+  "word": "ながら",
+  "reading": "ながら",
+  "pos": "接続，接尾",
+  "meaning_zh": "虽然、尽管；一边……一边；都、全；原样",
+  "meaning_en": "while; during; as; although; though; despite; in spite of; notwithstanding; all; both",
+  "example_ja": "残念ながら、そんな簡単なことじゃないんだな。",
+  "example_zh": "遗憾的是，事情没那么简单。",
+  "example_en": "Unfortunately, it's not that simple.",
+  "no": "59",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5137593 (CK) & #10028638 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1459640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04846",
+  "section": "な行",
+  "section_index": 59,
+  "section_total": 632,
+  "global_index": 59,
+  "global_total": 632,
+  "global_counter": "な · 0059 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ざんねんながら、そんなかんたんなことじゃないんだな。",
+  "display_word": "ながら",
+  "voice_word": "ながら。",
+  "voice_example": "残念ながら、そんな簡単なことじゃないんだな。"
+ },
+ {
+  "excel_row": 4848,
+  "word": "莫れ，勿れ",
+  "reading": "なかれ",
+  "pos": "連語",
+  "meaning_zh": "不要、莫",
+  "meaning_en": "must not; do not",
+  "example_ja": "君はここで立ち止まるなかれ、前に進め。",
+  "example_zh": "你不要在这里停下，要向前进。",
+  "example_en": "Do not stop here; move forward.",
+  "no": "60",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04847",
+  "section": "な行",
+  "section_index": 60,
+  "section_total": 632,
+  "global_index": 60,
+  "global_total": 632,
+  "global_counter": "な · 0060 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きみはここでたちどまるなかれ、まえにすすめ。",
+  "display_word": "莫れ",
+  "voice_word": "なかれ。",
+  "voice_example": "君はここで立ち止まるなかれ、前に進め。"
+ }
+]

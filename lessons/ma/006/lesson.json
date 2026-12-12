@@ -1,0 +1,1642 @@
+[
+ {
+  "excel_row": 7398,
+  "word": "俎板",
+  "reading": "まないた",
+  "pos": "名",
+  "meaning_zh": "俎板",
+  "meaning_en": "chopping board; cutting board",
+  "example_ja": "魚を切るのは俎板で行う。",
+  "example_zh": "切鱼用俎板。",
+  "example_en": "Fish is cut on a chopping board.",
+  "no": "7397",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1604140",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07397",
+  "section": "ま行",
+  "section_index": 151,
+  "section_total": 903,
+  "global_index": 151,
+  "global_total": 903,
+  "global_counter": "ま · 0151 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さかなをきるのはまないたでおこなう。",
+  "display_word": "俎板",
+  "voice_word": "まないた。",
+  "voice_example": "魚を切るのは俎板で行う。"
+ },
+ {
+  "excel_row": 7399,
+  "word": "眼",
+  "reading": "まなこ",
+  "pos": "名",
+  "meaning_zh": "眼珠、眼镜",
+  "meaning_en": "eye; eyeball; pupil and (dark) iris of the eye; insight; perceptivity; power of observation",
+  "example_ja": "彼は鋭い眼で物事を観察する。",
+  "example_zh": "他用敏锐的眼睛观察事物。",
+  "example_en": "He observes things with keen eyes.",
+  "no": "7398",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2662230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "かれはするどいまなこでものごとをかんさつする。",
+  "id": "N1X-07398",
+  "section": "ま行",
+  "section_index": 152,
+  "section_total": 903,
+  "global_index": 152,
+  "global_total": 903,
+  "global_counter": "ま · 0152 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "眼",
+  "voice_word": "まなこ。",
+  "voice_example": "彼は鋭い眼で物事を観察する。"
+ },
+ {
+  "excel_row": 7400,
+  "word": "眼差し",
+  "reading": "まなざし",
+  "pos": "名",
+  "meaning_zh": "眼神、视线",
+  "meaning_en": "(a) look; gaze",
+  "example_ja": "羨望の眼差し",
+  "example_zh": "羡慕的目光",
+  "example_en": "Envious glances.",
+  "no": "7399",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1217200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2897"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7400,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07399",
+  "section": "ま行",
+  "section_index": 153,
+  "section_total": 903,
+  "global_index": 153,
+  "global_total": 903,
+  "global_counter": "ま · 0153 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2897"
+  ],
+  "pdf_numbers": [
+   2897
+  ],
+  "pdf_pages": [
+   275
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2897"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せんぼうのまなざし",
+  "display_word": "眼差し",
+  "voice_word": "まなざし。",
+  "voice_example": "羨望の眼差し"
+ },
+ {
+  "excel_row": 7401,
+  "word": "真夏",
+  "reading": "まなつ",
+  "pos": "名",
+  "meaning_zh": "盛夏",
+  "meaning_en": "middle of summer; height of summer; midsummer",
+  "example_ja": "真夏は暑くて外に出られない。",
+  "example_zh": "盛夏太热，无法外出。",
+  "example_en": "It's so hot in midsummer that I can't go outside.",
+  "no": "7400",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1363480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07400",
+  "section": "ま行",
+  "section_index": 154,
+  "section_total": 903,
+  "global_index": 154,
+  "global_total": 903,
+  "global_counter": "ま · 0154 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まなつはあつくてそとにでられない。",
+  "display_word": "真夏",
+  "voice_word": "まなつ。",
+  "voice_example": "真夏は暑くて外に出られない。"
+ },
+ {
+  "excel_row": 7402,
+  "word": "学ぶ",
+  "reading": "まなぶ",
+  "pos": "他五",
+  "meaning_zh": "学习（技能等）；向某人学习",
+  "meaning_en": "to learn; to study; to take lessons in",
+  "example_ja": "これについてもっと多くのことを学びたいんだ。",
+  "example_zh": "我想更多地了解这方面的知识。",
+  "example_en": "I want to learn more about this.",
+  "no": "7401",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8886034 (CK) & #8886071 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1206530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07401",
+  "section": "ま行",
+  "section_index": 155,
+  "section_total": 903,
+  "global_index": 155,
+  "global_total": 903,
+  "global_counter": "ま · 0155 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "これについてもっとおおくのことをまなびたいんだ。",
+  "display_word": "学ぶ",
+  "voice_word": "まなぶ。",
+  "voice_example": "これについてもっと多くのことを学びたいんだ。"
+ },
+ {
+  "excel_row": 7403,
+  "word": "愛娘",
+  "reading": "まなむすめ",
+  "pos": "名",
+  "meaning_zh": "掌上明珠",
+  "meaning_en": "(one's) beloved daughter",
+  "example_ja": "彼女は愛娘を大切に育てる。",
+  "example_zh": "她悉心养育掌上明珠。",
+  "example_en": "She raises her beloved daughter with great care.",
+  "no": "7402",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1151080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07402",
+  "section": "ま行",
+  "section_index": 156,
+  "section_total": 903,
+  "global_index": 156,
+  "global_total": 903,
+  "global_counter": "ま · 0156 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはまなむすめをたいせつにそだてる。",
+  "display_word": "愛娘",
+  "voice_word": "まなむすめ。",
+  "voice_example": "彼女は愛娘を大切に育てる。"
+ },
+ {
+  "excel_row": 7404,
+  "word": "間に合う",
+  "reading": "まにあう",
+  "pos": "自五",
+  "meaning_zh": "赶上、来得及；够用、足够",
+  "meaning_en": "to be in time (for); to serve (suit, meet) the purpose; to be good enough; to be enough; to manage; to make do",
+  "example_ja": "締切に間に合うように死に物狂いでやってるよ。",
+  "example_zh": "我拼命努力以确保赶上截止日期。",
+  "example_en": "I'm killing myself to meet the deadline.",
+  "no": "7403",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #278602 (CM) & #125391 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1215260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07403",
+  "section": "ま行",
+  "section_index": 157,
+  "section_total": 903,
+  "global_index": 157,
+  "global_total": 903,
+  "global_counter": "ま · 0157 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しめきりにまにあうようにしにものぐるいでやってるよ。",
+  "display_word": "間に合う",
+  "voice_word": "まにあう。",
+  "voice_example": "締切に間に合うように死に物狂いでやってるよ。"
+ },
+ {
+  "excel_row": 7405,
+  "word": "免れる",
+  "reading": "まぬかれる",
+  "pos": "他下一",
+  "meaning_zh": "避免、摆脱",
+  "meaning_en": "to escape (disaster, death, etc.); to be saved from; to be rescued from; to avoid (e.g. punishment); to evade (e.g. responsibility); to avert; to elude; to be exempted from",
+  "example_ja": "事故を免れる。",
+  "example_zh": "避免事故。",
+  "example_en": "To avoid an accident.",
+  "no": "7404",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1584670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2899"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7405,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "じこをまぬかれる。",
+  "id": "N1X-07404",
+  "section": "ま行",
+  "section_index": 158,
+  "section_total": 903,
+  "global_index": 158,
+  "global_total": 903,
+  "global_counter": "ま · 0158 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2899"
+  ],
+  "pdf_numbers": [
+   2899
+  ],
+  "pdf_pages": [
+   275
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2899"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "免れる",
+  "voice_word": "まぬかれる。",
+  "voice_example": "事故を免れる。"
+ },
+ {
+  "excel_row": 7406,
+  "word": "間抜け",
+  "reading": "まぬけ",
+  "pos": "名，形動",
+  "meaning_zh": "愚蠢、糊涂（的人）",
+  "meaning_en": "stupid; foolish; idiotic; inane; fool; idiot; blockhead; half-wit",
+  "example_ja": "こんなことを信じるなんて彼はよはどの間抜けに違いない。",
+  "example_zh": "这么相信这种事，他一定是个愚蠢的家伙。",
+  "example_en": "He must be stupid to believe such a thing.",
+  "no": "7405",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #54781 (CM) & #217472 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1215640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07405",
+  "section": "ま行",
+  "section_index": 159,
+  "section_total": 903,
+  "global_index": 159,
+  "global_total": 903,
+  "global_counter": "ま · 0159 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こんなことをしんじるなんてかれはよはどのまぬけにちがいない。",
+  "display_word": "間抜け",
+  "voice_word": "まぬけ。",
+  "voice_example": "こんなことを信じるなんて彼はよはどの間抜けに違いない。"
+ },
+ {
+  "excel_row": 7407,
+  "word": "真似",
+  "reading": "まね",
+  "pos": "名，サ変",
+  "meaning_zh": "模仿、学；（愚蠢的）举止",
+  "meaning_en": "imitating; copying; mimicry; behavior; behaviour; action; conduct",
+  "example_ja": "人の手柄を横取りするような真似はしたくない。",
+  "example_zh": "我不想做那种窃取他人功劳的蠢事。",
+  "example_en": "I don't want it to look like I'm taking credit for someone else's work.",
+  "no": "7406",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11204941 (hcougar) & #10796339 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1363740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07406",
+  "section": "ま行",
+  "section_index": 160,
+  "section_total": 903,
+  "global_index": 160,
+  "global_total": 903,
+  "global_counter": "ま · 0160 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひとのてがらをよこどりするようなまねはしたくない。",
+  "display_word": "真似",
+  "voice_word": "まね。",
+  "voice_example": "人の手柄を横取りするような真似はしたくない。"
+ },
+ {
+  "excel_row": 7408,
+  "word": "招く",
+  "reading": "まねく",
+  "pos": "他五",
+  "meaning_zh": "招呼；邀请；招致、引起",
+  "meaning_en": "to invite; to ask; to beckon; to wave someone in; to gesture to; to call in; to send for; to summon",
+  "example_ja": "お招きいただきどうもありがとうございます。",
+  "example_zh": "承蒙您的盛情邀请，非常感谢。",
+  "example_en": "Thank you for inviting me.",
+  "no": "7407",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #54430 (CK) & #227023 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1349590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07407",
+  "section": "ま行",
+  "section_index": 161,
+  "section_total": 903,
+  "global_index": 161,
+  "global_total": 903,
+  "global_counter": "ま · 0161 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おまねきいただきどうもありがとうございます。",
+  "display_word": "招く",
+  "voice_word": "まねく。",
+  "voice_example": "お招きいただきどうもありがとうございます。"
+ },
+ {
+  "excel_row": 7409,
+  "word": "真似る",
+  "reading": "まねる",
+  "pos": "他下一",
+  "meaning_zh": "模仿、仿效",
+  "meaning_en": "to mimic; to imitate",
+  "example_ja": "オウムは人の声を真似ることができる。",
+  "example_zh": "鹦鹉可以模仿人的声音。",
+  "example_en": "A parrot can imitate human speech.",
+  "no": "7408",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #65171 (CK) & #227817 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1363760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07408",
+  "section": "ま行",
+  "section_index": 162,
+  "section_total": 903,
+  "global_index": 162,
+  "global_total": 903,
+  "global_counter": "ま · 0162 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おうむはひとのこえをまねることができる。",
+  "display_word": "真似る",
+  "voice_word": "まねる。",
+  "voice_example": "オウムは人の声を真似ることができる。"
+ },
+ {
+  "excel_row": 7410,
+  "word": "目の当たり",
+  "reading": "まのあたり",
+  "pos": "副",
+  "meaning_zh": "直接、亲眼",
+  "meaning_en": "before one's eyes; in one's presence; up close; personally",
+  "example_ja": "見渡す限り、地震による被害を目の当たりにすることができる。",
+  "example_zh": "放眼望去，随处可见地震造成的破坏。",
+  "example_en": "Everywhere you look you can see damage caused by the earthquake.",
+  "no": "7409",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #953267 (CK) & #2115419 (Blanka_Meduzo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1604150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07409",
+  "section": "ま行",
+  "section_index": 163,
+  "section_total": 903,
+  "global_index": 163,
+  "global_total": 903,
+  "global_counter": "ま · 0163 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みわたすかぎり、じしんによるひがいをまのあたりにすることができる。",
+  "display_word": "目の当たり",
+  "voice_word": "まのあたり。",
+  "voice_example": "見渡す限り、地震による被害を目の当たりにすることができる。"
+ },
+ {
+  "excel_row": 7411,
+  "word": "瞬き",
+  "reading": "まばたき",
+  "pos": "名，サ変",
+  "meaning_zh": "眨眼",
+  "meaning_en": "blink (of eyes); wink",
+  "example_ja": "彼女は瞬きもせず、 彼女の話を聞いている。",
+  "example_zh": "她目不转睛地听着我的话。",
+  "example_en": "She listened to her story without blinking.",
+  "no": "7410",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1580190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2901"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7411,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07410",
+  "section": "ま行",
+  "section_index": 164,
+  "section_total": 903,
+  "global_index": 164,
+  "global_total": 903,
+  "global_counter": "ま · 0164 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2901"
+  ],
+  "pdf_numbers": [
+   2901
+  ],
+  "pdf_pages": [
+   275
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2901"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはまばたきもせず、かのじょのはなしをきいている。",
+  "display_word": "瞬き",
+  "voice_word": "まばたき。",
+  "voice_example": "彼女は瞬きもせず、 彼女の話を聞いている。"
+ },
+ {
+  "excel_row": 7412,
+  "word": "目映い，眩い",
+  "reading": "まばゆい",
+  "pos": "形",
+  "meaning_zh": "耀眼的；（美丽得）眩目、光彩夺目；相形见拙",
+  "meaning_en": "dazzling; glaring; dazzlingly beautiful",
+  "example_ja": "まばゆい光に包まれた。",
+  "example_zh": "被耀眼的光芒包围。",
+  "example_en": "I was enveloped in dazzling light.",
+  "no": "7411",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2009830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-07411",
+  "section": "ま行",
+  "section_index": 165,
+  "section_total": 903,
+  "global_index": 165,
+  "global_total": 903,
+  "global_counter": "ま · 0165 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まばゆいひかりにつつまれた。",
+  "display_word": "目映い",
+  "voice_word": "まばゆい。",
+  "voice_example": "まばゆい光に包まれた。"
+ },
+ {
+  "excel_row": 7413,
+  "word": "疎ら",
+  "reading": "まばら",
+  "pos": "形動",
+  "meaning_zh": "稀疏",
+  "meaning_en": "sparse; thin; scattered; straggling; sporadic",
+  "example_ja": "田んぼの植え付けはまばらだ。",
+  "example_zh": "稻田的种植很稀疏。",
+  "example_en": "The planting in the rice field is sparse.",
+  "no": "7412",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1396660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07412",
+  "section": "ま行",
+  "section_index": 166,
+  "section_total": 903,
+  "global_index": 166,
+  "global_total": 903,
+  "global_counter": "ま · 0166 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たんぼのうえつけはまばらだ。",
+  "display_word": "疎ら",
+  "voice_word": "まばら。",
+  "voice_example": "田んぼの植え付けはまばらだ。"
+ },
+ {
+  "excel_row": 7414,
+  "word": "麻痺",
+  "reading": "まひ",
+  "pos": "名，サ変",
+  "meaning_zh": "麻痹；失去（思考能力）、（交通）瘫痪",
+  "meaning_en": "paralysis; palsy; stupor; numbness; loss of sensation; standstill; state of paralysis; inability to take action",
+  "example_ja": "全身麻痺",
+  "example_zh": "全身麻痹",
+  "example_en": "Paralysis of the whole body.",
+  "no": "7413",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1604160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2903"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7414,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07413",
+  "section": "ま行",
+  "section_index": 167,
+  "section_total": 903,
+  "global_index": 167,
+  "global_total": 903,
+  "global_counter": "ま · 0167 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2903"
+  ],
+  "pdf_numbers": [
+   2903
+  ],
+  "pdf_pages": [
+   275
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2903"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぜんしんまひ",
+  "display_word": "麻痺",
+  "voice_word": "まひ。",
+  "voice_example": "全身麻痺"
+ },
+ {
+  "excel_row": 7415,
+  "word": "間引く",
+  "reading": "まびく",
+  "pos": "他五",
+  "meaning_zh": "间苗；使有间隔",
+  "meaning_en": "to thin out (plants, seedlings, crops, etc.); to cull; to run on a curtailed schedule; to cut down; to reduce; to kill a newborn child (due to financial difficulties)",
+  "example_ja": "混み合った苗を間引いた。",
+  "example_zh": "把过密的幼苗疏除了一些。",
+  "example_en": "I thinned out the overcrowded seedlings.",
+  "no": "7414",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1846580",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-07414",
+  "section": "ま行",
+  "section_index": 168,
+  "section_total": 903,
+  "global_index": 168,
+  "global_total": 903,
+  "global_counter": "ま · 0168 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こみあったなえをまびいた。",
+  "display_word": "間引く",
+  "voice_word": "まびく。",
+  "voice_example": "混み合った苗を間引いた。"
+ },
+ {
+  "excel_row": 7416,
+  "word": "眩しい",
+  "reading": "まぶしい",
+  "pos": "形",
+  "meaning_zh": "晃眼；光彩夺目",
+  "meaning_en": "dazzling; radiant",
+  "example_ja": "眩しくて目を開けられない。",
+  "example_zh": "亮得睁不开眼睛。",
+  "example_en": "It's so bright that I can't open my eyes.",
+  "no": "7415",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11479517 (CK) & #10588657 (Sonata)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1569790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07415",
+  "section": "ま行",
+  "section_index": 169,
+  "section_total": 903,
+  "global_index": 169,
+  "global_total": 903,
+  "global_counter": "ま · 0169 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まぶしくてめをあけられない。",
+  "display_word": "眩しい",
+  "voice_word": "まぶしい。",
+  "voice_example": "眩しくて目を開けられない。"
+ },
+ {
+  "excel_row": 7417,
+  "word": "瞼",
+  "reading": "まぶた",
+  "pos": "名",
+  "meaning_zh": "眼皮",
+  "meaning_en": "eyelid",
+  "example_ja": "彼は瞼を閉じて静かに眠った。",
+  "example_zh": "他闭上眼睛安静地睡着了。",
+  "example_en": "He closed his eyelids and slept quietly.",
+  "no": "7416",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1569920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07416",
+  "section": "ま行",
+  "section_index": 170,
+  "section_total": 903,
+  "global_index": 170,
+  "global_total": 903,
+  "global_counter": "ま · 0170 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはまぶたをとじてしずかにねむった。",
+  "display_word": "瞼",
+  "voice_word": "まぶた。",
+  "voice_example": "彼は瞼を閉じて静かに眠った。"
+ },
+ {
+  "excel_row": 7418,
+  "word": "真冬",
+  "reading": "まふゆ",
+  "pos": "名",
+  "meaning_zh": "隆冬",
+  "meaning_en": "midwinter; dead of winter",
+  "example_ja": "真冬は雪が降り積もる。",
+  "example_zh": "隆冬大雪纷飞。",
+  "example_en": "Midwinter is when snow accumulates.",
+  "no": "7417",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1364210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07417",
+  "section": "ま行",
+  "section_index": 171,
+  "section_total": 903,
+  "global_index": 171,
+  "global_total": 903,
+  "global_counter": "ま · 0171 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まふゆはゆきがふりつもる。",
+  "display_word": "真冬",
+  "voice_word": "まふゆ。",
+  "voice_example": "真冬は雪が降り積もる。"
+ },
+ {
+  "excel_row": 7419,
+  "word": "魔法",
+  "reading": "まほう",
+  "pos": "名",
+  "meaning_zh": "魔术、妖术",
+  "meaning_en": "magic; witchcraft; sorcery; spell",
+  "example_ja": "あいつに魔法をかけてカエルにしてやろう。",
+  "example_zh": "我要对这家伙施魔法把他变成青蛙。",
+  "example_en": "I'll use magic on him and turn him into a frog.",
+  "no": "7418",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1223621 (CK) & #234662 (Sim5634)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1524230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07418",
+  "section": "ま行",
+  "section_index": 172,
+  "section_total": 903,
+  "global_index": 172,
+  "global_total": 903,
+  "global_counter": "ま · 0172 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あいつにまほうをかけてかえるにしてやろう。",
+  "display_word": "魔法",
+  "voice_word": "まほう。",
+  "voice_example": "あいつに魔法をかけてカエルにしてやろう。"
+ },
+ {
+  "excel_row": 7420,
+  "word": "幻",
+  "reading": "まぼろし",
+  "pos": "名",
+  "meaning_zh": "虚幻、幻影",
+  "meaning_en": "phantom; vision; illusion; apparition; something fleeting; short-lived dream; fabled item; mythical thing; very rare thing",
+  "example_ja": "夢は幻のように儚い。",
+  "example_zh": "梦像幻影般虚幻。",
+  "example_en": "Dreams are as fleeting as phantoms.",
+  "no": "7419",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1262880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07419",
+  "section": "ま行",
+  "section_index": 173,
+  "section_total": 903,
+  "global_index": 173,
+  "global_total": 903,
+  "global_counter": "ま · 0173 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆめはまぼろしのようにはかない。",
+  "display_word": "幻",
+  "voice_word": "まぼろし。",
+  "voice_example": "夢は幻のように儚い。"
+ },
+ {
+  "excel_row": 7421,
+  "word": "まま",
+  "reading": "まま",
+  "pos": "名",
+  "meaning_zh": "原封不动、照旧；任由、随心所欲、任凭",
+  "meaning_en": "as (it is); remaining (in a state); keeping (the same); leaving (unchanged); with (e.g. one's eyes closed, the light on); while (e.g. standing, alive); as",
+  "example_ja": "私は彼の述べたことをそっくりそのまま返した。",
+  "example_zh": "我把他说的话原封不动地还了回去。",
+  "example_en": "I repeated his exact statement.",
+  "no": "7420",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #260668 (CM) & #153875 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1585410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07420",
+  "section": "ま行",
+  "section_index": 174,
+  "section_total": 903,
+  "global_index": 174,
+  "global_total": 903,
+  "global_counter": "ま · 0174 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはかれののべたことをそっくりそのままかえした。",
+  "display_word": "まま",
+  "voice_word": "まま。",
+  "voice_example": "私は彼の述べたことをそっくりそのまま返した。"
+ },
+ {
+  "excel_row": 7422,
+  "word": "まま親",
+  "reading": "ままおや",
+  "pos": "名",
+  "meaning_zh": "继父母、养父母",
+  "meaning_en": "step-parent",
+  "example_ja": "まま親は新しい家族だ。",
+  "example_zh": "继父母是新的家人。",
+  "example_en": "Step-parents are new family members.",
+  "no": "7421",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1951100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07421",
+  "section": "ま行",
+  "section_index": 175,
+  "section_total": 903,
+  "global_index": 175,
+  "global_total": 903,
+  "global_counter": "ま · 0175 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ままおやはあたらしいかぞくだ。",
+  "display_word": "まま親",
+  "voice_word": "ままおや。",
+  "voice_example": "まま親は新しい家族だ。"
+ },
+ {
+  "excel_row": 7423,
+  "word": "継子",
+  "reading": "ままこ",
+  "pos": "名",
+  "meaning_zh": "继子（女）；受排斥者",
+  "meaning_en": "stepchild",
+  "example_ja": "継子は新しい家族の一員。",
+  "example_zh": "继子是新家庭成员。",
+  "example_en": "A stepchild is a member of the new family.",
+  "no": "7422",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1251770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "ままこはあたらしいかぞくのいちいん。",
+  "id": "N1X-07422",
+  "section": "ま行",
+  "section_index": 176,
+  "section_total": 903,
+  "global_index": 176,
+  "global_total": 903,
+  "global_counter": "ま · 0176 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "継子",
+  "voice_word": "ままこ。",
+  "voice_example": "継子は新しい家族の一員。"
+ },
+ {
+  "excel_row": 7424,
+  "word": "塗れ",
+  "reading": "まみれ",
+  "pos": "接尾",
+  "meaning_zh": "浑身",
+  "meaning_en": "covered with; stained; smeared",
+  "example_ja": "泥で全身がまみれた。",
+  "example_zh": "浑身沾满泥浆。",
+  "example_en": "Covered entirely in mud.",
+  "no": "7423",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2017470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07423",
+  "section": "ま行",
+  "section_index": 177,
+  "section_total": 903,
+  "global_index": 177,
+  "global_total": 903,
+  "global_counter": "ま · 0177 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "どろでぜんしんがまみれた。",
+  "display_word": "塗れ",
+  "voice_word": "まみれ。",
+  "voice_example": "泥で全身がまみれた。"
+ },
+ {
+  "excel_row": 7425,
+  "word": "塗れる",
+  "reading": "まみれる",
+  "pos": "自下一",
+  "meaning_zh": "满身都是",
+  "meaning_en": "to be smeared; to be covered",
+  "example_ja": "彼は泥でまみれた。",
+  "example_zh": "他浑身沾满泥浆。",
+  "example_en": "He was smeared with mud.",
+  "no": "7424",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1444280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07424",
+  "section": "ま行",
+  "section_index": 178,
+  "section_total": 903,
+  "global_index": 178,
+  "global_total": 903,
+  "global_counter": "ま · 0178 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはどろでまみれた。",
+  "display_word": "塗れる",
+  "voice_word": "まみれる。",
+  "voice_example": "彼は泥でまみれた。"
+ },
+ {
+  "excel_row": 7426,
+  "word": "豆",
+  "reading": "まめ",
+  "pos": "名",
+  "meaning_zh": "豆子；小型、微型",
+  "meaning_en": "legume (esp. edible legumes or their seeds, e.g. beans, peas, pulses); bean; pea; soya bean (Glycine max); soybean; soy; female genitalia (esp. the clitoris)",
+  "example_ja": "レンズ豆とひよこ豆をもっと食べた方がいいって。",
+  "example_zh": "还是多吃点扁豆和鹰嘴豆比较好。",
+  "example_en": "You should eat more lentils and chickpeas.",
+  "no": "7425",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10982573 (sundown) & #11286240 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1450030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07425",
+  "section": "ま行",
+  "section_index": 179,
+  "section_total": 903,
+  "global_index": 179,
+  "global_total": 903,
+  "global_counter": "ま · 0179 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "れんずまめとひよこまめをもっとたべたほうがいいって。",
+  "display_word": "豆",
+  "voice_word": "まめ。",
+  "voice_example": "レンズ豆とひよこ豆をもっと食べた方がいいって。"
+ },
+ {
+  "excel_row": 7427,
+  "word": "忠実",
+  "reading": "まめ",
+  "pos": "名，形動",
+  "meaning_zh": "勤勤恳恳、不辞辛劳；健康；认真、诚恳",
+  "meaning_en": "diligent; hardworking; conscientious",
+  "example_ja": "彼は毎日まめに家事をこなす。",
+  "example_zh": "他每天勤勤恳恳地做家务。",
+  "example_en": "He diligently does the housework every day.",
+  "no": "7426",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2827450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-07426",
+  "section": "ま行",
+  "section_index": 180,
+  "section_total": 903,
+  "global_index": 180,
+  "global_total": 903,
+  "global_counter": "ま · 0180 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはまいにちまめにかじをこなす。",
+  "display_word": "忠実",
+  "voice_word": "まめ。",
+  "voice_example": "彼は毎日まめに家事をこなす。"
+ }
+]

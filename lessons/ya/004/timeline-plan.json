@@ -1,0 +1,305 @@
+{
+ "duration": 186.2,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "薬局，薬鋪",
+   "start": 0,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.4434166666666666,
+   "example_start": 2.6868333333333334,
+   "example_duration": 3.342625
+  },
+  {
+   "id": "word02",
+   "word": "奴",
+   "start": 6.7,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0771666666666666,
+   "example_start": 1.9543333333333335,
+   "example_duration": 3.247333333333333
+  },
+  {
+   "id": "word03",
+   "word": "薬効",
+   "start": 12.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.279375,
+   "example_start": 2.35875,
+   "example_duration": 1.868625
+  },
+  {
+   "id": "word04",
+   "word": "奴豆腐",
+   "start": 18.066666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5972916666666668,
+   "example_start": 2.9945833333333334,
+   "example_duration": 1.567625
+  },
+  {
+   "id": "word05",
+   "word": "窶す",
+   "start": 23.566666666666666,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2890416666666666,
+   "example_start": 2.3780833333333335,
+   "example_duration": 3.215125
+  },
+  {
+   "id": "word06",
+   "word": "八つ",
+   "start": 29.833333333333332,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2009583333333333,
+   "example_start": 2.2019166666666665,
+   "example_duration": 2.8525416666666668
+  },
+  {
+   "id": "word07",
+   "word": "やっつける",
+   "start": 35.56666666666666,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.301625,
+   "example_start": 2.4032500000000003,
+   "example_duration": 3.4470833333333335
+  },
+  {
+   "id": "word08",
+   "word": "やって来る",
+   "start": 42.099999999999994,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3517916666666667,
+   "example_start": 2.5035833333333337,
+   "example_duration": 1.8297916666666667
+  },
+  {
+   "id": "word09",
+   "word": "やっと",
+   "start": 47.599999999999994,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.280625,
+   "example_start": 2.36125,
+   "example_duration": 3.745041666666667
+  },
+  {
+   "id": "word10",
+   "word": "奴ら",
+   "start": 54.36666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1994166666666666,
+   "example_start": 2.1988333333333334,
+   "example_duration": 2.5962916666666667
+  },
+  {
+   "id": "word11",
+   "word": "窶れる",
+   "start": 59.86666666666666,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3397916666666667,
+   "example_start": 2.4795833333333337,
+   "example_duration": 2.3995
+  },
+  {
+   "id": "word12",
+   "word": "宿",
+   "start": 65.39999999999999,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1550833333333332,
+   "example_start": 2.1101666666666667,
+   "example_duration": 3.473125
+  },
+  {
+   "id": "word13",
+   "word": "雇う",
+   "start": 71.63333333333333,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3307916666666666,
+   "example_start": 2.4615833333333335,
+   "example_duration": 3.818875
+  },
+  {
+   "id": "word14",
+   "word": "野党",
+   "start": 78.56666666666666,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3307916666666666,
+   "example_start": 2.4615833333333335,
+   "example_duration": 2.922083333333333
+  },
+  {
+   "id": "word15",
+   "word": "宿す",
+   "start": 84.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2749583333333334,
+   "example_start": 2.3499166666666667,
+   "example_duration": 2.129208333333333
+  },
+  {
+   "id": "word16",
+   "word": "宿賃",
+   "start": 90.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3073333333333332,
+   "example_start": 2.4146666666666667,
+   "example_duration": 2.278875
+  },
+  {
+   "id": "word17",
+   "word": "宿屋",
+   "start": 95.63333333333333,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.2021666666666666,
+   "example_start": 2.2043333333333335,
+   "example_duration": 4.1445
+  },
+  {
+   "id": "word18",
+   "word": "宿る",
+   "start": 102.63333333333333,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.1950833333333333,
+   "example_start": 2.190166666666667,
+   "example_duration": 4.056958333333333
+  },
+  {
+   "id": "word19",
+   "word": "柳",
+   "start": 109.53333333333333,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2251666666666667,
+   "example_start": 2.2503333333333333,
+   "example_duration": 3.6058333333333334
+  },
+  {
+   "id": "word20",
+   "word": "柳腰",
+   "start": 116.06666666666666,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5530833333333334,
+   "example_start": 2.906166666666667,
+   "example_duration": 3.5095833333333335
+  },
+  {
+   "id": "word21",
+   "word": "脂",
+   "start": 123.13333333333333,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0783333333333334,
+   "example_start": 1.9566666666666666,
+   "example_duration": 3.2243333333333335
+  },
+  {
+   "id": "word22",
+   "word": "家主",
+   "start": 128.96666666666667,
+   "duration": 7.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.24475,
+   "example_start": 2.2895,
+   "example_duration": 4.9255
+  },
+  {
+   "id": "word23",
+   "word": "屋根",
+   "start": 136.83333333333334,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1639583333333334,
+   "example_start": 2.1279166666666667,
+   "example_duration": 4.358208333333334
+  },
+  {
+   "id": "word24",
+   "word": "やばい",
+   "start": 144.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.177875,
+   "example_start": 2.15575,
+   "example_duration": 2.375958333333333
+  },
+  {
+   "id": "word25",
+   "word": "矢張り",
+   "start": 149.5,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.0630416666666667,
+   "example_start": 1.9260833333333331,
+   "example_duration": 3.9135
+  },
+  {
+   "id": "word26",
+   "word": "夜半",
+   "start": 156.0,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.35475,
+   "example_start": 2.5095,
+   "example_duration": 3.56625
+  },
+  {
+   "id": "word27",
+   "word": "野蛮",
+   "start": 162.73333333333332,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0752083333333333,
+   "example_start": 1.950416666666667,
+   "example_duration": 3.5049166666666665
+  },
+  {
+   "id": "word28",
+   "word": "野卑",
+   "start": 168.86666666666665,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.2091666666666667,
+   "example_start": 2.2183333333333333,
+   "example_duration": 3.4122083333333335
+  },
+  {
+   "id": "word29",
+   "word": "藪",
+   "start": 175.16666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1210833333333334,
+   "example_start": 2.0421666666666667,
+   "example_duration": 1.8640416666666666
+  },
+  {
+   "id": "word30",
+   "word": "藪医者",
+   "start": 180.66666666666666,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3604583333333333,
+   "example_start": 2.520916666666667,
+   "example_duration": 2.3501666666666665
+  }
+ ]
+}

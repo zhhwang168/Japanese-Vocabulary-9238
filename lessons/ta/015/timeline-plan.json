@@ -1,0 +1,305 @@
+{
+ "duration": 184.2,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "杖",
+   "start": 0,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.1194166666666667,
+   "example_start": 2.0388333333333333,
+   "example_duration": 4.189583333333333
+  },
+  {
+   "id": "word02",
+   "word": "使う",
+   "start": 6.9,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.6370416666666667
+  },
+  {
+   "id": "word03",
+   "word": "使える",
+   "start": 13.233333333333334,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2442083333333334,
+   "example_start": 2.2884166666666665,
+   "example_duration": 3.970666666666667
+  },
+  {
+   "id": "word04",
+   "word": "仕える",
+   "start": 20.166666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2442083333333334,
+   "example_start": 2.2884166666666665,
+   "example_duration": 1.2259166666666668
+  },
+  {
+   "id": "word05",
+   "word": "支える",
+   "start": 25.666666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2442083333333334,
+   "example_start": 2.2884166666666665,
+   "example_duration": 1.6010833333333334
+  },
+  {
+   "id": "word06",
+   "word": "司る，掌る",
+   "start": 31.166666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4106666666666667,
+   "example_start": 2.6213333333333337,
+   "example_duration": 1.3509583333333333
+  },
+  {
+   "id": "word07",
+   "word": "尽かす",
+   "start": 36.66666666666667,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1536666666666666,
+   "example_start": 2.1073333333333335,
+   "example_duration": 4.676166666666667
+  },
+  {
+   "id": "word08",
+   "word": "束の間",
+   "start": 44.13333333333334,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3583749999999999,
+   "example_start": 2.51675,
+   "example_duration": 2.3882916666666665
+  },
+  {
+   "id": "word09",
+   "word": "捕まえる",
+   "start": 49.7,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.3875416666666667,
+   "example_start": 2.575083333333333,
+   "example_duration": 3.9657916666666666
+  },
+  {
+   "id": "word10",
+   "word": "捕まる",
+   "start": 56.900000000000006,
+   "duration": 8.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2809583333333334,
+   "example_start": 2.361916666666667,
+   "example_duration": 5.436458333333333
+  },
+  {
+   "id": "word11",
+   "word": "掴む",
+   "start": 65.36666666666667,
+   "duration": 7.8,
+   "word_first": 0.3,
+   "word_second": 1.1864999999999999,
+   "example_start": 2.173,
+   "example_duration": 4.961
+  },
+  {
+   "id": "word12",
+   "word": "疲れる",
+   "start": 73.16666666666667,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.244125,
+   "example_start": 2.28825,
+   "example_duration": 3.586625
+  },
+  {
+   "id": "word13",
+   "word": "月",
+   "start": 79.7,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.0075,
+   "example_start": 1.815,
+   "example_duration": 3.517
+  },
+  {
+   "id": "word14",
+   "word": "次",
+   "start": 85.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0026666666666666,
+   "example_start": 1.8053333333333335,
+   "example_duration": 1.390875
+  },
+  {
+   "id": "word15",
+   "word": "付き合う",
+   "start": 91.2,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2385833333333334,
+   "example_start": 2.2771666666666666,
+   "example_duration": 2.900166666666667
+  },
+  {
+   "id": "word16",
+   "word": "突き当たる",
+   "start": 97.03333333333333,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.4740833333333334,
+   "example_start": 2.7481666666666666,
+   "example_duration": 3.591833333333333
+  },
+  {
+   "id": "word17",
+   "word": "付き添う",
+   "start": 104.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4063333333333332,
+   "example_start": 2.6126666666666667,
+   "example_duration": 2.20075
+  },
+  {
+   "id": "word18",
+   "word": "突き出す",
+   "start": 109.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.28975,
+   "example_start": 2.3795,
+   "example_duration": 1.633875
+  },
+  {
+   "id": "word19",
+   "word": "突き付ける",
+   "start": 115.03333333333333,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.304125,
+   "example_start": 2.4082500000000002,
+   "example_duration": 2.5296666666666665
+  },
+  {
+   "id": "word20",
+   "word": "月並み",
+   "start": 120.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2385833333333334,
+   "example_start": 2.2771666666666666,
+   "example_duration": 1.1532083333333334
+  },
+  {
+   "id": "word21",
+   "word": "月日",
+   "start": 126.13333333333333,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.238,
+   "example_start": 2.276,
+   "example_duration": 3.0395833333333333
+  },
+  {
+   "id": "word22",
+   "word": "尽きる",
+   "start": 132.1,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0985416666666667,
+   "example_start": 1.9970833333333333,
+   "example_duration": 3.516875
+  },
+  {
+   "id": "word23",
+   "word": "付く",
+   "start": 138.26666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.98875,
+   "example_start": 1.7774999999999999,
+   "example_duration": 2.9479166666666665
+  },
+  {
+   "id": "word24",
+   "word": "突く，衝く",
+   "start": 143.76666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.98875,
+   "example_start": 1.7774999999999999,
+   "example_duration": 2.440916666666667
+  },
+  {
+   "id": "word25",
+   "word": "点く",
+   "start": 149.26666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.98875,
+   "example_start": 1.7774999999999999,
+   "example_duration": 2.5475416666666666
+  },
+  {
+   "id": "word26",
+   "word": "就く",
+   "start": 154.76666666666665,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 0.98875,
+   "example_start": 1.7774999999999999,
+   "example_duration": 4.51875
+  },
+  {
+   "id": "word27",
+   "word": "着く",
+   "start": 161.73333333333332,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 0.98875,
+   "example_start": 1.7774999999999999,
+   "example_duration": 3.5320833333333335
+  },
+  {
+   "id": "word28",
+   "word": "搗く",
+   "start": 167.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.98875,
+   "example_start": 1.7774999999999999,
+   "example_duration": 2.7280416666666665
+  },
+  {
+   "id": "word29",
+   "word": "接ぐ",
+   "start": 173.2,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0928333333333333,
+   "example_start": 1.9856666666666665,
+   "example_duration": 2.1389583333333335
+  },
+  {
+   "id": "word30",
+   "word": "継ぐ",
+   "start": 178.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0928333333333333,
+   "example_start": 1.9856666666666665,
+   "example_duration": 1.1987916666666667
+  }
+ ]
+}

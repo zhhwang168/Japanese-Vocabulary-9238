@@ -1,0 +1,305 @@
+{
+ "duration": 188.26666666666665,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "行き当たる",
+   "start": 0,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3977083333333333,
+   "example_start": 2.5954166666666665,
+   "example_duration": 3.4713333333333334
+  },
+  {
+   "id": "word02",
+   "word": "雪国",
+   "start": 6.733333333333333,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.314,
+   "example_start": 2.4280000000000004,
+   "example_duration": 3.1390833333333332
+  },
+  {
+   "id": "word03",
+   "word": "行き先",
+   "start": 12.966666666666667,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3862083333333333,
+   "example_start": 2.572416666666667,
+   "example_duration": 2.786125
+  },
+  {
+   "id": "word04",
+   "word": "雪だるま",
+   "start": 19.0,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4350416666666665,
+   "example_start": 2.6700833333333334,
+   "example_duration": 3.80075
+  },
+  {
+   "id": "word05",
+   "word": "雪解け",
+   "start": 26.133333333333333,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4295416666666667,
+   "example_start": 2.6590833333333337,
+   "example_duration": 3.4934583333333333
+  },
+  {
+   "id": "word06",
+   "word": "行き届く",
+   "start": 32.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3919166666666667,
+   "example_start": 2.583833333333333,
+   "example_duration": 1.4258333333333333
+  },
+  {
+   "id": "word07",
+   "word": "行き悩む",
+   "start": 38.46666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.519125,
+   "example_start": 2.83825,
+   "example_duration": 2.8015
+  },
+  {
+   "id": "word08",
+   "word": "行く",
+   "start": 44.766666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2057916666666666,
+   "example_start": 2.2115833333333335,
+   "example_duration": 2.3454166666666665
+  },
+  {
+   "id": "word09",
+   "word": "逝く",
+   "start": 50.266666666666666,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2057916666666666,
+   "example_start": 2.2115833333333335,
+   "example_duration": 3.858375
+  },
+  {
+   "id": "word10",
+   "word": "行方",
+   "start": 57.0,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3061666666666667,
+   "example_start": 2.412333333333333,
+   "example_duration": 3.886625
+  },
+  {
+   "id": "word11",
+   "word": "行く先",
+   "start": 63.96666666666667,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4773749999999999,
+   "example_start": 2.75475,
+   "example_duration": 2.44875
+  },
+  {
+   "id": "word12",
+   "word": "湯気",
+   "start": 69.83333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1592916666666666,
+   "example_start": 2.1185833333333335,
+   "example_duration": 2.0702083333333334
+  },
+  {
+   "id": "word13",
+   "word": "輸血",
+   "start": 75.33333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2567916666666668,
+   "example_start": 2.3135833333333333,
+   "example_duration": 2.0745416666666667
+  },
+  {
+   "id": "word14",
+   "word": "輸出",
+   "start": 80.83333333333333,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3203333333333334,
+   "example_start": 2.4406666666666665,
+   "example_duration": 3.364333333333333
+  },
+  {
+   "id": "word15",
+   "word": "柚子",
+   "start": 87.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0526666666666666,
+   "example_start": 1.9053333333333335,
+   "example_duration": 2.728666666666667
+  },
+  {
+   "id": "word16",
+   "word": "濯ぐ",
+   "start": 92.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.258375,
+   "example_start": 2.31675,
+   "example_duration": 1.1360833333333333
+  },
+  {
+   "id": "word17",
+   "word": "揺すぶる",
+   "start": 98.3,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4537083333333334,
+   "example_start": 2.7074166666666666,
+   "example_duration": 2.1552083333333334
+  },
+  {
+   "id": "word18",
+   "word": "強請",
+   "start": 103.83333333333333,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.28825,
+   "example_start": 2.3765,
+   "example_duration": 2.565375
+  },
+  {
+   "id": "word19",
+   "word": "譲る",
+   "start": 109.43333333333332,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.302125,
+   "example_start": 2.40425,
+   "example_duration": 4.1595
+  },
+  {
+   "id": "word20",
+   "word": "輸送",
+   "start": 116.66666666666666,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3754166666666667,
+   "example_start": 2.5508333333333337,
+   "example_duration": 4.25875
+  },
+  {
+   "id": "word21",
+   "word": "豊か",
+   "start": 124.13333333333333,
+   "duration": 7.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3247083333333334,
+   "example_start": 2.4494166666666666,
+   "example_duration": 4.608083333333333
+  },
+  {
+   "id": "word22",
+   "word": "委ねる",
+   "start": 131.86666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.31875,
+   "example_start": 2.4375000000000004,
+   "example_duration": 1.7761666666666667
+  },
+  {
+   "id": "word23",
+   "word": "油断",
+   "start": 137.36666666666665,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.1932083333333334,
+   "example_start": 2.1864166666666667,
+   "example_duration": 3.553
+  },
+  {
+   "id": "word24",
+   "word": "癒着",
+   "start": 143.76666666666665,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.18975,
+   "example_start": 2.1795,
+   "example_duration": 4.005125
+  },
+  {
+   "id": "word25",
+   "word": "ゆっくり",
+   "start": 150.63333333333333,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3065416666666667,
+   "example_start": 2.4130833333333332,
+   "example_duration": 3.150708333333333
+  },
+  {
+   "id": "word26",
+   "word": "ゆったり",
+   "start": 156.86666666666665,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.30125,
+   "example_start": 2.4025000000000003,
+   "example_duration": 3.5252916666666665
+  },
+  {
+   "id": "word27",
+   "word": "茹でる",
+   "start": 163.46666666666664,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.3099583333333333,
+   "example_start": 2.419916666666667,
+   "example_duration": 3.507375
+  },
+  {
+   "id": "word28",
+   "word": "ゆとり",
+   "start": 170.06666666666663,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2072083333333332,
+   "example_start": 2.2144166666666667,
+   "example_duration": 2.9512916666666666
+  },
+  {
+   "id": "word29",
+   "word": "輸入",
+   "start": 175.89999999999998,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.44075,
+   "example_start": 2.6815,
+   "example_duration": 3.529166666666667
+  },
+  {
+   "id": "word30",
+   "word": "湯飲み",
+   "start": 182.76666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.23375,
+   "example_start": 2.2675,
+   "example_duration": 2.2053333333333334
+  }
+ ]
+}

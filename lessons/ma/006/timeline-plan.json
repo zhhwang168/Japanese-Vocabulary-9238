@@ -1,0 +1,305 @@
+{
+ "duration": 180.33333333333334,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "俎板",
+   "start": 0,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5856666666666668,
+   "example_start": 2.9713333333333334,
+   "example_duration": 2.926875
+  },
+  {
+   "id": "word02",
+   "word": "眼",
+   "start": 6.566666666666666,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 2.983625
+  },
+  {
+   "id": "word03",
+   "word": "眼差し",
+   "start": 12.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3387499999999999,
+   "example_start": 2.4775,
+   "example_duration": 1.4957083333333334
+  },
+  {
+   "id": "word04",
+   "word": "真夏",
+   "start": 18.066666666666666,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.1513333333333333,
+   "example_start": 2.102666666666667,
+   "example_duration": 2.8264583333333335
+  },
+  {
+   "id": "word05",
+   "word": "学ぶ",
+   "start": 23.666666666666664,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.771916666666667
+  },
+  {
+   "id": "word06",
+   "word": "愛娘",
+   "start": 30.133333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.4730416666666666,
+   "example_start": 2.7460833333333334,
+   "example_duration": 2.8738333333333332
+  },
+  {
+   "id": "word07",
+   "word": "間に合う",
+   "start": 36.43333333333333,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3385833333333332,
+   "example_start": 2.4771666666666667,
+   "example_duration": 3.530125
+  },
+  {
+   "id": "word08",
+   "word": "免れる",
+   "start": 43.099999999999994,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.482625,
+   "example_start": 2.7652500000000004,
+   "example_duration": 1.2235416666666667
+  },
+  {
+   "id": "word09",
+   "word": "間抜け",
+   "start": 48.599999999999994,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.560583333333334
+  },
+  {
+   "id": "word10",
+   "word": "真似",
+   "start": 55.83333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.0588333333333333,
+   "example_start": 1.9176666666666669,
+   "example_duration": 3.516208333333333
+  },
+  {
+   "id": "word11",
+   "word": "招く",
+   "start": 61.93333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.15175,
+   "example_start": 2.1035,
+   "example_duration": 2.48
+  },
+  {
+   "id": "word12",
+   "word": "真似る",
+   "start": 67.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0746666666666667,
+   "example_start": 1.9493333333333331,
+   "example_duration": 2.6915416666666667
+  },
+  {
+   "id": "word13",
+   "word": "目の当たり",
+   "start": 72.93333333333334,
+   "duration": 7.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.319,
+   "example_start": 2.438,
+   "example_duration": 4.739083333333333
+  },
+  {
+   "id": "word14",
+   "word": "瞬き",
+   "start": 80.76666666666667,
+   "duration": 7.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.6077083333333333,
+   "example_start": 3.0154166666666664,
+   "example_duration": 4.245291666666667
+  },
+  {
+   "id": "word15",
+   "word": "目映い，眩い",
+   "start": 88.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4099166666666667,
+   "example_start": 2.6198333333333337,
+   "example_duration": 1.8728333333333333
+  },
+  {
+   "id": "word16",
+   "word": "疎ら",
+   "start": 94.2,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2140833333333334,
+   "example_start": 2.2281666666666666,
+   "example_duration": 1.9730833333333333
+  },
+  {
+   "id": "word17",
+   "word": "麻痺",
+   "start": 99.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.95,
+   "example_start": 1.7000000000000002,
+   "example_duration": 1.0674166666666667
+  },
+  {
+   "id": "word18",
+   "word": "間引く",
+   "start": 105.2,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3895,
+   "example_start": 2.579,
+   "example_duration": 1.969
+  },
+  {
+   "id": "word19",
+   "word": "眩しい",
+   "start": 110.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4280833333333334,
+   "example_start": 2.656166666666667,
+   "example_duration": 1.8919166666666667
+  },
+  {
+   "id": "word20",
+   "word": "瞼",
+   "start": 116.2,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.26725,
+   "example_start": 2.3345000000000002,
+   "example_duration": 3.230958333333333
+  },
+  {
+   "id": "word21",
+   "word": "真冬",
+   "start": 122.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.160625,
+   "example_start": 2.12125,
+   "example_duration": 2.21175
+  },
+  {
+   "id": "word22",
+   "word": "魔法",
+   "start": 127.93333333333334,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1871666666666667,
+   "example_start": 2.1743333333333332,
+   "example_duration": 2.877875
+  },
+  {
+   "id": "word23",
+   "word": "幻",
+   "start": 133.66666666666666,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2929583333333334,
+   "example_start": 2.385916666666667,
+   "example_duration": 2.47375
+  },
+  {
+   "id": "word24",
+   "word": "まま",
+   "start": 139.2,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0827499999999999,
+   "example_start": 1.9655,
+   "example_duration": 4.219083333333334
+  },
+  {
+   "id": "word25",
+   "word": "まま親",
+   "start": 146.06666666666666,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.553,
+   "example_start": 2.906,
+   "example_duration": 2.4377916666666666
+  },
+  {
+   "id": "word26",
+   "word": "継子",
+   "start": 152.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.006125,
+   "example_start": 1.8122500000000001,
+   "example_duration": 2.6500833333333333
+  },
+  {
+   "id": "word27",
+   "word": "塗れ",
+   "start": 157.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.8887916666666666
+  },
+  {
+   "id": "word28",
+   "word": "塗れる",
+   "start": 163.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3392916666666665,
+   "example_start": 2.4785833333333334,
+   "example_duration": 1.81475
+  },
+  {
+   "id": "word29",
+   "word": "豆",
+   "start": 168.56666666666666,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0650833333333334,
+   "example_start": 1.9301666666666666,
+   "example_duration": 3.6534583333333335
+  },
+  {
+   "id": "word30",
+   "word": "忠実",
+   "start": 174.83333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0650833333333334,
+   "example_start": 1.9301666666666666,
+   "example_duration": 2.5845833333333332
+  }
+ ]
+}

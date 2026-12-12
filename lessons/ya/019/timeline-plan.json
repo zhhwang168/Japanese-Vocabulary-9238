@@ -1,0 +1,225 @@
+{
+ "duration": 135.63333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "寄る",
+   "start": 0,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.1924583333333334,
+   "example_start": 2.1849166666666666,
+   "example_duration": 3.4499166666666667
+  },
+  {
+   "id": "word02",
+   "word": "夜",
+   "start": 6.3,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1924583333333334,
+   "example_start": 2.1849166666666666,
+   "example_duration": 3.3674166666666667
+  },
+  {
+   "id": "word03",
+   "word": "よれよれ",
+   "start": 12.533333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.458875,
+   "example_start": 2.71775,
+   "example_duration": 2.0475833333333333
+  },
+  {
+   "id": "word04",
+   "word": "鎧",
+   "start": 18.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2414583333333333,
+   "example_start": 2.2829166666666665,
+   "example_duration": 2.35075
+  },
+  {
+   "id": "word05",
+   "word": "蹌踉ける",
+   "start": 23.53333333333333,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4080833333333334,
+   "example_start": 2.616166666666667,
+   "example_duration": 2.257
+  },
+  {
+   "id": "word06",
+   "word": "喜ばしい",
+   "start": 29.066666666666663,
+   "duration": 8.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6805,
+   "example_start": 3.161,
+   "example_duration": 4.9234583333333335
+  },
+  {
+   "id": "word07",
+   "word": "喜び",
+   "start": 37.83333333333333,
+   "duration": 7.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2702916666666666,
+   "example_start": 2.3405833333333335,
+   "example_duration": 4.763958333333333
+  },
+  {
+   "id": "word08",
+   "word": "喜ぶ",
+   "start": 45.599999999999994,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4552916666666667,
+   "example_start": 2.7105833333333336,
+   "example_duration": 3.5825
+  },
+  {
+   "id": "word09",
+   "word": "宜しい",
+   "start": 52.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.370375,
+   "example_start": 2.54075,
+   "example_duration": 1.8682083333333332
+  },
+  {
+   "id": "word10",
+   "word": "宜しく",
+   "start": 58.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2924166666666665,
+   "example_start": 2.3848333333333334,
+   "example_duration": 1.7715
+  },
+  {
+   "id": "word11",
+   "word": "万",
+   "start": 63.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.20375,
+   "example_start": 2.2075,
+   "example_duration": 2.4065833333333333
+  },
+  {
+   "id": "word12",
+   "word": "よろめく",
+   "start": 69.06666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.3675416666666667,
+   "example_start": 2.5350833333333336,
+   "example_duration": 2.9967083333333333
+  },
+  {
+   "id": "word13",
+   "word": "輿論",
+   "start": 75.26666666666667,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1154166666666667,
+   "example_start": 2.0308333333333333,
+   "example_duration": 3.4318333333333335
+  },
+  {
+   "id": "word14",
+   "word": "弱い",
+   "start": 81.4,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2117499999999999,
+   "example_start": 2.2235,
+   "example_duration": 3.0471666666666666
+  },
+  {
+   "id": "word15",
+   "word": "弱気",
+   "start": 87.33333333333334,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.236875,
+   "example_start": 2.27375,
+   "example_duration": 2.8317083333333333
+  },
+  {
+   "id": "word16",
+   "word": "弱腰",
+   "start": 93.10000000000001,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.4547083333333333,
+   "example_start": 2.709416666666667,
+   "example_duration": 3.3101666666666665
+  },
+  {
+   "id": "word17",
+   "word": "世渡り",
+   "start": 99.80000000000001,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4145833333333333,
+   "example_start": 2.629166666666667,
+   "example_duration": 2.4842916666666666
+  },
+  {
+   "id": "word18",
+   "word": "弱音",
+   "start": 105.56666666666668,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.3564583333333333,
+   "example_start": 2.512916666666667,
+   "example_duration": 3.4055416666666667
+  },
+  {
+   "id": "word19",
+   "word": "弱み",
+   "start": 112.16666666666667,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.171625,
+   "example_start": 2.14325,
+   "example_duration": 2.7962083333333334
+  },
+  {
+   "id": "word20",
+   "word": "弱める",
+   "start": 117.76666666666667,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4201666666666666,
+   "example_start": 2.6403333333333334,
+   "example_duration": 2.6325416666666666
+  },
+  {
+   "id": "word21",
+   "word": "弱弱しい",
+   "start": 123.7,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.7610416666666666,
+   "example_start": 3.322083333333333,
+   "example_duration": 2.4382916666666667
+  },
+  {
+   "id": "word22",
+   "word": "弱る",
+   "start": 130.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2127916666666667,
+   "example_start": 2.2255833333333332,
+   "example_duration": 1.9843333333333333
+  }
+ ]
+}

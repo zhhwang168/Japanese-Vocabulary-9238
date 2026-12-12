@@ -1,0 +1,305 @@
+{
+ "duration": 189.4666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "はきはき",
+   "start": 0,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.59,
+   "example_start": 2.98,
+   "example_duration": 2.110708333333333
+  },
+  {
+   "id": "word02",
+   "word": "波及",
+   "start": 5.766666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.271875,
+   "example_start": 2.34375,
+   "example_duration": 2.2098333333333335
+  },
+  {
+   "id": "word03",
+   "word": "破局",
+   "start": 11.266666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.516
+  },
+  {
+   "id": "word04",
+   "word": "歯切れ",
+   "start": 17.466666666666665,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.59,
+   "example_start": 2.98,
+   "example_duration": 2.3508333333333336
+  },
+  {
+   "id": "word05",
+   "word": "穿く，履く",
+   "start": 23.466666666666665,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2463333333333333,
+   "example_start": 2.292666666666667,
+   "example_duration": 3.6903333333333332
+  },
+  {
+   "id": "word06",
+   "word": "佩く",
+   "start": 30.099999999999998,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2463333333333333,
+   "example_start": 2.292666666666667,
+   "example_duration": 2.495125
+  },
+  {
+   "id": "word07",
+   "word": "掃く",
+   "start": 35.599999999999994,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2463333333333333,
+   "example_start": 2.292666666666667,
+   "example_duration": 2.678625
+  },
+  {
+   "id": "word08",
+   "word": "吐く",
+   "start": 41.23333333333333,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2463333333333333,
+   "example_start": 2.292666666666667,
+   "example_duration": 3.904541666666667
+  },
+  {
+   "id": "word09",
+   "word": "剥ぐ",
+   "start": 48.099999999999994,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.0810833333333334
+  },
+  {
+   "id": "word10",
+   "word": "博愛",
+   "start": 53.599999999999994,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4133333333333333,
+   "example_start": 2.6266666666666665,
+   "example_duration": 2.6485833333333333
+  },
+  {
+   "id": "word11",
+   "word": "白衣",
+   "start": 59.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2959583333333333,
+   "example_start": 2.3919166666666665,
+   "example_duration": 2.386083333333333
+  },
+  {
+   "id": "word12",
+   "word": "迫害",
+   "start": 65.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3238333333333334,
+   "example_start": 2.447666666666667,
+   "example_duration": 1.67625
+  },
+  {
+   "id": "word13",
+   "word": "博学",
+   "start": 70.53333333333333,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4184583333333334,
+   "example_start": 2.6369166666666666,
+   "example_duration": 3.4312916666666666
+  },
+  {
+   "id": "word14",
+   "word": "育む",
+   "start": 77.26666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.368625,
+   "example_start": 2.5372500000000002,
+   "example_duration": 1.5143333333333333
+  },
+  {
+   "id": "word15",
+   "word": "博士",
+   "start": 82.76666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.2678333333333334,
+   "example_start": 2.3356666666666666,
+   "example_duration": 3.2945416666666665
+  },
+  {
+   "id": "word16",
+   "word": "白紙",
+   "start": 89.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2678333333333334,
+   "example_start": 2.3356666666666666,
+   "example_duration": 2.0820833333333333
+  },
+  {
+   "id": "word17",
+   "word": "白日",
+   "start": 94.56666666666666,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4035,
+   "example_start": 2.607,
+   "example_duration": 3.2967916666666666
+  },
+  {
+   "id": "word18",
+   "word": "拍手",
+   "start": 101.13333333333333,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2699583333333333,
+   "example_start": 2.339916666666667,
+   "example_duration": 3.4047083333333332
+  },
+  {
+   "id": "word19",
+   "word": "白書",
+   "start": 107.53333333333333,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.3332916666666668,
+   "example_start": 2.466583333333334,
+   "example_duration": 3.25325
+  },
+  {
+   "id": "word20",
+   "word": "白状",
+   "start": 113.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4670416666666666,
+   "example_start": 2.7340833333333334,
+   "example_duration": 1.45175
+  },
+  {
+   "id": "word21",
+   "word": "薄情",
+   "start": 119.43333333333334,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4670416666666666,
+   "example_start": 2.7340833333333334,
+   "example_duration": 3.2449583333333334
+  },
+  {
+   "id": "word22",
+   "word": "博する",
+   "start": 126.06666666666668,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2809166666666667,
+   "example_start": 2.3618333333333337,
+   "example_duration": 2.496375
+  },
+  {
+   "id": "word23",
+   "word": "莫大",
+   "start": 131.60000000000002,
+   "duration": 7.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1959583333333332,
+   "example_start": 2.1919166666666667,
+   "example_duration": 4.903791666666667
+  },
+  {
+   "id": "word24",
+   "word": "爆弾",
+   "start": 139.3666666666667,
+   "duration": 8.166666666666666,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 5.481041666666667
+  },
+  {
+   "id": "word25",
+   "word": "博打",
+   "start": 147.53333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2260833333333334,
+   "example_start": 2.2521666666666667,
+   "example_duration": 2.4217916666666666
+  },
+  {
+   "id": "word26",
+   "word": "爆竹",
+   "start": 153.03333333333336,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.319375,
+   "example_start": 2.43875,
+   "example_duration": 3.4552916666666667
+  },
+  {
+   "id": "word27",
+   "word": "伯仲",
+   "start": 159.60000000000002,
+   "duration": 7.8,
+   "word_first": 0.3,
+   "word_second": 1.3845,
+   "example_start": 2.5690000000000004,
+   "example_duration": 4.58075
+  },
+  {
+   "id": "word28",
+   "word": "白鳥",
+   "start": 167.40000000000003,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 3.0760833333333335
+  },
+  {
+   "id": "word29",
+   "word": "爆発",
+   "start": 173.80000000000004,
+   "duration": 9.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5622500000000001,
+   "example_start": 2.9245000000000005,
+   "example_duration": 5.481041666666667
+  },
+  {
+   "id": "word30",
+   "word": "幕府",
+   "start": 182.8666666666667,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2035833333333332,
+   "example_start": 2.2071666666666667,
+   "example_duration": 3.7399583333333335
+  }
+ ]
+}

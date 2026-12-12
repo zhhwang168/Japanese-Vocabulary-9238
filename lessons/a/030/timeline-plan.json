@@ -1,0 +1,305 @@
+{
+ "duration": 191.63333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "雄",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0839583333333334,
+   "example_start": 1.9679166666666665,
+   "example_duration": 2.4139583333333334
+  },
+  {
+   "id": "word02",
+   "word": "お世辞",
+   "start": 5.5,
+   "duration": 9.666666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1591666666666667,
+   "example_start": 2.118333333333333,
+   "example_duration": 6.885125
+  },
+  {
+   "id": "word03",
+   "word": "汚染",
+   "start": 15.166666666666666,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.085,
+   "example_start": 1.9700000000000002,
+   "example_duration": 4.116208333333334
+  },
+  {
+   "id": "word04",
+   "word": "遅い",
+   "start": 21.933333333333334,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1851666666666667,
+   "example_start": 2.1703333333333332,
+   "example_duration": 3.5320833333333335
+  },
+  {
+   "id": "word05",
+   "word": "襲う",
+   "start": 28.3,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1948333333333334,
+   "example_start": 2.1896666666666667,
+   "example_duration": 3.4910833333333335
+  },
+  {
+   "id": "word06",
+   "word": "恐れ入る",
+   "start": 34.63333333333333,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.301625,
+   "example_start": 2.4032500000000003,
+   "example_duration": 3.294
+  },
+  {
+   "id": "word07",
+   "word": "恐れる",
+   "start": 41.0,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.2435833333333333,
+   "example_start": 2.287166666666667,
+   "example_duration": 3.7544166666666667
+  },
+  {
+   "id": "word08",
+   "word": "恐ろしい",
+   "start": 47.7,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4934166666666666,
+   "example_start": 2.7868333333333335,
+   "example_duration": 3.7267916666666667
+  },
+  {
+   "id": "word09",
+   "word": "教わる",
+   "start": 54.86666666666667,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2236666666666667,
+   "example_start": 2.247333333333333,
+   "example_duration": 3.7171666666666665
+  },
+  {
+   "id": "word10",
+   "word": "煽てる",
+   "start": 61.5,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2435,
+   "example_start": 2.287,
+   "example_duration": 2.722875
+  },
+  {
+   "id": "word11",
+   "word": "穏やか",
+   "start": 67.16666666666667,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.295625,
+   "example_start": 2.39125,
+   "example_duration": 4.045083333333333
+  },
+  {
+   "id": "word12",
+   "word": "陥る",
+   "start": 74.26666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2368333333333332,
+   "example_start": 2.2736666666666667,
+   "example_duration": 1.8847083333333334
+  },
+  {
+   "id": "word13",
+   "word": "落ち込む",
+   "start": 79.76666666666667,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.2599583333333333,
+   "example_start": 2.319916666666667,
+   "example_duration": 3.91
+  },
+  {
+   "id": "word14",
+   "word": "落ち着く",
+   "start": 86.66666666666667,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2564583333333332,
+   "example_start": 2.3129166666666667,
+   "example_duration": 3.0821666666666667
+  },
+  {
+   "id": "word15",
+   "word": "落ち度",
+   "start": 92.73333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.6820833333333334
+  },
+  {
+   "id": "word16",
+   "word": "落ち目",
+   "start": 98.23333333333333,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.9107083333333335
+  },
+  {
+   "id": "word17",
+   "word": "お茶",
+   "start": 103.83333333333333,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1001666666666667,
+   "example_start": 2.0003333333333333,
+   "example_duration": 3.6025
+  },
+  {
+   "id": "word18",
+   "word": "落ちる",
+   "start": 110.1,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.2005
+  },
+  {
+   "id": "word19",
+   "word": "億劫",
+   "start": 116.0,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3262916666666666,
+   "example_start": 2.4525833333333336,
+   "example_duration": 3.7467916666666667
+  },
+  {
+   "id": "word20",
+   "word": "おっしゃる",
+   "start": 122.86666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1758333333333333,
+   "example_start": 2.151666666666667,
+   "example_duration": 2.6355
+  },
+  {
+   "id": "word21",
+   "word": "夫",
+   "start": 128.36666666666667,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2942916666666666,
+   "example_start": 2.3885833333333335,
+   "example_duration": 3.6185416666666668
+  },
+  {
+   "id": "word22",
+   "word": "音",
+   "start": 135.03333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.0479583333333333,
+   "example_start": 1.8959166666666665,
+   "example_duration": 3.5259583333333335
+  },
+  {
+   "id": "word23",
+   "word": "弟",
+   "start": 141.13333333333333,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2585416666666667,
+   "example_start": 2.317083333333333,
+   "example_duration": 4.475458333333333
+  },
+  {
+   "id": "word24",
+   "word": "おどおど",
+   "start": 148.6,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.272,
+   "example_start": 2.344,
+   "example_duration": 1.4042083333333333
+  },
+  {
+   "id": "word25",
+   "word": "脅かす",
+   "start": 154.1,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.5345416666666667
+  },
+  {
+   "id": "word26",
+   "word": "男",
+   "start": 159.6,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.401291666666667
+  },
+  {
+   "id": "word27",
+   "word": "陥れる",
+   "start": 165.83333333333331,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5100416666666667,
+   "example_start": 2.8200833333333333,
+   "example_duration": 2.290791666666667
+  },
+  {
+   "id": "word28",
+   "word": "落とす",
+   "start": 171.6,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1639583333333334,
+   "example_start": 2.1279166666666667,
+   "example_duration": 4.282541666666667
+  },
+  {
+   "id": "word29",
+   "word": "脅す",
+   "start": 178.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2748333333333333,
+   "example_start": 2.349666666666667,
+   "example_duration": 1.069125
+  },
+  {
+   "id": "word30",
+   "word": "訪れる",
+   "start": 184.16666666666666,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3185,
+   "example_start": 2.437,
+   "example_duration": 4.351875
+  }
+ ]
+}

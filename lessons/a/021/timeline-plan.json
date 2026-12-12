@@ -1,0 +1,305 @@
+{
+ "duration": 190.60000000000002,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "上",
+   "start": 0,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.0068333333333332,
+   "example_start": 1.8136666666666668,
+   "example_duration": 3.517
+  },
+  {
+   "id": "word02",
+   "word": "植え付ける",
+   "start": 6.0,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3425416666666667,
+   "example_start": 2.4850833333333333,
+   "example_duration": 3.2260416666666667
+  },
+  {
+   "id": "word03",
+   "word": "飢える",
+   "start": 12.366666666666667,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.964958333333333
+  },
+  {
+   "id": "word04",
+   "word": "植える",
+   "start": 18.033333333333335,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.004333333333333
+  },
+  {
+   "id": "word05",
+   "word": "魚",
+   "start": 24.733333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9279583333333333,
+   "example_start": 1.6559166666666667,
+   "example_duration": 2.76
+  },
+  {
+   "id": "word06",
+   "word": "伺う",
+   "start": 30.233333333333334,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1614166666666668,
+   "example_start": 2.1228333333333333,
+   "example_duration": 3.2692916666666667
+  },
+  {
+   "id": "word07",
+   "word": "窺う",
+   "start": 36.3,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1614166666666668,
+   "example_start": 2.1228333333333333,
+   "example_duration": 3.180875
+  },
+  {
+   "id": "word08",
+   "word": "浮かぶ",
+   "start": 42.266666666666666,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1444166666666666,
+   "example_start": 2.0888333333333335,
+   "example_duration": 3.7881666666666667
+  },
+  {
+   "id": "word09",
+   "word": "浮かべる",
+   "start": 48.8,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2320833333333334,
+   "example_start": 2.2641666666666667,
+   "example_duration": 3.0391666666666666
+  },
+  {
+   "id": "word10",
+   "word": "受かる",
+   "start": 54.766666666666666,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.18275,
+   "example_start": 2.1655,
+   "example_duration": 3.910791666666667
+  },
+  {
+   "id": "word11",
+   "word": "浮き上がる",
+   "start": 61.5,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3955833333333334,
+   "example_start": 2.5911666666666666,
+   "example_duration": 3.5656666666666665
+  },
+  {
+   "id": "word12",
+   "word": "浮き彫り",
+   "start": 68.33333333333333,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.2372083333333332,
+   "example_start": 2.2744166666666668,
+   "example_duration": 3.86675
+  },
+  {
+   "id": "word13",
+   "word": "浮き世",
+   "start": 75.13333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.28825,
+   "example_start": 2.3765,
+   "example_duration": 3.0717083333333335
+  },
+  {
+   "id": "word14",
+   "word": "浮く",
+   "start": 81.23333333333332,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.0137916666666666,
+   "example_start": 1.8275833333333331,
+   "example_duration": 4.295208333333333
+  },
+  {
+   "id": "word15",
+   "word": "受け入れる",
+   "start": 88.03333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 1.8042083333333334
+  },
+  {
+   "id": "word16",
+   "word": "承る",
+   "start": 93.53333333333332,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.6007916666666666,
+   "example_start": 3.001583333333333,
+   "example_duration": 3.7588333333333335
+  },
+  {
+   "id": "word17",
+   "word": "受け付ける",
+   "start": 100.96666666666665,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3684583333333333,
+   "example_start": 2.536916666666667,
+   "example_duration": 3.9587916666666665
+  },
+  {
+   "id": "word18",
+   "word": "受け取る",
+   "start": 108.13333333333333,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2385416666666667,
+   "example_start": 2.2770833333333336,
+   "example_duration": 3.7171666666666665
+  },
+  {
+   "id": "word19",
+   "word": "受け身",
+   "start": 114.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2471666666666668,
+   "example_start": 2.2943333333333333,
+   "example_duration": 2.4884583333333334
+  },
+  {
+   "id": "word20",
+   "word": "受ける",
+   "start": 120.3,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.2484583333333332,
+   "example_start": 2.2969166666666667,
+   "example_duration": 2.9305416666666666
+  },
+  {
+   "id": "word21",
+   "word": "動かす",
+   "start": 126.2,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3722916666666667,
+   "example_start": 2.544583333333333,
+   "example_duration": 4.130791666666667
+  },
+  {
+   "id": "word22",
+   "word": "動く",
+   "start": 133.53333333333333,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.396375,
+   "example_start": 2.59275,
+   "example_duration": 3.645958333333333
+  },
+  {
+   "id": "word23",
+   "word": "兎",
+   "start": 140.43333333333334,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2385833333333334,
+   "example_start": 2.2771666666666666,
+   "example_duration": 3.4518333333333335
+  },
+  {
+   "id": "word24",
+   "word": "胡散",
+   "start": 146.83333333333334,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.3011666666666666,
+   "example_start": 2.4023333333333334,
+   "example_duration": 3.7182916666666666
+  },
+  {
+   "id": "word25",
+   "word": "牛",
+   "start": 153.63333333333335,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1387916666666666,
+   "example_start": 2.0775833333333336,
+   "example_duration": 4.734541666666667
+  },
+  {
+   "id": "word26",
+   "word": "失う",
+   "start": 161.10000000000002,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.320375,
+   "example_start": 2.44075,
+   "example_duration": 3.2317916666666666
+  },
+  {
+   "id": "word27",
+   "word": "後ろ",
+   "start": 167.43333333333337,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0722916666666666,
+   "example_start": 1.9445833333333336,
+   "example_duration": 2.5255
+  },
+  {
+   "id": "word28",
+   "word": "後ろ向き",
+   "start": 172.93333333333337,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5138333333333334,
+   "example_start": 2.827666666666667,
+   "example_duration": 1.4357916666666666
+  },
+  {
+   "id": "word29",
+   "word": "埋もれる",
+   "start": 178.43333333333337,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3970416666666667,
+   "example_start": 2.5940833333333333,
+   "example_duration": 3.2060416666666667
+  },
+  {
+   "id": "word30",
+   "word": "渦巻き",
+   "start": 184.90000000000003,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.3174583333333334,
+   "example_start": 2.4349166666666666,
+   "example_duration": 2.5917083333333335
+  }
+ ]
+}

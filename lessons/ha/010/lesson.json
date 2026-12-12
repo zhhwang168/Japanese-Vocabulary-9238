@@ -1,0 +1,1597 @@
+[
+ {
+  "excel_row": 5691,
+  "word": "鼻つまみ",
+  "reading": "はなつまみ",
+  "pos": "名",
+  "meaning_zh": "讨厌（的人）、惹人嫌（的人）",
+  "meaning_en": "uncouth person; disgusting fellow; nuisance; outcast; bore",
+  "example_ja": "彼はいつも騒いでいて鼻つまみだ。",
+  "example_zh": "他总是吵闹，真是个讨厌的人。",
+  "example_en": "He is always making noise and is a real nuisance.",
+  "no": "5690",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1487140",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05690",
+  "section": "は行",
+  "section_index": 271,
+  "section_total": 1827,
+  "global_index": 271,
+  "global_total": 1827,
+  "global_counter": "は · 0271 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはいつもさわいでいてはなつまみだ。",
+  "display_word": "鼻つまみ",
+  "voice_word": "はなつまみ。",
+  "voice_example": "彼はいつも騒いでいて鼻つまみだ。"
+ },
+ {
+  "excel_row": 5692,
+  "word": "甚だ",
+  "reading": "はなはだ",
+  "pos": "副",
+  "meaning_zh": "非常、很",
+  "meaning_en": "very; greatly; extremely; exceedingly; highly; quite",
+  "example_ja": "はなはだおかしな話",
+  "example_zh": "非常奇怪的话",
+  "example_en": "It's quite an odd story.",
+  "no": "5691",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1370000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2497"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5692,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05691",
+  "section": "は行",
+  "section_index": 272,
+  "section_total": 1827,
+  "global_index": 272,
+  "global_total": 1827,
+  "global_counter": "は · 0272 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2497"
+  ],
+  "pdf_numbers": [
+   2497
+  ],
+  "pdf_pages": [
+   240
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2497"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はなはだおかしなはなし",
+  "display_word": "甚だ",
+  "voice_word": "はなはだ。",
+  "voice_example": "はなはだおかしな話"
+ },
+ {
+  "excel_row": 5693,
+  "word": "甚だしい",
+  "reading": "はなはだしい",
+  "pos": "形",
+  "meaning_zh": "非常、很",
+  "meaning_en": "extreme; excessive; terrible; intense; severe; serious; tremendous; heavy (damage)",
+  "example_ja": "あんなことを彼女に言うなんて非常識も甚だしい。",
+  "example_zh": "对她说那样的话，简直太离谱了。",
+  "example_en": "It's quite absurd of you to tell her that sort of thing.",
+  "no": "5692",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #66942 (CM) & #229582 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1370010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05692",
+  "section": "は行",
+  "section_index": 273,
+  "section_total": 1827,
+  "global_index": 273,
+  "global_total": 1827,
+  "global_counter": "は · 0273 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あんなことをかのじょにゆうなんてひじょうしきもはなはだしい。",
+  "display_word": "甚だしい",
+  "voice_word": "はなはだしい。",
+  "voice_example": "あんなことを彼女に言うなんて非常識も甚だしい。"
+ },
+ {
+  "excel_row": 5694,
+  "word": "華々しい",
+  "reading": "はなばなしい",
+  "pos": "形",
+  "meaning_zh": "豪华、辉煌",
+  "meaning_en": "brilliant; splendid; glorious; magnificent; spectacular",
+  "example_ja": "華々しくデビューする。",
+  "example_zh": "华丽地出道。",
+  "example_en": "To make a glamorous debut.",
+  "no": "5693",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2498"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5694,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05693",
+  "section": "は行",
+  "section_index": 274,
+  "section_total": 1827,
+  "global_index": 274,
+  "global_total": 1827,
+  "global_counter": "は · 0274 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2498"
+  ],
+  "pdf_numbers": [
+   2498
+  ],
+  "pdf_pages": [
+   240
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2498"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はなばなしくでびゅーする。",
+  "display_word": "華々しい",
+  "voice_word": "はなばなしい。",
+  "voice_example": "華々しくデビューする。"
+ },
+ {
+  "excel_row": 5695,
+  "word": "花火",
+  "reading": "はなび",
+  "pos": "名",
+  "meaning_zh": "焰火、烟火",
+  "meaning_en": "fireworks",
+  "example_ja": "暗くなったらすぐに花火がはじまるよ。",
+  "example_zh": "天黑后马上开始放烟花。",
+  "example_en": "As soon as it gets dark, the fireworks will start.",
+  "no": "5694",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #28458 (Swift) & #191297 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1194580",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05694",
+  "section": "は行",
+  "section_index": 275,
+  "section_total": 1827,
+  "global_index": 275,
+  "global_total": 1827,
+  "global_counter": "は · 0275 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くらくなったらすぐにはなびがはじまるよ。",
+  "display_word": "花火",
+  "voice_word": "はなび。",
+  "voice_example": "暗くなったらすぐに花火がはじまるよ。"
+ },
+ {
+  "excel_row": 5696,
+  "word": "花見",
+  "reading": "はなみ",
+  "pos": "名",
+  "meaning_zh": "赏（樱）花",
+  "meaning_en": "cherry blossom viewing; flower viewing",
+  "example_ja": "私は花見に行きたいです。",
+  "example_zh": "我想去看樱花。",
+  "example_en": "I want to go and see cherry trees blooming.",
+  "no": "5695",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10049583 (Silja) & #10049584 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1194660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05695",
+  "section": "は行",
+  "section_index": 276,
+  "section_total": 1827,
+  "global_index": 276,
+  "global_total": 1827,
+  "global_counter": "は · 0276 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしははなみにいきたいです。",
+  "display_word": "花見",
+  "voice_word": "はなみ。",
+  "voice_example": "私は花見に行きたいです。"
+ },
+ {
+  "excel_row": 5697,
+  "word": "餞",
+  "reading": "はなむけ",
+  "pos": "名",
+  "meaning_zh": "饯别、饯行",
+  "meaning_en": "farewell gift; parting gift; viaticum",
+  "example_ja": "卒業の餞として、友人にプレゼントを渡した。",
+  "example_zh": "作为毕业的饯别礼物，我送给了朋友一份礼物。",
+  "example_en": "As a farewell gift, I gave my friend a present.",
+  "no": "5696",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1574440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05696",
+  "section": "は行",
+  "section_index": 277,
+  "section_total": 1827,
+  "global_index": 277,
+  "global_total": 1827,
+  "global_counter": "は · 0277 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そつぎょうのはなむけとして、ゆうじんにぷれぜんとをわたした。",
+  "display_word": "餞",
+  "voice_word": "はなむけ。",
+  "voice_example": "卒業の餞として、友人にプレゼントを渡した。"
+ },
+ {
+  "excel_row": 5698,
+  "word": "花婿",
+  "reading": "はなむこ",
+  "pos": "名",
+  "meaning_zh": "新郎",
+  "meaning_en": "bridegroom",
+  "example_ja": "花婿は30歳です。",
+  "example_zh": "新郎三十岁。",
+  "example_en": "The groom is thirty years old.",
+  "no": "5697",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9647748 (abburns) & #11156578 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1194980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05697",
+  "section": "は行",
+  "section_index": 278,
+  "section_total": 1827,
+  "global_index": 278,
+  "global_total": 1827,
+  "global_counter": "は · 0278 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はなむこは30さいです。",
+  "display_word": "花婿",
+  "voice_word": "はなむこ。",
+  "voice_example": "花婿は30歳です。"
+ },
+ {
+  "excel_row": 5699,
+  "word": "華やか",
+  "reading": "はなやか",
+  "pos": "形動",
+  "meaning_zh": "引人注目、显赫",
+  "meaning_en": "bright and beautiful; gorgeous; showy; brilliant; splendid; gay; colorful; flowery; prosperous; flourishing; thriving",
+  "example_ja": "アカデミー授賞式は、ハリウッド最大の華やかな催しだ。",
+  "example_zh": "奥斯卡颁奖典礼是好莱坞最盛大的盛会。",
+  "example_en": "The Oscar ceremonies are Hollywood's biggest extravaganza.",
+  "no": "5698",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #326805 (CM) & #76915 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05698",
+  "section": "は行",
+  "section_index": 279,
+  "section_total": 1827,
+  "global_index": 279,
+  "global_total": 1827,
+  "global_counter": "は · 0279 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あかでみーじゅしょうしきは、はりうっどさいだいのはなやかなもよおしだ。",
+  "display_word": "華やか",
+  "voice_word": "はなやか。",
+  "voice_example": "アカデミー授賞式は、ハリウッド最大の華やかな催しだ。"
+ },
+ {
+  "excel_row": 5700,
+  "word": "華やぐ",
+  "reading": "はなやぐ",
+  "pos": "自五",
+  "meaning_zh": "热闹起来、变得辉煌（盛大）起来",
+  "meaning_en": "to become brilliant; to become cheerful",
+  "example_ja": "祭りの日は街中が華やいでとても賑やかだった。",
+  "example_zh": "节日那天街上变得热闹起来，非常繁华。",
+  "example_en": "On the festival day, the streets became brilliant and very lively.",
+  "no": "5699",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05699",
+  "section": "は行",
+  "section_index": 280,
+  "section_total": 1827,
+  "global_index": 280,
+  "global_total": 1827,
+  "global_counter": "は · 0280 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まつりのひはまちなかがはなやいでとてもにぎやかだった。",
+  "display_word": "華やぐ",
+  "voice_word": "はなやぐ。",
+  "voice_example": "祭りの日は街中が華やいでとても賑やかだった。"
+ },
+ {
+  "excel_row": 5701,
+  "word": "花嫁",
+  "reading": "はなよめ",
+  "pos": "名",
+  "meaning_zh": "新娘",
+  "meaning_en": "bride",
+  "example_ja": "彼女は結婚式で花嫁の付き添い役をつとめた。",
+  "example_zh": "她在婚礼上担任新娘的陪嫁角色。",
+  "example_en": "She was a bridesmaid at the wedding.",
+  "no": "5700",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #313434 (CK) & #90280 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1194570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05700",
+  "section": "は行",
+  "section_index": 281,
+  "section_total": 1827,
+  "global_index": 281,
+  "global_total": 1827,
+  "global_counter": "は · 0281 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはけっこんしきではなよめのつきそいやくをつとめた。",
+  "display_word": "花嫁",
+  "voice_word": "はなよめ。",
+  "voice_example": "彼女は結婚式で花嫁の付き添い役をつとめた。"
+ },
+ {
+  "excel_row": 5702,
+  "word": "離れる",
+  "reading": "はなれる",
+  "pos": "自下一",
+  "meaning_zh": "有距离、有差距；离开；分离、分开；脱离、背离",
+  "meaning_en": "to be separated; to be apart; to be distant; to leave; to go away; to leave (a job, etc.); to quit; to give up",
+  "example_ja": "彼は彼女と離れていることに耐えられなかった。",
+  "example_zh": "他无法忍受与女友分离的状态。",
+  "example_en": "He couldn't bear to be apart from her.",
+  "no": "5701",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #302637 (CM) & #1151732 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1550840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05701",
+  "section": "は行",
+  "section_index": 282,
+  "section_total": 1827,
+  "global_index": 282,
+  "global_total": 1827,
+  "global_counter": "は · 0282 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはかのじょとはなれていることにたえられなかった。",
+  "display_word": "離れる",
+  "voice_word": "はなれる。",
+  "voice_example": "彼は彼女と離れていることに耐えられなかった。"
+ },
+ {
+  "excel_row": 5703,
+  "word": "放れる",
+  "reading": "はなれる",
+  "pos": "自下一",
+  "meaning_zh": "脱开、脱离",
+  "meaning_en": "to get free (from); to be freed; to be released",
+  "example_ja": "犬は首輪が外れ、鎖から放れた。",
+  "example_zh": "狗的项圈脱落，挣脱了锁链。",
+  "example_en": "The collar came off, freeing the dog from its chain.",
+  "no": "5702",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05702",
+  "section": "は行",
+  "section_index": 283,
+  "section_total": 1827,
+  "global_index": 283,
+  "global_total": 1827,
+  "global_counter": "は · 0283 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いぬはくびわがはずれ、くさりからはなれた。",
+  "display_word": "放れる",
+  "voice_word": "はなれる。",
+  "voice_example": "犬は首輪が外れ、鎖から放れた。"
+ },
+ {
+  "excel_row": 5704,
+  "word": "離れ業",
+  "reading": "はなれわざ",
+  "pos": "名",
+  "meaning_zh": "惊人的技艺、绝技",
+  "meaning_en": "stunt; feat",
+  "example_ja": "彼の離れ業は、空中で逆転した。",
+  "example_zh": "他的绝技是在空中完成倒转。",
+  "example_en": "His stunt was flipping in the air.",
+  "no": "5703",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1821570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05703",
+  "section": "は行",
+  "section_index": 284,
+  "section_total": 1827,
+  "global_index": 284,
+  "global_total": 1827,
+  "global_counter": "は · 0284 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのはなれわざは、くうちゅうでぎゃくてんした。",
+  "display_word": "離れ業",
+  "voice_word": "はなれわざ。",
+  "voice_example": "彼の離れ業は、空中で逆転した。"
+ },
+ {
+  "excel_row": 5705,
+  "word": "はにかむ",
+  "reading": "はにかむ",
+  "pos": "自五",
+  "meaning_zh": "害臊、羞怯",
+  "meaning_en": "to be shy; to be bashful; to look shy",
+  "example_ja": "娘が恥ずかしげにはにかんだ。",
+  "example_zh": "女儿害羞地扭捏作态。",
+  "example_en": "The daughter looked shy and bashful.",
+  "no": "5704",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1010190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05704",
+  "section": "は行",
+  "section_index": 285,
+  "section_total": 1827,
+  "global_index": 285,
+  "global_total": 1827,
+  "global_counter": "は · 0285 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むすめがはずかしげにはにかんだ。",
+  "display_word": "はにかむ",
+  "voice_word": "はにかむ。",
+  "voice_example": "娘が恥ずかしげにはにかんだ。"
+ },
+ {
+  "excel_row": 5706,
+  "word": "埴輪",
+  "reading": "はにわ",
+  "pos": "名",
+  "meaning_zh": "（日本古代坟墓中的）土俑、陶俑",
+  "meaning_en": "haniwa; hollow unglazed terracotta figure from the Kofun period",
+  "example_ja": "古墳の埴輪は土で作られた。",
+  "example_zh": "古墓中的陶俑是用泥土制成的。",
+  "example_en": "The haniwa figures were made of clay.",
+  "no": "5705",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1788410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05705",
+  "section": "は行",
+  "section_index": 286,
+  "section_total": 1827,
+  "global_index": 286,
+  "global_total": 1827,
+  "global_counter": "は · 0286 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こふんのはにわはつちでつくられた。",
+  "display_word": "埴輪",
+  "voice_word": "はにわ。",
+  "voice_example": "古墳の埴輪は土で作られた。"
+ },
+ {
+  "excel_row": 5707,
+  "word": "羽，羽根",
+  "reading": "はね",
+  "pos": "名",
+  "meaning_zh": "（鸟和昆虫等德）翅膀；羽毛；（机械等的）翼",
+  "meaning_en": "feather; plume; down; wing; blade (of a fan, propeller, etc.)",
+  "example_ja": "鷲の羽は広げると１メーターにもなる。",
+  "example_zh": "展开鹰的翅膀有一米多宽。",
+  "example_en": "An eagle's wings are more than one meter across.",
+  "no": "5706",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #326592 (CM) & #77127 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1171680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05706",
+  "section": "は行",
+  "section_index": 287,
+  "section_total": 1827,
+  "global_index": 287,
+  "global_total": 1827,
+  "global_counter": "は · 0287 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わしのはねはひろげると１めーたーにもなる。",
+  "display_word": "羽",
+  "voice_word": "はね。",
+  "voice_example": "鷲の羽は広げると１メーターにもなる。"
+ },
+ {
+  "excel_row": 5708,
+  "word": "発条",
+  "reading": "ばね",
+  "pos": "名",
+  "meaning_zh": "发条、弹簧；弹力",
+  "meaning_en": "spring (device); spring (in one's legs); bounce; springboard; impetus",
+  "example_ja": "時計の発条が動力を供給する。",
+  "example_zh": "钟表的发条提供动力。",
+  "example_en": "The watch spring supplies power.",
+  "no": "5707",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1099490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05707",
+  "section": "は行",
+  "section_index": 288,
+  "section_total": 1827,
+  "global_index": 288,
+  "global_total": 1827,
+  "global_counter": "ば · 0288 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とけいのばねがどうりょくをきょうきゅうする。",
+  "display_word": "発条",
+  "voice_word": "ばね。",
+  "voice_example": "時計の発条が動力を供給する。"
+ },
+ {
+  "excel_row": 5709,
+  "word": "羽根突き",
+  "reading": "はねつき",
+  "pos": "名",
+  "meaning_zh": "板羽球",
+  "meaning_en": "hanetsuki (Japanese badminton); battledore and shuttlecock",
+  "example_ja": "昔、羽根突きで遊んだものだ。",
+  "example_zh": "过去曾玩板羽球游戏。",
+  "example_en": "In the past, people played hanetsuki.",
+  "no": "5708",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601020",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05708",
+  "section": "は行",
+  "section_index": 289,
+  "section_total": 1827,
+  "global_index": 289,
+  "global_total": 1827,
+  "global_counter": "は · 0289 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むかし、はねつきであそんだものだ。",
+  "display_word": "羽根突き",
+  "voice_word": "はねつき。",
+  "voice_example": "昔、羽根突きで遊んだものだ。"
+ },
+ {
+  "excel_row": 5710,
+  "word": "跳ね返る",
+  "reading": "はねかえる",
+  "pos": "自五",
+  "meaning_zh": "跳回、弹回；反过来影响",
+  "meaning_en": "to rebound; to recoil; to spring back up; to bounce back; to splash; to have a repercussion; to have a reciprocal effect",
+  "example_ja": "ボールが壁に跳ね返った。",
+  "example_zh": "球弹回了墙上。",
+  "example_en": "The ball rebounded off the wall.",
+  "no": "5709",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1429680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05709",
+  "section": "は行",
+  "section_index": 290,
+  "section_total": 1827,
+  "global_index": 290,
+  "global_total": 1827,
+  "global_counter": "は · 0290 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぼーるがかべにはねかえった。",
+  "display_word": "跳ね返る",
+  "voice_word": "はねかえる。",
+  "voice_example": "ボールが壁に跳ね返った。"
+ },
+ {
+  "excel_row": 5711,
+  "word": "撥ね付ける",
+  "reading": "はねつける",
+  "pos": "他下一",
+  "meaning_zh": "拒绝",
+  "meaning_en": "to flatly refuse; to reject; to spurn",
+  "example_ja": "その要求はすぐに撥ね付けられた。",
+  "example_zh": "那个请求立刻被拒绝了。",
+  "example_en": "That request was flatly refused.",
+  "no": "5710",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1567730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05710",
+  "section": "は行",
+  "section_index": 291,
+  "section_total": 1827,
+  "global_index": 291,
+  "global_total": 1827,
+  "global_counter": "は · 0291 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのようきゅうはすぐにはねつけられた。",
+  "display_word": "撥ね付ける",
+  "voice_word": "はねつける。",
+  "voice_example": "その要求はすぐに撥ね付けられた。"
+ },
+ {
+  "excel_row": 5712,
+  "word": "撥ね除ける",
+  "reading": "はねのける",
+  "pos": "他下一",
+  "meaning_zh": "推开；淘汰",
+  "meaning_en": "to push aside; to thrust aside; to brush aside; to throw off; to shrug off (e.g. pressure); to reject; to remove; to take out",
+  "example_ja": "古い習慣を撥ね除けるべきだ。",
+  "example_zh": "应该淘汰旧习惯。",
+  "example_en": "Old customs should be thrown off.",
+  "no": "5711",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1429660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05711",
+  "section": "は行",
+  "section_index": 292,
+  "section_total": 1827,
+  "global_index": 292,
+  "global_total": 1827,
+  "global_counter": "は · 0292 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふるいしゅうかんをはねのけるべきだ。",
+  "display_word": "撥ね除ける",
+  "voice_word": "はねのける。",
+  "voice_example": "古い習慣を撥ね除けるべきだ。"
+ },
+ {
+  "excel_row": 5713,
+  "word": "跳ねる",
+  "reading": "はねる",
+  "pos": "自下一",
+  "meaning_zh": "跳；飞溅；散戏、散场；（行情）飞涨",
+  "meaning_en": "to jump; to leap; to prance; to spring up; to bound; to hop; to splash (of oil, mud, etc.); to spatter; to splash up; to burst; to crack open; to pop",
+  "example_ja": "雨粒が窓から跳ねた。",
+  "example_zh": "雨滴从窗户上飞溅下来。",
+  "example_en": "Raindrops splashed against the window.",
+  "no": "5712",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1429620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05712",
+  "section": "は行",
+  "section_index": 293,
+  "section_total": 1827,
+  "global_index": 293,
+  "global_total": 1827,
+  "global_counter": "は · 0293 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あまつぶがまどからはねた。",
+  "display_word": "跳ねる",
+  "voice_word": "はねる。",
+  "voice_example": "雨粒が窓から跳ねた。"
+ },
+ {
+  "excel_row": 5714,
+  "word": "刎ねる",
+  "reading": "はねる",
+  "pos": "他下一",
+  "meaning_zh": "砍掉",
+  "meaning_en": "to cut off (someone's head); to behead; to decapitate",
+  "example_ja": "彼は敵を刎ねるつもりだ。",
+  "example_zh": "他打算砍掉敌人的头。",
+  "example_en": "He intends to behead the enemy.",
+  "no": "5713",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2859279",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05713",
+  "section": "は行",
+  "section_index": 294,
+  "section_total": 1827,
+  "global_index": 294,
+  "global_total": 1827,
+  "global_counter": "は · 0294 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはてきをはねるつもりだ。",
+  "display_word": "刎ねる",
+  "voice_word": "はねる。",
+  "voice_example": "彼は敵を刎ねるつもりだ。"
+ },
+ {
+  "excel_row": 5715,
+  "word": "撥ねる",
+  "reading": "はねる",
+  "pos": "他下一",
+  "meaning_zh": "淘汰；提成、攫取；飞溅、撞飞；发拨音",
+  "meaning_en": "to hit (e.g. with a car); to knock down; to reject; to eliminate; to exclude; to get rid of; to refuse (e.g. a request); to deny; to turn down",
+  "example_ja": "車に撥ねられるところだった。",
+  "example_zh": "差点被车撞飞了。",
+  "example_en": "I was almost hit by a car.",
+  "no": "5714",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #388649 (CK) & #149072 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1611260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05714",
+  "section": "は行",
+  "section_index": 295,
+  "section_total": 1827,
+  "global_index": 295,
+  "global_total": 1827,
+  "global_counter": "は · 0295 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くるまにはねられるところだった。",
+  "display_word": "撥ねる",
+  "voice_word": "はねる。",
+  "voice_example": "車に撥ねられるところだった。"
+ },
+ {
+  "excel_row": 5716,
+  "word": "母",
+  "reading": "はは",
+  "pos": "名",
+  "meaning_zh": "母亲；事物产生的根源、母",
+  "meaning_en": "mother",
+  "example_ja": "ここがあなたのお母さんが働いている所ですか？",
+  "example_zh": "这里是你妈妈工作的地方吗？",
+  "example_en": "Is this where your mother works?",
+  "no": "5715",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1474214 (CK) & #224817 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1514990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05715",
+  "section": "は行",
+  "section_index": 296,
+  "section_total": 1827,
+  "global_index": 296,
+  "global_total": 1827,
+  "global_counter": "は · 0296 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ここがあなたのおははさんがはたらいているところですか？",
+  "display_word": "母",
+  "voice_word": "はは。",
+  "voice_example": "ここがあなたのお母さんが働いている所ですか？"
+ },
+ {
+  "excel_row": 5717,
+  "word": "幅",
+  "reading": "はば",
+  "pos": "名",
+  "meaning_zh": "宽度；势力、威力；伸缩余地、灵活性；差价、幅度",
+  "meaning_en": "width; breadth; freedom (e.g. of thought); latitude; gap; difference (e.g. in price); range (e.g. of voice)",
+  "example_ja": "その谷は幅２０マイルにわたって広がっていた。",
+  "example_zh": "那条谷地绵延二十英里宽。",
+  "example_en": "The valley was twenty miles wide.",
+  "no": "5716",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #682303 (Source_VOA) & #1037853 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1500880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05716",
+  "section": "は行",
+  "section_index": 297,
+  "section_total": 1827,
+  "global_index": 297,
+  "global_total": 1827,
+  "global_counter": "は · 0297 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのたにははば２０まいるにわたってひろがっていた。",
+  "display_word": "幅",
+  "voice_word": "はば。",
+  "voice_example": "その谷は幅２０マイルにわたって広がっていた。"
+ },
+ {
+  "excel_row": 5718,
+  "word": "祖母，婆",
+  "reading": "ばば",
+  "pos": "名",
+  "meaning_zh": "祖母、外祖母；老奶奶",
+  "meaning_en": "grandmother",
+  "example_ja": "ばばが孫に昔話をしている。",
+  "example_zh": "奶奶在给孙辈讲故事。",
+  "example_en": "Grandmother is telling an old story to her grandchild.",
+  "no": "5717",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1396860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05717",
+  "section": "は行",
+  "section_index": 298,
+  "section_total": 1827,
+  "global_index": 298,
+  "global_total": 1827,
+  "global_counter": "ば · 0298 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ばばがまごにむかしばなしをしている。",
+  "display_word": "祖母",
+  "voice_word": "ばば。",
+  "voice_example": "ばばが孫に昔話をしている。"
+ },
+ {
+  "excel_row": 5719,
+  "word": "母方",
+  "reading": "ははかた",
+  "pos": "名",
+  "meaning_zh": "母系",
+  "meaning_en": "mother's side of family; maternal (grandfather, uncle, etc.)",
+  "example_ja": "明日は母方の祖父の還暦のお祝いをする。",
+  "example_zh": "明天是庆祝我母亲那边的祖父六十岁生日。",
+  "example_en": "My grandfather on my mother's side is celebrating his 60th birthday tomorrow.",
+  "no": "5718",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2240026 (CK) & #2240094 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1515210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05718",
+  "section": "は行",
+  "section_index": 299,
+  "section_total": 1827,
+  "global_index": 299,
+  "global_total": 1827,
+  "global_counter": "は · 0299 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あすはははかたのそふのかんれきのおいわいをする。",
+  "display_word": "母方",
+  "voice_word": "ははかた。",
+  "voice_example": "明日は母方の祖父の還暦のお祝いをする。"
+ },
+ {
+  "excel_row": 5720,
+  "word": "憚る",
+  "reading": "はばかる",
+  "pos": "自他五",
+  "meaning_zh": "有势力；顾忌",
+  "meaning_en": "to hesitate; to have scruples; to be afraid of what others may think; to lord it over; to have great influence",
+  "example_ja": "人目を憚る。",
+  "example_zh": "顾忌旁人的目光。",
+  "example_en": "To be shy about being seen by others.",
+  "no": "5719",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1631520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2501"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5720,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05719",
+  "section": "は行",
+  "section_index": 300,
+  "section_total": 1827,
+  "global_index": 300,
+  "global_total": 1827,
+  "global_counter": "は · 0300 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2501"
+  ],
+  "pdf_numbers": [
+   2501
+  ],
+  "pdf_pages": [
+   240
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2501"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひとめをはばかる。",
+  "display_word": "憚る",
+  "voice_word": "はばかる。",
+  "voice_example": "人目を憚る。"
+ }
+]

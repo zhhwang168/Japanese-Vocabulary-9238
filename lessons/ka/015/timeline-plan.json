@@ -1,0 +1,305 @@
+{
+ "duration": 183.1,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "着替え",
+   "start": 0,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.1824999999999999,
+   "example_start": 2.165,
+   "example_duration": 3.076
+  },
+  {
+   "id": "word02",
+   "word": "規格",
+   "start": 5.9,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.154625,
+   "example_start": 2.10925,
+   "example_duration": 3.6566666666666667
+  },
+  {
+   "id": "word03",
+   "word": "企画",
+   "start": 12.333333333333334,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.154625,
+   "example_start": 2.10925,
+   "example_duration": 3.672125
+  },
+  {
+   "id": "word04",
+   "word": "利かせる",
+   "start": 18.766666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 2.0056666666666665
+  },
+  {
+   "id": "word05",
+   "word": "聞かせる",
+   "start": 24.266666666666666,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.011125
+  },
+  {
+   "id": "word06",
+   "word": "気兼ね",
+   "start": 30.299999999999997,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.199875,
+   "example_start": 2.19975,
+   "example_duration": 1.7227083333333333
+  },
+  {
+   "id": "word07",
+   "word": "機関",
+   "start": 35.8,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0735833333333333,
+   "example_start": 1.9471666666666665,
+   "example_duration": 3.5432083333333333
+  },
+  {
+   "id": "word08",
+   "word": "期間",
+   "start": 41.96666666666666,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0735833333333333,
+   "example_start": 1.9471666666666665,
+   "example_duration": 3.503791666666667
+  },
+  {
+   "id": "word09",
+   "word": "器官",
+   "start": 48.099999999999994,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0735833333333333,
+   "example_start": 1.9471666666666665,
+   "example_duration": 1.0760416666666666
+  },
+  {
+   "id": "word10",
+   "word": "気管",
+   "start": 53.599999999999994,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0735833333333333,
+   "example_start": 1.9471666666666665,
+   "example_duration": 2.8863333333333334
+  },
+  {
+   "id": "word11",
+   "word": "危機",
+   "start": 59.099999999999994,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2072083333333332,
+   "example_start": 2.2144166666666667,
+   "example_duration": 3.7070416666666666
+  },
+  {
+   "id": "word12",
+   "word": "聞き苦しい",
+   "start": 65.69999999999999,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6687083333333335,
+   "example_start": 3.137416666666667,
+   "example_duration": 3.172083333333333
+  },
+  {
+   "id": "word13",
+   "word": "聞きつける",
+   "start": 72.66666666666666,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4732916666666667,
+   "example_start": 2.746583333333333,
+   "example_duration": 2.8384583333333335
+  },
+  {
+   "id": "word14",
+   "word": "効き目",
+   "start": 78.93333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1584166666666667,
+   "example_start": 2.1168333333333336,
+   "example_duration": 2.6599166666666667
+  },
+  {
+   "id": "word15",
+   "word": "企業",
+   "start": 84.43333333333332,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.2530416666666666,
+   "example_start": 2.3060833333333335,
+   "example_duration": 4.022708333333333
+  },
+  {
+   "id": "word16",
+   "word": "戯曲",
+   "start": 91.43333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.419875,
+   "example_start": 2.63975,
+   "example_duration": 1.1589166666666666
+  },
+  {
+   "id": "word17",
+   "word": "聞き分ける",
+   "start": 96.93333333333332,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.5206666666666666,
+   "example_start": 2.8413333333333335,
+   "example_duration": 2.9799583333333333
+  },
+  {
+   "id": "word18",
+   "word": "飢饉",
+   "start": 103.43333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.1085
+  },
+  {
+   "id": "word19",
+   "word": "基金",
+   "start": 108.93333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.14325
+  },
+  {
+   "id": "word20",
+   "word": "利く",
+   "start": 114.43333333333332,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2201666666666666,
+   "example_start": 2.2403333333333335,
+   "example_duration": 3.5075416666666666
+  },
+  {
+   "id": "word21",
+   "word": "効く",
+   "start": 120.83333333333333,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.2201666666666666,
+   "example_start": 2.2403333333333335,
+   "example_duration": 3.9880416666666667
+  },
+  {
+   "id": "word22",
+   "word": "聞く，聴く",
+   "start": 127.73333333333333,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2201666666666666,
+   "example_start": 2.2403333333333335,
+   "example_duration": 2.8428333333333335
+  },
+  {
+   "id": "word23",
+   "word": "喜劇",
+   "start": 133.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2436666666666667,
+   "example_start": 2.287333333333333,
+   "example_duration": 2.494125
+  },
+  {
+   "id": "word24",
+   "word": "危険",
+   "start": 138.96666666666667,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3489166666666668,
+   "example_start": 2.497833333333334,
+   "example_duration": 3.7891666666666666
+  },
+  {
+   "id": "word25",
+   "word": "棄権",
+   "start": 145.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3489166666666668,
+   "example_start": 2.497833333333334,
+   "example_duration": 2.062333333333333
+  },
+  {
+   "id": "word26",
+   "word": "紀元",
+   "start": 151.43333333333334,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.24075
+  },
+  {
+   "id": "word27",
+   "word": "起源",
+   "start": 158.36666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.1530416666666667
+  },
+  {
+   "id": "word28",
+   "word": "期限",
+   "start": 163.86666666666667,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.02575
+  },
+  {
+   "id": "word29",
+   "word": "機嫌",
+   "start": 170.56666666666666,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.0990416666666665
+  },
+  {
+   "id": "word30",
+   "word": "気候",
+   "start": 177.36666666666667,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.06325
+  }
+ ]
+}

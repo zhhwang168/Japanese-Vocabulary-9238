@@ -1,0 +1,1653 @@
+[
+ {
+  "excel_row": 8211,
+  "word": "社",
+  "reading": "やしろ",
+  "pos": "名",
+  "meaning_zh": "神社、神殿、庙",
+  "meaning_en": "(Shinto) shrine",
+  "example_ja": "静かな社で心を休めた。",
+  "example_zh": "在宁静的神社中让心灵得到休息。",
+  "example_en": "I rested my heart in a quiet shrine.",
+  "no": "8210",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1322660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "しずかなやしろでこころをやすめた。",
+  "id": "N1X-08210",
+  "section": "や行",
+  "section_index": 61,
+  "section_total": 562,
+  "global_index": 61,
+  "global_total": 562,
+  "global_counter": "や · 0061 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "社",
+  "voice_word": "やしろ。",
+  "voice_example": "静かな社で心を休めた。"
+ },
+ {
+  "excel_row": 8212,
+  "word": "野心",
+  "reading": "やしん",
+  "pos": "名",
+  "meaning_zh": "雄心、野心；祸心",
+  "meaning_en": "ambition; aspiration; sinister designs; treachery",
+  "example_ja": "領土的野心",
+  "example_zh": "领土野心",
+  "example_en": "Territorial ambition.",
+  "no": "8211",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537430",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3096"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8212,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08211",
+  "section": "や行",
+  "section_index": 62,
+  "section_total": 562,
+  "global_index": 62,
+  "global_total": 562,
+  "global_counter": "や · 0062 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3096"
+  ],
+  "pdf_numbers": [
+   3096
+  ],
+  "pdf_pages": [
+   295
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3096"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りょうどてきやしん",
+  "display_word": "野心",
+  "voice_word": "やしん。",
+  "voice_example": "領土的野心"
+ },
+ {
+  "excel_row": 8213,
+  "word": "安上がり",
+  "reading": "やすあがり",
+  "pos": "名，形動",
+  "meaning_zh": "省钱、俭省、廉价",
+  "meaning_en": "cheap; economical",
+  "example_ja": "安上がりな料理を食べた。",
+  "example_zh": "吃了便宜又省钱的饭菜。",
+  "example_en": "I ate cheap and economical food.",
+  "no": "8212",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08212",
+  "section": "や行",
+  "section_index": 63,
+  "section_total": 562,
+  "global_index": 63,
+  "global_total": 562,
+  "global_counter": "や · 0063 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やすあがりなりょうりをたべた。",
+  "display_word": "安上がり",
+  "voice_word": "やすあがり。",
+  "voice_example": "安上がりな料理を食べた。"
+ },
+ {
+  "excel_row": 8214,
+  "word": "安い",
+  "reading": "やすい",
+  "pos": "形",
+  "meaning_zh": "便宜、低廉、贱",
+  "meaning_en": "cheap; inexpensive; calm; peaceful; quiet",
+  "example_ja": "それ安かったんだけど、食べれたもんじゃない。",
+  "example_zh": "那东西很便宜，但根本不能吃。",
+  "example_en": "The food was cheap, but inedible.",
+  "no": "8213",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9257452 (AlanF_US) & #9257495 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08213",
+  "section": "や行",
+  "section_index": 64,
+  "section_total": 562,
+  "global_index": 64,
+  "global_total": 562,
+  "global_counter": "や · 0064 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "それやすかったんだけど、たべれたもんじゃない。",
+  "display_word": "安い",
+  "voice_word": "やすい。",
+  "voice_example": "それ安かったんだけど、食べれたもんじゃない。"
+ },
+ {
+  "excel_row": 8215,
+  "word": "易い",
+  "reading": "やすい",
+  "pos": "形，接尾",
+  "meaning_zh": "容易、简单；易……、容易……",
+  "meaning_en": "easy; likely to ...; have a tendency to ...; easy to ...",
+  "example_ja": "とても取っ付き易いよ。",
+  "example_zh": "非常容易上手。",
+  "example_en": "It's very easy to use.",
+  "no": "8214",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1571130 (Spamster) & #9963852 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1156990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08214",
+  "section": "や行",
+  "section_index": 65,
+  "section_total": 562,
+  "global_index": 65,
+  "global_total": 562,
+  "global_counter": "や · 0065 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とてもとっつきやすいよ。",
+  "display_word": "易い",
+  "voice_word": "やすい。",
+  "voice_example": "とても取っ付き易いよ。"
+ },
+ {
+  "excel_row": 8216,
+  "word": "安売り",
+  "reading": "やすうり",
+  "pos": "名，サ変",
+  "meaning_zh": "减价出售、贱卖；轻易接受、答应",
+  "meaning_en": "bargain sale; selling cheaply; selling at a low price; giving out (too) readily; handing out freely; selling (oneself) short",
+  "example_ja": "安売り品を買いすぎた。",
+  "example_zh": "买太多了打折商品。",
+  "example_en": "I bought too many bargain items.",
+  "no": "8215",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1154220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08215",
+  "section": "や行",
+  "section_index": 66,
+  "section_total": 562,
+  "global_index": 66,
+  "global_total": 562,
+  "global_counter": "や · 0066 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やすうりひんをかいすぎた。",
+  "display_word": "安売り",
+  "voice_word": "やすうり。",
+  "voice_example": "安売り品を買いすぎた。"
+ },
+ {
+  "excel_row": 8217,
+  "word": "安っぽい",
+  "reading": "やすっぽい",
+  "pos": "形",
+  "meaning_zh": "不值钱、便宜；庸俗、令人瞧不起、浅薄浮华",
+  "meaning_en": "cheap-looking; tawdry; insignificant",
+  "example_ja": "安っぽいブローチ",
+  "example_zh": "廉价的胸针",
+  "example_en": "A cheap brooch.",
+  "no": "8216",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3097"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8217,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08216",
+  "section": "や行",
+  "section_index": 67,
+  "section_total": 562,
+  "global_index": 67,
+  "global_total": 562,
+  "global_counter": "や · 0067 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3097"
+  ],
+  "pdf_numbers": [
+   3097
+  ],
+  "pdf_pages": [
+   295
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3097"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やすっぽいぶろーち",
+  "display_word": "安っぽい",
+  "voice_word": "やすっぽい。",
+  "voice_example": "安っぽいブローチ"
+ },
+ {
+  "excel_row": 8218,
+  "word": "休まる",
+  "reading": "やすまる",
+  "pos": "自下一",
+  "meaning_zh": "心静、休息、安宁",
+  "meaning_en": "to be rested; to feel at ease; to repose; to be relieved",
+  "example_ja": "この音楽を聞くと、心が休まる。",
+  "example_zh": "听这段音乐会让心静下来。",
+  "example_en": "This music puts my mind at ease.",
+  "no": "8217",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1227490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-08217",
+  "section": "や行",
+  "section_index": 68,
+  "section_total": 562,
+  "global_index": 68,
+  "global_total": 562,
+  "global_counter": "や · 0068 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このおんがくをきくと、こころがやすまる。",
+  "display_word": "休まる",
+  "voice_word": "やすまる。",
+  "voice_example": "この音楽を聞くと、心が休まる。"
+ },
+ {
+  "excel_row": 8219,
+  "word": "休み",
+  "reading": "やすみ",
+  "pos": "名",
+  "meaning_zh": "休息；睡觉；休假；缺席、缺勤、请假；中断",
+  "meaning_en": "rest; recess; respite; vacation; holiday; absence; suspension; dormancy (of a silkworm prior to moulting)",
+  "example_ja": "来週、休みをいただいてもよろしいでしょうか？",
+  "example_zh": "下周，我可以请假吗？",
+  "example_en": "May I take some time off next week?",
+  "no": "8218",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #556705 (CK) & #8818845 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1227500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08218",
+  "section": "や行",
+  "section_index": 69,
+  "section_total": 562,
+  "global_index": 69,
+  "global_total": 562,
+  "global_counter": "や · 0069 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "らいしゅう、やすみをいただいてもよろしいでしょうか？",
+  "display_word": "休み",
+  "voice_word": "やすみ。",
+  "voice_example": "来週、休みをいただいてもよろしいでしょうか？"
+ },
+ {
+  "excel_row": 8220,
+  "word": "休み休み",
+  "reading": "やすみやすみ",
+  "pos": "副",
+  "meaning_zh": "断断续续的、干一会儿歇一会儿",
+  "meaning_en": "resting at times; with careful thought; after proper consideration",
+  "example_ja": "冗談も休み休みにしてよ。",
+  "example_zh": "玩笑也要说一段停一段的。",
+  "example_en": "Don't pull my leg!",
+  "no": "8219",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268459 (CM) & #146103 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1227510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08219",
+  "section": "や行",
+  "section_index": 70,
+  "section_total": 562,
+  "global_index": 70,
+  "global_total": 562,
+  "global_counter": "や · 0070 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じょうだんもやすみやすみにしてよ。",
+  "display_word": "休み休み",
+  "voice_word": "やすみやすみ。",
+  "voice_example": "冗談も休み休みにしてよ。"
+ },
+ {
+  "excel_row": 8221,
+  "word": "休む",
+  "reading": "やすむ",
+  "pos": "自他五",
+  "meaning_zh": "休息；睡觉；旷工、旷课、缺席、休假、请假；停歇、暂停",
+  "meaning_en": "to be absent; to take a day off; to rest; to have a break; to go to bed; to (lie down to) sleep; to turn in; to retire",
+  "example_ja": "なぜ彼女が学校を休んだのか説明ができません。",
+  "example_zh": "我无法解释为什么她旷课了。",
+  "example_en": "I can't tell you why she was absent from school.",
+  "no": "8220",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1174814 (CK) & #199135 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1227560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08220",
+  "section": "や行",
+  "section_index": 71,
+  "section_total": 562,
+  "global_index": 71,
+  "global_total": 562,
+  "global_counter": "や · 0071 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なぜかのじょががっこうをやすんだのかせつめいができません。",
+  "display_word": "休む",
+  "voice_word": "やすむ。",
+  "voice_example": "なぜ彼女が学校を休んだのか説明ができません。"
+ },
+ {
+  "excel_row": 8222,
+  "word": "休める",
+  "reading": "やすめる",
+  "pos": "他下一",
+  "meaning_zh": "使身心得以放松；使……得以休息；使（农田）休耕",
+  "meaning_en": "to rest; to suspend; to give relief",
+  "example_ja": "心を休める。",
+  "example_zh": "让身心得到放松。",
+  "example_en": "Rest your mind and body.",
+  "no": "8221",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1227570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3098"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8222,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08221",
+  "section": "や行",
+  "section_index": 72,
+  "section_total": 562,
+  "global_index": 72,
+  "global_total": 562,
+  "global_counter": "や · 0072 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3098"
+  ],
+  "pdf_numbers": [
+   3098
+  ],
+  "pdf_pages": [
+   295
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3098"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こころをやすめる。",
+  "display_word": "休める",
+  "voice_word": "やすめる。",
+  "voice_example": "心を休める。"
+ },
+ {
+  "excel_row": 8223,
+  "word": "安物",
+  "reading": "やすもの",
+  "pos": "名",
+  "meaning_zh": "便宜货、不值钱的东西",
+  "meaning_en": "cheap article; poor-quality article",
+  "example_ja": "フライパンは丁寧に使えば安物でも長く持ちます。",
+  "example_zh": "平底锅如果小心使用，即使是便宜货也能用很久。",
+  "example_en": "Even a cheap frying pan will last a long time if used carefully.",
+  "no": "8222",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11015467 (CK) & #11007630 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1154250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08222",
+  "section": "や行",
+  "section_index": 73,
+  "section_total": 562,
+  "global_index": 73,
+  "global_total": 562,
+  "global_counter": "や · 0073 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふらいぱんはていねいにつかえばやすものでもながくもちます。",
+  "display_word": "安物",
+  "voice_word": "やすもの。",
+  "voice_example": "フライパンは丁寧に使えば安物でも長く持ちます。"
+ },
+ {
+  "excel_row": 8224,
+  "word": "安らか",
+  "reading": "やすらか",
+  "pos": "形動",
+  "meaning_zh": "平稳、安稳；安乐、无忧无虑",
+  "meaning_en": "peaceful; tranquil; calm; restful",
+  "example_ja": "彼女は昨夜安らかに息を引き取った。",
+  "example_zh": "她昨夜安详地去世了。",
+  "example_en": "She passed away peacefully last night.",
+  "no": "8223",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #313852 (CK) & #89863 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08223",
+  "section": "や行",
+  "section_index": 74,
+  "section_total": 562,
+  "global_index": 74,
+  "global_total": 562,
+  "global_counter": "や · 0074 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはさくややすらかにいきをひきとった。",
+  "display_word": "安らか",
+  "voice_word": "やすらか。",
+  "voice_example": "彼女は昨夜安らかに息を引き取った。"
+ },
+ {
+  "excel_row": 8225,
+  "word": "安らぐ",
+  "reading": "やすらぐ",
+  "pos": "自五",
+  "meaning_zh": "安乐、安稳、舒畅",
+  "meaning_en": "to feel at ease",
+  "example_ja": "静かな部屋で彼は深く安らぐ。",
+  "example_zh": "在安静的房间里，他感到深深的安宁。",
+  "example_en": "He feels deeply at ease in a quiet room.",
+  "no": "8224",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1613230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08224",
+  "section": "や行",
+  "section_index": 75,
+  "section_total": 562,
+  "global_index": 75,
+  "global_total": 562,
+  "global_counter": "や · 0075 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しずかなへやでかれはふかくやすらぐ。",
+  "display_word": "安らぐ",
+  "voice_word": "やすらぐ。",
+  "voice_example": "静かな部屋で彼は深く安らぐ。"
+ },
+ {
+  "excel_row": 8226,
+  "word": "野性",
+  "reading": "やせい",
+  "pos": "名",
+  "meaning_zh": "野性、粗野",
+  "meaning_en": "wildness; wild nature; untamed nature; savage nature",
+  "example_ja": "その動物には未開の野性がある。",
+  "example_zh": "那种动物有着未开化的野性。",
+  "example_en": "That animal possesses untamed wildness.",
+  "no": "8225",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537460",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08225",
+  "section": "や行",
+  "section_index": 76,
+  "section_total": 562,
+  "global_index": 76,
+  "global_total": 562,
+  "global_counter": "や · 0076 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのどうぶつにはみかいのやせいがある。",
+  "display_word": "野性",
+  "voice_word": "やせい。",
+  "voice_example": "その動物には未開の野性がある。"
+ },
+ {
+  "excel_row": 8227,
+  "word": "野生",
+  "reading": "やせい",
+  "pos": "名，サ変",
+  "meaning_zh": "野生",
+  "meaning_en": "wild; growing wild; living in the wild; I; me",
+  "example_ja": "アラスカには何百万もの野生動物が生息している。",
+  "example_zh": "阿拉斯加生活着数百万只野生动物。",
+  "example_en": "Millions of wild animals live in Alaska.",
+  "no": "8226",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #682435 (Source_VOA) & #872729 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08226",
+  "section": "や行",
+  "section_index": 77,
+  "section_total": 562,
+  "global_index": 77,
+  "global_total": 562,
+  "global_counter": "や · 0077 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あらすかにはなんびゃくまんものやせいどうぶつがせいそくしている。",
+  "display_word": "野生",
+  "voice_word": "やせい。",
+  "voice_example": "アラスカには何百万もの野生動物が生息している。"
+ },
+ {
+  "excel_row": 8228,
+  "word": "痩せ我慢",
+  "reading": "やせがまん",
+  "pos": "名，サ変",
+  "meaning_zh": "逞能、硬撑、硬着头皮做",
+  "meaning_en": "enduring something out of pride; putting up with it; grinning and bearing it",
+  "example_ja": "彼は痩せ我慢して病気を隠した。",
+  "example_zh": "他逞能硬撑，隐瞒了病情。",
+  "example_en": "He endured it out of pride and hid his illness.",
+  "no": "8227",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1400790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08227",
+  "section": "や行",
+  "section_index": 78,
+  "section_total": 562,
+  "global_index": 78,
+  "global_total": 562,
+  "global_counter": "や · 0078 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはやせがまんしてびょうきをかくした。",
+  "display_word": "痩せ我慢",
+  "voice_word": "やせがまん。",
+  "voice_example": "彼は痩せ我慢して病気を隠した。"
+ },
+ {
+  "excel_row": 8229,
+  "word": "痩せる",
+  "reading": "やせる",
+  "pos": "自下一",
+  "meaning_zh": "消瘦；土地贫瘠",
+  "meaning_en": "to become thin; to lose weight; to slim; to become impoverished (of soil); to become sterile; to become infertile; to become barren",
+  "example_ja": "ちょっと痩せたんじゃない？ちゃんと食べてる？",
+  "example_zh": "是不是有点瘦了？好好吃饭吧。",
+  "example_en": "You've lost some weight, haven't you? Are you eating properly?",
+  "no": "8228",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3559051 (CK) & #3554251 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08228",
+  "section": "や行",
+  "section_index": 79,
+  "section_total": 562,
+  "global_index": 79,
+  "global_total": 562,
+  "global_counter": "や · 0079 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ちょっとやせたんじゃない？ちゃんとたべてる？",
+  "display_word": "痩せる",
+  "voice_word": "やせる。",
+  "voice_example": "ちょっと痩せたんじゃない？ちゃんと食べてる？"
+ },
+ {
+  "excel_row": 8230,
+  "word": "野戦",
+  "reading": "やせん",
+  "pos": "名",
+  "meaning_zh": "野战；战场、战地",
+  "meaning_en": "field battle; field operations; open battle; battlefield; battlefront",
+  "example_ja": "兵士たちは野戦で戦う訓練を受けた。",
+  "example_zh": "士兵们在战场上接受战斗训练。",
+  "example_en": "Soldiers received training to fight in field battles.",
+  "no": "8229",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08229",
+  "section": "や行",
+  "section_index": 80,
+  "section_total": 562,
+  "global_index": 80,
+  "global_total": 562,
+  "global_counter": "や · 0080 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "へいしたちはやせんでたたかうくんれんをうけた。",
+  "display_word": "野戦",
+  "voice_word": "やせん。",
+  "voice_example": "兵士たちは野戦で戦う訓練を受けた。"
+ },
+ {
+  "excel_row": 8231,
+  "word": "屋台",
+  "reading": "やたい",
+  "pos": "名",
+  "meaning_zh": "摊床、摊位；舞台",
+  "meaning_en": "cart (esp. a food cart); stall; stand; festival float; portable shrine dedicated to a god and shaped like a house; dancing platform; stage prop fashioned after a large building",
+  "example_ja": "屋台を引いてラーメンを売る。",
+  "example_zh": "推着小吃摊卖拉面。",
+  "example_en": "Pull a food stall to sell ramen.",
+  "no": "8230",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1182720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3099"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8231,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08230",
+  "section": "や行",
+  "section_index": 81,
+  "section_total": 562,
+  "global_index": 81,
+  "global_total": 562,
+  "global_counter": "や · 0081 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3099"
+  ],
+  "pdf_numbers": [
+   3099
+  ],
+  "pdf_pages": [
+   295
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3099"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やたいをひいてらーめんをうる。",
+  "display_word": "屋台",
+  "voice_word": "やたい。",
+  "voice_example": "屋台を引いてラーメンを売る。"
+ },
+ {
+  "excel_row": 8232,
+  "word": "屋台骨",
+  "reading": "やたいぼね",
+  "pos": "名",
+  "meaning_zh": "建筑物的支架；支撑物、顶梁柱",
+  "meaning_en": "framework (of a building); foundation; mainstay; support; supporter; fortune",
+  "example_ja": "この家は丈夫な屋台骨で支えられている。",
+  "example_zh": "这栋房子由坚固的支架支撑着。",
+  "example_en": "This house is supported by a sturdy framework.",
+  "no": "8231",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1613690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "このいえはじょうぶなやたいぼねでささえられている。",
+  "id": "N1X-08231",
+  "section": "や行",
+  "section_index": 82,
+  "section_total": 562,
+  "global_index": 82,
+  "global_total": 562,
+  "global_counter": "や · 0082 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "屋台骨",
+  "voice_word": "やたいぼね。",
+  "voice_example": "この家は丈夫な屋台骨で支えられている。"
+ },
+ {
+  "excel_row": 8233,
+  "word": "矢鱈",
+  "reading": "やたら",
+  "pos": "副，形動",
+  "meaning_zh": "任意、胡乱、过分",
+  "meaning_en": "indiscriminately; blindly; at random; recklessly; thoughtlessly; excessively; profusely; indiscriminate; random; excessive",
+  "example_ja": "彼は矢鱈に物を言う。",
+  "example_zh": "他说话肆无忌惮。",
+  "example_en": "He speaks indiscriminately.",
+  "no": "8232",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08232",
+  "section": "や行",
+  "section_index": 83,
+  "section_total": 562,
+  "global_index": 83,
+  "global_total": 562,
+  "global_counter": "や · 0083 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはやたらにものをゆう。",
+  "display_word": "矢鱈",
+  "voice_word": "やたら。",
+  "voice_example": "彼は矢鱈に物を言う。"
+ },
+ {
+  "excel_row": 8234,
+  "word": "野鳥",
+  "reading": "やちょう",
+  "pos": "名",
+  "meaning_zh": "野鸟、山禽",
+  "meaning_en": "wild bird",
+  "example_ja": "東京では野鳥の数が年々減りつつある。",
+  "example_zh": "东京的野鸟数量逐年减少。",
+  "example_en": "In Tokyo, wild birds are decreasing in number year by year.",
+  "no": "8233",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #279723 (CM) & #124271 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08233",
+  "section": "や行",
+  "section_index": 84,
+  "section_total": 562,
+  "global_index": 84,
+  "global_total": 562,
+  "global_counter": "や · 0084 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とうきょうではやちょうのかずがねんねんへりつつある。",
+  "display_word": "野鳥",
+  "voice_word": "やちょう。",
+  "voice_example": "東京では野鳥の数が年々減りつつある。"
+ },
+ {
+  "excel_row": 8235,
+  "word": "家賃",
+  "reading": "やちん",
+  "pos": "名",
+  "meaning_zh": "房租",
+  "meaning_en": "rent",
+  "example_ja": "私は家賃を払うために、ギターを質にいれた。",
+  "example_zh": "我为了付房租，把吉他当了。",
+  "example_en": "I pawned my guitar to pay the rent.",
+  "no": "8234",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1258329 (Scott) & #2242472 (wool)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1192270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08234",
+  "section": "や行",
+  "section_index": 85,
+  "section_total": 562,
+  "global_index": 85,
+  "global_total": 562,
+  "global_counter": "や · 0085 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはやちんをはらうために、ぎたーをしつにいれた。",
+  "display_word": "家賃",
+  "voice_word": "やちん。",
+  "voice_example": "私は家賃を払うために、ギターを質にいれた。"
+ },
+ {
+  "excel_row": 8236,
+  "word": "奴",
+  "reading": "やつ",
+  "pos": "名，代",
+  "meaning_zh": "（用于蔑视或亲密人之间的称呼）小子、家伙、东西；指物；他、那个家伙、那小子",
+  "meaning_en": "fellow; guy; chap; thing; object; he; she; him; her",
+  "example_ja": "彼女を悪く言う奴がいたらただじゃおかないぞ。",
+  "example_zh": "要是有人敢说她坏话，我可不会善罢甘休。",
+  "example_en": "I'd take anybody apart who dared to say a word against her.",
+  "no": "8235",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #317575 (CM) & #86136 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1445640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08235",
+  "section": "や行",
+  "section_index": 86,
+  "section_total": 562,
+  "global_index": 86,
+  "global_total": 562,
+  "global_counter": "や · 0086 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょをわるくいうやつがいたらただじゃおかないぞ。",
+  "display_word": "奴",
+  "voice_word": "やつ。",
+  "voice_example": "彼女を悪く言う奴がいたらただじゃおかないぞ。"
+ },
+ {
+  "excel_row": 8237,
+  "word": "八つ当たり",
+  "reading": "やつあたり",
+  "pos": "名，サ変",
+  "meaning_zh": "迁怒、乱发脾气",
+  "meaning_en": "venting one's anger (on someone or something); taking out one's anger on",
+  "example_ja": "八つ当たりするつもりはなかったのよ。",
+  "example_zh": "我可不是故意迁怒的。",
+  "example_en": "I didn't mean to take it out on you.",
+  "no": "8236",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7117017 (CM) & #9977353 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1476610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08236",
+  "section": "や行",
+  "section_index": 87,
+  "section_total": 562,
+  "global_index": 87,
+  "global_total": 562,
+  "global_counter": "や · 0087 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やつあたりするつもりはなかったのよ。",
+  "display_word": "八つ当たり",
+  "voice_word": "やつあたり。",
+  "voice_example": "八つ当たりするつもりはなかったのよ。"
+ },
+ {
+  "excel_row": 8238,
+  "word": "厄介",
+  "reading": "やっかい",
+  "pos": "名，形動",
+  "meaning_zh": "麻烦、难对付；照顾、照料、帮助",
+  "meaning_en": "trouble; burden; nuisance; bother; worry; care; dependence; support; kindness; obligation; staying (with a person)",
+  "example_ja": "それは厄介なことになるかもしれない。",
+  "example_zh": "那可能会惹上大麻烦。",
+  "example_en": "It may give rise to serious trouble.",
+  "no": "8237",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #42055 (CM) & #204812 (Blanka_Meduzo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08237",
+  "section": "や行",
+  "section_index": 88,
+  "section_total": 562,
+  "global_index": 88,
+  "global_total": 562,
+  "global_counter": "や · 0088 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "それはやっかいなことになるかもしれない。",
+  "display_word": "厄介",
+  "voice_word": "やっかい。",
+  "voice_example": "それは厄介なことになるかもしれない。"
+ },
+ {
+  "excel_row": 8239,
+  "word": "躍起",
+  "reading": "やっき",
+  "pos": "名，形動",
+  "meaning_zh": "急躁、着急；积极、热衷、拼命",
+  "meaning_en": "desperate; frantic; excited; worked up; heated; eager",
+  "example_ja": "彼は躍起になって説明した。",
+  "example_zh": "他拼命地解释。",
+  "example_en": "He explained desperately.",
+  "no": "8238",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08238",
+  "section": "や行",
+  "section_index": 89,
+  "section_total": 562,
+  "global_index": 89,
+  "global_total": 562,
+  "global_counter": "や · 0089 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはやっきになってせつめいした。",
+  "display_word": "躍起",
+  "voice_word": "やっき。",
+  "voice_example": "彼は躍起になって説明した。"
+ },
+ {
+  "excel_row": 8240,
+  "word": "矢継ぎ早",
+  "reading": "やつぎばや",
+  "pos": "名，形動",
+  "meaning_zh": "一个接一个、连续不断",
+  "meaning_en": "rapid succession (e.g. questions)",
+  "example_ja": "質問が矢継ぎ早に続いた。",
+  "example_zh": "问题一个接一个地继续。",
+  "example_en": "Questions continued in rapid succession.",
+  "no": "8239",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1659890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "しつもんがやつぎばやにつづいた。",
+  "id": "N1X-08239",
+  "section": "や行",
+  "section_index": 90,
+  "section_total": 562,
+  "global_index": 90,
+  "global_total": 562,
+  "global_counter": "や · 0090 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "矢継ぎ早",
+  "voice_word": "やつぎばや。",
+  "voice_example": "質問が矢継ぎ早に続いた。"
+ }
+]

@@ -1,0 +1,1711 @@
+[
+ {
+  "excel_row": 7848,
+  "word": "旨",
+  "reading": "むね",
+  "pos": "名",
+  "meaning_zh": "主要、以……为宗旨、本着……精神；意思、主旨",
+  "meaning_en": "principle; aim; main purpose; central part; pillar; purport; gist; drift; meaning; instructions; orders; intention; wishes",
+  "example_ja": "彼女はまた近いうちに便りを出す旨を手紙に付け加えた。",
+  "example_zh": "她在信中又写道，不久便会再寄信告知。",
+  "example_en": "She added in her letter that she would write again soon.",
+  "no": "7847",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #314886 (CK) & #1191503 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1310450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07847",
+  "section": "ま行",
+  "section_index": 601,
+  "section_total": 903,
+  "global_index": 601,
+  "global_total": 903,
+  "global_counter": "む · 0601 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはまたちかいうちにたよりをだすむねをてがみにつけくわえた。",
+  "display_word": "旨",
+  "voice_word": "むね。",
+  "voice_example": "彼女はまた近いうちに便りを出す旨を手紙に付け加えた。"
+ },
+ {
+  "excel_row": 7849,
+  "word": "無念",
+  "reading": "むねん",
+  "pos": "名，形動",
+  "meaning_zh": "什么也不想；懊悔、悔恨、遗憾",
+  "meaning_en": "regret; chagrin; mortification; freedom from obstructive thoughts",
+  "example_ja": "無念無想",
+  "example_zh": "无念无想",
+  "example_en": "Without thought or desire.",
+  "no": "7848",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1530770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3006"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7849,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07848",
+  "section": "ま行",
+  "section_index": 602,
+  "section_total": 903,
+  "global_index": 602,
+  "global_total": 903,
+  "global_counter": "む · 0602 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3006"
+  ],
+  "pdf_numbers": [
+   3006
+  ],
+  "pdf_pages": [
+   287
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3006"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むねんむそう",
+  "display_word": "無念",
+  "voice_word": "むねん。",
+  "voice_example": "無念無想"
+ },
+ {
+  "excel_row": 7850,
+  "word": "無能",
+  "reading": "むのう",
+  "pos": "名，形動",
+  "meaning_zh": "无能",
+  "meaning_en": "incompetence; inefficiency; inability; incapacity; incompetent person",
+  "example_ja": "警察の無能を批判する。",
+  "example_zh": "批评警察的无能。",
+  "example_en": "To criticize the incompetence of the police.",
+  "no": "7849",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1530780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3007"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7850,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07849",
+  "section": "ま行",
+  "section_index": 603,
+  "section_total": 903,
+  "global_index": 603,
+  "global_total": 903,
+  "global_counter": "む · 0603 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3007"
+  ],
+  "pdf_numbers": [
+   3007
+  ],
+  "pdf_pages": [
+   287
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3007"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "けいさつのむのうをひはんする。",
+  "display_word": "無能",
+  "voice_word": "むのう。",
+  "voice_example": "警察の無能を批判する。"
+ },
+ {
+  "excel_row": 7851,
+  "word": "無分別",
+  "reading": "むふんべつ",
+  "pos": "名，形動",
+  "meaning_zh": "不顾前后、轻率、莽撞",
+  "meaning_en": "thoughtlessness; indiscretion",
+  "example_ja": "彼は無分別に物を投げた。",
+  "example_zh": "他轻率地扔了东西。",
+  "example_en": "He threw things thoughtlessly.",
+  "no": "7850",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1671880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "かれはむふんべつにものをなげた。",
+  "id": "N1X-07850",
+  "section": "ま行",
+  "section_index": 604,
+  "section_total": 903,
+  "global_index": 604,
+  "global_total": 903,
+  "global_counter": "む · 0604 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "無分別",
+  "voice_word": "むふんべつ。",
+  "voice_example": "彼は無分別に物を投げた。"
+ },
+ {
+  "excel_row": 7852,
+  "word": "無法",
+  "reading": "むほう",
+  "pos": "名，形動",
+  "meaning_zh": "无法；粗暴、蛮横、不讲道理",
+  "meaning_en": "lawlessness; injustice; wrong; outrage; outrageous; lawless; disorderly; unjust; unreasonable",
+  "example_ja": "無法な男が騒いでいる。",
+  "example_zh": "一个蛮横的男人正在吵闹。",
+  "example_en": "A lawless man is making a scene.",
+  "no": "7851",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1530850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07851",
+  "section": "ま行",
+  "section_index": 605,
+  "section_total": 903,
+  "global_index": 605,
+  "global_total": 903,
+  "global_counter": "む · 0605 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むほうなおとこがさわいでいる。",
+  "display_word": "無法",
+  "voice_word": "むほう。",
+  "voice_example": "無法な男が騒いでいる。"
+ },
+ {
+  "excel_row": 7853,
+  "word": "謀反，謀叛",
+  "reading": "むほん",
+  "pos": "名，サ変",
+  "meaning_zh": "谋反",
+  "meaning_en": "rebellion; revolt; insurrection; treason",
+  "example_ja": "謀反は絶対に許されない。",
+  "example_zh": "谋反绝对不可被允许。",
+  "example_en": "Rebellion is absolutely not allowed.",
+  "no": "7852",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1520090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07852",
+  "section": "ま行",
+  "section_index": 606,
+  "section_total": 903,
+  "global_index": 606,
+  "global_total": 903,
+  "global_counter": "む · 0606 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むほんはぜったいにゆるされない。",
+  "display_word": "謀反",
+  "voice_word": "むほん。",
+  "voice_example": "謀反は絶対に許されない。"
+ },
+ {
+  "excel_row": 7854,
+  "word": "無味",
+  "reading": "むみ",
+  "pos": "名，形動",
+  "meaning_zh": "无味；没有趣味、乏味",
+  "meaning_en": "tasteless; flavourless; uninteresting; dull; dry; insipid",
+  "example_ja": "この料理は無味でつまらない。",
+  "example_zh": "这道菜无味且乏味。",
+  "example_en": "This dish is tasteless and boring.",
+  "no": "7853",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1672460",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07853",
+  "section": "ま行",
+  "section_index": 607,
+  "section_total": 903,
+  "global_index": 607,
+  "global_total": 903,
+  "global_counter": "む · 0607 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このりょうりはむみでつまらない。",
+  "display_word": "無味",
+  "voice_word": "むみ。",
+  "voice_example": "この料理は無味でつまらない。"
+ },
+ {
+  "excel_row": 7855,
+  "word": "無闇",
+  "reading": "むやみ",
+  "pos": "形動",
+  "meaning_zh": "胡乱、随便；过分、太",
+  "meaning_en": "thoughtless; reckless; rash; indiscriminate; indiscreet; excessive; unreasonable; immoderate; absurd",
+  "example_ja": "むやみに人の悪口を言うものではない。",
+  "example_zh": "不该胡乱说别人的坏话。",
+  "example_en": "One should not speak ill of others carelessly.",
+  "no": "7854",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1673310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3008"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7855,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07854",
+  "section": "ま行",
+  "section_index": 608,
+  "section_total": 903,
+  "global_index": 608,
+  "global_total": 903,
+  "global_counter": "む · 0608 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3008"
+  ],
+  "pdf_numbers": [
+   3008
+  ],
+  "pdf_pages": [
+   287
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3008"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むやみにひとのわるぐちをいうものではない。",
+  "display_word": "無闇",
+  "voice_word": "むやみ。",
+  "voice_example": "むやみに人の悪口を言うものではない。"
+ },
+ {
+  "excel_row": 7856,
+  "word": "無用",
+  "reading": "むよう",
+  "pos": "名，形動",
+  "meaning_zh": "无用；无需；没事、无事；禁止",
+  "meaning_en": "useless; futile; unnecessary; needless; not on business; unrelated; unauthorised; unauthorized",
+  "example_ja": "無用の長物だ、捨てよう。",
+  "example_zh": "这是无用之物，扔掉吧。",
+  "example_en": "It's useless, let's throw it away.",
+  "no": "7855",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1530940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07855",
+  "section": "ま行",
+  "section_index": 609,
+  "section_total": 903,
+  "global_index": 609,
+  "global_total": 903,
+  "global_counter": "む · 0609 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むようのちょうぶつだ、すてよう。",
+  "display_word": "無用",
+  "voice_word": "むよう。",
+  "voice_example": "無用の長物だ、捨てよう。"
+ },
+ {
+  "excel_row": 7857,
+  "word": "村",
+  "reading": "むら",
+  "pos": "名",
+  "meaning_zh": "村、村庄、乡村",
+  "meaning_en": "village",
+  "example_ja": "私達が村に着いたのは暗くなってからだった。",
+  "example_zh": "我们到达村庄时天已经黑了。",
+  "example_en": "It was after dark when we got to the village.",
+  "no": "7856",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #246901 (CK) & #152041 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1406820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07856",
+  "section": "ま行",
+  "section_index": 610,
+  "section_total": 903,
+  "global_index": 610,
+  "global_total": 903,
+  "global_counter": "む · 0610 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちがむらについたのはくらくなってからだった。",
+  "display_word": "村",
+  "voice_word": "むら。",
+  "voice_example": "私達が村に着いたのは暗くなってからだった。"
+ },
+ {
+  "excel_row": 7858,
+  "word": "斑",
+  "reading": "むら",
+  "pos": "名",
+  "meaning_zh": "（颜色）深浅不一、斑驳；（事物）不匀称、不齐；（性格）易变",
+  "meaning_en": "unevenness (of colour, paint, etc.); irregularity; nonuniformity; blotchiness; unevenness (of quality, results, behaviour, etc.); inconsistency; instability; fickleness; capriciousness",
+  "example_ja": "ペンキを斑なく塗る。",
+  "example_zh": "均匀地涂抹油漆。",
+  "example_en": "To paint evenly without streaks.",
+  "no": "7857",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1481330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3009"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7858,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "ぺんきをむらなくぬる。",
+  "id": "N1X-07857",
+  "section": "ま行",
+  "section_index": 611,
+  "section_total": 903,
+  "global_index": 611,
+  "global_total": 903,
+  "global_counter": "む · 0611 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3009"
+  ],
+  "pdf_numbers": [
+   3009
+  ],
+  "pdf_pages": [
+   287
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3009"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "斑",
+  "voice_word": "むら。",
+  "voice_example": "ペンキを斑なく塗る。"
+ },
+ {
+  "excel_row": 7859,
+  "word": "群がる",
+  "reading": "むらがる",
+  "pos": "自五",
+  "meaning_zh": "群聚、群集",
+  "meaning_en": "to swarm; to gather",
+  "example_ja": "人が群がって出て行く。",
+  "example_zh": "人们成群结队地离开。",
+  "example_en": "People gather and leave together.",
+  "no": "7858",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1247500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3010"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7859,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07858",
+  "section": "ま行",
+  "section_index": 612,
+  "section_total": 903,
+  "global_index": 612,
+  "global_total": 903,
+  "global_counter": "む · 0612 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3010"
+  ],
+  "pdf_numbers": [
+   3010
+  ],
+  "pdf_pages": [
+   287
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3010"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひとがむらがってでていく。",
+  "display_word": "群がる",
+  "voice_word": "むらがる。",
+  "voice_example": "人が群がって出て行く。"
+ },
+ {
+  "excel_row": 7860,
+  "word": "紫",
+  "reading": "むらさき",
+  "pos": "名",
+  "meaning_zh": "紫色；酱油的异称",
+  "meaning_en": "purple; violet; purple gromwell (Lithospermum erythrorhizon); red gromwell; red-root gromwell; soy sauce",
+  "example_ja": "紫のセーターよりグレーのセーターの方が好きです。",
+  "example_zh": "比起紫色的毛衣，我更喜欢灰色的毛衣。",
+  "example_en": "I like the gray sweater more than the purple one.",
+  "no": "7859",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2250453 (CK) & #10181950 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1311640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07859",
+  "section": "ま行",
+  "section_index": 613,
+  "section_total": 903,
+  "global_index": 613,
+  "global_total": 903,
+  "global_counter": "む · 0613 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むらさきのせーたーよりぐれーのせーたーのほうがすきです。",
+  "display_word": "紫",
+  "voice_word": "むらさき。",
+  "voice_example": "紫のセーターよりグレーのセーターの方が好きです。"
+ },
+ {
+  "excel_row": 7861,
+  "word": "村雨",
+  "reading": "むらさめ",
+  "pos": "名",
+  "meaning_zh": "降雨",
+  "meaning_en": "passing shower",
+  "example_ja": "村雨の降る静かな夜を愛した。",
+  "example_zh": "他爱上了下着阵雨的宁静夜晚。",
+  "example_en": "He loved the quiet night with passing showers.",
+  "no": "7860",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1399010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07860",
+  "section": "ま行",
+  "section_index": 614,
+  "section_total": 903,
+  "global_index": 614,
+  "global_total": 903,
+  "global_counter": "む · 0614 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むらさめのふるしずかなよるをあいした。",
+  "display_word": "村雨",
+  "voice_word": "むらさめ。",
+  "voice_example": "村雨の降る静かな夜を愛した。"
+ },
+ {
+  "excel_row": 7862,
+  "word": "蒸らす",
+  "reading": "むらす",
+  "pos": "他五",
+  "meaning_zh": "焖、使之蒸透",
+  "meaning_en": "to cook by steam",
+  "example_ja": "魚を蒸らすと柔らかくなる。",
+  "example_zh": "将鱼焖熟后就会变软。",
+  "example_en": "Steaming fish makes it tender.",
+  "no": "7861",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1356910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07861",
+  "section": "ま行",
+  "section_index": 615,
+  "section_total": 903,
+  "global_index": 615,
+  "global_total": 903,
+  "global_counter": "む · 0615 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さかなをむらすとやわらかくなる。",
+  "display_word": "蒸らす",
+  "voice_word": "むらす。",
+  "voice_example": "魚を蒸らすと柔らかくなる。"
+ },
+ {
+  "excel_row": 7863,
+  "word": "むらむら",
+  "reading": "むらむら",
+  "pos": "副，サ変",
+  "meaning_zh": "不由地，忽地",
+  "meaning_en": "irresistibly; suddenly; to be turned on; to be horny",
+  "example_ja": "心がむらむらと動いた。",
+  "example_zh": "内心忽地涌起波动。",
+  "example_en": "His heart moved suddenly and irresistibly.",
+  "no": "7862",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1632710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07862",
+  "section": "ま行",
+  "section_index": 616,
+  "section_total": 903,
+  "global_index": 616,
+  "global_total": 903,
+  "global_counter": "む · 0616 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こころがむらむらとうごいた。",
+  "display_word": "むらむら",
+  "voice_word": "むらむら。",
+  "voice_example": "心がむらむらと動いた。"
+ },
+ {
+  "excel_row": 7864,
+  "word": "無理",
+  "reading": "むり",
+  "pos": "名，形動，サ変",
+  "meaning_zh": "不讲理、不合理；强干、硬干；不合适、有难度",
+  "meaning_en": "unreasonable; unnatural; unjustifiable; impossible; forcible; forced; compulsory",
+  "example_ja": "ずっと前から、僕には無理だって分かってたさ。",
+  "example_zh": "早就知道这对我来说是不可能的。",
+  "example_en": "I always knew I couldn't do it.",
+  "no": "7863",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10496150 (DJ_Saidez) & #10531017 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1530970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07863",
+  "section": "ま行",
+  "section_index": 617,
+  "section_total": 903,
+  "global_index": 617,
+  "global_total": 903,
+  "global_counter": "む · 0617 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ずっとまえから、ぼくにはむりだってわかってたさ。",
+  "display_word": "無理",
+  "voice_word": "むり。",
+  "voice_example": "ずっと前から、僕には無理だって分かってたさ。"
+ },
+ {
+  "excel_row": 7865,
+  "word": "無理遣り",
+  "reading": "むりやり",
+  "pos": "副",
+  "meaning_zh": "硬、强迫、强逼",
+  "meaning_en": "forcibly; by force; against one's will",
+  "example_ja": "無理遣りで彼を説得した。",
+  "example_zh": "强迫他进行了说服。",
+  "example_en": "I persuaded him by force.",
+  "no": "7864",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1531030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07864",
+  "section": "ま行",
+  "section_index": 618,
+  "section_total": 903,
+  "global_index": 618,
+  "global_total": 903,
+  "global_counter": "む · 0618 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むりやりでかれをせっとくした。",
+  "display_word": "無理遣り",
+  "voice_word": "むりやり。",
+  "voice_example": "無理遣りで彼を説得した。"
+ },
+ {
+  "excel_row": 7866,
+  "word": "無料",
+  "reading": "むりょう",
+  "pos": "名",
+  "meaning_zh": "免费、不要钱",
+  "meaning_en": "free (of charge); gratuitous",
+  "example_ja": "「飲み物は無料ですか」「ご婦人に限ってです」",
+  "example_zh": "\"饮料是免费的吗？\" \"仅限女士。\"",
+  "example_en": "\"Are the drinks free?\" \"Only for ladies.\"",
+  "no": "7865",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #73763 (Zifre) & #236398 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1531040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07865",
+  "section": "ま行",
+  "section_index": 619,
+  "section_total": 903,
+  "global_index": 619,
+  "global_total": 903,
+  "global_counter": "む · 0619 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "「のみものはむりょうですか」「ごふじんにかぎってです」",
+  "display_word": "無料",
+  "voice_word": "むりょう。",
+  "voice_example": "「飲み物は無料ですか」「ご婦人に限ってです」"
+ },
+ {
+  "excel_row": 7867,
+  "word": "無力",
+  "reading": "むりょく",
+  "pos": "名，形動",
+  "meaning_zh": "无力、没有能力",
+  "meaning_en": "powerlessness; helplessness; incompetence; ineffectiveness",
+  "example_ja": "彼は無力で何もできない。",
+  "example_zh": "他无力，什么也做不了。",
+  "example_en": "He is powerless and can do nothing.",
+  "no": "7866",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1531050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07866",
+  "section": "ま行",
+  "section_index": 620,
+  "section_total": 903,
+  "global_index": 620,
+  "global_total": 903,
+  "global_counter": "む · 0620 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはむりょくでなんもできない。",
+  "display_word": "無力",
+  "voice_word": "むりょく。",
+  "voice_example": "彼は無力で何もできない。"
+ },
+ {
+  "excel_row": 7868,
+  "word": "群れる",
+  "reading": "むれる",
+  "pos": "自下一",
+  "meaning_zh": "群聚、群集",
+  "meaning_en": "to crowd; to flock; to swarm",
+  "example_ja": "鳥が木に群れる姿は美しい。",
+  "example_zh": "鸟儿群集在树上的景象很美。",
+  "example_en": "The sight of birds flocking on trees is beautiful.",
+  "no": "7867",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1247520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07867",
+  "section": "ま行",
+  "section_index": 621,
+  "section_total": 903,
+  "global_index": 621,
+  "global_total": 903,
+  "global_counter": "む · 0621 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とりがきにむれるすがたはうつくしい。",
+  "display_word": "群れる",
+  "voice_word": "むれる。",
+  "voice_example": "鳥が木に群れる姿は美しい。"
+ },
+ {
+  "excel_row": 7869,
+  "word": "蒸れる",
+  "reading": "むれる",
+  "pos": "自下一",
+  "meaning_zh": "蒸透、闷透、蒸熟；（热气）笼罩、闷热潮湿",
+  "meaning_en": "to be steamed (properly, e.g. rice); to be stuffy; to grow musty; to get close; to become sweaty; to feel sticky; to moulder",
+  "example_ja": "米が蒸れるまで待つ。",
+  "example_zh": "等米饭蒸透。",
+  "example_en": "Wait until the rice is properly steamed.",
+  "no": "7868",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1356920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-07868",
+  "section": "ま行",
+  "section_index": 622,
+  "section_total": 903,
+  "global_index": 622,
+  "global_total": 903,
+  "global_counter": "む · 0622 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "べいがむれるまでまつ。",
+  "display_word": "蒸れる",
+  "voice_word": "むれる。",
+  "voice_example": "米が蒸れるまで待つ。"
+ },
+ {
+  "excel_row": 7870,
+  "word": "無論",
+  "reading": "むろん",
+  "pos": "副",
+  "meaning_zh": "当然、不用说",
+  "meaning_en": "of course; certainly; naturally",
+  "example_ja": "無論正しいことをやるべきだ。",
+  "example_zh": "当然应该做正确的事。",
+  "example_en": "Of course, one should do the right thing.",
+  "no": "7869",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1531080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3011"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7870,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07869",
+  "section": "ま行",
+  "section_index": 623,
+  "section_total": 903,
+  "global_index": 623,
+  "global_total": 903,
+  "global_counter": "む · 0623 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3011"
+  ],
+  "pdf_numbers": [
+   3011
+  ],
+  "pdf_pages": [
+   287
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3011"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むろんただしいことをやるべきだ。",
+  "display_word": "無論",
+  "voice_word": "むろん。",
+  "voice_example": "無論正しいことをやるべきだ。"
+ },
+ {
+  "excel_row": 7871,
+  "word": "目，眼",
+  "reading": "め",
+  "pos": "名，接尾",
+  "meaning_zh": "眼；视力；眼光、看法；经验；（形状、位置等）与眼相似；（网）眼、孔、格；第；相接点；（接形容词、动词后）有些、有点",
+  "meaning_en": "eye; eyeball; eyesight; sight; vision; look; stare; gaze; glance",
+  "example_ja": "彼女が君を好きなのは彼女の目を見れば分かる。",
+  "example_zh": "从她的眼神就能看出她喜欢你。",
+  "example_en": "Her look says that she loves you.",
+  "no": "7870",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #308274 (CK) & #95457 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1604890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07870",
+  "section": "ま行",
+  "section_index": 624,
+  "section_total": 903,
+  "global_index": 624,
+  "global_total": 903,
+  "global_counter": "め · 0624 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょがきみをすきなのはかのじょのめをみればわかる。",
+  "display_word": "目",
+  "voice_word": "め。",
+  "voice_example": "彼女が君を好きなのは彼女の目を見れば分かる。"
+ },
+ {
+  "excel_row": 7872,
+  "word": "芽",
+  "reading": "め",
+  "pos": "名",
+  "meaning_zh": "芽；事物的苗头",
+  "meaning_en": "sprout; shoot; bud; germinal disk (in an egg)",
+  "example_ja": "チューリップが芽を出し始めた。",
+  "example_zh": "郁金香开始发芽了。",
+  "example_en": "The tulips have begun to come up.",
+  "no": "7871",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #40180 (CK) & #202945 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1197710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07871",
+  "section": "ま行",
+  "section_index": 625,
+  "section_total": 903,
+  "global_index": 625,
+  "global_total": 903,
+  "global_counter": "め · 0625 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ちゅーりっぷがめをだしはじめた。",
+  "display_word": "芽",
+  "voice_word": "め。",
+  "voice_example": "チューリップが芽を出し始めた。"
+ },
+ {
+  "excel_row": 7873,
+  "word": "目新しい",
+  "reading": "めあたらしい",
+  "pos": "形",
+  "meaning_zh": "新颖、新奇、不常见",
+  "meaning_en": "original; novel; new",
+  "example_ja": "目新しいことにチャレンジするのが大好きでね。",
+  "example_zh": "我最喜欢挑战新鲜事物。",
+  "example_en": "I love trying new things.",
+  "no": "7872",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2307076 (Hybrid) & #10657854 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07872",
+  "section": "ま行",
+  "section_index": 626,
+  "section_total": 903,
+  "global_index": 626,
+  "global_total": 903,
+  "global_counter": "め · 0626 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "めあたらしいことにちゃれんじするのがだいすきでね。",
+  "display_word": "目新しい",
+  "voice_word": "めあたらしい。",
+  "voice_example": "目新しいことにチャレンジするのが大好きでね。"
+ },
+ {
+  "excel_row": 7874,
+  "word": "目当て",
+  "reading": "めあて",
+  "pos": "名",
+  "meaning_zh": "目标；企图、打算、指望",
+  "meaning_en": "mark; guide; landmark; purpose; aim; goal; intention; end; sight (on a firearm)",
+  "example_ja": "テレビタワーを目当てに行く。",
+  "example_zh": "以电视塔为目标前往那里。",
+  "example_en": "Going to the TV tower as the target.",
+  "no": "7873",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3013"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7874,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07873",
+  "section": "ま行",
+  "section_index": 627,
+  "section_total": 903,
+  "global_index": 627,
+  "global_total": 903,
+  "global_counter": "め · 0627 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3013"
+  ],
+  "pdf_numbers": [
+   3013
+  ],
+  "pdf_pages": [
+   288
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3013"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てれびたわーをめあてにいく。",
+  "display_word": "目当て",
+  "voice_word": "めあて。",
+  "voice_example": "テレビタワーを目当てに行く。"
+ },
+ {
+  "excel_row": 7875,
+  "word": "名",
+  "reading": "めい",
+  "pos": "接頭，接尾",
+  "meaning_zh": "名、有名；（表示人数）名",
+  "meaning_en": "counter for people (usu. seating, reservations and such); first name; famous; great",
+  "example_ja": "空港で時限爆弾が爆発し１３名もの命を奪った。",
+  "example_zh": "机场发生定时炸弹爆炸，夺走了十三人的生命。",
+  "example_en": "A time bomb went off in the airport killing thirteen people.",
+  "no": "7874",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #18218 (CK) & #179361 (Blanka_Meduzo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2153790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07874",
+  "section": "ま行",
+  "section_index": 628,
+  "section_total": 903,
+  "global_index": 628,
+  "global_total": 903,
+  "global_counter": "め · 0628 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くうこうでじげんばくだんがばくはつし１３めいものいのちをうばった。",
+  "display_word": "名",
+  "voice_word": "めい。",
+  "voice_example": "空港で時限爆弾が爆発し１３名もの命を奪った。"
+ },
+ {
+  "excel_row": 7876,
+  "word": "明",
+  "reading": "めい",
+  "pos": "名",
+  "meaning_zh": "明、明亮；眼力、见识；视力",
+  "meaning_en": "brightness; discernment; insight; an eye (for); eyesight; vision",
+  "example_ja": "彼には先見の明がある。",
+  "example_zh": "他有先见之明。",
+  "example_en": "He has foresight.",
+  "no": "7875",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2207630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-07875",
+  "section": "ま行",
+  "section_index": 629,
+  "section_total": 903,
+  "global_index": 629,
+  "global_total": 903,
+  "global_counter": "め · 0629 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれにはせんけんのみんがある。",
+  "display_word": "明",
+  "voice_word": "めい。",
+  "voice_example": "彼には先見の明がある。"
+ },
+ {
+  "excel_row": 7877,
+  "word": "姪",
+  "reading": "めい",
+  "pos": "名",
+  "meaning_zh": "侄女",
+  "meaning_en": "niece",
+  "example_ja": "最前列で絵を描いている女の子は私の姪です。",
+  "example_zh": "第一排画画的那个女孩是我的侄女。",
+  "example_en": "The girl drawing a picture in the first row is my niece.",
+  "no": "7876",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #244074 (CM) & #170409 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1532940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07876",
+  "section": "ま行",
+  "section_index": 630,
+  "section_total": 903,
+  "global_index": 630,
+  "global_total": 903,
+  "global_counter": "め · 0630 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいぜんれつでえをえがいているおんなのこはわたくしのめいです。",
+  "display_word": "姪",
+  "voice_word": "めい。",
+  "voice_example": "最前列で絵を描いている女の子は私の姪です。"
+ }
+]

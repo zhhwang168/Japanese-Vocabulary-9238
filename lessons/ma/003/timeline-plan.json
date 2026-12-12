@@ -1,0 +1,305 @@
+{
+ "duration": 181.9666666666666,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "真心",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2471666666666668,
+   "example_start": 2.2943333333333333,
+   "example_duration": 1.9221666666666666
+  },
+  {
+   "id": "word02",
+   "word": "まごつく",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3553333333333333,
+   "example_start": 2.510666666666667,
+   "example_duration": 2.3037916666666667
+  },
+  {
+   "id": "word03",
+   "word": "誠，真",
+   "start": 11.0,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1800416666666667,
+   "example_start": 2.1600833333333336,
+   "example_duration": 3.199125
+  },
+  {
+   "id": "word04",
+   "word": "誠に，真に",
+   "start": 17.03333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3350416666666667,
+   "example_start": 2.4700833333333336,
+   "example_duration": 3.199125
+  },
+  {
+   "id": "word05",
+   "word": "まごまご",
+   "start": 23.366666666666664,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.446625,
+   "example_start": 2.6932500000000004,
+   "example_duration": 2.4644166666666667
+  },
+  {
+   "id": "word06",
+   "word": "まさか",
+   "start": 29.199999999999996,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.222125,
+   "example_start": 2.24425,
+   "example_duration": 3.9084583333333334
+  },
+  {
+   "id": "word07",
+   "word": "正しく",
+   "start": 36.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.40825,
+   "example_start": 2.6165,
+   "example_duration": 1.7415416666666668
+  },
+  {
+   "id": "word08",
+   "word": "摩擦",
+   "start": 41.53333333333333,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4769583333333334,
+   "example_start": 2.7539166666666666,
+   "example_duration": 3.7227083333333333
+  },
+  {
+   "id": "word09",
+   "word": "正に",
+   "start": 48.666666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1386666666666667,
+   "example_start": 2.0773333333333333,
+   "example_duration": 2.378791666666667
+  },
+  {
+   "id": "word10",
+   "word": "まざまざ",
+   "start": 54.166666666666664,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3895833333333334,
+   "example_start": 2.579166666666667,
+   "example_duration": 2.981
+  },
+  {
+   "id": "word11",
+   "word": "増さる",
+   "start": 60.4,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2923333333333333,
+   "example_start": 2.3846666666666665,
+   "example_duration": 2.5024166666666665
+  },
+  {
+   "id": "word12",
+   "word": "勝る,優る",
+   "start": 65.96666666666667,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2923333333333333,
+   "example_start": 2.3846666666666665,
+   "example_duration": 3.797625
+  },
+  {
+   "id": "word13",
+   "word": "交ざる，混ざる，雑ざる",
+   "start": 72.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.182,
+   "example_start": 2.164,
+   "example_duration": 2.0564583333333335
+  },
+  {
+   "id": "word14",
+   "word": "増し",
+   "start": 78.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.87,
+   "example_start": 1.54,
+   "example_duration": 2.4797083333333334
+  },
+  {
+   "id": "word15",
+   "word": "交える",
+   "start": 83.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.242,
+   "example_start": 2.284,
+   "example_duration": 1.6195833333333334
+  },
+  {
+   "id": "word16",
+   "word": "況して",
+   "start": 89.3,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.3044166666666666,
+   "example_start": 2.4088333333333334,
+   "example_duration": 3.8137916666666665
+  },
+  {
+   "id": "word17",
+   "word": "呪い",
+   "start": 96.2,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4728333333333332,
+   "example_start": 2.7456666666666667,
+   "example_duration": 2.7443333333333335
+  },
+  {
+   "id": "word18",
+   "word": "まじまじ",
+   "start": 102.36666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4385,
+   "example_start": 2.677,
+   "example_duration": 1.797
+  },
+  {
+   "id": "word19",
+   "word": "真面目",
+   "start": 107.86666666666667,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1869583333333333,
+   "example_start": 2.1739166666666665,
+   "example_duration": 3.500125
+  },
+  {
+   "id": "word20",
+   "word": "魔術",
+   "start": 114.2,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.4611666666666667,
+   "example_start": 2.7223333333333337,
+   "example_duration": 3.297041666666667
+  },
+  {
+   "id": "word21",
+   "word": "魔女",
+   "start": 120.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1932083333333334,
+   "example_start": 2.1864166666666667,
+   "example_duration": 1.9913333333333334
+  },
+  {
+   "id": "word22",
+   "word": "交じる，混じる，雑じる",
+   "start": 126.4,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2912083333333333,
+   "example_start": 2.382416666666667,
+   "example_duration": 3.4716666666666667
+  },
+  {
+   "id": "word23",
+   "word": "交わる",
+   "start": 132.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.340875,
+   "example_start": 2.4817500000000003,
+   "example_duration": 1.656
+  },
+  {
+   "id": "word24",
+   "word": "増す，益す",
+   "start": 138.43333333333334,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1844583333333334,
+   "example_start": 2.1689166666666666,
+   "example_duration": 2.7823333333333333
+  },
+  {
+   "id": "word25",
+   "word": "先ず",
+   "start": 144.06666666666666,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0101666666666667,
+   "example_start": 1.8203333333333331,
+   "example_duration": 3.592
+  },
+  {
+   "id": "word26",
+   "word": "麻酔",
+   "start": 150.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3308333333333333,
+   "example_start": 2.461666666666667,
+   "example_duration": 1.193875
+  },
+  {
+   "id": "word27",
+   "word": "不味い",
+   "start": 155.63333333333333,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.2637083333333332,
+   "example_start": 2.3274166666666667,
+   "example_duration": 4.219541666666666
+  },
+  {
+   "id": "word28",
+   "word": "貧しい",
+   "start": 162.83333333333331,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.53225,
+   "example_start": 2.8645,
+   "example_duration": 3.6639583333333334
+  },
+  {
+   "id": "word29",
+   "word": "益益",
+   "start": 170.0333333333333,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.439625,
+   "example_start": 2.67925,
+   "example_duration": 2.3753333333333333
+  },
+  {
+   "id": "word30",
+   "word": "先ず先ず",
+   "start": 175.76666666666662,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.5696666666666668,
+   "example_start": 2.9393333333333334,
+   "example_duration": 2.5919583333333334
+  }
+ ]
+}

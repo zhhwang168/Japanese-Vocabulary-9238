@@ -1,0 +1,305 @@
+{
+ "duration": 180.13333333333335,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "粋",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.059125,
+   "example_start": 1.91825,
+   "example_duration": 2.711375
+  },
+  {
+   "id": "word02",
+   "word": "意気",
+   "start": 5.5,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.059125,
+   "example_start": 1.91825,
+   "example_duration": 3.7519583333333335
+  },
+  {
+   "id": "word03",
+   "word": "異議",
+   "start": 11.833333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.024625,
+   "example_start": 1.84925,
+   "example_duration": 1.1657916666666666
+  },
+  {
+   "id": "word04",
+   "word": "意義",
+   "start": 17.333333333333332,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.024625,
+   "example_start": 1.84925,
+   "example_duration": 4.38975
+  },
+  {
+   "id": "word05",
+   "word": "生き生き",
+   "start": 24.233333333333334,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.489125,
+   "example_start": 2.7782500000000003,
+   "example_duration": 3.0844583333333335
+  },
+  {
+   "id": "word06",
+   "word": "勢い",
+   "start": 30.766666666666666,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.5542500000000001,
+   "example_start": 2.9085000000000005,
+   "example_duration": 2.118875
+  },
+  {
+   "id": "word07",
+   "word": "生き甲斐",
+   "start": 36.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3461666666666667,
+   "example_start": 2.4923333333333333,
+   "example_duration": 2.0347916666666666
+  },
+  {
+   "id": "word08",
+   "word": "生き返る",
+   "start": 41.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5279583333333333,
+   "example_start": 2.855916666666667,
+   "example_duration": 1.78175
+  },
+  {
+   "id": "word09",
+   "word": "息切れ",
+   "start": 47.46666666666667,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3060833333333333,
+   "example_start": 2.412166666666667,
+   "example_duration": 3.7519583333333335
+  },
+  {
+   "id": "word10",
+   "word": "意気込み",
+   "start": 54.300000000000004,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3832083333333334,
+   "example_start": 2.5664166666666666,
+   "example_duration": 2.092416666666667
+  },
+  {
+   "id": "word11",
+   "word": "経緯",
+   "start": 59.800000000000004,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5308333333333333,
+   "example_start": 2.861666666666667,
+   "example_duration": 1.6783333333333332
+  },
+  {
+   "id": "word12",
+   "word": "行き過ぎる",
+   "start": 65.30000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4668333333333332,
+   "example_start": 2.7336666666666667,
+   "example_duration": 2.090291666666667
+  },
+  {
+   "id": "word13",
+   "word": "行き違い",
+   "start": 70.80000000000001,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4701666666666666,
+   "example_start": 2.7403333333333335,
+   "example_duration": 3.7131666666666665
+  },
+  {
+   "id": "word14",
+   "word": "行き詰まる",
+   "start": 77.93333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3654166666666667,
+   "example_start": 2.5308333333333333,
+   "example_duration": 1.4443333333333332
+  },
+  {
+   "id": "word15",
+   "word": "行き届く",
+   "start": 83.43333333333335,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4213333333333333,
+   "example_start": 2.6426666666666665,
+   "example_duration": 2.8677916666666667
+  },
+  {
+   "id": "word16",
+   "word": "いきなり",
+   "start": 89.60000000000002,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.221625,
+   "example_start": 2.24325,
+   "example_duration": 3.412625
+  },
+  {
+   "id": "word17",
+   "word": "息抜き",
+   "start": 95.93333333333335,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.4142916666666667,
+   "example_start": 2.6285833333333337,
+   "example_duration": 3.3192083333333335
+  },
+  {
+   "id": "word18",
+   "word": "生き残る",
+   "start": 102.53333333333335,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5140416666666667,
+   "example_start": 2.8280833333333333,
+   "example_duration": 3.079125
+  },
+  {
+   "id": "word19",
+   "word": "生き物",
+   "start": 109.10000000000001,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3170416666666667,
+   "example_start": 2.434083333333333,
+   "example_duration": 3.9425
+  },
+  {
+   "id": "word20",
+   "word": "生きる",
+   "start": 116.13333333333334,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0844583333333333,
+   "example_start": 1.9689166666666669,
+   "example_duration": 3.488166666666667
+  },
+  {
+   "id": "word21",
+   "word": "行く",
+   "start": 122.26666666666668,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1508333333333334,
+   "example_start": 2.1016666666666666,
+   "example_duration": 3.297625
+  },
+  {
+   "id": "word22",
+   "word": "幾つ",
+   "start": 128.33333333333334,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3596666666666666,
+   "example_start": 2.5193333333333334,
+   "example_duration": 2.98925
+  },
+  {
+   "id": "word23",
+   "word": "幾ら",
+   "start": 134.5,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.1035416666666666,
+   "example_start": 2.0070833333333336,
+   "example_duration": 4.117916666666667
+  },
+  {
+   "id": "word24",
+   "word": "幾度",
+   "start": 141.3,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1382916666666667,
+   "example_start": 2.0765833333333332,
+   "example_duration": 2.8219166666666666
+  },
+  {
+   "id": "word25",
+   "word": "池",
+   "start": 146.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1569583333333333,
+   "example_start": 2.113916666666667,
+   "example_duration": 2.617
+  },
+  {
+   "id": "word26",
+   "word": "いけない",
+   "start": 152.36666666666667,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2302083333333333,
+   "example_start": 2.2604166666666665,
+   "example_duration": 2.8317083333333333
+  },
+  {
+   "id": "word27",
+   "word": "生ける",
+   "start": 158.13333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2077916666666666,
+   "example_start": 2.2155833333333335,
+   "example_duration": 2.184375
+  },
+  {
+   "id": "word28",
+   "word": "意見",
+   "start": 163.63333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1520416666666666,
+   "example_start": 2.1040833333333335,
+   "example_duration": 1.5620416666666668
+  },
+  {
+   "id": "word29",
+   "word": "威厳",
+   "start": 169.13333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1280833333333333,
+   "example_start": 2.0561666666666665,
+   "example_duration": 2.465625
+  },
+  {
+   "id": "word30",
+   "word": "以後",
+   "start": 174.63333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2097083333333334,
+   "example_start": 2.2194166666666666,
+   "example_duration": 2.311125
+  }
+ ]
+}

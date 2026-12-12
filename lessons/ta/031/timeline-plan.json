@@ -1,0 +1,305 @@
+{
+ "duration": 180.06666666666663,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "冬季",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2372916666666667,
+   "example_start": 2.274583333333333,
+   "example_duration": 2.38725
+  },
+  {
+   "id": "word02",
+   "word": "冬期",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2372916666666667,
+   "example_start": 2.274583333333333,
+   "example_duration": 1.9256666666666666
+  },
+  {
+   "id": "word03",
+   "word": "投機",
+   "start": 11.0,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2372916666666667,
+   "example_start": 2.274583333333333,
+   "example_duration": 2.671708333333333
+  },
+  {
+   "id": "word04",
+   "word": "陶器",
+   "start": 16.6,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2372916666666667,
+   "example_start": 2.274583333333333,
+   "example_duration": 1.3470416666666667
+  },
+  {
+   "id": "word05",
+   "word": "討議",
+   "start": 22.1,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.3125416666666667
+  },
+  {
+   "id": "word06",
+   "word": "動機",
+   "start": 27.6,
+   "duration": 7.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1995833333333332,
+   "example_start": 2.1991666666666667,
+   "example_duration": 4.761916666666667
+  },
+  {
+   "id": "word07",
+   "word": "同期",
+   "start": 35.233333333333334,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.1995833333333332,
+   "example_start": 2.1991666666666667,
+   "example_duration": 3.02575
+  },
+  {
+   "id": "word08",
+   "word": "等級",
+   "start": 41.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 1.42725
+  },
+  {
+   "id": "word09",
+   "word": "同居",
+   "start": 46.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.8375
+  },
+  {
+   "id": "word10",
+   "word": "道教",
+   "start": 52.13333333333333,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.423625,
+   "example_start": 2.64725,
+   "example_duration": 2.806416666666667
+  },
+  {
+   "id": "word11",
+   "word": "当局",
+   "start": 58.266666666666666,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.1121666666666665
+  },
+  {
+   "id": "word12",
+   "word": "道具",
+   "start": 64.06666666666666,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.2376666666666667,
+   "example_start": 2.275333333333333,
+   "example_duration": 3.355625
+  },
+  {
+   "id": "word13",
+   "word": "道化",
+   "start": 70.36666666666666,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1873333333333334,
+   "example_start": 2.1746666666666665,
+   "example_duration": 2.7140833333333334
+  },
+  {
+   "id": "word14",
+   "word": "峠",
+   "start": 75.93333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1583333333333332,
+   "example_start": 2.1166666666666667,
+   "example_duration": 2.109541666666667
+  },
+  {
+   "id": "word15",
+   "word": "統計",
+   "start": 81.43333333333332,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.2882916666666666,
+   "example_start": 2.3765833333333335,
+   "example_duration": 3.742125
+  },
+  {
+   "id": "word16",
+   "word": "陶芸",
+   "start": 88.23333333333332,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.19925,
+   "example_start": 2.1985,
+   "example_duration": 3.516958333333333
+  },
+  {
+   "id": "word17",
+   "word": "凍結",
+   "start": 94.59999999999998,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.28825,
+   "example_start": 2.3765,
+   "example_duration": 3.7517916666666666
+  },
+  {
+   "id": "word18",
+   "word": "洞穴",
+   "start": 101.39999999999998,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.3170416666666667,
+   "example_start": 2.434083333333333,
+   "example_duration": 3.108833333333333
+  },
+  {
+   "id": "word19",
+   "word": "登校",
+   "start": 107.59999999999998,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.3402916666666667,
+   "example_start": 2.480583333333333,
+   "example_duration": 3.468375
+  },
+  {
+   "id": "word20",
+   "word": "投稿",
+   "start": 114.19999999999997,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3402916666666667,
+   "example_start": 2.480583333333333,
+   "example_duration": 3.1289166666666666
+  },
+  {
+   "id": "word21",
+   "word": "投合",
+   "start": 120.46666666666664,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.34625,
+   "example_start": 2.4925,
+   "example_duration": 3.11225
+  },
+  {
+   "id": "word22",
+   "word": "統合",
+   "start": 126.7333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.34625,
+   "example_start": 2.4925,
+   "example_duration": 2.1002916666666667
+  },
+  {
+   "id": "word23",
+   "word": "動向",
+   "start": 132.2333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.391125,
+   "example_start": 2.58225,
+   "example_duration": 1.7333333333333334
+  },
+  {
+   "id": "word24",
+   "word": "瞳孔",
+   "start": 137.7333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.391125,
+   "example_start": 2.58225,
+   "example_duration": 3.0754166666666665
+  },
+  {
+   "id": "word25",
+   "word": "同行",
+   "start": 144.06666666666663,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.391125,
+   "example_start": 2.58225,
+   "example_duration": 3.254
+  },
+  {
+   "id": "word26",
+   "word": "踏査",
+   "start": 150.56666666666663,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2087916666666667,
+   "example_start": 2.2175833333333332,
+   "example_duration": 3.2824166666666668
+  },
+  {
+   "id": "word27",
+   "word": "当座",
+   "start": 156.7333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0866666666666667,
+   "example_start": 1.9733333333333332,
+   "example_duration": 1.9160416666666666
+  },
+  {
+   "id": "word28",
+   "word": "動作",
+   "start": 162.2333333333333,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.25275,
+   "example_start": 2.3055,
+   "example_duration": 2.7959583333333335
+  },
+  {
+   "id": "word29",
+   "word": "搭載",
+   "start": 167.99999999999997,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2317083333333334,
+   "example_start": 2.2634166666666666,
+   "example_duration": 3.4927083333333333
+  },
+  {
+   "id": "word30",
+   "word": "東西",
+   "start": 174.4333333333333,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.15725,
+   "example_start": 2.1145,
+   "example_duration": 2.8525833333333335
+  }
+ ]
+}

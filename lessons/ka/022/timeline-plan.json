@@ -1,0 +1,305 @@
+{
+ "duration": 187.76666666666668,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "嫌う",
+   "start": 0,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.0934166666666667,
+   "example_start": 1.9868333333333332,
+   "example_duration": 3.8485833333333335
+  },
+  {
+   "id": "word02",
+   "word": "きらきら",
+   "start": 6.5,
+   "duration": 7.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.265125,
+   "example_start": 2.33025,
+   "example_duration": 4.6725
+  },
+  {
+   "id": "word03",
+   "word": "霧",
+   "start": 14.166666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0438749999999999,
+   "example_start": 1.88775,
+   "example_duration": 0.9603333333333334
+  },
+  {
+   "id": "word04",
+   "word": "義理",
+   "start": 19.666666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0345,
+   "example_start": 1.8689999999999998,
+   "example_duration": 1.8587083333333334
+  },
+  {
+   "id": "word05",
+   "word": "切り下げる",
+   "start": 25.166666666666668,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.406625,
+   "example_start": 2.6132500000000003,
+   "example_duration": 2.945125
+  },
+  {
+   "id": "word06",
+   "word": "切り捨てる",
+   "start": 31.400000000000002,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3469583333333333,
+   "example_start": 2.493916666666667,
+   "example_duration": 3.1184166666666666
+  },
+  {
+   "id": "word07",
+   "word": "規律",
+   "start": 37.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.284,
+   "example_start": 2.368,
+   "example_duration": 2.4767083333333333
+  },
+  {
+   "id": "word08",
+   "word": "切り開く",
+   "start": 43.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3965416666666666,
+   "example_start": 2.5930833333333334,
+   "example_duration": 1.2934583333333334
+  },
+  {
+   "id": "word09",
+   "word": "器量",
+   "start": 48.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2259583333333333,
+   "example_start": 2.251916666666667,
+   "example_duration": 2.092416666666667
+  },
+  {
+   "id": "word10",
+   "word": "気力",
+   "start": 54.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.7867083333333333
+  },
+  {
+   "id": "word11",
+   "word": "切る",
+   "start": 59.66666666666667,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0755416666666666,
+   "example_start": 1.9510833333333335,
+   "example_duration": 3.3469583333333333
+  },
+  {
+   "id": "word12",
+   "word": "着る",
+   "start": 65.63333333333334,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0755416666666666,
+   "example_start": 1.9510833333333335,
+   "example_duration": 3.5252916666666665
+  },
+  {
+   "id": "word13",
+   "word": "綺麗",
+   "start": 71.76666666666668,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0672916666666667,
+   "example_start": 1.9345833333333333,
+   "example_duration": 3.4669166666666666
+  },
+  {
+   "id": "word14",
+   "word": "切れる",
+   "start": 77.83333333333334,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.423
+  },
+  {
+   "id": "word15",
+   "word": "記録",
+   "start": 83.93333333333334,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.058041666666667
+  },
+  {
+   "id": "word16",
+   "word": "議論",
+   "start": 90.66666666666667,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.157125,
+   "example_start": 2.11425,
+   "example_duration": 3.624416666666667
+  },
+  {
+   "id": "word17",
+   "word": "際立つ",
+   "start": 97.06666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.318375,
+   "example_start": 2.4367500000000004,
+   "example_duration": 2.17225
+  },
+  {
+   "id": "word18",
+   "word": "極まる，窮まる",
+   "start": 102.56666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2435,
+   "example_start": 2.287,
+   "example_duration": 2.2942916666666666
+  },
+  {
+   "id": "word19",
+   "word": "禁煙",
+   "start": 108.06666666666668,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3583333333333334,
+   "example_start": 2.516666666666667,
+   "example_duration": 3.36
+  },
+  {
+   "id": "word20",
+   "word": "金額",
+   "start": 114.60000000000001,
+   "duration": 7.8,
+   "word_first": 0.3,
+   "word_second": 1.2528333333333332,
+   "example_start": 2.3056666666666668,
+   "example_duration": 4.8355
+  },
+  {
+   "id": "word21",
+   "word": "近眼",
+   "start": 122.4,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2484166666666667,
+   "example_start": 2.2968333333333333,
+   "example_duration": 4.111666666666666
+  },
+  {
+   "id": "word22",
+   "word": "緊急",
+   "start": 129.46666666666667,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.3167916666666666,
+   "example_start": 2.4335833333333334,
+   "example_duration": 3.7867083333333333
+  },
+  {
+   "id": "word23",
+   "word": "近況",
+   "start": 136.36666666666667,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3971666666666667,
+   "example_start": 2.5943333333333336,
+   "example_duration": 3.8935833333333334
+  },
+  {
+   "id": "word24",
+   "word": "金庫",
+   "start": 143.53333333333333,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2080833333333334,
+   "example_start": 2.2161666666666666,
+   "example_duration": 2.9687916666666667
+  },
+  {
+   "id": "word25",
+   "word": "均衡",
+   "start": 149.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.280125
+  },
+  {
+   "id": "word26",
+   "word": "近郊",
+   "start": 154.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.8397916666666667
+  },
+  {
+   "id": "word27",
+   "word": "銀行",
+   "start": 160.4,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3876666666666666,
+   "example_start": 2.5753333333333335,
+   "example_duration": 3.6136666666666666
+  },
+  {
+   "id": "word28",
+   "word": "禁止",
+   "start": 167.26666666666668,
+   "duration": 7.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.266,
+   "example_start": 2.332,
+   "example_duration": 4.5325
+  },
+  {
+   "id": "word29",
+   "word": "近所",
+   "start": 174.8,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.1780416666666667,
+   "example_start": 2.1560833333333336,
+   "example_duration": 3.4620416666666665
+  },
+  {
+   "id": "word30",
+   "word": "禁じる",
+   "start": 181.10000000000002,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3167916666666666,
+   "example_start": 2.4335833333333334,
+   "example_duration": 3.5554166666666664
+  }
+ ]
+}

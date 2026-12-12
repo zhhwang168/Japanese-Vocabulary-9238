@@ -1,0 +1,305 @@
+{
+ "duration": 182.8666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "凌ぐ",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2524166666666667,
+   "example_start": 2.3048333333333333,
+   "example_duration": 2.4105416666666666
+  },
+  {
+   "id": "word02",
+   "word": "偲ぶ",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.7085416666666666
+  },
+  {
+   "id": "word03",
+   "word": "柴",
+   "start": 11.0,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.05375,
+   "example_start": 1.9075000000000002,
+   "example_duration": 3.2835833333333335
+  },
+  {
+   "id": "word04",
+   "word": "支配",
+   "start": 16.866666666666667,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.207375,
+   "example_start": 2.21475,
+   "example_duration": 3.882833333333333
+  },
+  {
+   "id": "word05",
+   "word": "芝居",
+   "start": 23.633333333333333,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3440833333333333,
+   "example_start": 2.488166666666667,
+   "example_duration": 2.590708333333333
+  },
+  {
+   "id": "word06",
+   "word": "自白",
+   "start": 29.366666666666667,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2624583333333332,
+   "example_start": 2.3249166666666667,
+   "example_duration": 3.6665833333333335
+  },
+  {
+   "id": "word07",
+   "word": "自発",
+   "start": 36.03333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.2371666666666667,
+   "example_start": 2.2743333333333333,
+   "example_duration": 3.167375
+  },
+  {
+   "id": "word08",
+   "word": "芝生",
+   "start": 42.13333333333333,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.253875,
+   "example_start": 2.30775,
+   "example_duration": 3.7125
+  },
+  {
+   "id": "word09",
+   "word": "暫く",
+   "start": 48.833333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3387916666666666,
+   "example_start": 2.4775833333333335,
+   "example_duration": 2.258625
+  },
+  {
+   "id": "word10",
+   "word": "縛る",
+   "start": 54.333333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27775,
+   "example_start": 2.3555,
+   "example_duration": 2.121166666666667
+  },
+  {
+   "id": "word11",
+   "word": "辞表",
+   "start": 59.833333333333336,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2671666666666666,
+   "example_start": 2.3343333333333334,
+   "example_duration": 3.5929583333333333
+  },
+  {
+   "id": "word12",
+   "word": "痺れる",
+   "start": 66.43333333333334,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.3085,
+   "example_start": 2.4170000000000003,
+   "example_duration": 2.7043333333333335
+  },
+  {
+   "id": "word13",
+   "word": "渋い",
+   "start": 72.23333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1920833333333334,
+   "example_start": 2.1841666666666666,
+   "example_duration": 1.2986666666666666
+  },
+  {
+   "id": "word14",
+   "word": "事物",
+   "start": 77.73333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2439166666666666,
+   "example_start": 2.2878333333333334,
+   "example_duration": 2.4739166666666668
+  },
+  {
+   "id": "word15",
+   "word": "自分",
+   "start": 83.23333333333333,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1664166666666667,
+   "example_start": 2.132833333333333,
+   "example_duration": 3.3759166666666665
+  },
+  {
+   "id": "word16",
+   "word": "紙幣",
+   "start": 89.4,
+   "duration": 8.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.523,
+   "example_start": 2.846,
+   "example_duration": 4.726666666666667
+  },
+  {
+   "id": "word17",
+   "word": "四方",
+   "start": 97.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2579583333333333,
+   "example_start": 2.315916666666667,
+   "example_duration": 2.4916666666666667
+  },
+  {
+   "id": "word18",
+   "word": "志望",
+   "start": 103.13333333333334,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2694166666666666,
+   "example_start": 2.3388333333333335,
+   "example_duration": 2.7695
+  },
+  {
+   "id": "word19",
+   "word": "脂肪",
+   "start": 108.9,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.2694166666666666,
+   "example_start": 2.3388333333333335,
+   "example_duration": 4.39325
+  },
+  {
+   "id": "word20",
+   "word": "死亡",
+   "start": 116.30000000000001,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2694166666666666,
+   "example_start": 2.3388333333333335,
+   "example_duration": 3.6402916666666667
+  },
+  {
+   "id": "word21",
+   "word": "萎む",
+   "start": 122.93333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1866666666666668,
+   "example_start": 2.1733333333333333,
+   "example_duration": 2.6664166666666667
+  },
+  {
+   "id": "word22",
+   "word": "凋む",
+   "start": 128.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1866666666666668,
+   "example_start": 2.1733333333333333,
+   "example_duration": 2.4362083333333335
+  },
+  {
+   "id": "word23",
+   "word": "絞る，搾る",
+   "start": 133.93333333333334,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3865833333333333,
+   "example_start": 2.573166666666667,
+   "example_duration": 3.6205833333333333
+  },
+  {
+   "id": "word24",
+   "word": "資本",
+   "start": 140.8,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.4494583333333333,
+   "example_start": 2.698916666666667,
+   "example_duration": 4.0248333333333335
+  },
+  {
+   "id": "word25",
+   "word": "島",
+   "start": 148.20000000000002,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.0669166666666667,
+   "example_start": 1.9338333333333333,
+   "example_duration": 3.1845
+  },
+  {
+   "id": "word26",
+   "word": "仕舞う",
+   "start": 154.00000000000003,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.482625
+  },
+  {
+   "id": "word27",
+   "word": "了う",
+   "start": 159.50000000000003,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.566291666666667
+  },
+  {
+   "id": "word28",
+   "word": "始末",
+   "start": 165.7666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1882916666666667,
+   "example_start": 2.1765833333333333,
+   "example_duration": 1.512125
+  },
+  {
+   "id": "word29",
+   "word": "閉まる",
+   "start": 171.2666666666667,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.1355416666666667,
+   "example_start": 2.071083333333333,
+   "example_duration": 3.1529166666666666
+  },
+  {
+   "id": "word30",
+   "word": "締まる",
+   "start": 177.1666666666667,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.1355416666666667,
+   "example_start": 2.071083333333333,
+   "example_duration": 2.9572083333333334
+  }
+ ]
+}

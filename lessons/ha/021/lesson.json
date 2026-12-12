@@ -1,0 +1,1680 @@
+[
+ {
+  "excel_row": 6021,
+  "word": "日照，旱",
+  "reading": "ひでり",
+  "pos": "名",
+  "meaning_zh": "太阳（强烈）照射、干旱；不足、缺乏",
+  "meaning_en": "dry weather; drought",
+  "example_ja": "日照りで作物のできがよくない。",
+  "example_zh": "因干旱导致作物收成不好。",
+  "example_en": "Poor crop yield due to drought.",
+  "no": "6020",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1464160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2593"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6021,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06020",
+  "section": "は行",
+  "section_index": 601,
+  "section_total": 1827,
+  "global_index": 601,
+  "global_total": 1827,
+  "global_counter": "ひ · 0601 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2593"
+  ],
+  "pdf_numbers": [
+   2593
+  ],
+  "pdf_pages": [
+   247
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2593"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひでりでさくもつのできがよくない。",
+  "display_word": "日照",
+  "voice_word": "ひでり。",
+  "voice_example": "日照りで作物のできがよくない。"
+ },
+ {
+  "excel_row": 6022,
+  "word": "秘伝",
+  "reading": "ひでん",
+  "pos": "名",
+  "meaning_zh": "秘传",
+  "meaning_en": "secret (recipe, medicine, etc.); mysteries (e.g. of an art)",
+  "example_ja": "その料理の秘伝を教わる機会があった。",
+  "example_zh": "有机会学习那道菜的秘密配方。",
+  "example_en": "I had the chance to learn the secret recipe for that dish.",
+  "no": "6021",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1484100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06021",
+  "section": "は行",
+  "section_index": 602,
+  "section_total": 1827,
+  "global_index": 602,
+  "global_total": 1827,
+  "global_counter": "ひ · 0602 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのりょうりのひでんをおそわるきかいがあった。",
+  "display_word": "秘伝",
+  "voice_word": "ひでん。",
+  "voice_example": "その料理の秘伝を教わる機会があった。"
+ },
+ {
+  "excel_row": 6023,
+  "word": "人",
+  "reading": "ひと",
+  "pos": "名",
+  "meaning_zh": "人、人类；个人；成人；人品；他人；人手",
+  "meaning_en": "person; someone; somebody; human beings; mankind; man; people; humans; human (Homo sapiens)",
+  "example_ja": "車を運転する人はシートベルトを着用すべきだ。",
+  "example_zh": "开车的人应该系好安全带。",
+  "example_en": "Drivers should wear seat belts.",
+  "no": "6022",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #26592 (CK) & #148962 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1580640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06022",
+  "section": "は行",
+  "section_index": 603,
+  "section_total": 1827,
+  "global_index": 603,
+  "global_total": 1827,
+  "global_counter": "ひ · 0603 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くるまをうんてんするひとはしーとべるとをちゃくようすべきだ。",
+  "display_word": "人",
+  "voice_word": "ひと。",
+  "voice_example": "車を運転する人はシートベルトを着用すべきだ。"
+ },
+ {
+  "excel_row": 6024,
+  "word": "一",
+  "reading": "ひと",
+  "pos": "数",
+  "meaning_zh": "一、一个、一回；整个、全",
+  "meaning_en": "one",
+  "example_ja": "指輪一つと、現金が何ドルかなくなっています。",
+  "example_zh": "少了一个戒指，现金也不见了。",
+  "example_en": "A ring and some cash are missing.",
+  "no": "6023",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #246272 (CK) & #236999 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2821500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06023",
+  "section": "は行",
+  "section_index": 604,
+  "section_total": 1827,
+  "global_index": 604,
+  "global_total": 1827,
+  "global_counter": "ひ · 0604 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆびわひとつと、げんきんがなんどるかなくなっています。",
+  "display_word": "一",
+  "voice_word": "ひと。",
+  "voice_example": "指輪一つと、現金が何ドルかなくなっています。"
+ },
+ {
+  "excel_row": 6025,
+  "word": "酷い",
+  "reading": "ひどい",
+  "pos": "形",
+  "meaning_zh": "残酷、无情；厉害、严重",
+  "meaning_en": "cruel; heartless; hard; harsh; severe; violent; intense; strong; heavy; extreme; very bad; terrible; awful",
+  "example_ja": "昨日酷い事故が起きました。",
+  "example_zh": "昨天发生了一起严重的事故。",
+  "example_en": "An awful accident happened yesterday.",
+  "no": "6024",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2451973 (sharptoothed) & #2575175 (OrangeTart)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06024",
+  "section": "は行",
+  "section_index": 605,
+  "section_total": 1827,
+  "global_index": 605,
+  "global_total": 1827,
+  "global_counter": "ひ · 0605 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きのうひどいじこがおきました。",
+  "display_word": "酷い",
+  "voice_word": "ひどい。",
+  "voice_example": "昨日酷い事故が起きました。"
+ },
+ {
+  "excel_row": 6026,
+  "word": "一息",
+  "reading": "ひといき",
+  "pos": "名",
+  "meaning_zh": "一口气、歇一口气；一鼓作气、一股劲儿；（再加）一把劲",
+  "meaning_en": "one breath; time of one breath; pause; break; rest; breather",
+  "example_ja": "座って、一息いれましょう。",
+  "example_zh": "坐下，喘口气吧。",
+  "example_en": "Let's sit down and catch our breath.",
+  "no": "6025",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #243624 (CK) & #170856 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1164390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06025",
+  "section": "は行",
+  "section_index": 606,
+  "section_total": 1827,
+  "global_index": 606,
+  "global_total": 1827,
+  "global_counter": "ひ · 0606 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すわって、ひといきいれましょう。",
+  "display_word": "一息",
+  "voice_word": "ひといき。",
+  "voice_example": "座って、一息いれましょう。"
+ },
+ {
+  "excel_row": 6027,
+  "word": "人一倍",
+  "reading": "ひといちばい",
+  "pos": "名，副",
+  "meaning_zh": "比别人加倍",
+  "meaning_en": "(much) more than others; exceedingly; extremely; unusually",
+  "example_ja": "彼は人一倍、勉強に熱心だ。",
+  "example_zh": "他对学习比别人更热心。",
+  "example_en": "He is exceedingly diligent in his studies.",
+  "no": "6026",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1366560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06026",
+  "section": "は行",
+  "section_index": 607,
+  "section_total": 1827,
+  "global_index": 607,
+  "global_total": 1827,
+  "global_counter": "ひ · 0607 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはひといちばい、べんきょうにねっしんだ。",
+  "display_word": "人一倍",
+  "voice_word": "ひといちばい。",
+  "voice_example": "彼は人一倍、勉強に熱心だ。"
+ },
+ {
+  "excel_row": 6028,
+  "word": "一重",
+  "reading": "ひとえ",
+  "pos": "名",
+  "meaning_zh": "一重、一层、单",
+  "meaning_en": "one layer; single layer; monopetalous",
+  "example_ja": "これは花びらが一重のバラです。",
+  "example_zh": "这是一朵单瓣玫瑰。",
+  "example_en": "This is a rose with a single layer of petals.",
+  "no": "6027",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "これははなびらがひとえのばらです。",
+  "id": "N1X-06027",
+  "section": "は行",
+  "section_index": 608,
+  "section_total": 1827,
+  "global_index": 608,
+  "global_total": 1827,
+  "global_counter": "ひ · 0608 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "一重",
+  "voice_word": "ひとえ。",
+  "voice_example": "これは花びらが一重のバラです。"
+ },
+ {
+  "excel_row": 6029,
+  "word": "偏に",
+  "reading": "ひとえに",
+  "pos": "副",
+  "meaning_zh": "完全、专心",
+  "meaning_en": "wholly (due to); entirely; solely; earnestly; intently; sincerely",
+  "example_ja": "今回の成功は偏に皆様のおかげです。",
+  "example_zh": "这次的成功完全归功于大家。",
+  "example_en": "Our success this time is entirely due to your support.",
+  "no": "6028",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1510320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "こんかいのせいこうはひとえにみなさまのおかげです。",
+  "id": "N1X-06028",
+  "section": "は行",
+  "section_index": 609,
+  "section_total": 1827,
+  "global_index": 609,
+  "global_total": 1827,
+  "global_counter": "ひ · 0609 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "偏に",
+  "voice_word": "ひとえに。",
+  "voice_example": "今回の成功は偏に皆様のおかげです。"
+ },
+ {
+  "excel_row": 6030,
+  "word": "人影",
+  "reading": "ひとかげ",
+  "pos": "名",
+  "meaning_zh": "人影；身姿、身影",
+  "meaning_en": "figure of a person; figures of people; shadow of a person",
+  "example_ja": "人影が現れる。",
+  "example_zh": "出现了人影。",
+  "example_en": "A figure appeared.",
+  "no": "6029",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1580660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2594"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6030,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06029",
+  "section": "は行",
+  "section_index": 610,
+  "section_total": 1827,
+  "global_index": 610,
+  "global_total": 1827,
+  "global_counter": "ひ · 0610 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2594"
+  ],
+  "pdf_numbers": [
+   2594
+  ],
+  "pdf_pages": [
+   247
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2594"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひとかげがあらわれる。",
+  "display_word": "人影",
+  "voice_word": "ひとかげ。",
+  "voice_example": "人影が現れる。"
+ },
+ {
+  "excel_row": 6031,
+  "word": "一方",
+  "reading": "ひとかた",
+  "pos": "名",
+  "meaning_zh": "（下接否定语）一般、普通",
+  "meaning_en": "one person; ordinary; common",
+  "example_ja": "これまで一方ならぬお世話になりました。",
+  "example_zh": "一直以来承蒙您格外关照。",
+  "example_en": "Thank you for the exceptional kindness you have shown me.",
+  "no": "6030",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2258660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "これまでひとかたならぬおせわになりました。",
+  "id": "N1X-06030",
+  "section": "は行",
+  "section_index": 611,
+  "section_total": 1827,
+  "global_index": 611,
+  "global_total": 1827,
+  "global_counter": "ひ · 0611 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "一方",
+  "voice_word": "ひとかた。",
+  "voice_example": "これまで一方ならぬお世話になりました。"
+ },
+ {
+  "excel_row": 6032,
+  "word": "人柄",
+  "reading": "ひとがら",
+  "pos": "名",
+  "meaning_zh": "人品、品质；人品好",
+  "meaning_en": "personality; character; personal appearance; gentility",
+  "example_ja": "人柄が疑われる。",
+  "example_zh": "人品受到怀疑。",
+  "example_en": "His character is suspected.",
+  "no": "6031",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1369200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2595"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6032,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06031",
+  "section": "は行",
+  "section_index": 612,
+  "section_total": 1827,
+  "global_index": 612,
+  "global_total": 1827,
+  "global_counter": "ひ · 0612 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2595"
+  ],
+  "pdf_numbers": [
+   2595
+  ],
+  "pdf_pages": [
+   247
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2595"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひとがらがうたがわれる。",
+  "display_word": "人柄",
+  "voice_word": "ひとがら。",
+  "voice_example": "人柄が疑われる。"
+ },
+ {
+  "excel_row": 6033,
+  "word": "一際",
+  "reading": "ひときわ",
+  "pos": "副",
+  "meaning_zh": "格外、尤其",
+  "meaning_en": "conspicuously; noticeably; remarkably; strikingly; outstandingly; especially; particularly",
+  "example_ja": "彼は一際、元気だ。",
+  "example_zh": "他格外有精神。",
+  "example_en": "He is remarkably energetic.",
+  "no": "6032",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1162630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06032",
+  "section": "は行",
+  "section_index": 613,
+  "section_total": 1827,
+  "global_index": 613,
+  "global_total": 1827,
+  "global_counter": "ひ · 0613 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはひときわ、げんきだ。",
+  "display_word": "一際",
+  "voice_word": "ひときわ。",
+  "voice_example": "彼は一際、元気だ。"
+ },
+ {
+  "excel_row": 6034,
+  "word": "秘匿",
+  "reading": "ひとく",
+  "pos": "名，サ変",
+  "meaning_zh": "隐藏",
+  "meaning_en": "hiding; concealment",
+  "example_ja": "情報は秘匿された。",
+  "example_zh": "信息被隐藏了。",
+  "example_en": "The information was concealed.",
+  "no": "6033",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1484120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06033",
+  "section": "は行",
+  "section_index": 614,
+  "section_total": 1827,
+  "global_index": 614,
+  "global_total": 1827,
+  "global_counter": "ひ · 0614 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じょうほうはひとくされた。",
+  "display_word": "秘匿",
+  "voice_word": "ひとく。",
+  "voice_example": "情報は秘匿された。"
+ },
+ {
+  "excel_row": 6035,
+  "word": "美徳",
+  "reading": "びとく",
+  "pos": "名",
+  "meaning_zh": "美德",
+  "meaning_en": "virtue",
+  "example_ja": "正直は美徳のひとつです。",
+  "example_zh": "诚实是一种美德。",
+  "example_en": "Honesty is a virtue.",
+  "no": "6034",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #271659 (CM) & #142886 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1486600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06034",
+  "section": "は行",
+  "section_index": 615,
+  "section_total": 1827,
+  "global_index": 615,
+  "global_total": 1827,
+  "global_counter": "び · 0615 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しょうじきはびとくのひとつです。",
+  "display_word": "美徳",
+  "voice_word": "びとく。",
+  "voice_example": "正直は美徳のひとつです。"
+ },
+ {
+  "excel_row": 6036,
+  "word": "一口",
+  "reading": "ひとくち",
+  "pos": "名",
+  "meaning_zh": "一口；（吃、喝）一点；一句（话）；（入股、捐款等）一股、一份",
+  "meaning_en": "mouthful; morsel; bite; gulp; sip; draft; draught; one word; in short",
+  "example_ja": "コーヒー、一口いただいてもいいかしら？",
+  "example_zh": "可以喝一口咖啡吗？",
+  "example_en": "May I have a sip of your coffee?",
+  "no": "6035",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8813111 (CK) & #8813186 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1162370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06035",
+  "section": "は行",
+  "section_index": 616,
+  "section_total": 1827,
+  "global_index": 616,
+  "global_total": 1827,
+  "global_counter": "ひ · 0616 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こーひー、ひとくちいただいてもいいかしら？",
+  "display_word": "一口",
+  "voice_word": "ひとくち。",
+  "voice_example": "コーヒー、一口いただいてもいいかしら？"
+ },
+ {
+  "excel_row": 6037,
+  "word": "人気",
+  "reading": "ひとけ",
+  "pos": "名",
+  "meaning_zh": "人的声息、象有人的样子",
+  "meaning_en": "sign of life; human presence; humanity; humaneness",
+  "example_ja": "人気のない道",
+  "example_zh": "人迹罕至的小路",
+  "example_en": "It was a deserted path.",
+  "no": "6036",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1367020",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2598"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6037,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "ひとけのないみち",
+  "id": "N1X-06036",
+  "section": "は行",
+  "section_index": 617,
+  "section_total": 1827,
+  "global_index": 617,
+  "global_total": 1827,
+  "global_counter": "ひ · 0617 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2598"
+  ],
+  "pdf_numbers": [
+   2598
+  ],
+  "pdf_pages": [
+   247
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2598"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "人気",
+  "voice_word": "ひとけ。",
+  "voice_example": "人気のない道"
+ },
+ {
+  "excel_row": 6038,
+  "word": "人恋しい",
+  "reading": "ひとこいしい",
+  "pos": "形",
+  "meaning_zh": "想与人交际的",
+  "meaning_en": "longing for others; wanting company",
+  "example_ja": "寒くなるとどうしてこんなに人恋しくなるんだろう。",
+  "example_zh": "天气变冷时，我总觉得心里空落落的，多么想有人陪伴啊。",
+  "example_en": "I wonder why I feel so lonely when it gets cold.",
+  "no": "6037",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2193096 (CM) & #2192662 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1730850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06037",
+  "section": "は行",
+  "section_index": 618,
+  "section_total": 1827,
+  "global_index": 618,
+  "global_total": 1827,
+  "global_counter": "ひ · 0618 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さむくなるとどうしてこんなにひとこいしくなるんだろう。",
+  "display_word": "人恋しい",
+  "voice_word": "ひとこいしい。",
+  "voice_example": "寒くなるとどうしてこんなに人恋しくなるんだろう。"
+ },
+ {
+  "excel_row": 6039,
+  "word": "一言",
+  "reading": "ひとこと",
+  "pos": "名",
+  "meaning_zh": "一句话；只言片语",
+  "meaning_en": "single word; a few words; brief comment",
+  "example_ja": "彼女はいつも先生の言う事を一言一句書き留める。",
+  "example_zh": "她总是把老师说的每一句话都一字不漏地记下来。",
+  "example_en": "She always writes down every word her teacher says.",
+  "no": "6038",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #308961 (CK) & #94745 (wakatyann630)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1575990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06038",
+  "section": "は行",
+  "section_index": 619,
+  "section_total": 1827,
+  "global_index": 619,
+  "global_total": 1827,
+  "global_counter": "ひ · 0619 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはいつもせんせいのいうことをひとこといっくかきとめる。",
+  "display_word": "一言",
+  "voice_word": "ひとこと。",
+  "voice_example": "彼女はいつも先生の言う事を一言一句書き留める。"
+ },
+ {
+  "excel_row": 6040,
+  "word": "人事",
+  "reading": "ひとごと",
+  "pos": "名",
+  "meaning_zh": "旁人的事；别人的事",
+  "meaning_en": "other people's affairs; someone else's problem",
+  "example_ja": "これは人事ではない。",
+  "example_zh": "这不是别人的事。",
+  "example_en": "This is not just someone else's problem.",
+  "no": "6039",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1367880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "これはひとごとではない。",
+  "id": "N1X-06039",
+  "section": "は行",
+  "section_index": 620,
+  "section_total": 1827,
+  "global_index": 620,
+  "global_total": 1827,
+  "global_counter": "ひ · 0620 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "人事",
+  "voice_word": "ひとごと。",
+  "voice_example": "これは人事ではない。"
+ },
+ {
+  "excel_row": 6041,
+  "word": "人込み",
+  "reading": "ひとごみ",
+  "pos": "名",
+  "meaning_zh": "人群拥挤（的地方）",
+  "meaning_en": "crowd of people",
+  "example_ja": "人込みの中で、誰かが私を呼ぶのが聞こえた。",
+  "example_zh": "在拥挤的人群中，我听到了有人在叫我。",
+  "example_en": "I heard someone call my name in the crowd.",
+  "no": "6040",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #276166 (CM) & #1125545 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1367680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06040",
+  "section": "は行",
+  "section_index": 621,
+  "section_total": 1827,
+  "global_index": 621,
+  "global_total": 1827,
+  "global_counter": "ひ · 0621 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひとごみのなかで、だれかがわたくしをよぶのがきこえた。",
+  "display_word": "人込み",
+  "voice_word": "ひとごみ。",
+  "voice_example": "人込みの中で、誰かが私を呼ぶのが聞こえた。"
+ },
+ {
+  "excel_row": 6042,
+  "word": "人差し指",
+  "reading": "ひとさしゆび",
+  "pos": "名",
+  "meaning_zh": "食指",
+  "meaning_en": "index finger; forefinger; first (occ. second) finger; second toe",
+  "example_ja": "彼女はその箱を人差し指でとんとんとたたいた。",
+  "example_zh": "她用食指有节奏地敲击着那个盒子。",
+  "example_en": "She tapped the box with her forefinger.",
+  "no": "6041",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #311391 (CK) & #92320 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1601940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06041",
+  "section": "は行",
+  "section_index": 622,
+  "section_total": 1827,
+  "global_index": 622,
+  "global_total": 1827,
+  "global_counter": "ひ · 0622 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはそのばこをひとさしゆびでとんとんとたたいた。",
+  "display_word": "人差し指",
+  "voice_word": "ひとさしゆび。",
+  "voice_example": "彼女はその箱を人差し指でとんとんとたたいた。"
+ },
+ {
+  "excel_row": 6043,
+  "word": "等しい",
+  "reading": "ひとしい",
+  "pos": "形",
+  "meaning_zh": "相等、相同；类似于、近似于",
+  "meaning_en": "equal; identical; the same; no different (from); just like; equivalent",
+  "example_ja": "滑り出しが好調なら事は半ば成就したのに等しい。",
+  "example_zh": "如果开局顺利，事情就成功了一半。",
+  "example_en": "Well begun is half done.",
+  "no": "6042",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21231 (CK) & #184103 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1449330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06042",
+  "section": "は行",
+  "section_index": 623,
+  "section_total": 1827,
+  "global_index": 623,
+  "global_total": 1827,
+  "global_counter": "ひ · 0623 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すべりだしがこうちょうならことはなかばじょうじゅしたのにひとしい。",
+  "display_word": "等しい",
+  "voice_word": "ひとしい。",
+  "voice_example": "滑り出しが好調なら事は半ば成就したのに等しい。"
+ },
+ {
+  "excel_row": 6044,
+  "word": "一入",
+  "reading": "ひとしお",
+  "pos": "副",
+  "meaning_zh": "格外、越发",
+  "meaning_en": "still more; especially",
+  "example_ja": "雨が強まるにつれ、一入に寒くなった。",
+  "example_zh": "随着雨势加强，越发觉得冷了。",
+  "example_en": "As the rain intensified, it became even colder.",
+  "no": "6043",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1165530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06043",
+  "section": "は行",
+  "section_index": 624,
+  "section_total": 1827,
+  "global_index": 624,
+  "global_total": 1827,
+  "global_counter": "ひ · 0624 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あめがつよまるにつれ、ひとしおにさむくなった。",
+  "display_word": "一入",
+  "voice_word": "ひとしお。",
+  "voice_example": "雨が強まるにつれ、一入に寒くなった。"
+ },
+ {
+  "excel_row": 6045,
+  "word": "一筋",
+  "reading": "ひとすじ",
+  "pos": "名，副",
+  "meaning_zh": "一条、一道；一心一意",
+  "meaning_en": "one line; one stretch (e.g. of road); one strand (e.g. of hair); one beam (e.g. of light); one ray; one length (e.g. of rope); earnest; resolute; intent; devoted; single-minded",
+  "example_ja": "俺はサッカー一筋なんだ。",
+  "example_zh": "我一心一意只喜欢足球。",
+  "example_en": "I'm really into soccer.",
+  "no": "6044",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6873197 (CK) & #9662835 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1575970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06044",
+  "section": "は行",
+  "section_index": 625,
+  "section_total": 1827,
+  "global_index": 625,
+  "global_total": 1827,
+  "global_counter": "ひ · 0625 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おれはさっかーひとすじなんだ。",
+  "display_word": "一筋",
+  "voice_word": "ひとすじ。",
+  "voice_example": "俺はサッカー一筋なんだ。"
+ },
+ {
+  "excel_row": 6046,
+  "word": "一つ",
+  "reading": "ひとつ",
+  "pos": "名，副",
+  "meaning_zh": "一个、一岁；表示强调；一体、一样；一方面；试一试、稍微；请",
+  "meaning_en": "one; for one thing; only",
+  "example_ja": "あなたに知っておいてほしいことが一つあるの。",
+  "example_zh": "有一件事我想让你知道。",
+  "example_en": "There's one thing you need to know.",
+  "no": "6045",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9617228 (CK) & #11725062 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1160820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06045",
+  "section": "は行",
+  "section_index": 626,
+  "section_total": 1827,
+  "global_index": 626,
+  "global_total": 1827,
+  "global_counter": "ひ · 0626 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あなたにしっておいてほしいことがひとつあるの。",
+  "display_word": "一つ",
+  "voice_word": "ひとつ。",
+  "voice_example": "あなたに知っておいてほしいことが一つあるの。"
+ },
+ {
+  "excel_row": 6047,
+  "word": "一つ覚え",
+  "reading": "ひとつおぼえ",
+  "pos": "名",
+  "meaning_zh": "老记住一件事、老一套",
+  "meaning_en": "knowing only one thing (and repeating it often); saying the only thing one knows (at every opportunity); repeating the only thing one knows",
+  "example_ja": "彼は同じ失敗を一つ覚えで繰り返す。",
+  "example_zh": "他老记住同一个错误并重复犯下。",
+  "example_en": "He keeps repeating the same mistake.",
+  "no": "6046",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2005910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06046",
+  "section": "は行",
+  "section_index": 627,
+  "section_total": 1827,
+  "global_index": 627,
+  "global_total": 1827,
+  "global_counter": "ひ · 0627 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはおなじしっぱいをひとつおぼえでくりかえす。",
+  "display_word": "一つ覚え",
+  "voice_word": "ひとつおぼえ。",
+  "voice_example": "彼は同じ失敗を一つ覚えで繰り返す。"
+ },
+ {
+  "excel_row": 6048,
+  "word": "人手",
+  "reading": "ひとで",
+  "pos": "名",
+  "meaning_zh": "人工；旁人的手；人员、人手",
+  "meaning_en": "starfish; sea star; asteroid (any echinoderm of the class Asteroidea); northern Pacific seastar (Asterias amurensis)",
+  "example_ja": "事故の背景には、深刻な人手不足がある。",
+  "example_zh": "事故背后有着严重的人力短缺问题。",
+  "example_en": "A severe shortage of workers was the cause of the accident.",
+  "no": "6047",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10070229 (tsp_2) & #2994464 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2194790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06047",
+  "section": "は行",
+  "section_index": 628,
+  "section_total": 1827,
+  "global_index": 628,
+  "global_total": 1827,
+  "global_counter": "ひ · 0628 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じこのはいけいには、しんこくなひとでふそくがある。",
+  "display_word": "人手",
+  "voice_word": "ひとで。",
+  "voice_example": "事故の背景には、深刻な人手不足がある。"
+ },
+ {
+  "excel_row": 6049,
+  "word": "人出",
+  "reading": "ひとで",
+  "pos": "名",
+  "meaning_zh": "很多人聚集到一个地方、外出的人群",
+  "meaning_en": "crowd; turnout",
+  "example_ja": "祭りの人出は予想以上に多かった。",
+  "example_zh": "祭典的人群比预期多得多。",
+  "example_en": "The crowd at the festival was larger than expected.",
+  "no": "6048",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1368110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06048",
+  "section": "は行",
+  "section_index": 629,
+  "section_total": 1827,
+  "global_index": 629,
+  "global_total": 1827,
+  "global_counter": "ひ · 0629 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まつりのひとではよそういじょうにおおかった。",
+  "display_word": "人出",
+  "voice_word": "ひとで。",
+  "voice_example": "祭りの人出は予想以上に多かった。"
+ },
+ {
+  "excel_row": 6050,
+  "word": "一通り",
+  "reading": "ひととおり",
+  "pos": "副",
+  "meaning_zh": "大概、大略；一般、普通",
+  "meaning_en": "generally; in the main; briefly (look over, explain, etc.); roughly; more or less; (more or less) everything; all parts; bit of everything; whole process; ordinary; usual; average; common",
+  "example_ja": "私は生け花を一通りは習いました。",
+  "example_zh": "我学过一遍插花的基本内容。",
+  "example_en": "I have learned the basics of the art of flower arrangement.",
+  "no": "6049",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6466427 (fjay69) & #6466426 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1164910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06049",
+  "section": "は行",
+  "section_index": 630,
+  "section_total": 1827,
+  "global_index": 630,
+  "global_total": 1827,
+  "global_counter": "ひ · 0630 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはいけばなをひととおりはならいました。",
+  "display_word": "一通り",
+  "voice_word": "ひととおり。",
+  "voice_example": "私は生け花を一通りは習いました。"
+ }
+]

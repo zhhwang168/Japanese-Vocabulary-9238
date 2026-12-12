@@ -1,0 +1,305 @@
+{
+ "duration": 192.2,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "山岳",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 1.1157083333333333
+  },
+  {
+   "id": "word02",
+   "word": "参議院",
+   "start": 5.5,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4125833333333333,
+   "example_start": 2.625166666666667,
+   "example_duration": 2.8627083333333334
+  },
+  {
+   "id": "word03",
+   "word": "産業",
+   "start": 11.666666666666668,
+   "duration": 7.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3628333333333333,
+   "example_start": 2.5256666666666665,
+   "example_duration": 4.556375
+  },
+  {
+   "id": "word04",
+   "word": "残業",
+   "start": 19.400000000000002,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.36,
+   "example_start": 2.52,
+   "example_duration": 3.8375
+  },
+  {
+   "id": "word05",
+   "word": "参考",
+   "start": 26.433333333333337,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4932916666666667,
+   "example_start": 2.786583333333333,
+   "example_duration": 2.2994583333333334
+  },
+  {
+   "id": "word06",
+   "word": "残酷",
+   "start": 32.2,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3262916666666666,
+   "example_start": 2.4525833333333336,
+   "example_duration": 3.7267916666666667
+  },
+  {
+   "id": "word07",
+   "word": "産出",
+   "start": 39.03333333333334,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4837083333333334,
+   "example_start": 2.767416666666667,
+   "example_duration": 2.2386666666666666
+  },
+  {
+   "id": "word08",
+   "word": "参照",
+   "start": 44.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3680833333333333,
+   "example_start": 2.536166666666667,
+   "example_duration": 1.68375
+  },
+  {
+   "id": "word09",
+   "word": "賛成",
+   "start": 50.2,
+   "duration": 7.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.8584166666666666,
+   "example_start": 3.516833333333333,
+   "example_duration": 3.4894166666666666
+  },
+  {
+   "id": "word10",
+   "word": "酸性",
+   "start": 57.86666666666667,
+   "duration": 7.9,
+   "word_first": 0.3,
+   "word_second": 1.8584166666666666,
+   "example_start": 3.516833333333333,
+   "example_duration": 3.7280416666666665
+  },
+  {
+   "id": "word11",
+   "word": "山積",
+   "start": 65.76666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.373375,
+   "example_start": 2.54675,
+   "example_duration": 1.7210833333333333
+  },
+  {
+   "id": "word12",
+   "word": "酸素",
+   "start": 71.26666666666667,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.674125,
+   "example_start": 3.1482500000000004,
+   "example_duration": 3.0888333333333335
+  },
+  {
+   "id": "word13",
+   "word": "山頂",
+   "start": 78.16666666666667,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5973333333333333,
+   "example_start": 2.994666666666667,
+   "example_duration": 3.2050833333333335
+  },
+  {
+   "id": "word14",
+   "word": "賛同",
+   "start": 85.03333333333333,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3982083333333333,
+   "example_start": 2.596416666666667,
+   "example_duration": 2.893
+  },
+  {
+   "id": "word15",
+   "word": "残念",
+   "start": 91.2,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.5109583333333334
+  },
+  {
+   "id": "word16",
+   "word": "参拝",
+   "start": 97.73333333333333,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.24725,
+   "example_start": 2.2945,
+   "example_duration": 2.6106666666666665
+  },
+  {
+   "id": "word17",
+   "word": "賛否",
+   "start": 103.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3183333333333334,
+   "example_start": 2.436666666666667,
+   "example_duration": 1.1251666666666666
+  },
+  {
+   "id": "word18",
+   "word": "散文",
+   "start": 108.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2534166666666666,
+   "example_start": 2.3068333333333335,
+   "example_duration": 2.1872083333333334
+  },
+  {
+   "id": "word19",
+   "word": "散歩",
+   "start": 114.3,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 3.4827083333333335
+  },
+  {
+   "id": "word20",
+   "word": "山脈",
+   "start": 120.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.977875
+  },
+  {
+   "id": "word21",
+   "word": "氏",
+   "start": 125.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0680416666666666,
+   "example_start": 1.9360833333333334,
+   "example_duration": 2.4564166666666667
+  },
+  {
+   "id": "word22",
+   "word": "詩",
+   "start": 131.3,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0680416666666666,
+   "example_start": 1.9360833333333334,
+   "example_duration": 3.979375
+  },
+  {
+   "id": "word23",
+   "word": "試合",
+   "start": 137.86666666666667,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2210833333333333,
+   "example_start": 2.242166666666667,
+   "example_duration": 3.3117083333333333
+  },
+  {
+   "id": "word24",
+   "word": "仕上げる",
+   "start": 144.1,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.3991666666666667,
+   "example_start": 2.598333333333333,
+   "example_duration": 3.3485416666666667
+  },
+  {
+   "id": "word25",
+   "word": "幸せ",
+   "start": 150.7,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.645,
+   "example_start": 3.0900000000000003,
+   "example_duration": 3.723625
+  },
+  {
+   "id": "word26",
+   "word": "強いる",
+   "start": 158.16666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5372916666666667,
+   "example_start": 2.8745833333333333,
+   "example_duration": 1.3768333333333334
+  },
+  {
+   "id": "word27",
+   "word": "仕入れる",
+   "start": 163.66666666666666,
+   "duration": 7.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4066666666666667,
+   "example_start": 2.6133333333333337,
+   "example_duration": 4.55475
+  },
+  {
+   "id": "word28",
+   "word": "仕打ち",
+   "start": 171.5,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.3387916666666666,
+   "example_start": 2.4775833333333335,
+   "example_duration": 3.447208333333333
+  },
+  {
+   "id": "word29",
+   "word": "自衛",
+   "start": 178.1,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2718333333333334,
+   "example_start": 2.3436666666666666,
+   "example_duration": 4.33975
+  },
+  {
+   "id": "word30",
+   "word": "支援",
+   "start": 185.46666666666667,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2495,
+   "example_start": 2.299,
+   "example_duration": 3.7840833333333332
+  }
+ ]
+}

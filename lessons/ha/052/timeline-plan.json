@@ -1,0 +1,305 @@
+{
+ "duration": 184.23333333333332,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "謀殺",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3967916666666667,
+   "example_start": 2.5935833333333336,
+   "example_duration": 1.9637083333333334
+  },
+  {
+   "id": "word02",
+   "word": "坊さん",
+   "start": 5.5,
+   "duration": 8.866666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3876666666666666,
+   "example_start": 2.5753333333333335,
+   "example_duration": 5.638041666666667
+  },
+  {
+   "id": "word03",
+   "word": "奉仕",
+   "start": 14.366666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3850833333333332,
+   "example_start": 2.5701666666666667,
+   "example_duration": 1.5491666666666666
+  },
+  {
+   "id": "word04",
+   "word": "放恣",
+   "start": 19.866666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3850833333333332,
+   "example_start": 2.5701666666666667,
+   "example_duration": 2.0308333333333333
+  },
+  {
+   "id": "word05",
+   "word": "法事",
+   "start": 25.366666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2992916666666667,
+   "example_start": 2.3985833333333333,
+   "example_duration": 2.434875
+  },
+  {
+   "id": "word06",
+   "word": "帽子",
+   "start": 30.866666666666667,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2180416666666667,
+   "example_start": 2.236083333333333,
+   "example_duration": 3.630708333333333
+  },
+  {
+   "id": "word07",
+   "word": "防止",
+   "start": 37.4,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2180416666666667,
+   "example_start": 2.236083333333333,
+   "example_duration": 4.479166666666667
+  },
+  {
+   "id": "word08",
+   "word": "方式",
+   "start": 44.766666666666666,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.3407499999999999,
+   "example_start": 2.4815,
+   "example_duration": 3.249458333333333
+  },
+  {
+   "id": "word09",
+   "word": "放射",
+   "start": 51.166666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2085833333333333,
+   "example_start": 2.2171666666666665,
+   "example_duration": 1.4121666666666666
+  },
+  {
+   "id": "word10",
+   "word": "傍若無人",
+   "start": 56.666666666666664,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.7947083333333333,
+   "example_start": 3.389416666666667,
+   "example_duration": 1.8735833333333334
+  },
+  {
+   "id": "word11",
+   "word": "報酬",
+   "start": 62.599999999999994,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.408375,
+   "example_start": 2.61675,
+   "example_duration": 3.541
+  },
+  {
+   "id": "word12",
+   "word": "放出",
+   "start": 69.43333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.34725,
+   "example_start": 2.4945,
+   "example_duration": 1.694125
+  },
+  {
+   "id": "word13",
+   "word": "報償",
+   "start": 74.93333333333332,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.258875,
+   "example_start": 2.31775,
+   "example_duration": 3.2524583333333332
+  },
+  {
+   "id": "word14",
+   "word": "褒賞",
+   "start": 81.16666666666666,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.258875,
+   "example_start": 2.31775,
+   "example_duration": 2.821083333333333
+  },
+  {
+   "id": "word15",
+   "word": "放生",
+   "start": 86.96666666666665,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.3197083333333333,
+   "example_start": 2.439416666666667,
+   "example_duration": 2.984166666666667
+  },
+  {
+   "id": "word16",
+   "word": "方丈",
+   "start": 93.06666666666665,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3197083333333333,
+   "example_start": 2.439416666666667,
+   "example_duration": 3.3329583333333335
+  },
+  {
+   "id": "word17",
+   "word": "豊饒",
+   "start": 99.49999999999999,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3197083333333333,
+   "example_start": 2.439416666666667,
+   "example_duration": 3.8249583333333335
+  },
+  {
+   "id": "word18",
+   "word": "飽食",
+   "start": 106.43333333333332,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.1114166666666665
+  },
+  {
+   "id": "word19",
+   "word": "紡織",
+   "start": 112.23333333333332,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.19825,
+   "example_start": 2.1965,
+   "example_duration": 3.6298333333333335
+  },
+  {
+   "id": "word20",
+   "word": "報じる",
+   "start": 118.73333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.24125,
+   "example_start": 2.2825,
+   "example_duration": 1.2
+  },
+  {
+   "id": "word21",
+   "word": "奉じる",
+   "start": 124.23333333333332,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.24125,
+   "example_start": 2.2825,
+   "example_duration": 3.4644166666666667
+  },
+  {
+   "id": "word22",
+   "word": "焙じる",
+   "start": 130.63333333333333,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.24125,
+   "example_start": 2.2825,
+   "example_duration": 3.212625
+  },
+  {
+   "id": "word23",
+   "word": "放心",
+   "start": 136.79999999999998,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.248125,
+   "example_start": 2.29625,
+   "example_duration": 2.35175
+  },
+  {
+   "id": "word24",
+   "word": "方針",
+   "start": 142.29999999999998,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.248125,
+   "example_start": 2.29625,
+   "example_duration": 4.185666666666667
+  },
+  {
+   "id": "word25",
+   "word": "法人",
+   "start": 149.4333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.25025,
+   "example_start": 2.3005,
+   "example_duration": 1.0819166666666666
+  },
+  {
+   "id": "word26",
+   "word": "邦人",
+   "start": 154.9333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.25025,
+   "example_start": 2.3005,
+   "example_duration": 2.1376666666666666
+  },
+  {
+   "id": "word27",
+   "word": "坊主",
+   "start": 160.4333333333333,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.2089166666666666,
+   "example_start": 2.2178333333333335,
+   "example_duration": 3.002125
+  },
+  {
+   "id": "word28",
+   "word": "宝石",
+   "start": 166.33333333333331,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.2467083333333333,
+   "example_start": 2.293416666666667,
+   "example_duration": 3.945625
+  },
+  {
+   "id": "word29",
+   "word": "紡績",
+   "start": 173.23333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2812916666666667,
+   "example_start": 2.3625833333333337,
+   "example_duration": 1.256125
+  },
+  {
+   "id": "word30",
+   "word": "傍線",
+   "start": 178.73333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3307916666666666,
+   "example_start": 2.4615833333333335,
+   "example_duration": 2.386
+  }
+ ]
+}

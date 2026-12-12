@@ -1,0 +1,305 @@
+{
+ "duration": 182.83333333333337,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "田",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9631666666666667,
+   "example_start": 1.7263333333333333,
+   "example_duration": 2.517375
+  },
+  {
+   "id": "word02",
+   "word": "他",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9631666666666667,
+   "example_start": 1.7263333333333333,
+   "example_duration": 1.688375
+  },
+  {
+   "id": "word03",
+   "word": "体育",
+   "start": 11.0,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3468333333333333,
+   "example_start": 2.4936666666666665,
+   "example_duration": 2.58125
+  },
+  {
+   "id": "word04",
+   "word": "第一",
+   "start": 16.733333333333334,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4596666666666667,
+   "example_start": 2.7193333333333336,
+   "example_duration": 3.947416666666667
+  },
+  {
+   "id": "word05",
+   "word": "退院",
+   "start": 24.066666666666666,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.182375
+  },
+  {
+   "id": "word06",
+   "word": "対応",
+   "start": 30.933333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2639166666666666,
+   "example_start": 2.3278333333333334,
+   "example_duration": 2.153625
+  },
+  {
+   "id": "word07",
+   "word": "体温",
+   "start": 36.43333333333334,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3575416666666666,
+   "example_start": 2.5150833333333336,
+   "example_duration": 3.244083333333333
+  },
+  {
+   "id": "word08",
+   "word": "退化",
+   "start": 42.866666666666674,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1987916666666667,
+   "example_start": 2.197583333333333,
+   "example_duration": 1.564125
+  },
+  {
+   "id": "word09",
+   "word": "大会",
+   "start": 48.366666666666674,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2419583333333333,
+   "example_start": 2.283916666666667,
+   "example_duration": 4.099083333333334
+  },
+  {
+   "id": "word10",
+   "word": "対外",
+   "start": 55.400000000000006,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.23775,
+   "example_start": 2.2755,
+   "example_duration": 3.276
+  },
+  {
+   "id": "word11",
+   "word": "大概",
+   "start": 61.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.23775,
+   "example_start": 2.2755,
+   "example_duration": 1.9035833333333334
+  },
+  {
+   "id": "word12",
+   "word": "体格",
+   "start": 67.13333333333334,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 2.5477916666666665
+  },
+  {
+   "id": "word13",
+   "word": "大学",
+   "start": 72.83333333333334,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.2365416666666667,
+   "example_start": 2.2730833333333336,
+   "example_duration": 3.2648333333333333
+  },
+  {
+   "id": "word14",
+   "word": "待機",
+   "start": 79.03333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2370416666666666,
+   "example_start": 2.2740833333333335,
+   "example_duration": 2.5072916666666667
+  },
+  {
+   "id": "word15",
+   "word": "大気",
+   "start": 84.53333333333335,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2370416666666666,
+   "example_start": 2.2740833333333335,
+   "example_duration": 3.6958333333333333
+  },
+  {
+   "id": "word16",
+   "word": "大規模",
+   "start": 91.16666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.237125,
+   "example_start": 2.27425,
+   "example_duration": 2.442625
+  },
+  {
+   "id": "word17",
+   "word": "代金",
+   "start": 96.66666666666669,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.2427916666666667,
+   "example_start": 2.2855833333333333,
+   "example_duration": 3.7339166666666666
+  },
+  {
+   "id": "word18",
+   "word": "待遇",
+   "start": 103.36666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2625,
+   "example_start": 2.325,
+   "example_duration": 2.2944583333333335
+  },
+  {
+   "id": "word19",
+   "word": "退屈",
+   "start": 108.86666666666669,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.4980833333333332,
+   "example_start": 2.7961666666666667,
+   "example_duration": 3.04425
+  },
+  {
+   "id": "word20",
+   "word": "体系",
+   "start": 115.36666666666669,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 2.746166666666667
+  },
+  {
+   "id": "word21",
+   "word": "対決",
+   "start": 121.13333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 2.05975
+  },
+  {
+   "id": "word22",
+   "word": "体験",
+   "start": 126.63333333333335,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.356625,
+   "example_start": 2.51325,
+   "example_duration": 3.178
+  },
+  {
+   "id": "word23",
+   "word": "太鼓",
+   "start": 133.00000000000003,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.9417083333333334
+  },
+  {
+   "id": "word24",
+   "word": "対抗",
+   "start": 138.50000000000003,
+   "duration": 7.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.341625,
+   "example_start": 2.4832500000000004,
+   "example_duration": 4.395583333333334
+  },
+  {
+   "id": "word25",
+   "word": "大根",
+   "start": 146.03333333333336,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.9607916666666667
+  },
+  {
+   "id": "word26",
+   "word": "滞在",
+   "start": 151.83333333333337,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.337125,
+   "example_start": 2.47425,
+   "example_duration": 4.2984583333333335
+  },
+  {
+   "id": "word27",
+   "word": "題材",
+   "start": 159.2666666666667,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.197125,
+   "example_start": 2.19425,
+   "example_duration": 2.6689583333333333
+  },
+  {
+   "id": "word28",
+   "word": "対策",
+   "start": 164.80000000000004,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.258375,
+   "example_start": 2.31675,
+   "example_duration": 3.012583333333333
+  },
+  {
+   "id": "word29",
+   "word": "第三者",
+   "start": 170.80000000000004,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.397125,
+   "example_start": 2.59425,
+   "example_duration": 2.27125
+  },
+  {
+   "id": "word30",
+   "word": "大使",
+   "start": 176.33333333333337,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.802791666666667
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "duration": 187.96666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "女房",
+   "start": 0,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4271666666666667,
+   "example_start": 2.654333333333333,
+   "example_duration": 3.1601666666666666
+  },
+  {
+   "id": "word02",
+   "word": "如実",
+   "start": 6.466666666666667,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.3344583333333333,
+   "example_start": 2.468916666666667,
+   "example_duration": 3.0717083333333335
+  },
+  {
+   "id": "word03",
+   "word": "韮",
+   "start": 12.666666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.94675,
+   "example_start": 1.6934999999999998,
+   "example_duration": 1.9699583333333333
+  },
+  {
+   "id": "word04",
+   "word": "睨む",
+   "start": 18.166666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2042083333333333,
+   "example_start": 2.2084166666666665,
+   "example_duration": 2.328333333333333
+  },
+  {
+   "id": "word05",
+   "word": "似る",
+   "start": 23.666666666666668,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.088,
+   "example_start": 1.976,
+   "example_duration": 3.459208333333333
+  },
+  {
+   "id": "word06",
+   "word": "煮る",
+   "start": 29.766666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.088,
+   "example_start": 1.976,
+   "example_duration": 3.5415833333333335
+  },
+  {
+   "id": "word07",
+   "word": "庭",
+   "start": 35.96666666666667,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.1382916666666667,
+   "example_start": 2.0765833333333332,
+   "example_duration": 4.151208333333333
+  },
+  {
+   "id": "word08",
+   "word": "俄",
+   "start": 42.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3505416666666668,
+   "example_start": 2.5010833333333333,
+   "example_duration": 1.9680416666666667
+  },
+  {
+   "id": "word09",
+   "word": "俄雨",
+   "start": 48.36666666666667,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5923333333333334,
+   "example_start": 2.984666666666667,
+   "example_duration": 3.1095
+  },
+  {
+   "id": "word10",
+   "word": "鶏",
+   "start": 55.13333333333333,
+   "duration": 7.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3747916666666666,
+   "example_start": 2.5495833333333335,
+   "example_duration": 4.734541666666667
+  },
+  {
+   "id": "word11",
+   "word": "任意",
+   "start": 63.1,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5576666666666668,
+   "example_start": 2.9153333333333333,
+   "example_duration": 2.9770416666666666
+  },
+  {
+   "id": "word12",
+   "word": "認可",
+   "start": 69.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1622083333333333,
+   "example_start": 2.124416666666667,
+   "example_duration": 2.645208333333333
+  },
+  {
+   "id": "word13",
+   "word": "人気",
+   "start": 75.16666666666667,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2594166666666666,
+   "example_start": 2.3188333333333335,
+   "example_duration": 3.4006666666666665
+  },
+  {
+   "id": "word14",
+   "word": "任期",
+   "start": 81.56666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2594166666666666,
+   "example_start": 2.3188333333333335,
+   "example_duration": 2.304875
+  },
+  {
+   "id": "word15",
+   "word": "人形",
+   "start": 87.06666666666668,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4597499999999999,
+   "example_start": 2.7195,
+   "example_duration": 3.56925
+  },
+  {
+   "id": "word16",
+   "word": "人間",
+   "start": 94.03333333333335,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.341625,
+   "example_start": 2.4832500000000004,
+   "example_duration": 4.355458333333333
+  },
+  {
+   "id": "word17",
+   "word": "認識",
+   "start": 101.53333333333335,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.339625,
+   "example_start": 2.47925,
+   "example_duration": 3.6845
+  },
+  {
+   "id": "word18",
+   "word": "忍者",
+   "start": 108.36666666666667,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.22125,
+   "example_start": 2.2425,
+   "example_duration": 3.164
+  },
+  {
+   "id": "word19",
+   "word": "忍従",
+   "start": 114.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3130416666666667,
+   "example_start": 2.426083333333333,
+   "example_duration": 1.9993333333333334
+  },
+  {
+   "id": "word20",
+   "word": "人称",
+   "start": 119.93333333333334,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3992083333333334,
+   "example_start": 2.5984166666666666,
+   "example_duration": 2.78175
+  },
+  {
+   "id": "word21",
+   "word": "人情",
+   "start": 125.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2941666666666667,
+   "example_start": 2.388333333333333,
+   "example_duration": 1.3171666666666666
+  },
+  {
+   "id": "word22",
+   "word": "妊娠",
+   "start": 131.46666666666667,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.374125,
+   "example_start": 2.54825,
+   "example_duration": 4.046083333333334
+  },
+  {
+   "id": "word23",
+   "word": "人参",
+   "start": 138.73333333333335,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.3874166666666667,
+   "example_start": 2.5748333333333338,
+   "example_duration": 3.744
+  },
+  {
+   "id": "word24",
+   "word": "人数",
+   "start": 145.73333333333335,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.421875,
+   "example_start": 2.6437500000000003,
+   "example_duration": 2.7482083333333334
+  },
+  {
+   "id": "word25",
+   "word": "任ずる",
+   "start": 151.8,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3425833333333332,
+   "example_start": 2.4851666666666667,
+   "example_duration": 2.821833333333333
+  },
+  {
+   "id": "word26",
+   "word": "忍耐",
+   "start": 157.76666666666668,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.3317083333333333,
+   "example_start": 2.463416666666667,
+   "example_duration": 3.953625
+  },
+  {
+   "id": "word27",
+   "word": "忍耐力",
+   "start": 164.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.7740416666666667,
+   "example_start": 3.3480833333333337,
+   "example_duration": 1.4227916666666667
+  },
+  {
+   "id": "word28",
+   "word": "任地",
+   "start": 170.36666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1827916666666667,
+   "example_start": 2.165583333333333,
+   "example_duration": 2.0445
+  },
+  {
+   "id": "word29",
+   "word": "認知",
+   "start": 175.86666666666667,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.1827916666666667,
+   "example_start": 2.165583333333333,
+   "example_duration": 3.76825
+  },
+  {
+   "id": "word30",
+   "word": "認知症",
+   "start": 182.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.658875,
+   "example_start": 3.1177500000000005,
+   "example_duration": 1.2809166666666667
+  }
+ ]
+}

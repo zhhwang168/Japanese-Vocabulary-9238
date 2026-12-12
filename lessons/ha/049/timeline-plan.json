@@ -1,0 +1,305 @@
+{
+ "duration": 177.93333333333337,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "変質",
+   "start": 0,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2887916666666666,
+   "example_start": 2.3775833333333334,
+   "example_duration": 3.1269583333333335
+  },
+  {
+   "id": "word02",
+   "word": "編者",
+   "start": 6.166666666666667,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1972083333333334,
+   "example_start": 2.1944166666666667,
+   "example_duration": 2.9629583333333334
+  },
+  {
+   "id": "word03",
+   "word": "変種",
+   "start": 12.0,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.239875,
+   "example_start": 2.27975,
+   "example_duration": 3.398375
+  },
+  {
+   "id": "word04",
+   "word": "編集",
+   "start": 18.333333333333332,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3440416666666666,
+   "example_start": 2.4880833333333334,
+   "example_duration": 2.9023333333333334
+  },
+  {
+   "id": "word05",
+   "word": "便所",
+   "start": 24.4,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.248125,
+   "example_start": 2.29625,
+   "example_duration": 2.61
+  },
+  {
+   "id": "word06",
+   "word": "返上",
+   "start": 29.966666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3444166666666666,
+   "example_start": 2.4888333333333335,
+   "example_duration": 1.953125
+  },
+  {
+   "id": "word07",
+   "word": "弁償",
+   "start": 35.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.294375,
+   "example_start": 2.3887500000000004,
+   "example_duration": 1.5939166666666666
+  },
+  {
+   "id": "word08",
+   "word": "偏食",
+   "start": 40.96666666666667,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3279583333333334,
+   "example_start": 2.4559166666666665,
+   "example_duration": 2.7920833333333333
+  },
+  {
+   "id": "word09",
+   "word": "変身",
+   "start": 46.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3294583333333334,
+   "example_start": 2.4589166666666666,
+   "example_duration": 2.353125
+  },
+  {
+   "id": "word10",
+   "word": "返信",
+   "start": 52.36666666666667,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3294583333333334,
+   "example_start": 2.4589166666666666,
+   "example_duration": 3.45225
+  },
+  {
+   "id": "word11",
+   "word": "偏する",
+   "start": 58.93333333333334,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2539583333333333,
+   "example_start": 2.307916666666667,
+   "example_duration": 2.6935416666666665
+  },
+  {
+   "id": "word12",
+   "word": "弁ずる",
+   "start": 64.60000000000001,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3061666666666667,
+   "example_start": 2.412333333333333,
+   "example_duration": 2.8317083333333333
+  },
+  {
+   "id": "word13",
+   "word": "弁ずる",
+   "start": 70.50000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3061666666666667,
+   "example_start": 2.412333333333333,
+   "example_duration": 2.1020833333333333
+  },
+  {
+   "id": "word14",
+   "word": "編制",
+   "start": 76.00000000000001,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4175,
+   "example_start": 2.6350000000000002,
+   "example_duration": 2.3740833333333335
+  },
+  {
+   "id": "word15",
+   "word": "編成",
+   "start": 81.66666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4175,
+   "example_start": 2.6350000000000002,
+   "example_duration": 1.9765833333333334
+  },
+  {
+   "id": "word16",
+   "word": "弁舌",
+   "start": 87.16666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.8377916666666667
+  },
+  {
+   "id": "word17",
+   "word": "変遷",
+   "start": 92.66666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.329125,
+   "example_start": 2.45825,
+   "example_duration": 1.3339166666666666
+  },
+  {
+   "id": "word18",
+   "word": "変装",
+   "start": 98.16666666666669,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.4897083333333334,
+   "example_start": 2.7794166666666666,
+   "example_duration": 3.560875
+  },
+  {
+   "id": "word19",
+   "word": "返送",
+   "start": 105.16666666666669,
+   "duration": 8.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4897083333333334,
+   "example_start": 2.7794166666666666,
+   "example_duration": 5.132541666666667
+  },
+  {
+   "id": "word20",
+   "word": "変則",
+   "start": 113.73333333333335,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.389375,
+   "example_start": 2.57875,
+   "example_duration": 2.915791666666667
+  },
+  {
+   "id": "word21",
+   "word": "変態",
+   "start": 119.90000000000002,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.32625,
+   "example_start": 2.4525,
+   "example_duration": 3.1947916666666667
+  },
+  {
+   "id": "word22",
+   "word": "鞭撻",
+   "start": 126.20000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.35175
+  },
+  {
+   "id": "word23",
+   "word": "辺地",
+   "start": 131.70000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2339166666666666,
+   "example_start": 2.2678333333333334,
+   "example_duration": 1.9972083333333333
+  },
+  {
+   "id": "word24",
+   "word": "編著",
+   "start": 137.20000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2344166666666667,
+   "example_start": 2.2688333333333333,
+   "example_duration": 1.71175
+  },
+  {
+   "id": "word25",
+   "word": "偏重",
+   "start": 142.70000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3886666666666667,
+   "example_start": 2.5773333333333333,
+   "example_duration": 1.7732083333333333
+  },
+  {
+   "id": "word26",
+   "word": "変梃",
+   "start": 148.20000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.267,
+   "example_start": 2.334,
+   "example_duration": 2.3517083333333333
+  },
+  {
+   "id": "word27",
+   "word": "変哲",
+   "start": 153.70000000000002,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3866666666666667,
+   "example_start": 2.5733333333333337,
+   "example_duration": 3.30925
+  },
+  {
+   "id": "word28",
+   "word": "返答",
+   "start": 160.23333333333335,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.363625,
+   "example_start": 2.52725,
+   "example_duration": 2.6973333333333334
+  },
+  {
+   "id": "word29",
+   "word": "変動",
+   "start": 166.13333333333335,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3229166666666667,
+   "example_start": 2.4458333333333333,
+   "example_duration": 2.6625
+  },
+  {
+   "id": "word30",
+   "word": "弁当",
+   "start": 171.90000000000003,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2644166666666667,
+   "example_start": 2.3288333333333333,
+   "example_duration": 3.0279583333333333
+  }
+ ]
+}

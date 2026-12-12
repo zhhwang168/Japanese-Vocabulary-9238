@@ -1,0 +1,1903 @@
+[
+ {
+  "excel_row": 2006,
+  "word": "此処",
+  "reading": "ここ",
+  "pos": "代",
+  "meaning_zh": "这里；最近；这时；目前的阶段、范围；这点",
+  "meaning_en": "here; this place; this point; now; these past ... (e.g. three years); these last ...",
+  "example_ja": "此処の平均温度はどれくらい？",
+  "example_zh": "这里的平均气温是多少？",
+  "example_en": "What's the average temperature here?",
+  "no": "2005",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2452057 (sharptoothed) & #2556248 (OrangeTart)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1288810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02005",
+  "section": "か行",
+  "section_index": 1111,
+  "section_total": 1246,
+  "global_index": 1111,
+  "global_total": 1246,
+  "global_counter": "こ · 1111 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ここのへいきんおんどはどれくらい？",
+  "display_word": "此処",
+  "voice_word": "ここ。",
+  "voice_example": "此処の平均温度はどれくらい？"
+ },
+ {
+  "excel_row": 2007,
+  "word": "午後",
+  "reading": "ごご",
+  "pos": "名",
+  "meaning_zh": "午后、下午",
+  "meaning_en": "afternoon; p.m.",
+  "example_ja": "私たちの飛行機は午後六時ちょうどに離陸した。",
+  "example_zh": "我们的飞机在下午六点整起飞。",
+  "example_en": "Our plane took off exactly at 6 p.m.",
+  "no": "2006",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #247675 (CK) & #166826 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1268990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02006",
+  "section": "か行",
+  "section_index": 1112,
+  "section_total": 1246,
+  "global_index": 1112,
+  "global_total": 1246,
+  "global_counter": "ご · 1112 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "わたくしたちのひこうきはごごろくじちょうどにりりくした。",
+  "display_word": "午後",
+  "voice_word": "ごご。",
+  "voice_example": "私たちの飛行機は午後六時ちょうどに離陸した。"
+ },
+ {
+  "excel_row": 2008,
+  "word": "心地",
+  "reading": "ここち",
+  "pos": "名",
+  "meaning_zh": "感觉、心境",
+  "meaning_en": "feeling; sensation; mood",
+  "example_ja": "天にも昇る心地だ。",
+  "example_zh": "感觉仿佛要升到天上去了。",
+  "example_en": "I feel as if I were ascending to heaven.",
+  "no": "2007",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1360820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1082"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2008,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02007",
+  "section": "か行",
+  "section_index": 1113,
+  "section_total": 1246,
+  "global_index": 1113,
+  "global_total": 1246,
+  "global_counter": "こ · 1113 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1082"
+  ],
+  "pdf_numbers": [
+   1082
+  ],
+  "pdf_pages": [
+   109
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1082"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "てんにものぼるここちだ。",
+  "display_word": "心地",
+  "voice_word": "ここち。",
+  "voice_example": "天にも昇る心地だ。"
+ },
+ {
+  "excel_row": 2009,
+  "word": "心",
+  "reading": "こころ",
+  "pos": "名",
+  "meaning_zh": "精神；想法；心情、感觉；体贴新；真心；爱情；意义",
+  "meaning_en": "mind; heart; spirit; the meaning of a phrase (riddle, etc.)",
+  "example_ja": "私の心からの謝罪をどうか受け入れてください。",
+  "example_zh": "请接受我发自内心的道歉。",
+  "example_en": "Please accept my sincere apology.",
+  "no": "2008",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #13569537 (CK) & #1250388 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1360480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02008",
+  "section": "か行",
+  "section_index": 1114,
+  "section_total": 1246,
+  "global_index": 1114,
+  "global_total": 1246,
+  "global_counter": "こ · 1114 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "わたくしのこころからのしゃざいをどうかうけいれてください。",
+  "display_word": "心",
+  "voice_word": "こころ。",
+  "voice_example": "私の心からの謝罪をどうか受け入れてください。"
+ },
+ {
+  "excel_row": 2010,
+  "word": "心当たり",
+  "reading": "こころあたり",
+  "pos": "名",
+  "meaning_zh": "估计、猜想",
+  "meaning_en": "having in mind; happening to know (of); idea (of); inkling",
+  "example_ja": "心当たりがない。",
+  "example_zh": "没有头绪。",
+  "example_en": "I have no idea what you are talking about.",
+  "no": "2009",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1360890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1085"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2010,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02009",
+  "section": "か行",
+  "section_index": 1115,
+  "section_total": 1246,
+  "global_index": 1115,
+  "global_total": 1246,
+  "global_counter": "こ · 1115 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1085"
+  ],
+  "pdf_numbers": [
+   1085
+  ],
+  "pdf_pages": [
+   109
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1085"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こころあたりがない。",
+  "display_word": "心当たり",
+  "voice_word": "こころあたり。",
+  "voice_example": "心当たりがない。"
+ },
+ {
+  "excel_row": 2011,
+  "word": "心得",
+  "reading": "こころえ",
+  "pos": "名",
+  "meaning_zh": "理解、经验；规则、指示",
+  "meaning_en": "knowledge (of a skill, art, etc.); proficiency; understanding; command; experience; essentials; know-how; guidelines; rules; basics; precautions; directions; preparedness; readiness",
+  "example_ja": "こつを心得ている人に任せるのが、一番いいだろう。",
+  "example_zh": "最好交给懂行的人去做吧。",
+  "example_en": "It would be best to leave it to a man who knows the ropes.",
+  "no": "2010",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #61431 (CK) & #224094 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1360910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02010",
+  "section": "か行",
+  "section_index": 1116,
+  "section_total": 1246,
+  "global_index": 1116,
+  "global_total": 1246,
+  "global_counter": "こ · 1116 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こつをこころえているひとにまかせるのが、いちばんいいだろう。",
+  "display_word": "心得",
+  "voice_word": "こころえ。",
+  "voice_example": "こつを心得ている人に任せるのが、一番いいだろう。"
+ },
+ {
+  "excel_row": 2012,
+  "word": "心掛け",
+  "reading": "こころがけ",
+  "pos": "名",
+  "meaning_zh": "留意、留心",
+  "meaning_en": "(mental) attitude; way of thinking; attention; care; prudence; intention",
+  "example_ja": "安全を第一にする心掛けが大切だ。",
+  "example_zh": "安全第一的意识很重要。",
+  "example_en": "A safety-first attitude is important.",
+  "no": "2011",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1360500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02011",
+  "section": "か行",
+  "section_index": 1117,
+  "section_total": 1246,
+  "global_index": 1117,
+  "global_total": 1246,
+  "global_counter": "こ · 1117 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "あんぜんをだいいちにするこころがけがたいせつだ。",
+  "display_word": "心掛け",
+  "voice_word": "こころがけ。",
+  "voice_example": "安全を第一にする心掛けが大切だ。"
+ },
+ {
+  "excel_row": 2013,
+  "word": "志す",
+  "reading": "こころざす",
+  "pos": "他五",
+  "meaning_zh": "以……为目标、决心",
+  "meaning_en": "to aspire to; to aim for; to intend; to resolve; to give a gift (as a token of gratitude, goodwill, etc.); to perform a memorial service",
+  "example_ja": "外交官を志して、勉強に励んでいる。",
+  "example_zh": "立志成为外交官，努力学习。",
+  "example_en": "Determined to become a diplomat, he is studying hard.",
+  "no": "2012",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1309060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1089"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2013,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-02012",
+  "section": "か行",
+  "section_index": 1118,
+  "section_total": 1246,
+  "global_index": 1118,
+  "global_total": 1246,
+  "global_counter": "こ · 1118 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1089"
+  ],
+  "pdf_numbers": [
+   1089
+  ],
+  "pdf_pages": [
+   110
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1089"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "がいこうかんをこころざして、べんきょうにはげんでいる。",
+  "display_word": "志す",
+  "voice_word": "こころざす。",
+  "voice_example": "外交官を志して、勉強に励んでいる。"
+ },
+ {
+  "excel_row": 2014,
+  "word": "試みる",
+  "reading": "こころみる",
+  "pos": "他上一",
+  "meaning_zh": "尝试、企图",
+  "meaning_en": "to try; to attempt; to have a go (at)",
+  "example_ja": "再度受験を試みる。",
+  "example_zh": "再次尝试参加考试。",
+  "example_en": "to try taking the exam again.",
+  "no": "2013",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1312280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1093"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2014,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02013",
+  "section": "か行",
+  "section_index": 1119,
+  "section_total": 1246,
+  "global_index": 1119,
+  "global_total": 1246,
+  "global_counter": "こ · 1119 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1093"
+  ],
+  "pdf_numbers": [
+   1093
+  ],
+  "pdf_pages": [
+   110
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1093"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "さいどじゅけんをこころみる。",
+  "display_word": "試みる",
+  "voice_word": "こころみる。",
+  "voice_example": "再度受験を試みる。"
+ },
+ {
+  "excel_row": 2015,
+  "word": "心持ち",
+  "reading": "こころもち",
+  "pos": "名，副",
+  "meaning_zh": "心情、心境；略微有点",
+  "meaning_en": "feeling; mood; sensation; disposition; mental attitude; somewhat; slightly; just a little",
+  "example_ja": "今日は晴れ晴れとした心持ちだ。",
+  "example_zh": "今天心情舒畅。",
+  "example_en": "I feel cheerful and refreshed today.",
+  "no": "2014",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1360700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02014",
+  "section": "か行",
+  "section_index": 1120,
+  "section_total": 1246,
+  "global_index": 1120,
+  "global_total": 1246,
+  "global_counter": "こ · 1120 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "きょうははればれとしたこころもちだ。",
+  "display_word": "心持ち",
+  "voice_word": "こころもち。",
+  "voice_example": "今日は晴れ晴れとした心持ちだ。"
+ },
+ {
+  "excel_row": 2016,
+  "word": "心行く",
+  "reading": "こころゆく",
+  "pos": "自五",
+  "meaning_zh": "尽情、尽兴",
+  "meaning_en": "to be completely satisfied; to be completely contented",
+  "example_ja": "ごちそうを心行くまで味わった。",
+  "example_zh": "我尽情享受了这顿美餐。",
+  "example_en": "We thoroughly enjoyed the delicious meal.",
+  "no": "2015",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #61538 (CK) & #224202 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1850280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02015",
+  "section": "か行",
+  "section_index": 1121,
+  "section_total": 1246,
+  "global_index": 1121,
+  "global_total": 1246,
+  "global_counter": "こ · 1121 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ごちそうをこころゆくまであじわった。",
+  "display_word": "心行く",
+  "voice_word": "こころゆく。",
+  "voice_example": "ごちそうを心行くまで味わった。"
+ },
+ {
+  "excel_row": 2017,
+  "word": "快い",
+  "reading": "こころよい",
+  "pos": "形",
+  "meaning_zh": "舒服、高兴；病情见好",
+  "meaning_en": "pleasant; agreeable; comfortable; refreshing",
+  "example_ja": "快いそよ風",
+  "example_zh": "舒适的微风",
+  "example_en": "a pleasant breeze.",
+  "no": "2016",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1094"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2017,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02016",
+  "section": "か行",
+  "section_index": 1122,
+  "section_total": 1246,
+  "global_index": 1122,
+  "global_total": 1246,
+  "global_counter": "こ · 1122 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1094"
+  ],
+  "pdf_numbers": [
+   1094
+  ],
+  "pdf_pages": [
+   110
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1094"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こころよいそよかぜ",
+  "display_word": "快い",
+  "voice_word": "こころよい。",
+  "voice_example": "快いそよ風"
+ },
+ {
+  "excel_row": 2018,
+  "word": "腰",
+  "reading": "こし",
+  "pos": "名",
+  "meaning_zh": "腰；弹力、粘度",
+  "meaning_en": "lower back; waist; hips; lumbar region; body (of hair, noodles, paper, etc.); resilience; spring",
+  "example_ja": "しばらくこの町に腰を落ちつけようと思うんだ。",
+  "example_zh": "我想在这个小镇住上一段时间。",
+  "example_en": "I think I'll stay put in this town for a while.",
+  "no": "2017",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #53429 (CK) & #216127 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1288340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02017",
+  "section": "か行",
+  "section_index": 1123,
+  "section_total": 1246,
+  "global_index": 1123,
+  "global_total": 1246,
+  "global_counter": "こ · 1123 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "しばらくこのまちにこしをおちつけようとおもうんだ。",
+  "display_word": "腰",
+  "voice_word": "こし。",
+  "voice_example": "しばらくこの町に腰を落ちつけようと思うんだ。"
+ },
+ {
+  "excel_row": 2019,
+  "word": "個室",
+  "reading": "こしつ",
+  "pos": "名",
+  "meaning_zh": "单人间",
+  "meaning_en": "single (room); room for one; one's own room; private room; private compartment; private room (in a restaurant, etc.); private dining room; (toilet) stall",
+  "example_ja": "個室で静かに勉強する。",
+  "example_zh": "在单人房里安静地学习。",
+  "example_en": "I study quietly in a private room.",
+  "no": "2018",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1264750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02018",
+  "section": "か行",
+  "section_index": 1124,
+  "section_total": 1246,
+  "global_index": 1124,
+  "global_total": 1246,
+  "global_counter": "こ · 1124 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こしつでしずかにべんきょうする。",
+  "display_word": "個室",
+  "voice_word": "こしつ。",
+  "voice_example": "個室で静かに勉強する。"
+ },
+ {
+  "excel_row": 2020,
+  "word": "こじつける",
+  "reading": "こじつける",
+  "pos": "他下一",
+  "meaning_zh": "牵强附会、歪曲",
+  "meaning_en": "to distort; to strain (an interpretation); to stretch (the meaning of a word)",
+  "example_ja": "彼は失敗の原因を天気にこじつけた。",
+  "example_zh": "他硬把失败的原因归结为天气。",
+  "example_en": "He made a far-fetched attempt to blame his failure on the weather.",
+  "no": "2019",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1004390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02019",
+  "section": "か行",
+  "section_index": 1125,
+  "section_total": 1246,
+  "global_index": 1125,
+  "global_total": 1246,
+  "global_counter": "こ · 1125 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれはしっぱいのげんいんをてんきにこじつけた。",
+  "display_word": "こじつける",
+  "voice_word": "こじつける。",
+  "voice_example": "彼は失敗の原因を天気にこじつけた。"
+ },
+ {
+  "excel_row": 2021,
+  "word": "故障",
+  "reading": "こしょう",
+  "pos": "名，サ変",
+  "meaning_zh": "故障",
+  "meaning_en": "fault; trouble; breakdown; failure; being out of order; damage (to a part of the body); injury; hurt; problem; hitch; obstacle; hindrance",
+  "example_ja": "車が故障したため、歩いていくことになった。",
+  "example_zh": "因为车坏了，所以只能步行前往。",
+  "example_en": "The car broke down, so they had to walk.",
+  "no": "2020",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #265429 (CK) & #10309067 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1267180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02020",
+  "section": "か行",
+  "section_index": 1126,
+  "section_total": 1246,
+  "global_index": 1126,
+  "global_total": 1246,
+  "global_counter": "こ · 1126 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "くるまがこしょうしたため、あるいていくことになった。",
+  "display_word": "故障",
+  "voice_word": "こしょう。",
+  "voice_example": "車が故障したため、歩いていくことになった。"
+ },
+ {
+  "excel_row": 2022,
+  "word": "後生",
+  "reading": "ごしょう",
+  "pos": "名",
+  "meaning_zh": "来世；表示恳求",
+  "meaning_en": "afterlife; for goodness' sake; for the love of God; I implore you, ...; I beg of you, ...",
+  "example_ja": "後生だから、誰にも言わないで。",
+  "example_zh": "求求你，别告诉任何人。",
+  "example_en": "For goodness' sake, don't tell anyone.",
+  "no": "2021",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1269830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   },
+   {
+    "source": "Production editorial correction",
+    "fields": [
+     "example_reading"
+    ],
+    "date": "2026-11-25",
+    "note": "Kana disambiguation; for ごんご a new example uses 言語道断 to match the intended reading. Full original database retained."
+   }
+  ],
+  "id": "N1X-02021",
+  "section": "か行",
+  "section_index": 1127,
+  "section_total": 1246,
+  "global_index": 1127,
+  "global_total": 1246,
+  "global_counter": "ご · 1127 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ごしょうだから、だれにもいわないで。",
+  "display_word": "後生",
+  "voice_word": "ごしょう。",
+  "voice_example": "後生だから、誰にも言わないで。"
+ },
+ {
+  "excel_row": 2023,
+  "word": "拵える",
+  "reading": "こしらえる",
+  "pos": "他下一",
+  "meaning_zh": "制作；准备、筹措；装扮；作假；拥有",
+  "meaning_en": "to make; to manufacture; to fabricate; to build; to construct; to prepare; to get ready; to make (in advance)",
+  "example_ja": "その料理人は毎日違う料理を拵える。",
+  "example_zh": "那位厨师每天制作不同的菜肴。",
+  "example_en": "That chef prepares different meals every day.",
+  "no": "2022",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2593268 (CK) & #1700113 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1567390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02022",
+  "section": "か行",
+  "section_index": 1128,
+  "section_total": 1246,
+  "global_index": 1128,
+  "global_total": 1246,
+  "global_counter": "こ · 1128 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "そのりょうりにんはまいにちちがうりょうりをこしらえる。",
+  "display_word": "拵える",
+  "voice_word": "こしらえる。",
+  "voice_example": "その料理人は毎日違う料理を拵える。"
+ },
+ {
+  "excel_row": 2024,
+  "word": "拗れる",
+  "reading": "こじれる",
+  "pos": "自下一",
+  "meaning_zh": "别扭、乖僻；复杂、（病）久治不愈",
+  "meaning_en": "to get complicated; to grow worse; to turn sour",
+  "example_ja": "話が拗れる。",
+  "example_zh": "谈话变得不投机。",
+  "example_en": "The conversation became awkward.",
+  "no": "2023",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1567270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1103"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2024,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02023",
+  "section": "か行",
+  "section_index": 1129,
+  "section_total": 1246,
+  "global_index": 1129,
+  "global_total": 1246,
+  "global_counter": "こ · 1129 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1103"
+  ],
+  "pdf_numbers": [
+   1103
+  ],
+  "pdf_pages": [
+   111
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1103"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "はなしがこじれる。",
+  "display_word": "拗れる",
+  "voice_word": "こじれる。",
+  "voice_example": "話が拗れる。"
+ },
+ {
+  "excel_row": 2025,
+  "word": "個人",
+  "reading": "こじん",
+  "pos": "名",
+  "meaning_zh": "个人",
+  "meaning_en": "individual; private person; personal; private; natural person",
+  "example_ja": "個人の意見を尊重する。",
+  "example_zh": "尊重个人的意见。",
+  "example_en": "Respect individual opinions.",
+  "no": "2024",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1264770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2025,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02024",
+  "section": "か行",
+  "section_index": 1130,
+  "section_total": 1246,
+  "global_index": 1130,
+  "global_total": 1246,
+  "global_counter": "こ · 1130 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [
+   "N1PDF-1104"
+  ],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こじんのいけんをそんちょうする。",
+  "display_word": "個人",
+  "voice_word": "こじん。",
+  "voice_example": "個人の意見を尊重する。"
+ },
+ {
+  "excel_row": 2026,
+  "word": "越す",
+  "reading": "こす",
+  "pos": "他五",
+  "meaning_zh": "穿过、通过；度过时光；越过高峰；经过；追赶；搬家；来、去的敬语",
+  "meaning_en": "to cross; to exceed; to get through (a period); to move house; to come or go (respectful)",
+  "example_ja": "こちらにお越しいただきありがとうございます。",
+  "example_zh": "非常感谢您光临本店。",
+  "example_en": "I appreciate you coming here.",
+  "no": "2025",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1933601 (CK) & #2177218 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1175300",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-02025",
+  "section": "か行",
+  "section_index": 1131,
+  "section_total": 1246,
+  "global_index": 1131,
+  "global_total": 1246,
+  "global_counter": "こ · 1131 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こちらにおこしいただきありがとうございます。",
+  "display_word": "越す",
+  "voice_word": "こす。",
+  "voice_example": "こちらにお越しいただきありがとうございます。"
+ },
+ {
+  "excel_row": 2027,
+  "word": "梢",
+  "reading": "こずえ",
+  "pos": "名",
+  "meaning_zh": "树梢、枝头",
+  "meaning_en": "treetop; tip of a branch",
+  "example_ja": "梢を払う。",
+  "example_zh": "清除树梢上的积雪。",
+  "example_en": "Clear the snow from the tree tops.",
+  "no": "2026",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1349980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1106"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2027,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02026",
+  "section": "か行",
+  "section_index": 1132,
+  "section_total": 1246,
+  "global_index": 1132,
+  "global_total": 1246,
+  "global_counter": "こ · 1132 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1106"
+  ],
+  "pdf_numbers": [
+   1106
+  ],
+  "pdf_pages": [
+   111
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1106"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こずえをはらう。",
+  "display_word": "梢",
+  "voice_word": "こずえ。",
+  "voice_example": "梢を払う。"
+ },
+ {
+  "excel_row": 2028,
+  "word": "擦る",
+  "reading": "こする",
+  "pos": "他五",
+  "meaning_zh": "擦",
+  "meaning_en": "to rub; to scrub; to scrape; to repeatedly reuse (a joke, a topic of conversation, etc.); to milk; to keep getting mileage out of; to mash (a button); to spam (a move)",
+  "example_ja": "彼は服を丁寧にこすって汚れを落とした。",
+  "example_zh": "他仔细搓洗衣服，去除了污渍。",
+  "example_en": "He carefully scrubbed his clothes to remove the stains.",
+  "no": "2027",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1298910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02027",
+  "section": "か行",
+  "section_index": 1133,
+  "section_total": 1246,
+  "global_index": 1133,
+  "global_total": 1246,
+  "global_counter": "こ · 1133 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれはふくをていねいにこすってよごれをおとした。",
+  "display_word": "擦る",
+  "voice_word": "こする。",
+  "voice_example": "彼は服を丁寧にこすって汚れを落とした。"
+ },
+ {
+  "excel_row": 2029,
+  "word": "個性",
+  "reading": "こせい",
+  "pos": "名",
+  "meaning_zh": "个性",
+  "meaning_en": "individuality; personality; quirk; idiosyncrasy; character; individual characteristic",
+  "example_ja": "人それぞれに個性があります。",
+  "example_zh": "每个人都有自己的个性。",
+  "example_en": "Every person is unique.",
+  "no": "2028",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2094641 (AlanF_US) & #11238539 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1264960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02028",
+  "section": "か行",
+  "section_index": 1134,
+  "section_total": 1246,
+  "global_index": 1134,
+  "global_total": 1246,
+  "global_counter": "こ · 1134 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ひとそれぞれにこせいがあります。",
+  "display_word": "個性",
+  "voice_word": "こせい。",
+  "voice_example": "人それぞれに個性があります。"
+ },
+ {
+  "excel_row": 2030,
+  "word": "午前",
+  "reading": "ごぜん",
+  "pos": "名",
+  "meaning_zh": "上午",
+  "meaning_en": "morning; a.m.",
+  "example_ja": "午前中にタクシーを手配しておいてください。",
+  "example_zh": "请在上午安排一辆出租车。",
+  "example_en": "Call a taxi in the morning, please.",
+  "no": "2029",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #240098 (CK) & #10703220 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1269060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02029",
+  "section": "か行",
+  "section_index": 1135,
+  "section_total": 1246,
+  "global_index": 1135,
+  "global_total": 1246,
+  "global_counter": "ご · 1135 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ごぜんちゅうにたくしーをてはいしておいてください。",
+  "display_word": "午前",
+  "voice_word": "ごぜん。",
+  "voice_example": "午前中にタクシーを手配しておいてください。"
+ },
+ {
+  "excel_row": 2031,
+  "word": "挙って",
+  "reading": "こぞって",
+  "pos": "副",
+  "meaning_zh": "全、都",
+  "meaning_en": "all; all together; unanimously",
+  "example_ja": "家族挙って祭りに出かける。",
+  "example_zh": "全家都去参加了祭典。",
+  "example_en": "The whole family went to the festival.",
+  "no": "2030",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1232520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1110"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2031,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "source": "Production editorial correction",
+    "fields": [
+     "example_reading"
+    ],
+    "date": "2026-11-25",
+    "note": "Kana disambiguation; for ごんご a new example uses 言語道断 to match the intended reading. Full original database retained."
+   }
+  ],
+  "id": "N1X-02030",
+  "section": "か行",
+  "section_index": 1136,
+  "section_total": 1246,
+  "global_index": 1136,
+  "global_total": 1246,
+  "global_counter": "こ · 1136 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1110"
+  ],
+  "pdf_numbers": [
+   1110
+  ],
+  "pdf_pages": [
+   111
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1110"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かぞくこぞってまつりにでかける。",
+  "display_word": "挙って",
+  "voice_word": "こぞって。",
+  "voice_example": "家族挙って祭りに出かける。"
+ },
+ {
+  "excel_row": 2032,
+  "word": "固体",
+  "reading": "こたい",
+  "pos": "名",
+  "meaning_zh": "固体",
+  "meaning_en": "solid (body); solid matter; solid-state",
+  "example_ja": "氷は水が固体になったものだ。",
+  "example_zh": "冰是水凝固成固体后的形态。",
+  "example_en": "Ice is water in its solid state.",
+  "no": "2031",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1266640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1111"
+    ],
+    "match_kind": [
+     "related vocabulary"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2032,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02031",
+  "section": "か行",
+  "section_index": 1137,
+  "section_total": 1246,
+  "global_index": 1137,
+  "global_total": 1246,
+  "global_counter": "こ · 1137 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1111"
+  ],
+  "pdf_numbers": [
+   1111
+  ],
+  "pdf_pages": [
+   111,
+   112
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1111"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "related vocabulary"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こおりはみずがこたいになったものだ。",
+  "display_word": "固体",
+  "voice_word": "こたい。",
+  "voice_example": "氷は水が固体になったものだ。"
+ },
+ {
+  "excel_row": 2033,
+  "word": "古代",
+  "reading": "こだい",
+  "pos": "名",
+  "meaning_zh": "古代",
+  "meaning_en": "ancient times; distant past; antiquity",
+  "example_ja": "古代において塩は希少で貴重な商品であった。",
+  "example_zh": "在古代，盐是一种稀有且珍贵的商品。",
+  "example_en": "Salt was a rare and costly commodity in ancient times.",
+  "no": "2032",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #239874 (CM) & #174595 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1265760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02032",
+  "section": "か行",
+  "section_index": 1138,
+  "section_total": 1246,
+  "global_index": 1138,
+  "global_total": 1246,
+  "global_counter": "こ · 1138 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こだいにおいてしおはきしょうできちょうなしょうひんであった。",
+  "display_word": "古代",
+  "voice_word": "こだい。",
+  "voice_example": "古代において塩は希少で貴重な商品であった。"
+ },
+ {
+  "excel_row": 2034,
+  "word": "答える",
+  "reading": "こたえる",
+  "pos": "他下一",
+  "meaning_zh": "回答；解答",
+  "meaning_en": "to answer; to reply",
+  "example_ja": "質問に答えようとしたけど、答えられなかった。",
+  "example_zh": "我想回答问题，但回答不上来。",
+  "example_en": "I tried to answer the question, but I couldn't.",
+  "no": "2033",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10113915 (DJ_Saidez) & #12882284 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1449540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02033",
+  "section": "か行",
+  "section_index": 1139,
+  "section_total": 1246,
+  "global_index": 1139,
+  "global_total": 1246,
+  "global_counter": "こ · 1139 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "しつもんにこたえようとしたけど、こたえられなかった。",
+  "display_word": "答える",
+  "voice_word": "こたえる。",
+  "voice_example": "質問に答えようとしたけど、答えられなかった。"
+ },
+ {
+  "excel_row": 2035,
+  "word": "拘る",
+  "reading": "こだわる",
+  "pos": "自五",
+  "meaning_zh": "讲究、在乎、固执",
+  "meaning_en": "to be obsessive (about); to be overly concerned (with); to fuss (over); to worry too much (about); to be picky (about); to be hung up (on); to stick to; to be particular (about)",
+  "example_ja": "彼は食材の産地に拘っている。",
+  "example_zh": "他很讲究食材的产地。",
+  "example_en": "He is particular about where his ingredients come from.",
+  "no": "2034",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1004480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02034",
+  "section": "か行",
+  "section_index": 1140,
+  "section_total": 1246,
+  "global_index": 1140,
+  "global_total": 1246,
+  "global_counter": "こ · 1140 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれはしょくざいのさんちにこだわっている。",
+  "display_word": "拘る",
+  "voice_word": "こだわる。",
+  "voice_example": "彼は食材の産地に拘っている。"
+ }
+]

@@ -1,0 +1,1706 @@
+[
+ {
+  "excel_row": 8361,
+  "word": "有効",
+  "reading": "ゆうこう",
+  "pos": "名，形動",
+  "meaning_zh": "有效；起效",
+  "meaning_en": "valid; effective; yuko (judo)",
+  "example_ja": "そのカードは2006年1月まで有効でした。",
+  "example_zh": "那张卡有效期至2006年1月。",
+  "example_en": "The card was valid until January, 2006.",
+  "no": "8360",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #682276 (Source_VOA) & #875896 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1541290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08360",
+  "section": "や行",
+  "section_index": 211,
+  "section_total": 562,
+  "global_index": 211,
+  "global_total": 562,
+  "global_counter": "ゆ · 0211 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのかーどは2006ねん1がつまでゆうこうでした。",
+  "display_word": "有効",
+  "voice_word": "ゆうこう。",
+  "voice_example": "そのカードは2006年1月まで有効でした。"
+ },
+ {
+  "excel_row": 8362,
+  "word": "融合",
+  "reading": "ゆうごう",
+  "pos": "名，サ変",
+  "meaning_zh": "融合；合并；调和",
+  "meaning_en": "agglutination; adhesion; fusion; combination; blending; uniting",
+  "example_ja": "異なる文化が融合して新しい風俗が生まれた。",
+  "example_zh": "不同文化融合产生了新的风俗。",
+  "example_en": "Different cultures blended to create new customs.",
+  "no": "8361",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08361",
+  "section": "や行",
+  "section_index": 212,
+  "section_total": 562,
+  "global_index": 212,
+  "global_total": 562,
+  "global_counter": "ゆ · 0212 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ことなるぶんかがゆうごうしてあたらしいふうぞくがうまれた。",
+  "display_word": "融合",
+  "voice_word": "ゆうごう。",
+  "voice_example": "異なる文化が融合して新しい風俗が生まれた。"
+ },
+ {
+  "excel_row": 8363,
+  "word": "融資",
+  "reading": "ゆうし",
+  "pos": "名，サ変",
+  "meaning_zh": "贷款、融资",
+  "meaning_en": "financing; loan",
+  "example_ja": "融資を受ける。",
+  "example_zh": "接受贷款。",
+  "example_en": "Receive a loan.",
+  "no": "8362",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3125"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8363,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08362",
+  "section": "や行",
+  "section_index": 213,
+  "section_total": 562,
+  "global_index": 213,
+  "global_total": 562,
+  "global_counter": "ゆ · 0213 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3125"
+  ],
+  "pdf_numbers": [
+   3125
+  ],
+  "pdf_pages": [
+   296,
+   297
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3125"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆうしをうける。",
+  "display_word": "融資",
+  "voice_word": "ゆうし。",
+  "voice_example": "融資を受ける。"
+ },
+ {
+  "excel_row": 8364,
+  "word": "有識",
+  "reading": "ゆうしき",
+  "pos": "名",
+  "meaning_zh": "博学多知",
+  "meaning_en": "being learned; being knowledgeable; having great artistic talent; being a skilled performer; being well-versed in usages or practices of the court or military households",
+  "example_ja": "有識な人だけがその難問に答えられる。",
+  "example_zh": "只有博学的人才能回答那个难题。",
+  "example_en": "Only a knowledgeable person can answer that difficult question.",
+  "no": "8363",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1663380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08363",
+  "section": "や行",
+  "section_index": 214,
+  "section_total": 562,
+  "global_index": 214,
+  "global_total": 562,
+  "global_counter": "ゆ · 0214 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆうしきなひとだけがそのなんもんにこたえられる。",
+  "display_word": "有識",
+  "voice_word": "ゆうしき。",
+  "voice_example": "有識な人だけがその難問に答えられる。"
+ },
+ {
+  "excel_row": 8365,
+  "word": "優秀",
+  "reading": "ゆうしゅう",
+  "pos": "名，形動",
+  "meaning_zh": "优秀",
+  "meaning_en": "superior; excellent; brilliant; outstanding",
+  "example_ja": "君は非常に優秀な弁護士になれる気がする。",
+  "example_zh": "我觉得你将来会成为一位非常优秀的律师。",
+  "example_en": "I have a feeling you'll be a very good lawyer.",
+  "no": "8364",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9592 (CK) & #176914 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1539230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08364",
+  "section": "や行",
+  "section_index": 215,
+  "section_total": 562,
+  "global_index": 215,
+  "global_total": 562,
+  "global_counter": "ゆ · 0215 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きみはひじょうにゆうしゅうなべんごしになれるきがする。",
+  "display_word": "優秀",
+  "voice_word": "ゆうしゅう。",
+  "voice_example": "君は非常に優秀な弁護士になれる気がする。"
+ },
+ {
+  "excel_row": 8366,
+  "word": "遊女",
+  "reading": "ゆうじょ",
+  "pos": "名",
+  "meaning_zh": "妓女；娼妓",
+  "meaning_en": "prostitute; courtesan",
+  "example_ja": "彼女は昔、遊女として働いていた。",
+  "example_zh": "她从前曾是游女（妓女）。",
+  "example_en": "She once worked as a courtesan.",
+  "no": "8365",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_zh/meaning_en/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08365",
+  "section": "や行",
+  "section_index": 216,
+  "section_total": 562,
+  "global_index": 216,
+  "global_total": 562,
+  "global_counter": "ゆ · 0216 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはむかし、ゆうじょとしてはたらいていた。",
+  "display_word": "遊女",
+  "voice_word": "ゆうじょ。",
+  "voice_example": "彼女は昔、遊女として働いていた。"
+ },
+ {
+  "excel_row": 8367,
+  "word": "優勝",
+  "reading": "ゆうしょう",
+  "pos": "名，サ変",
+  "meaning_zh": "优胜、冠军",
+  "meaning_en": "overall victory; championship; winning the title; (being in) heaven; bliss; perfect contentment",
+  "example_ja": "彼はチェスのトーナメントで優勝を勝ち取った。",
+  "example_zh": "他在国际象棋锦标赛中夺得了冠军。",
+  "example_en": "He won the first prize at the chess tournament.",
+  "no": "8366",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1316819 (CK) & #111964 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1539280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08366",
+  "section": "や行",
+  "section_index": 217,
+  "section_total": 562,
+  "global_index": 217,
+  "global_total": 562,
+  "global_counter": "ゆ · 0217 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはちぇすのとーなめんとでゆうしょうをかちとった。",
+  "display_word": "優勝",
+  "voice_word": "ゆうしょう。",
+  "voice_example": "彼はチェスのトーナメントで優勝を勝ち取った。"
+ },
+ {
+  "excel_row": 8368,
+  "word": "友情",
+  "reading": "ゆうじょう",
+  "pos": "名",
+  "meaning_zh": "友谊",
+  "meaning_en": "friendship; fellowship; camaraderie",
+  "example_ja": "二人の友情はいつしか愛情へと変わっていった。",
+  "example_zh": "两人的友情不知何时已悄然转变为爱情。",
+  "example_en": "Their friendship gradually turned into love.",
+  "no": "8367",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4136731 (CK) & #3364002 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1540130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08367",
+  "section": "や行",
+  "section_index": 218,
+  "section_total": 562,
+  "global_index": 218,
+  "global_total": 562,
+  "global_counter": "ゆ · 0218 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふたりのゆうじょうはいつしかあいじょうへとかわっていった。",
+  "display_word": "友情",
+  "voice_word": "ゆうじょう。",
+  "voice_example": "二人の友情はいつしか愛情へと変わっていった。"
+ },
+ {
+  "excel_row": 8369,
+  "word": "夕食",
+  "reading": "ゆうしょく",
+  "pos": "名",
+  "meaning_zh": "晚饭",
+  "meaning_en": "evening meal; dinner",
+  "example_ja": "私は毎日夕食後にフランス語の勉強をしている。",
+  "example_zh": "我每天晚上晚饭后都学习法语。",
+  "example_en": "I study French after dinner every day.",
+  "no": "8368",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2451321 (CK) & #2580960 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08368",
+  "section": "や行",
+  "section_index": 219,
+  "section_total": 562,
+  "global_index": 219,
+  "global_total": 562,
+  "global_counter": "ゆ · 0219 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはまいにちゆうしょくごにふらんすごのべんきょうをしている。",
+  "display_word": "夕食",
+  "voice_word": "ゆうしょく。",
+  "voice_example": "私は毎日夕食後にフランス語の勉強をしている。"
+ },
+ {
+  "excel_row": 8370,
+  "word": "友人",
+  "reading": "ゆうじん",
+  "pos": "名",
+  "meaning_zh": "朋友",
+  "meaning_en": "friend",
+  "example_ja": "午後はずっと友人とおしゃべりをして過ごした。",
+  "example_zh": "整个下午我和朋友一直在聊天。",
+  "example_en": "I spent the whole afternoon chatting with friends.",
+  "no": "8369",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2114 (Zifre) & #5299 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1540150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08369",
+  "section": "や行",
+  "section_index": 220,
+  "section_total": 562,
+  "global_index": 220,
+  "global_total": 562,
+  "global_counter": "ゆ · 0220 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ごごはずっとゆうじんとおしゃべりをしてすごした。",
+  "display_word": "友人",
+  "voice_word": "ゆうじん。",
+  "voice_example": "午後はずっと友人とおしゃべりをして過ごした。"
+ },
+ {
+  "excel_row": 8371,
+  "word": "有数",
+  "reading": "ゆうすう",
+  "pos": "名，形動",
+  "meaning_zh": "屈指可数、首屈一指",
+  "meaning_en": "prominent; eminent; leading; foremost; distinguished",
+  "example_ja": "イタリアは世界でも有数の美術館がいくつかある。",
+  "example_zh": "意大利拥有世界上屈指可数的几家顶级美术馆。",
+  "example_en": "Italy has some of the best art galleries in the world.",
+  "no": "8370",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1230202 (CK) & #1897887 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1541430",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08370",
+  "section": "や行",
+  "section_index": 221,
+  "section_total": 562,
+  "global_index": 221,
+  "global_total": 562,
+  "global_counter": "ゆ · 0221 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いたりあはせかいでもゆうすうのびじゅつかんがいくつかある。",
+  "display_word": "有数",
+  "voice_word": "ゆうすう。",
+  "voice_example": "イタリアは世界でも有数の美術館がいくつかある。"
+ },
+ {
+  "excel_row": 8372,
+  "word": "融通",
+  "reading": "ゆうずう",
+  "pos": "名，サ変",
+  "meaning_zh": "灵活、临机应变；通融、挪借",
+  "meaning_en": "lending (money, commodities, etc.); finance; loan; adaptability; versatility; flexibility; accommodation",
+  "example_ja": "資金を融通する。",
+  "example_zh": "融通资金。",
+  "example_en": "To provide funds.",
+  "no": "8371",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1584900",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3126"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8372,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08371",
+  "section": "や行",
+  "section_index": 222,
+  "section_total": 562,
+  "global_index": 222,
+  "global_total": 562,
+  "global_counter": "ゆ · 0222 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3126"
+  ],
+  "pdf_numbers": [
+   3126
+  ],
+  "pdf_pages": [
+   297
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3126"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しきんをゆうずうする。",
+  "display_word": "融通",
+  "voice_word": "ゆうずう。",
+  "voice_example": "資金を融通する。"
+ },
+ {
+  "excel_row": 8373,
+  "word": "夕涼み",
+  "reading": "ゆうすずみ",
+  "pos": "名，サ変",
+  "meaning_zh": "傍晚纳凉",
+  "meaning_en": "cooling oneself outdoors on a summer evening; enjoying the evening cool",
+  "example_ja": "夏の夕方、庭で夕涼みを楽しんだ。",
+  "example_zh": "夏日傍晚，在庭院里纳凉。",
+  "example_en": "I enjoyed the cool air in the garden on a summer evening.",
+  "no": "8372",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-08372",
+  "section": "や行",
+  "section_index": 223,
+  "section_total": 562,
+  "global_index": 223,
+  "global_total": 562,
+  "global_counter": "ゆ · 0223 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なつのゆうがた、にわでゆうすずみをたのしんだ。",
+  "display_word": "夕涼み",
+  "voice_word": "ゆうすずみ。",
+  "voice_example": "夏の夕方、庭で夕涼みを楽しんだ。"
+ },
+ {
+  "excel_row": 8374,
+  "word": "有する",
+  "reading": "ゆうする",
+  "pos": "サ変",
+  "meaning_zh": "拥有",
+  "meaning_en": "to have; to possess; to own; to be endowed with",
+  "example_ja": "資格を有する。",
+  "example_zh": "拥有资格。",
+  "example_en": "To possess a qualification.",
+  "no": "8373",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1540950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3127"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8374,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08373",
+  "section": "や行",
+  "section_index": 224,
+  "section_total": 562,
+  "global_index": 224,
+  "global_total": 562,
+  "global_counter": "ゆ · 0224 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3127"
+  ],
+  "pdf_numbers": [
+   3127
+  ],
+  "pdf_pages": [
+   297
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3127"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しかくをゆうする。",
+  "display_word": "有する",
+  "voice_word": "ゆうする。",
+  "voice_example": "資格を有する。"
+ },
+ {
+  "excel_row": 8375,
+  "word": "優勢",
+  "reading": "ゆうせい",
+  "pos": "名，形動",
+  "meaning_zh": "优势",
+  "meaning_en": "superiority; superior power; predominance; preponderance",
+  "example_ja": "優勢を占める。",
+  "example_zh": "占据优势。",
+  "example_en": "To hold the advantage.",
+  "no": "8374",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1539340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3128"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8375,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08374",
+  "section": "や行",
+  "section_index": 225,
+  "section_total": 562,
+  "global_index": 225,
+  "global_total": 562,
+  "global_counter": "ゆ · 0225 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3128"
+  ],
+  "pdf_numbers": [
+   3128
+  ],
+  "pdf_pages": [
+   297
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3128"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆうせいをしめる。",
+  "display_word": "優勢",
+  "voice_word": "ゆうせい。",
+  "voice_example": "優勢を占める。"
+ },
+ {
+  "excel_row": 8376,
+  "word": "郵政",
+  "reading": "ゆうせい",
+  "pos": "名",
+  "meaning_zh": "邮政",
+  "meaning_en": "postal system",
+  "example_ja": "郵便局は郵政サービスを提供する。",
+  "example_zh": "邮局提供邮政服务。",
+  "example_en": "The post office provides postal services.",
+  "no": "8375",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1662520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08375",
+  "section": "や行",
+  "section_index": 226,
+  "section_total": 562,
+  "global_index": 226,
+  "global_total": 562,
+  "global_counter": "ゆ · 0226 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆうびんきょくはゆうせいさーびすをていきょうする。",
+  "display_word": "郵政",
+  "voice_word": "ゆうせい。",
+  "voice_example": "郵便局は郵政サービスを提供する。"
+ },
+ {
+  "excel_row": 8377,
+  "word": "優先",
+  "reading": "ゆうせん",
+  "pos": "名，サ変",
+  "meaning_zh": "优先",
+  "meaning_en": "preference; priority; precedence; right of way",
+  "example_ja": "何よりも安全を優先しなければならない。",
+  "example_zh": "无论如何都必须把安全放在首位。",
+  "example_en": "We must put safety before anything else.",
+  "no": "8376",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #24784 (CK) & #187646 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1539390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08376",
+  "section": "や行",
+  "section_index": 227,
+  "section_total": 562,
+  "global_index": 227,
+  "global_total": 562,
+  "global_counter": "ゆ · 0227 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なんよりもあんぜんをゆうせんしなければならない。",
+  "display_word": "優先",
+  "voice_word": "ゆうせん。",
+  "voice_example": "何よりも安全を優先しなければならない。"
+ },
+ {
+  "excel_row": 8378,
+  "word": "悠然",
+  "reading": "ゆうぜん",
+  "pos": "副，形動",
+  "meaning_zh": "悠然、悠闲；从容不迫",
+  "meaning_en": "calm; composed; leisurely",
+  "example_ja": "彼は海辺で悠然と散歩している。",
+  "example_zh": "他在海边悠闲地散步。",
+  "example_en": "He is strolling leisurely by the seaside.",
+  "no": "8377",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1540700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08377",
+  "section": "や行",
+  "section_index": 228,
+  "section_total": 562,
+  "global_index": 228,
+  "global_total": 562,
+  "global_counter": "ゆ · 0228 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはうみべでゆうぜんとさんぽしている。",
+  "display_word": "悠然",
+  "voice_word": "ゆうぜん。",
+  "voice_example": "彼は海辺で悠然と散歩している。"
+ },
+ {
+  "excel_row": 8379,
+  "word": "郵送",
+  "reading": "ゆうそう",
+  "pos": "名，サ変",
+  "meaning_zh": "邮寄",
+  "meaning_en": "mailing; posting",
+  "example_ja": "カタログを郵送していただけないでしょうか。",
+  "example_zh": "能请您通过邮寄方式寄给我吗？",
+  "example_en": "Would you please send me a catalogue by mail?",
+  "no": "8378",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #39816 (Swift) & #10191422 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08378",
+  "section": "や行",
+  "section_index": 229,
+  "section_total": 562,
+  "global_index": 229,
+  "global_total": 562,
+  "global_counter": "ゆ · 0229 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かたろぐをゆうそうしていただけないでしょうか。",
+  "display_word": "郵送",
+  "voice_word": "ゆうそう。",
+  "voice_example": "カタログを郵送していただけないでしょうか。"
+ },
+ {
+  "excel_row": 8380,
+  "word": "雄大",
+  "reading": "ゆうだい",
+  "pos": "名，形動",
+  "meaning_zh": "雄伟、宏伟、宏大",
+  "meaning_en": "grand; magnificent; majestic; great; sublime",
+  "example_ja": "その山々は雄大な景色を呈する。",
+  "example_zh": "那些山峰呈现出雄伟的景色。",
+  "example_en": "Those mountains present a magnificent view.",
+  "no": "8379",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08379",
+  "section": "や行",
+  "section_index": 230,
+  "section_total": 562,
+  "global_index": 230,
+  "global_total": 562,
+  "global_counter": "ゆ · 0230 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのやまやまはゆうだいなけしきをていする。",
+  "display_word": "雄大",
+  "voice_word": "ゆうだい。",
+  "voice_example": "その山々は雄大な景色を呈する。"
+ },
+ {
+  "excel_row": 8381,
+  "word": "夕立",
+  "reading": "ゆうだち",
+  "pos": "名",
+  "meaning_zh": "骤雨、雷阵雨",
+  "meaning_en": "(sudden, heavy) shower (on a summer afternoon or evening); evening shower",
+  "example_ja": "昨日、家に帰る途中、夕立にあいました。",
+  "example_zh": "昨天回家途中，我遇到了骤雨。",
+  "example_en": "I was caught in a shower on my way home yesterday.",
+  "no": "8380",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #244567 (CK) & #169919 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08380",
+  "section": "や行",
+  "section_index": 231,
+  "section_total": 562,
+  "global_index": 231,
+  "global_total": 562,
+  "global_counter": "ゆ · 0231 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きのう、いえにかえるとちゅう、ゆうだちにあいました。",
+  "display_word": "夕立",
+  "voice_word": "ゆうだち。",
+  "voice_example": "昨日、家に帰る途中、夕立にあいました。"
+ },
+ {
+  "excel_row": 8382,
+  "word": "勇断",
+  "reading": "ゆうだん",
+  "pos": "名",
+  "meaning_zh": "勇断、果断、果敢决定",
+  "meaning_en": "resolute decision",
+  "example_ja": "社長は撤退という勇断を下した。",
+  "example_zh": "社长果断决定撤退。",
+  "example_en": "The company president made the resolute decision to withdraw.",
+  "no": "8381",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1539860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-08381",
+  "section": "や行",
+  "section_index": 232,
+  "section_total": 562,
+  "global_index": 232,
+  "global_total": 562,
+  "global_counter": "ゆ · 0232 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しゃちょうはてったいというゆうだんをくだした。",
+  "display_word": "勇断",
+  "voice_word": "ゆうだん。",
+  "voice_example": "社長は撤退という勇断を下した。"
+ },
+ {
+  "excel_row": 8383,
+  "word": "優等",
+  "reading": "ゆうとう",
+  "pos": "名",
+  "meaning_zh": "优等",
+  "meaning_en": "(academic) excellence; superiority; honors (e.g. graduating with); cum laude",
+  "example_ja": "彼はケンブリッジ大学を優等で卒業した。",
+  "example_zh": "他以优等成绩从剑桥大学毕业。",
+  "example_en": "He graduated from Cambridge with honors.",
+  "no": "8382",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #289799 (CK) & #113875 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1539500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08382",
+  "section": "や行",
+  "section_index": 233,
+  "section_total": 562,
+  "global_index": 233,
+  "global_total": 562,
+  "global_counter": "ゆ · 0233 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはけんぶりっじだいがくをゆうとうでそつぎょうした。",
+  "display_word": "優等",
+  "voice_word": "ゆうとう。",
+  "voice_example": "彼はケンブリッジ大学を優等で卒業した。"
+ },
+ {
+  "excel_row": 8384,
+  "word": "誘導",
+  "reading": "ゆうどう",
+  "pos": "名，サ変",
+  "meaning_zh": "诱导、引诱；诱导、感应",
+  "meaning_en": "guidance; leading; induction; introduction; incitement; inducement",
+  "example_ja": "飛行機を誘導して着陸させる。",
+  "example_zh": "引导飞机着陆。",
+  "example_en": "Guide the plane to land.",
+  "no": "8383",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542020",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3130"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8384,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08383",
+  "section": "や行",
+  "section_index": 234,
+  "section_total": 562,
+  "global_index": 234,
+  "global_total": 562,
+  "global_counter": "ゆ · 0234 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3130"
+  ],
+  "pdf_numbers": [
+   3130
+  ],
+  "pdf_pages": [
+   297,
+   301
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3130"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひこうきをゆうどうしてちゃくりくさせる。",
+  "display_word": "誘導",
+  "voice_word": "ゆうどう。",
+  "voice_example": "飛行機を誘導して着陸させる。"
+ },
+ {
+  "excel_row": 8385,
+  "word": "夕凪",
+  "reading": "ゆうなぎ",
+  "pos": "名",
+  "meaning_zh": "傍晚海上变得风平浪静",
+  "meaning_en": "evening calm",
+  "example_ja": "夕凪が訪れ、波は静かになった。",
+  "example_zh": "傍晚风平浪静，波浪变得平静。",
+  "example_en": "The evening calm arrived, and the waves became still.",
+  "no": "8384",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1739920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08384",
+  "section": "や行",
+  "section_index": 235,
+  "section_total": 562,
+  "global_index": 235,
+  "global_total": 562,
+  "global_counter": "ゆ · 0235 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆうなぎがおとずれ、なみはしずかになった。",
+  "display_word": "夕凪",
+  "voice_word": "ゆうなぎ。",
+  "voice_example": "夕凪が訪れ、波は静かになった。"
+ },
+ {
+  "excel_row": 8386,
+  "word": "有能",
+  "reading": "ゆうのう",
+  "pos": "名，形動",
+  "meaning_zh": "有才能、能干",
+  "meaning_en": "able; capable; competent; talented; efficient",
+  "example_ja": "私は有能な秘書を手放さなくてはならなかった。",
+  "example_zh": "我不得不放弃那位能干的秘书。",
+  "example_en": "I had to part with my competent secretary.",
+  "no": "8385",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #262071 (CM) & #152479 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1541570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08385",
+  "section": "や行",
+  "section_index": 236,
+  "section_total": 562,
+  "global_index": 236,
+  "global_total": 562,
+  "global_counter": "ゆ · 0236 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはゆうのうなひしょをてばなさなくてはならなかった。",
+  "display_word": "有能",
+  "voice_word": "ゆうのう。",
+  "voice_example": "私は有能な秘書を手放さなくてはならなかった。"
+ },
+ {
+  "excel_row": 8387,
+  "word": "誘発",
+  "reading": "ゆうはつ",
+  "pos": "名，サ変",
+  "meaning_zh": "诱发、引起",
+  "meaning_en": "inducing; causing; triggering; giving rise to",
+  "example_ja": "環境汚染は、異常気象を誘発している。",
+  "example_zh": "环境污染正在引发异常天气。",
+  "example_en": "Environmental pollution is causing abnormal weather conditions.",
+  "no": "8386",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21016 (CK) & #9112507 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08386",
+  "section": "や行",
+  "section_index": 237,
+  "section_total": 562,
+  "global_index": 237,
+  "global_total": 562,
+  "global_counter": "ゆ · 0237 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かんきょうおせんは、いじょうきしょうをゆうはつしている。",
+  "display_word": "誘発",
+  "voice_word": "ゆうはつ。",
+  "voice_example": "環境汚染は、異常気象を誘発している。"
+ },
+ {
+  "excel_row": 8388,
+  "word": "夕日",
+  "reading": "ゆうひ",
+  "pos": "名",
+  "meaning_zh": "夕阳",
+  "meaning_en": "evening sun; setting sun",
+  "example_ja": "私たちはきれいな夕日に見とれていた。",
+  "example_zh": "我们被美丽的夕阳迷住了。",
+  "example_en": "We admired the beautiful sunset.",
+  "no": "8387",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #249320 (CK) & #8579811 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1542750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08387",
+  "section": "や行",
+  "section_index": 238,
+  "section_total": 562,
+  "global_index": 238,
+  "global_total": 562,
+  "global_counter": "ゆ · 0238 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちはきれいなゆうひにみとれていた。",
+  "display_word": "夕日",
+  "voice_word": "ゆうひ。",
+  "voice_example": "私たちはきれいな夕日に見とれていた。"
+ },
+ {
+  "excel_row": 8389,
+  "word": "郵便",
+  "reading": "ゆうびん",
+  "pos": "名",
+  "meaning_zh": "邮政；邮件",
+  "meaning_en": "mail service; postal service; mail; post",
+  "example_ja": "郵便屋さんがまだ来てないなんて、おかしいな。",
+  "example_zh": "邮递员还没来，真奇怪啊。",
+  "example_en": "It's weird that the mailman hasn't come yet.",
+  "no": "8388",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2755237 (verdulo) & #2141397 (Blanka_Meduzo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08388",
+  "section": "や行",
+  "section_index": 239,
+  "section_total": 562,
+  "global_index": 239,
+  "global_total": 562,
+  "global_counter": "ゆ · 0239 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆうびんやさんがまだきてないなんて、おかしいな。",
+  "display_word": "郵便",
+  "voice_word": "ゆうびん。",
+  "voice_example": "郵便屋さんがまだ来てないなんて、おかしいな。"
+ },
+ {
+  "excel_row": 8390,
+  "word": "裕福",
+  "reading": "ゆうふく",
+  "pos": "名，形動",
+  "meaning_zh": "富裕、优裕",
+  "meaning_en": "wealthy; rich; affluent; well-off",
+  "example_ja": "裕福な家庭",
+  "example_zh": "富裕的家庭",
+  "example_en": "A wealthy family.",
+  "no": "8389",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1541830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3132"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8390,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08389",
+  "section": "や行",
+  "section_index": 240,
+  "section_total": 562,
+  "global_index": 240,
+  "global_total": 562,
+  "global_counter": "ゆ · 0240 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3132"
+  ],
+  "pdf_numbers": [
+   3132
+  ],
+  "pdf_pages": [
+   301
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3132"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆうふくなかてい",
+  "display_word": "裕福",
+  "voice_word": "ゆうふく。",
+  "voice_example": "裕福な家庭"
+ }
+]

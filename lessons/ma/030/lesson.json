@@ -1,0 +1,1687 @@
+[
+ {
+  "excel_row": 8118,
+  "word": "腿",
+  "reading": "もも",
+  "pos": "名",
+  "meaning_zh": "股、大腿",
+  "meaning_en": "thigh",
+  "example_ja": "もも肉",
+  "example_zh": "腿肉",
+  "example_en": "Ham",
+  "no": "8117",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3079"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8118,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08117",
+  "section": "ま行",
+  "section_index": 871,
+  "section_total": 903,
+  "global_index": 871,
+  "global_total": 903,
+  "global_counter": "も · 0871 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3079"
+  ],
+  "pdf_numbers": [
+   3079
+  ],
+  "pdf_pages": [
+   293
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3079"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ももにく",
+  "display_word": "腿",
+  "voice_word": "もも。",
+  "voice_example": "もも肉"
+ },
+ {
+  "excel_row": 8119,
+  "word": "桃",
+  "reading": "もも",
+  "pos": "名",
+  "meaning_zh": "桃子、桃树",
+  "meaning_en": "peach (Prunus persica)",
+  "example_ja": "吐夢の家の庭には小さな桃の木がある。",
+  "example_zh": "吐梦家的院子里有一棵小桃树。",
+  "example_en": "Tom has a small peach tree in his backyard.",
+  "no": "8118",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7550357 (Hybrid) & #11721104 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1448290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08118",
+  "section": "ま行",
+  "section_index": 872,
+  "section_total": 903,
+  "global_index": 872,
+  "global_total": 903,
+  "global_counter": "も · 0872 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむのいえのにわにはちいさなもものきがある。",
+  "display_word": "桃",
+  "voice_word": "もも。",
+  "voice_example": "吐夢の家の庭には小さな桃の木がある。"
+ },
+ {
+  "excel_row": 8120,
+  "word": "桃色",
+  "reading": "ももいろ",
+  "pos": "名",
+  "meaning_zh": "桃色、粉红色；桃色恋情",
+  "meaning_en": "pink (colour, color); peach",
+  "example_ja": "315羽の桃色のうさぎが高速道路を行進した。",
+  "example_zh": "315 只粉红色的兔子在高速公路上行进。",
+  "example_en": "Three hundred and fifteen pink rabbits marched along the highway.",
+  "no": "8119",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10320915 (DJ_Saidez) & #1614626 (Meow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1448330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08119",
+  "section": "ま行",
+  "section_index": 873,
+  "section_total": 903,
+  "global_index": 873,
+  "global_total": 903,
+  "global_counter": "も · 0873 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "315わのももいろのうさぎがこうそくどうろをこうしんした。",
+  "display_word": "桃色",
+  "voice_word": "ももいろ。",
+  "voice_example": "315羽の桃色のうさぎが高速道路を行進した。"
+ },
+ {
+  "excel_row": 8121,
+  "word": "靄",
+  "reading": "もや",
+  "pos": "名",
+  "meaning_zh": "雾霭、烟雾",
+  "meaning_en": "mist; haze",
+  "example_ja": "朝の空には白い靄がかかっていた。",
+  "example_zh": "早晨的天空上笼罩着白色的雾气。",
+  "example_en": "White mist hung over the morning sky.",
+  "no": "8120",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1574130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08120",
+  "section": "ま行",
+  "section_index": 874,
+  "section_total": 903,
+  "global_index": 874,
+  "global_total": 903,
+  "global_counter": "も · 0874 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あさのそらにはしろいもやがかかっていた。",
+  "display_word": "靄",
+  "voice_word": "もや。",
+  "voice_example": "朝の空には白い靄がかかっていた。"
+ },
+ {
+  "excel_row": 8122,
+  "word": "萌やし",
+  "reading": "もやし",
+  "pos": "名",
+  "meaning_zh": "豆芽菜",
+  "meaning_en": "bean sprouts",
+  "example_ja": "スープには新鮮な萌やしが入っていた。",
+  "example_zh": "汤里放着新鲜的豆芽菜。",
+  "example_en": "Fresh bean sprouts were in the soup.",
+  "no": "8121",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1517810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08121",
+  "section": "ま行",
+  "section_index": 875,
+  "section_total": 903,
+  "global_index": 875,
+  "global_total": 903,
+  "global_counter": "も · 0875 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すーぷにはしんせんなもやしがはいっていた。",
+  "display_word": "萌やし",
+  "voice_word": "もやし。",
+  "voice_example": "スープには新鮮な萌やしが入っていた。"
+ },
+ {
+  "excel_row": 8123,
+  "word": "燃やす",
+  "reading": "もやす",
+  "pos": "他五",
+  "meaning_zh": "燃烧、烧；情绪高涨、燃气、激起",
+  "meaning_en": "to burn; to burn with (emotion, feeling); to be fired up",
+  "example_ja": "この手紙は読み終わったら燃やしてください。",
+  "example_zh": "这封信读完后就请烧掉。",
+  "example_en": "Please burn this letter after reading it.",
+  "no": "8122",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #13569504 (CK) & #3493262 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1582900",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08122",
+  "section": "ま行",
+  "section_index": 876,
+  "section_total": 903,
+  "global_index": 876,
+  "global_total": 903,
+  "global_counter": "も · 0876 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このてがみはよみおわったらもやしてください。",
+  "display_word": "燃やす",
+  "voice_word": "もやす。",
+  "voice_example": "この手紙は読み終わったら燃やしてください。"
+ },
+ {
+  "excel_row": 8124,
+  "word": "もやもや",
+  "reading": "もやもや",
+  "pos": "副，サ変，名",
+  "meaning_zh": "朦胧、模糊；不舒服、不舒畅；隔阂",
+  "meaning_en": "hazy; misty; foggy; murky; fuzzy; hazy feeling; uncertain feeling; feeling gloomy; feeling depressed; pent-up feelings; ill feeling",
+  "example_ja": "心はもやもやして落ち着かない。",
+  "example_zh": "心里闷闷不乐，无法平静。",
+  "example_en": "My heart feels hazy and uneasy.",
+  "no": "8123",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08123",
+  "section": "ま行",
+  "section_index": 877,
+  "section_total": 903,
+  "global_index": 877,
+  "global_total": 903,
+  "global_counter": "も · 0877 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こころはもやもやしておちつかない。",
+  "display_word": "もやもや",
+  "voice_word": "もやもや。",
+  "voice_example": "心はもやもやして落ち着かない。"
+ },
+ {
+  "excel_row": 8125,
+  "word": "模様",
+  "reading": "もよう",
+  "pos": "名",
+  "meaning_zh": "花样、图案；情形、样子",
+  "meaning_en": "pattern; figure; design; state; condition; conjecture of the current situation; the way it seems",
+  "example_ja": "空模様から判断すると明日は晴れるだろう。",
+  "example_zh": "从天空的样子来看，明天应该是晴天。",
+  "example_en": "Judging from the look of the sky, it'll be fine tomorrow.",
+  "no": "8124",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10561123 (CK) & #179288 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08124",
+  "section": "ま行",
+  "section_index": 878,
+  "section_total": 903,
+  "global_index": 878,
+  "global_total": 903,
+  "global_counter": "も · 0878 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そらもようからはんだんするとあすははれるだろう。",
+  "display_word": "模様",
+  "voice_word": "もよう。",
+  "voice_example": "空模様から判断すると明日は晴れるだろう。"
+ },
+ {
+  "excel_row": 8126,
+  "word": "催す",
+  "reading": "もよおす",
+  "pos": "他五",
+  "meaning_zh": "举办、主办、举行；感觉要",
+  "meaning_en": "to hold (an event); to give (a dinner, party, etc.); to feel (sensation, emotion, call of nature, etc.); to show signs of",
+  "example_ja": "彼女は来週パーティーを催す。",
+  "example_zh": "她下周将举办派对。",
+  "example_en": "She will give a party next week.",
+  "no": "8125",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #317373 (CK) & #86338 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1292160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08125",
+  "section": "ま行",
+  "section_index": 879,
+  "section_total": 903,
+  "global_index": 879,
+  "global_total": 903,
+  "global_counter": "も · 0879 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはらいしゅうぱーてぃーをもよおす。",
+  "display_word": "催す",
+  "voice_word": "もよおす。",
+  "voice_example": "彼女は来週パーティーを催す。"
+ },
+ {
+  "excel_row": 8127,
+  "word": "最寄",
+  "reading": "もより",
+  "pos": "名",
+  "meaning_zh": "最近、附近",
+  "meaning_en": "nearest; closest",
+  "example_ja": "最寄りの駅",
+  "example_zh": "最近的火车站",
+  "example_en": "The nearest station.",
+  "no": "8126",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1293750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3081"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8127,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08126",
+  "section": "ま行",
+  "section_index": 880,
+  "section_total": 903,
+  "global_index": 880,
+  "global_total": 903,
+  "global_counter": "も · 0880 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3081"
+  ],
+  "pdf_numbers": [
+   3081
+  ],
+  "pdf_pages": [
+   293
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3081"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もよりのえき",
+  "display_word": "最寄",
+  "voice_word": "もより。",
+  "voice_example": "最寄りの駅"
+ },
+ {
+  "excel_row": 8128,
+  "word": "貰う",
+  "reading": "もらう",
+  "pos": "他五",
+  "meaning_zh": "领取、获得；收养孩子、娶媳妇；买；取得、得到、获得；被转移、被传染",
+  "meaning_en": "to receive; to take; to accept; to get someone to do something; to have in one's pocket (a fight, match)",
+  "example_ja": "私はただでコンサートのチケットを貰った。",
+  "example_zh": "我免费得到了这张演唱会的门票。",
+  "example_en": "I got these tickets to the concert for free.",
+  "no": "8127",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2792866 (CK) & #159584 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08127",
+  "section": "ま行",
+  "section_index": 881,
+  "section_total": 903,
+  "global_index": 881,
+  "global_total": 903,
+  "global_counter": "も · 0881 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはただでこんさーとのちけっとをもらった。",
+  "display_word": "貰う",
+  "voice_word": "もらう。",
+  "voice_example": "私はただでコンサートのチケットを貰った。"
+ },
+ {
+  "excel_row": 8129,
+  "word": "洩らす",
+  "reading": "もらす",
+  "pos": "他五",
+  "meaning_zh": "露出、洒；掉落；泄密、透露；流露、发泄；遗漏；逃逸",
+  "meaning_en": "to let leak; to let out (e.g. light); to let out (a secret); to leak (information); to divulge; to disclose; to let slip; to give utterance to (e.g. one's dissatisfaction); to vent",
+  "example_ja": "不用意に秘密を洩らしちゃだめだよ。",
+  "example_zh": "不小心泄露秘密是不行的。",
+  "example_en": "Don't spill the beans.",
+  "no": "8128",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #318682 (Dejo) & #85031 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08128",
+  "section": "ま行",
+  "section_index": 882,
+  "section_total": 903,
+  "global_index": 882,
+  "global_total": 903,
+  "global_counter": "も · 0882 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふよういにひみつをもらしちゃだめだよ。",
+  "display_word": "洩らす",
+  "voice_word": "もらす。",
+  "voice_example": "不用意に秘密を洩らしちゃだめだよ。"
+ },
+ {
+  "excel_row": 8130,
+  "word": "漏らす",
+  "reading": "もらす",
+  "pos": "他五",
+  "meaning_zh": "遗漏、漏掉；泄露、走漏",
+  "meaning_en": "to let leak; to let out (e.g. light); to let out (a secret); to leak (information); to divulge; to disclose; to let slip; to give utterance to (e.g. one's dissatisfaction); to vent",
+  "example_ja": "秘密を漏らす。",
+  "example_zh": "泄露秘密。",
+  "example_en": "To leak a secret.",
+  "no": "8129",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3082"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8130,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08129",
+  "section": "ま行",
+  "section_index": 883,
+  "section_total": 903,
+  "global_index": 883,
+  "global_total": 903,
+  "global_counter": "も · 0883 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3082"
+  ],
+  "pdf_numbers": [
+   3082
+  ],
+  "pdf_pages": [
+   293
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3082"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひみつをもらす。",
+  "display_word": "漏らす",
+  "voice_word": "もらす。",
+  "voice_example": "秘密を漏らす。"
+ },
+ {
+  "excel_row": 8131,
+  "word": "森",
+  "reading": "もり",
+  "pos": "名",
+  "meaning_zh": "森林、树林",
+  "meaning_en": "forest; shrine grove",
+  "example_ja": "彼は森の中を歩いているうちに迷ってしまった。",
+  "example_zh": "他在森林里走着走着就迷路了。",
+  "example_en": "He got lost while walking in the woods.",
+  "no": "8130",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1316557 (CK) & #103737 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1362490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08130",
+  "section": "ま行",
+  "section_index": 884,
+  "section_total": 903,
+  "global_index": 884,
+  "global_total": 903,
+  "global_counter": "も · 0884 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはもりのなかをあるいているうちにまよってしまった。",
+  "display_word": "森",
+  "voice_word": "もり。",
+  "voice_example": "彼は森の中を歩いているうちに迷ってしまった。"
+ },
+ {
+  "excel_row": 8132,
+  "word": "盛り上がる",
+  "reading": "もりあがる",
+  "pos": "自五",
+  "meaning_zh": "鼓起、隆起；高涨起来、热烈；涌起、冒出",
+  "meaning_en": "to swell; to rise; to bulge; to be piled up; to rouse; to get excited",
+  "example_ja": "議論が盛り上がり、拍手が沸き起こった。",
+  "example_zh": "讨论变得热烈，掌声响起。",
+  "example_en": "The discussion became lively, and applause broke out.",
+  "no": "8131",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1379690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08131",
+  "section": "ま行",
+  "section_index": 885,
+  "section_total": 903,
+  "global_index": 885,
+  "global_total": 903,
+  "global_counter": "も · 0885 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぎろんがもりあがり、はくしゅがわきおこった。",
+  "display_word": "盛り上がる",
+  "voice_word": "もりあがる。",
+  "voice_example": "議論が盛り上がり、拍手が沸き起こった。"
+ },
+ {
+  "excel_row": 8133,
+  "word": "盛り上げる",
+  "reading": "もりあげる",
+  "pos": "他下一",
+  "meaning_zh": "堆积、堆起；使高涨",
+  "meaning_en": "to pile up; to heap up; to stir up; to enliven; to bring to a climax",
+  "example_ja": "トムはパーティーの盛り上げ役だった。",
+  "example_zh": "汤姆是派对的气氛组。",
+  "example_en": "Tom was the life of the party.",
+  "no": "8132",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5375019 (CK) & #8582249 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1379700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08132",
+  "section": "ま行",
+  "section_index": 886,
+  "section_total": 903,
+  "global_index": 886,
+  "global_total": 903,
+  "global_counter": "も · 0886 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむはぱーてぃーのもりあげやくだった。",
+  "display_word": "盛り上げる",
+  "voice_word": "もりあげる。",
+  "voice_example": "トムはパーティーの盛り上げ役だった。"
+ },
+ {
+  "excel_row": 8134,
+  "word": "盛り込む",
+  "reading": "もりこむ",
+  "pos": "他五",
+  "meaning_zh": "加进、添加",
+  "meaning_en": "to incorporate; to include; to fill (a vessel) with",
+  "example_ja": "提案に盛り込むために、詳細を修正した。",
+  "example_zh": "为了将内容纳入提案，我进行了修改。",
+  "example_en": "I made revisions to include the details in the proposal.",
+  "no": "8133",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1379670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08133",
+  "section": "ま行",
+  "section_index": 887,
+  "section_total": 903,
+  "global_index": 887,
+  "global_total": 903,
+  "global_counter": "も · 0887 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ていあんにもりこむために、しょうさいをしゅうせいした。",
+  "display_word": "盛り込む",
+  "voice_word": "もりこむ。",
+  "voice_example": "提案に盛り込むために、詳細を修正した。"
+ },
+ {
+  "excel_row": 8135,
+  "word": "盛る",
+  "reading": "もる",
+  "pos": "他五",
+  "meaning_zh": "盛满、堆起；盛、装入器皿；配药",
+  "meaning_en": "to serve (in a bowl, on a plate, etc.); to dish out; to dish up; to fill (a bowl) with; to pile up; to heap up; to fill up; to stack up; to administer (medicine, poison); to dose out",
+  "example_ja": "お刺身を盛るお皿は、どれにする？",
+  "example_zh": "盛生鱼片的盘子用哪个？",
+  "example_en": "Which plate should I serve sashimi on?",
+  "no": "8134",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #12089782 (pip) & #10811008 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1379740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08134",
+  "section": "ま行",
+  "section_index": 888,
+  "section_total": 903,
+  "global_index": 888,
+  "global_total": 903,
+  "global_counter": "も · 0888 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おさしみをもるおさらは、どれにする？",
+  "display_word": "盛る",
+  "voice_word": "もる。",
+  "voice_example": "お刺身を盛るお皿は、どれにする？"
+ },
+ {
+  "excel_row": 8136,
+  "word": "漏る",
+  "reading": "もる",
+  "pos": "自五",
+  "meaning_zh": "漏",
+  "meaning_en": "to leak; to run out",
+  "example_ja": "雨が漏る。",
+  "example_zh": "屋顶漏雨。",
+  "example_en": "The roof is leaking.",
+  "no": "8135",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1560840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3085"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8136,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08135",
+  "section": "ま行",
+  "section_index": 889,
+  "section_total": 903,
+  "global_index": 889,
+  "global_total": 903,
+  "global_counter": "も · 0889 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3085"
+  ],
+  "pdf_numbers": [
+   3085
+  ],
+  "pdf_pages": [
+   294
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3085"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あめがもる。",
+  "display_word": "漏る",
+  "voice_word": "もる。",
+  "voice_example": "雨が漏る。"
+ },
+ {
+  "excel_row": 8137,
+  "word": "漏れる",
+  "reading": "もれる",
+  "pos": "自下一",
+  "meaning_zh": "漏出、透出；走漏、泄露；被淘汰、被除外；流露、说出",
+  "meaning_en": "to leak out; to escape; to come through; to shine through; to filter out; to find expression; to give vent; to be divulged; to be disclosed",
+  "example_ja": "水が漏れる。",
+  "example_zh": "漏水。",
+  "example_en": "Water leaks.",
+  "no": "8136",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3086"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8137,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08136",
+  "section": "ま行",
+  "section_index": 890,
+  "section_total": 903,
+  "global_index": 890,
+  "global_total": 903,
+  "global_counter": "も · 0890 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3086"
+  ],
+  "pdf_numbers": [
+   3086
+  ],
+  "pdf_pages": [
+   294
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3086"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みずがもれる。",
+  "display_word": "漏れる",
+  "voice_word": "もれる。",
+  "voice_example": "水が漏れる。"
+ },
+ {
+  "excel_row": 8138,
+  "word": "脆い",
+  "reading": "もろい",
+  "pos": "形",
+  "meaning_zh": "脆、易坏的；脆弱；心软、易动感情的；没有耐力",
+  "meaning_en": "brittle; fragile; weak; frail; tender-hearted; sentimental; easily moved",
+  "example_ja": "脆いグラス",
+  "example_zh": "易碎的玻璃杯。",
+  "example_en": "A fragile glass.",
+  "no": "8137",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1382220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3087"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8138,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08137",
+  "section": "ま行",
+  "section_index": 891,
+  "section_total": 903,
+  "global_index": 891,
+  "global_total": 903,
+  "global_counter": "も · 0891 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3087"
+  ],
+  "pdf_numbers": [
+   3087
+  ],
+  "pdf_pages": [
+   294
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3087"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もろいぐらす",
+  "display_word": "脆い",
+  "voice_word": "もろい。",
+  "voice_example": "脆いグラス"
+ },
+ {
+  "excel_row": 8139,
+  "word": "諸手",
+  "reading": "もろて",
+  "pos": "名",
+  "meaning_zh": "双手",
+  "meaning_en": "both hands",
+  "example_ja": "彼は諸手で荷物を運んだ。",
+  "example_zh": "他用双手搬运了货物。",
+  "example_en": "He carried the load with both hands.",
+  "no": "8138",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2839967",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08138",
+  "section": "ま行",
+  "section_index": 892,
+  "section_total": 903,
+  "global_index": 892,
+  "global_total": 903,
+  "global_counter": "も · 0892 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはもろてでにもつをはこんだ。",
+  "display_word": "諸手",
+  "voice_word": "もろて。",
+  "voice_example": "彼は諸手で荷物を運んだ。"
+ },
+ {
+  "excel_row": 8140,
+  "word": "諸刃",
+  "reading": "もろは",
+  "pos": "名",
+  "meaning_zh": "双刃",
+  "meaning_en": "double-edged (e.g. sword blade); double-beveled (e.g. kitchen knife); double-edged blade",
+  "example_ja": "その政策は諸刃の剣だ。",
+  "example_zh": "那项政策是一把双刃剑。",
+  "example_en": "That policy is a double-edged sword.",
+  "no": "8139",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1344290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08139",
+  "section": "ま行",
+  "section_index": 893,
+  "section_total": 903,
+  "global_index": 893,
+  "global_total": 903,
+  "global_counter": "も · 0893 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのせいさくはもろはのけんだ。",
+  "display_word": "諸刃",
+  "voice_word": "もろは。",
+  "voice_example": "その政策は諸刃の剣だ。"
+ },
+ {
+  "excel_row": 8141,
+  "word": "文句",
+  "reading": "もんく",
+  "pos": "名",
+  "meaning_zh": "语句、表现；不满、抱怨",
+  "meaning_en": "complaint; grumbling; objection; phrase; words; expression",
+  "example_ja": "そんなに文句を言われるとは思っていなかった。",
+  "example_zh": "没想到会受到这么多指责。",
+  "example_en": "We didn't expect so many complaints.",
+  "no": "8140",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11118087 (CK) & #11124462 (KF)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1505260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08140",
+  "section": "ま行",
+  "section_index": 894,
+  "section_total": 903,
+  "global_index": 894,
+  "global_total": 903,
+  "global_counter": "も · 0894 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そんなにもんくをいわれるとはおもっていなかった。",
+  "display_word": "文句",
+  "voice_word": "もんく。",
+  "voice_example": "そんなに文句を言われるとは思っていなかった。"
+ },
+ {
+  "excel_row": 8142,
+  "word": "門限",
+  "reading": "もんげん",
+  "pos": "名",
+  "meaning_zh": "关门时间",
+  "meaning_en": "closing time; lockup; curfew",
+  "example_ja": "門限を過ぎてしまった。",
+  "example_zh": "已经过了关门时间。",
+  "example_en": "It's past my curfew.",
+  "no": "8141",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7733735 (CK) & #9956811 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08141",
+  "section": "ま行",
+  "section_index": 895,
+  "section_total": 903,
+  "global_index": 895,
+  "global_total": 903,
+  "global_counter": "も · 0895 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もんげんをすぎてしまった。",
+  "display_word": "門限",
+  "voice_word": "もんげん。",
+  "voice_example": "門限を過ぎてしまった。"
+ },
+ {
+  "excel_row": 8143,
+  "word": "門戸",
+  "reading": "もんこ",
+  "pos": "名",
+  "meaning_zh": "门户、门、一（个流）派",
+  "meaning_en": "door",
+  "example_ja": "１８５３年、ペリーは、日本にアメリカへの門戸を開くように要求した。",
+  "example_zh": "1853 年，佩里要求日本向美国开放门户。",
+  "example_en": "In 1853, Perry asked Japan to open the door to America.",
+  "no": "8142",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #73309 (CK) & #235928 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08142",
+  "section": "ま行",
+  "section_index": 896,
+  "section_total": 903,
+  "global_index": 896,
+  "global_total": 903,
+  "global_counter": "も · 0896 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "１８５３ねん、ぺりーは、にっぽんにあめりかへのもんこをひらくようにようきゅうした。",
+  "display_word": "門戸",
+  "voice_word": "もんこ。",
+  "voice_example": "１８５３年、ペリーは、日本にアメリカへの門戸を開くように要求した。"
+ },
+ {
+  "excel_row": 8144,
+  "word": "紋章",
+  "reading": "もんしょう",
+  "pos": "名",
+  "meaning_zh": "代表家族或国家的徽章",
+  "meaning_en": "crest; coat of arms",
+  "example_ja": "紋章が壁に飾られていた。",
+  "example_zh": "徽章挂在墙上。",
+  "example_en": "A coat of arms was displayed on the wall.",
+  "no": "8143",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08143",
+  "section": "ま行",
+  "section_index": 897,
+  "section_total": 903,
+  "global_index": 897,
+  "global_total": 903,
+  "global_counter": "も · 0897 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もんしょうがかべにかざられていた。",
+  "display_word": "紋章",
+  "voice_word": "もんしょう。",
+  "voice_example": "紋章が壁に飾られていた。"
+ },
+ {
+  "excel_row": 8145,
+  "word": "門前",
+  "reading": "もんぜん",
+  "pos": "名",
+  "meaning_zh": "门口、门前",
+  "meaning_en": "before the gate; in front of the gate",
+  "example_ja": "門前で待ち合わせをしよう。",
+  "example_zh": "我们在门口碰头吧。",
+  "example_en": "Let's meet in front of the gate.",
+  "no": "8144",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1724720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08144",
+  "section": "ま行",
+  "section_index": 898,
+  "section_total": 903,
+  "global_index": 898,
+  "global_total": 903,
+  "global_counter": "も · 0898 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もんぜんでまちあわせをしよう。",
+  "display_word": "門前",
+  "voice_word": "もんぜん。",
+  "voice_example": "門前で待ち合わせをしよう。"
+ },
+ {
+  "excel_row": 8146,
+  "word": "問題",
+  "reading": "もんだい",
+  "pos": "名",
+  "meaning_zh": "问题；课题；引起争论的话题；麻烦、乱子；专题、题目",
+  "meaning_en": "question (e.g. on a test); problem; problem (e.g. societal, political); question; issue; subject (e.g. of research); case; matter; question (i.e. doubt)",
+  "example_ja": "もう今となってはそういう問題じゃないんだよ。",
+  "example_zh": "现在这已经不是那个问题了。",
+  "example_en": "It no longer matters.",
+  "no": "8145",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1112369 (Scott) & #8513383 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08145",
+  "section": "ま行",
+  "section_index": 899,
+  "section_total": 903,
+  "global_index": 899,
+  "global_total": 903,
+  "global_counter": "も · 0899 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もういまとなってはそういうもんだいじゃないんだよ。",
+  "display_word": "問題",
+  "voice_word": "もんだい。",
+  "voice_example": "もう今となってはそういう問題じゃないんだよ。"
+ },
+ {
+  "excel_row": 8147,
+  "word": "悶着",
+  "reading": "もんちゃく",
+  "pos": "名",
+  "meaning_zh": "争执、纠纷",
+  "meaning_en": "trouble; quarrel; dispute",
+  "example_ja": "彼らは大きな悶着を起こした。",
+  "example_zh": "他们引发了大纠纷。",
+  "example_en": "They caused a big quarrel.",
+  "no": "8146",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "かれらはおおきなもんちゃくをおこした。",
+  "id": "N1X-08146",
+  "section": "ま行",
+  "section_index": 900,
+  "section_total": 903,
+  "global_index": 900,
+  "global_total": 903,
+  "global_counter": "も · 0900 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "悶着",
+  "voice_word": "もんちゃく。",
+  "voice_example": "彼らは大きな悶着を起こした。"
+ }
+]

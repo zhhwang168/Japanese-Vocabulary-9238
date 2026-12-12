@@ -1,0 +1,305 @@
+{
+ "duration": 181.83333333333334,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "身代金",
+   "start": 0,
+   "duration": 8.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.7165000000000001,
+   "example_start": 3.233,
+   "example_duration": 4.356083333333333
+  },
+  {
+   "id": "word02",
+   "word": "身の程",
+   "start": 8.266666666666667,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.3266666666666667,
+   "example_start": 2.4533333333333336,
+   "example_duration": 2.663625
+  },
+  {
+   "id": "word03",
+   "word": "実り",
+   "start": 14.066666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0757083333333333,
+   "example_start": 1.9514166666666668,
+   "example_duration": 2.767
+  },
+  {
+   "id": "word04",
+   "word": "実る",
+   "start": 19.566666666666666,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1968333333333334,
+   "example_start": 2.1936666666666667,
+   "example_duration": 3.2645416666666667
+  },
+  {
+   "id": "word05",
+   "word": "見栄え",
+   "start": 25.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.222375,
+   "example_start": 2.24475,
+   "example_duration": 1.0394166666666667
+  },
+  {
+   "id": "word06",
+   "word": "見計らう",
+   "start": 31.2,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5372083333333333,
+   "example_start": 2.874416666666667,
+   "example_duration": 1.5860833333333333
+  },
+  {
+   "id": "word07",
+   "word": "見放す，見離す",
+   "start": 36.7,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3849583333333333,
+   "example_start": 2.569916666666667,
+   "example_duration": 3.2334583333333335
+  },
+  {
+   "id": "word08",
+   "word": "見晴らす",
+   "start": 43.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3780833333333333,
+   "example_start": 2.5561666666666665,
+   "example_duration": 2.175875
+  },
+  {
+   "id": "word09",
+   "word": "見張る",
+   "start": 48.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.213625,
+   "example_start": 2.22725,
+   "example_duration": 0.977625
+  },
+  {
+   "id": "word10",
+   "word": "身振り",
+   "start": 54.16666666666667,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.187625,
+   "example_start": 2.17525,
+   "example_duration": 3.0654166666666667
+  },
+  {
+   "id": "word11",
+   "word": "身震い",
+   "start": 60.06666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.31075,
+   "example_start": 2.4215000000000004,
+   "example_duration": 2.356
+  },
+  {
+   "id": "word12",
+   "word": "身分",
+   "start": 65.56666666666666,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0840833333333333,
+   "example_start": 1.9681666666666668,
+   "example_duration": 3.3992916666666666
+  },
+  {
+   "id": "word13",
+   "word": "未亡人",
+   "start": 71.6,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4439583333333332,
+   "example_start": 2.6879166666666667,
+   "example_duration": 3.8765
+  },
+  {
+   "id": "word14",
+   "word": "見本",
+   "start": 78.83333333333333,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1031666666666666,
+   "example_start": 2.0063333333333335,
+   "example_duration": 3.5825
+  },
+  {
+   "id": "word15",
+   "word": "見舞",
+   "start": 85.1,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1812916666666666,
+   "example_start": 2.1625833333333335,
+   "example_duration": 3.0908333333333333
+  },
+  {
+   "id": "word16",
+   "word": "見舞う",
+   "start": 91.03333333333333,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.1909583333333333,
+   "example_start": 2.1819166666666665,
+   "example_duration": 3.541916666666667
+  },
+  {
+   "id": "word17",
+   "word": "見守る",
+   "start": 97.43333333333334,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.3235833333333333,
+   "example_start": 2.4471666666666665,
+   "example_duration": 3.7917083333333332
+  },
+  {
+   "id": "word18",
+   "word": "見回す",
+   "start": 104.33333333333334,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3557916666666667,
+   "example_start": 2.5115833333333337,
+   "example_duration": 3.459208333333333
+  },
+  {
+   "id": "word19",
+   "word": "見回る",
+   "start": 110.96666666666668,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3324583333333333,
+   "example_start": 2.464916666666667,
+   "example_duration": 2.7921666666666667
+  },
+  {
+   "id": "word20",
+   "word": "未満",
+   "start": 116.90000000000002,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.0849166666666668,
+   "example_start": 1.9698333333333333,
+   "example_duration": 3.27825
+  },
+  {
+   "id": "word21",
+   "word": "耳",
+   "start": 122.80000000000003,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.1352916666666666,
+   "example_start": 2.0705833333333334,
+   "example_duration": 3.5572083333333335
+  },
+  {
+   "id": "word22",
+   "word": "蚯蚓",
+   "start": 129.10000000000002,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1985833333333333,
+   "example_start": 2.1971666666666665,
+   "example_duration": 3.69325
+  },
+  {
+   "id": "word23",
+   "word": "みみっちい",
+   "start": 135.66666666666669,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.5854166666666667,
+   "example_start": 2.9708333333333337,
+   "example_duration": 2.050291666666667
+  },
+  {
+   "id": "word24",
+   "word": "耳鳴り",
+   "start": 141.36666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.267,
+   "example_start": 2.334,
+   "example_duration": 1.6435
+  },
+  {
+   "id": "word25",
+   "word": "未明",
+   "start": 146.86666666666667,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.2360416666666667,
+   "example_start": 2.2720833333333332,
+   "example_duration": 2.7505
+  },
+  {
+   "id": "word26",
+   "word": "身悶え",
+   "start": 152.56666666666666,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.4260416666666667,
+   "example_start": 2.6520833333333336,
+   "example_duration": 2.9907083333333335
+  },
+  {
+   "id": "word27",
+   "word": "身持ち",
+   "start": 158.86666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.2692083333333333,
+   "example_start": 2.338416666666667,
+   "example_duration": 3.2790833333333333
+  },
+  {
+   "id": "word28",
+   "word": "身元，身許",
+   "start": 165.16666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3184583333333333,
+   "example_start": 2.436916666666667,
+   "example_duration": 1.4267083333333332
+  },
+  {
+   "id": "word29",
+   "word": "見物",
+   "start": 170.66666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1859166666666667,
+   "example_start": 2.1718333333333333,
+   "example_duration": 2.5352916666666667
+  },
+  {
+   "id": "word30",
+   "word": "宮",
+   "start": 176.16666666666669,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0572916666666667,
+   "example_start": 1.9145833333333333,
+   "example_duration": 3.095833333333333
+  }
+ ]
+}

@@ -1,0 +1,1578 @@
+[
+ {
+  "excel_row": 8241,
+  "word": "薬局，薬鋪",
+  "reading": "やっきょく",
+  "pos": "名",
+  "meaning_zh": "药店、药铺；药房、取药处",
+  "meaning_en": "pharmacy; drugstore; chemist's (shop); hospital pharmacy; dispensary",
+  "example_ja": "利用されている薬局の名前を教えてください。",
+  "example_zh": "请告诉我您使用的药店名称。",
+  "example_en": "What's the name of your pharmacy?",
+  "no": "8240",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #325330 (CK) & #78386 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08240",
+  "section": "や行",
+  "section_index": 91,
+  "section_total": 562,
+  "global_index": 91,
+  "global_total": 562,
+  "global_counter": "や · 0091 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りようされているやっきょくのなまえをおしえてください。",
+  "display_word": "薬局",
+  "voice_word": "やっきょく。",
+  "voice_example": "利用されている薬局の名前を教えてください。"
+ },
+ {
+  "excel_row": 8242,
+  "word": "奴",
+  "reading": "やっこ",
+  "pos": "名",
+  "meaning_zh": "奴仆、下人；家伙；凉拌豆腐丁",
+  "meaning_en": "servant (esp. a samurai's attendant); chivalrous man (Edo period); enslavement (of a woman; Edo-period punishment for her own or her husband's crime)",
+  "example_ja": "物語では、奴が主人に仕えていた。",
+  "example_zh": "故事里，仆人侍奉着主人。",
+  "example_en": "In the story, a servant attended to his master.",
+  "no": "8241",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1445630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "ものがたりでは、やっこがしゅじんにつかえていた。",
+  "id": "N1X-08241",
+  "section": "や行",
+  "section_index": 92,
+  "section_total": 562,
+  "global_index": 92,
+  "global_total": 562,
+  "global_counter": "や · 0092 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "奴",
+  "voice_word": "やっこ。",
+  "voice_example": "物語では、奴が主人に仕えていた。"
+ },
+ {
+  "excel_row": 8243,
+  "word": "薬効",
+  "reading": "やっこう",
+  "pos": "名",
+  "meaning_zh": "药效、药力",
+  "meaning_en": "medical efficacy; effect of a medicine",
+  "example_ja": "この薬の薬効は高い。",
+  "example_zh": "这种药的药效很高。",
+  "example_en": "This medicine has high medical efficacy.",
+  "no": "8242",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1662060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08242",
+  "section": "や行",
+  "section_index": 93,
+  "section_total": 562,
+  "global_index": 93,
+  "global_total": 562,
+  "global_counter": "や · 0093 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このくすりのやっこうはたかい。",
+  "display_word": "薬効",
+  "voice_word": "やっこう。",
+  "voice_example": "この薬の薬効は高い。"
+ },
+ {
+  "excel_row": 8244,
+  "word": "奴豆腐",
+  "reading": "やっこどうふ",
+  "pos": "名",
+  "meaning_zh": "凉拌豆腐丁",
+  "meaning_en": "cubed tofu (often served cold)",
+  "example_ja": "奴豆腐は冷たい。",
+  "example_zh": "凉拌豆腐丁是冷的。",
+  "example_en": "Cubed tofu is often served cold.",
+  "no": "8243",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1762260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "reading/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "やっこどうふはつめたい。",
+  "id": "N1X-08243",
+  "section": "や行",
+  "section_index": 94,
+  "section_total": 562,
+  "global_index": 94,
+  "global_total": 562,
+  "global_counter": "や · 0094 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "奴豆腐",
+  "voice_word": "やっこどうふ。",
+  "voice_example": "奴豆腐は冷たい。"
+ },
+ {
+  "excel_row": 8245,
+  "word": "窶す",
+  "reading": "やつす",
+  "pos": "他五",
+  "meaning_zh": "化装、扮装",
+  "meaning_en": "to be absorbed in; to lose oneself to; to disguise oneself as; to adorn oneself",
+  "example_ja": "彼は仮面を被り、別人に窶す。",
+  "example_zh": "他戴上面具，化装成另一个人。",
+  "example_en": "He put on a mask and disguised himself as someone else.",
+  "no": "8244",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2062950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08244",
+  "section": "や行",
+  "section_index": 95,
+  "section_total": 562,
+  "global_index": 95,
+  "global_total": 562,
+  "global_counter": "や · 0095 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはかめんをかぶり、べつじんにやつす。",
+  "display_word": "窶す",
+  "voice_word": "やつす。",
+  "voice_example": "彼は仮面を被り、別人に窶す。"
+ },
+ {
+  "excel_row": 8246,
+  "word": "八つ",
+  "reading": "やっつ",
+  "pos": "名",
+  "meaning_zh": "八个、八岁",
+  "meaning_en": "eight; eight years of age; two o'clock (old time system)",
+  "example_ja": "箱の中に卵が八つ入っている。",
+  "example_zh": "箱子里有八个鸡蛋。",
+  "example_en": "There are eight eggs in the box.",
+  "no": "8245",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1583095",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "はこのなかにたまごがやっつはいっている。",
+  "id": "N1X-08245",
+  "section": "や行",
+  "section_index": 96,
+  "section_total": 562,
+  "global_index": 96,
+  "global_total": 562,
+  "global_counter": "や · 0096 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "八つ",
+  "voice_word": "やっつ。",
+  "voice_example": "箱の中に卵が八つ入っている。"
+ },
+ {
+  "excel_row": 8247,
+  "word": "やっつける",
+  "reading": "やっつける",
+  "pos": "他一",
+  "meaning_zh": "干完、做完；（狠狠地）整一顿、教训、干掉；打败、击败",
+  "meaning_en": "to beat; to attack (an enemy); to do away with; to finish off",
+  "example_ja": "相手チームをやっつけるのは朝飯前だった。",
+  "example_zh": "收拾对方球队对我来说小菜一碟。",
+  "example_en": "Beating the other team was no sweat at all.",
+  "no": "8246",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #274120 (CM) & #140453 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1612950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08246",
+  "section": "や行",
+  "section_index": 97,
+  "section_total": 562,
+  "global_index": 97,
+  "global_total": 562,
+  "global_counter": "や · 0097 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あいてちーむをやっつけるのはあさめしまえだった。",
+  "display_word": "やっつける",
+  "voice_word": "やっつける。",
+  "voice_example": "相手チームをやっつけるのは朝飯前だった。"
+ },
+ {
+  "excel_row": 8248,
+  "word": "やって来る",
+  "reading": "やってくる",
+  "pos": "連語",
+  "meaning_zh": "“来る”的强调形",
+  "meaning_en": "to come along; to come around; to turn up; to arrive at the present; to get where one is; to have been doing something (for a period of time)",
+  "example_ja": "友人がやって来るのを待つ。",
+  "example_zh": "等待朋友到来。",
+  "example_en": "Waiting for a friend to arrive.",
+  "no": "8247",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08247",
+  "section": "や行",
+  "section_index": 98,
+  "section_total": 562,
+  "global_index": 98,
+  "global_total": 562,
+  "global_counter": "や · 0098 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆうじんがやってくるのをまつ。",
+  "display_word": "やって来る",
+  "voice_word": "やってくる。",
+  "voice_example": "友人がやって来るのを待つ。"
+ },
+ {
+  "excel_row": 8249,
+  "word": "やっと",
+  "reading": "やっと",
+  "pos": "副",
+  "meaning_zh": "终于、好容易；勉强、好歹",
+  "meaning_en": "at last; finally; barely; narrowly; just; by the skin of one's teeth",
+  "example_ja": "私はやっとのことで沈んでいく船から脱出した。",
+  "example_zh": "我终于从即将沉没的船上逃了出来。",
+  "example_en": "I escaped from the sinking boat with difficulty.",
+  "no": "8248",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #255827 (CK) & #158701 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08248",
+  "section": "や行",
+  "section_index": 99,
+  "section_total": 562,
+  "global_index": 99,
+  "global_total": 562,
+  "global_counter": "や · 0099 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはやっとのことでしずんでいくふねからだっしゅつした。",
+  "display_word": "やっと",
+  "voice_word": "やっと。",
+  "voice_example": "私はやっとのことで沈んでいく船から脱出した。"
+ },
+ {
+  "excel_row": 8250,
+  "word": "奴ら",
+  "reading": "やつら",
+  "pos": "名",
+  "meaning_zh": "这些家伙、这些东西",
+  "meaning_en": "they; those guys",
+  "example_ja": "奴らみんな俺のことを笑い始めた。",
+  "example_zh": "那帮家伙都开始嘲笑我了。",
+  "example_en": "They all started laughing at me.",
+  "no": "8249",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8587274 (CK) & #8587303 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1913290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08249",
+  "section": "や行",
+  "section_index": 100,
+  "section_total": 562,
+  "global_index": 100,
+  "global_total": 562,
+  "global_counter": "や · 0100 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やつらみんなおれのことをわらいはじめた。",
+  "display_word": "奴ら",
+  "voice_word": "やつら。",
+  "voice_example": "奴らみんな俺のことを笑い始めた。"
+ },
+ {
+  "excel_row": 8251,
+  "word": "窶れる",
+  "reading": "やつれる",
+  "pos": "自下一",
+  "meaning_zh": "消瘦、憔悴",
+  "meaning_en": "to become haggard; to become gaunt; to become emaciated; to become worn out (from illness, worry, etc.)",
+  "example_ja": "病気で彼は窶れてしまった。",
+  "example_zh": "因病他变得憔悴了。",
+  "example_en": "Due to illness, he became haggard.",
+  "no": "8250",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1570210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08250",
+  "section": "や行",
+  "section_index": 101,
+  "section_total": 562,
+  "global_index": 101,
+  "global_total": 562,
+  "global_counter": "や · 0101 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "びょうきでかれはやつれてしまった。",
+  "display_word": "窶れる",
+  "voice_word": "やつれる。",
+  "voice_example": "病気で彼は窶れてしまった。"
+ },
+ {
+  "excel_row": 8252,
+  "word": "宿",
+  "reading": "やど",
+  "pos": "名",
+  "meaning_zh": "家、房屋；临时住处、旅馆",
+  "meaning_en": "lodging; inn; hotel; house; home; dwelling; home of a servant's parents (or guarantor, etc.)",
+  "example_ja": "宿が見つからなかったら、野宿しかないね。",
+  "example_zh": "如果找不到住处，我们就只能露宿街头了。",
+  "example_en": "We'll have to camp out if we can't find a place to stay.",
+  "no": "8251",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #266661 (CK) & #147899 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1337190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08251",
+  "section": "や行",
+  "section_index": 102,
+  "section_total": 562,
+  "global_index": 102,
+  "global_total": 562,
+  "global_counter": "や · 0102 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やどがみつからなかったら、のじゅくしかないね。",
+  "display_word": "宿",
+  "voice_word": "やど。",
+  "voice_example": "宿が見つからなかったら、野宿しかないね。"
+ },
+ {
+  "excel_row": 8253,
+  "word": "雇う",
+  "reading": "やとう",
+  "pos": "他五",
+  "meaning_zh": "雇佣",
+  "meaning_en": "to employ; to hire; to take on; to charter (a car, boat, etc.)",
+  "example_ja": "彼が英語に堪能であるなら、彼を雇いましょう。",
+  "example_zh": "如果他精通英语，我们就雇佣他吧。",
+  "example_en": "If he's fluent in English, I'll hire him.",
+  "no": "8252",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #480328 (CK) & #1170905 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08252",
+  "section": "や行",
+  "section_index": 103,
+  "section_total": 562,
+  "global_index": 103,
+  "global_total": 562,
+  "global_counter": "や · 0103 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれがえいごにたんのうであるなら、かれをやといましょう。",
+  "display_word": "雇う",
+  "voice_word": "やとう。",
+  "voice_example": "彼が英語に堪能であるなら、彼を雇いましょう。"
+ },
+ {
+  "excel_row": 8254,
+  "word": "野党",
+  "reading": "やとう",
+  "pos": "名",
+  "meaning_zh": "在野党",
+  "meaning_en": "opposition party; the opposition",
+  "example_ja": "野党から批判 、 疑問の声が上がる。",
+  "example_zh": "在野党发出了批评和质疑的声音。",
+  "example_en": "The opposition party raised voices of criticism and doubt.",
+  "no": "8253",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537580",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3102"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8254,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08253",
+  "section": "や行",
+  "section_index": 104,
+  "section_total": 562,
+  "global_index": 104,
+  "global_total": 562,
+  "global_counter": "や · 0104 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3102"
+  ],
+  "pdf_numbers": [
+   3102
+  ],
+  "pdf_pages": [
+   295
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3102"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やとうからひはん、ぎもんのこえがあがる。",
+  "display_word": "野党",
+  "voice_word": "やとう。",
+  "voice_example": "野党から批判 、 疑問の声が上がる。"
+ },
+ {
+  "excel_row": 8255,
+  "word": "宿す",
+  "reading": "やどす",
+  "pos": "他五",
+  "meaning_zh": "怀孕；留下、留住、种下；留宿、留住",
+  "meaning_en": "to house; to contain; to harbour (a feeling); to hold (e.g. dew on leaves); to carry (a baby); to be pregnant; to give lodging to; to accommodate",
+  "example_ja": "心の中に希望を宿す。",
+  "example_zh": "在心中怀有希望。",
+  "example_en": "To harbor hope in one's heart.",
+  "no": "8254",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1337200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08254",
+  "section": "や行",
+  "section_index": 105,
+  "section_total": 562,
+  "global_index": 105,
+  "global_total": 562,
+  "global_counter": "や · 0105 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こころのなかにきぼうをやどす。",
+  "display_word": "宿す",
+  "voice_word": "やどす。",
+  "voice_example": "心の中に希望を宿す。"
+ },
+ {
+  "excel_row": 8256,
+  "word": "宿賃",
+  "reading": "やどちん",
+  "pos": "名",
+  "meaning_zh": "房租；旅馆费、店钱",
+  "meaning_en": "accommodation fees; hotel charges; room charges; rent",
+  "example_ja": "宿賃を払って部屋を借りる。",
+  "example_zh": "支付房租以租住房间。",
+  "example_en": "Pay the rent to rent a room.",
+  "no": "8255",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1656820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08255",
+  "section": "や行",
+  "section_index": 106,
+  "section_total": 562,
+  "global_index": 106,
+  "global_total": 562,
+  "global_counter": "や · 0106 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やどちんをはらってへやをかりる。",
+  "display_word": "宿賃",
+  "voice_word": "やどちん。",
+  "voice_example": "宿賃を払って部屋を借りる。"
+ },
+ {
+  "excel_row": 8257,
+  "word": "宿屋",
+  "reading": "やどや",
+  "pos": "名",
+  "meaning_zh": "住处；旅店、旅馆、客栈",
+  "meaning_en": "inn",
+  "example_ja": "山道で迷った旅人は、近くの宿屋に泊まった。",
+  "example_zh": "在山路上迷路后，旅人在附近的旅馆住了下来。",
+  "example_en": "The traveler who got lost on the mountain path stayed at a nearby inn.",
+  "no": "8256",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1337230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08256",
+  "section": "や行",
+  "section_index": 107,
+  "section_total": 562,
+  "global_index": 107,
+  "global_total": 562,
+  "global_counter": "や · 0107 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さんどうでまよったたびびとは、ちかくのやどやにとまった。",
+  "display_word": "宿屋",
+  "voice_word": "やどや。",
+  "voice_example": "山道で迷った旅人は、近くの宿屋に泊まった。"
+ },
+ {
+  "excel_row": 8258,
+  "word": "宿る",
+  "reading": "やどる",
+  "pos": "自五",
+  "meaning_zh": "居住；住宿；存在、存有；寄生；怀孕；映照、映",
+  "meaning_en": "to dwell (in); to exist (within); to form; to stay (at); to stop (at); to lodge (in); to take shelter; to be in the womb (of an unborn child)",
+  "example_ja": "静かな夜、星は空に宿っているように見える。",
+  "example_zh": "在宁静的夜晚，星星仿佛栖息在天空中。",
+  "example_en": "On a quiet night, the stars seem to dwell in the sky.",
+  "no": "8257",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1337210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08257",
+  "section": "や行",
+  "section_index": 108,
+  "section_total": 562,
+  "global_index": 108,
+  "global_total": 562,
+  "global_counter": "や · 0108 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しずかなよる、ほしはそらにやどっているようにみえる。",
+  "display_word": "宿る",
+  "voice_word": "やどる。",
+  "voice_example": "静かな夜、星は空に宿っているように見える。"
+ },
+ {
+  "excel_row": 8259,
+  "word": "柳",
+  "reading": "やなぎ",
+  "pos": "名",
+  "meaning_zh": "柳、柳树",
+  "meaning_en": "willow (any tree of genus Salix); weeping willow (Salix babylonica)",
+  "example_ja": "春の風が吹くと、柳の枝が揺れ始めた。",
+  "example_zh": "春风吹起时，柳枝开始摇曳。",
+  "example_en": "When the spring breeze blows, the willow branches begin to sway.",
+  "no": "8258",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08258",
+  "section": "や行",
+  "section_index": 109,
+  "section_total": 562,
+  "global_index": 109,
+  "global_total": 562,
+  "global_counter": "や · 0109 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はるのかぜがふくと、やなぎのえだがゆれはじめた。",
+  "display_word": "柳",
+  "voice_word": "やなぎ。",
+  "voice_example": "春の風が吹くと、柳の枝が揺れ始めた。"
+ },
+ {
+  "excel_row": 8260,
+  "word": "柳腰",
+  "reading": "やなぎごし",
+  "pos": "名",
+  "meaning_zh": "杨柳细腰",
+  "meaning_en": "slim waist; slender figure; willowy figure; waist of a willow tree",
+  "example_ja": "柳腰の踊り手が、舞台で優雅に舞った。",
+  "example_zh": "腰肢纤细的舞者在舞台上优雅地起舞。",
+  "example_en": "A dancer with a slender, supple waist danced gracefully onstage.",
+  "no": "8259",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "やなぎごしのおどりてが、ぶたいでゆうがにまった。",
+  "id": "N1X-08259",
+  "section": "や行",
+  "section_index": 110,
+  "section_total": 562,
+  "global_index": 110,
+  "global_total": 562,
+  "global_counter": "や · 0110 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "柳腰",
+  "voice_word": "やなぎごし。",
+  "voice_example": "柳腰の踊り手が、舞台で優雅に舞った。"
+ },
+ {
+  "excel_row": 8261,
+  "word": "脂",
+  "reading": "やに",
+  "pos": "名",
+  "meaning_zh": "烟油渍；树脂；眼屎",
+  "meaning_en": "resin (from trees); (tobacco) tar; nicotine; sleep (in one's eyes); eye discharge",
+  "example_ja": "家具にたばこの脂がこびりついている。",
+  "example_zh": "家具上粘着烟油渍。",
+  "example_en": "Tobacco tar is stuck to the furniture.",
+  "no": "8260",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1311760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "かぐにたばこのやにがこびりついている。",
+  "id": "N1X-08260",
+  "section": "や行",
+  "section_index": 111,
+  "section_total": 562,
+  "global_index": 111,
+  "global_total": 562,
+  "global_counter": "や · 0111 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "脂",
+  "voice_word": "やに。",
+  "voice_example": "家具にたばこの脂がこびりついている。"
+ },
+ {
+  "excel_row": 8262,
+  "word": "家主",
+  "reading": "やぬし",
+  "pos": "名",
+  "meaning_zh": "一家之主、户主；房东、房主",
+  "meaning_en": "landlord; landlady; house owner; home owner; head of the household",
+  "example_ja": "トムは家賃滞納により家主から立ち退きを求められた。",
+  "example_zh": "汤姆因拖欠房租而被房东要求搬离。",
+  "example_en": "Tom was evicted by his landlord for not paying rent.",
+  "no": "8261",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9845604 (DJ_Saidez) & #9837290 (Sim5634)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1191990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08261",
+  "section": "や行",
+  "section_index": 112,
+  "section_total": 562,
+  "global_index": 112,
+  "global_total": 562,
+  "global_counter": "や · 0112 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむはやちんたいのうによりやぬしからたちのきをもとめられた。",
+  "display_word": "家主",
+  "voice_word": "やぬし。",
+  "voice_example": "トムは家賃滞納により家主から立ち退きを求められた。"
+ },
+ {
+  "excel_row": 8263,
+  "word": "屋根",
+  "reading": "やね",
+  "pos": "名",
+  "meaning_zh": "房顶、屋顶；盖、蓬",
+  "meaning_en": "roof",
+  "example_ja": "小屋の屋根は雪の重みでミシミシと音を立てた。",
+  "example_zh": "小屋的屋顶在雪的重压下发出吱吱嘎嘎的声音。",
+  "example_en": "The roof of the hut groaned under the weight of the snow.",
+  "no": "8262",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #267576 (CM) & #146985 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1182700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08262",
+  "section": "や行",
+  "section_index": 113,
+  "section_total": 562,
+  "global_index": 113,
+  "global_total": 562,
+  "global_counter": "や · 0113 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こやのやねはゆきのおもみでみしみしとおとをたてた。",
+  "display_word": "屋根",
+  "voice_word": "やね。",
+  "voice_example": "小屋の屋根は雪の重みでミシミシと音を立てた。"
+ },
+ {
+  "excel_row": 8264,
+  "word": "やばい",
+  "reading": "やばい",
+  "pos": "形",
+  "meaning_zh": "危险；不妙；（口语）厉害、很棒",
+  "meaning_en": "dangerous; risky; awful; terrible; crap; terrific; amazing; cool",
+  "example_ja": "この道を一人で歩くのはやばい。",
+  "example_zh": "独自走这条路很危险。",
+  "example_en": "It is risky to walk along this road alone.",
+  "no": "8263",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_zh/example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-08263",
+  "section": "や行",
+  "section_index": 114,
+  "section_total": 562,
+  "global_index": 114,
+  "global_total": 562,
+  "global_counter": "や · 0114 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このみちをひとりであるくのはやばい。",
+  "display_word": "やばい",
+  "voice_word": "やばい。",
+  "voice_example": "この道を一人で歩くのはやばい。"
+ },
+ {
+  "excel_row": 8265,
+  "word": "矢張り",
+  "reading": "やはり",
+  "pos": "副",
+  "meaning_zh": "同样、也；依旧、依然；果然；毕竟还是、终归还是",
+  "meaning_en": "as expected; sure enough; just as one thought; after all (is said and done); in the end; as one would expect; in any case; too; also; as well; likewise; (not) either",
+  "example_ja": "彼はやはり約束の時間に遅れて到着した。",
+  "example_zh": "他果然还是迟到了约定的时间。",
+  "example_en": "As expected, he arrived late to the appointment.",
+  "no": "8264",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2772770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08264",
+  "section": "や行",
+  "section_index": 115,
+  "section_total": 562,
+  "global_index": 115,
+  "global_total": 562,
+  "global_counter": "や · 0115 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはやはりやくそくのじかんにおくれてとうちゃくした。",
+  "display_word": "矢張り",
+  "voice_word": "やはり。",
+  "voice_example": "彼はやはり約束の時間に遅れて到着した。"
+ },
+ {
+  "excel_row": 8266,
+  "word": "夜半",
+  "reading": "やはん",
+  "pos": "名",
+  "meaning_zh": "半夜、夜半",
+  "meaning_en": "middle of the night; dead of night",
+  "example_ja": "夜半の静寂の中で、虫の声が聞こえた。",
+  "example_zh": "在半夜的寂静中，听到了虫鸣声。",
+  "example_en": "In the silence of the middle of the night, the sound of insects could be heard.",
+  "no": "8265",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1584840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08265",
+  "section": "や行",
+  "section_index": 116,
+  "section_total": 562,
+  "global_index": 116,
+  "global_total": 562,
+  "global_counter": "や · 0116 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やはんのせいじゃくのなかで、むしのこえがきこえた。",
+  "display_word": "夜半",
+  "voice_word": "やはん。",
+  "voice_example": "夜半の静寂の中で、虫の声が聞こえた。"
+ },
+ {
+  "excel_row": 8267,
+  "word": "野蛮",
+  "reading": "やばん",
+  "pos": "名，形動",
+  "meaning_zh": "野蛮、粗野",
+  "meaning_en": "savage; barbarous; barbaric; uncivilized; uncivilised",
+  "example_ja": "野蛮な行為は、文明社会では許されない。",
+  "example_zh": "野蛮的行为在文明社会是不被允许的。",
+  "example_en": "Barbaric acts are not allowed in civilized society.",
+  "no": "8266",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08266",
+  "section": "や行",
+  "section_index": 117,
+  "section_total": 562,
+  "global_index": 117,
+  "global_total": 562,
+  "global_counter": "や · 0117 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やばんなこういは、ぶんめいしゃかいではゆるされない。",
+  "display_word": "野蛮",
+  "voice_word": "やばん。",
+  "voice_example": "野蛮な行為は、文明社会では許されない。"
+ },
+ {
+  "excel_row": 8268,
+  "word": "野卑",
+  "reading": "やひ",
+  "pos": "名，形動",
+  "meaning_zh": "粗野、下流、卑鄙",
+  "meaning_en": "vulgar; coarse; crude; boorish; ill-mannered; mean; base",
+  "example_ja": "彼は野卑な言葉を使って人を傷つけた。",
+  "example_zh": "他用粗鄙的语言伤害了他人。",
+  "example_en": "He hurt people with vulgar words.",
+  "no": "8267",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08267",
+  "section": "や行",
+  "section_index": 118,
+  "section_total": 562,
+  "global_index": 118,
+  "global_total": 562,
+  "global_counter": "や · 0118 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはやひなことばをつかってひとをきずつけた。",
+  "display_word": "野卑",
+  "voice_word": "やひ。",
+  "voice_example": "彼は野卑な言葉を使って人を傷つけた。"
+ },
+ {
+  "excel_row": 8269,
+  "word": "藪",
+  "reading": "やぶ",
+  "pos": "名",
+  "meaning_zh": "草丛、灌木丛；竹丛",
+  "meaning_en": "thicket; bush; grove; scrub",
+  "example_ja": "それは藪から棒だったね。",
+  "example_zh": "那完全是突如其来的事。",
+  "example_en": "It was a complete surprise.",
+  "no": "8268",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4013167 (CK) & #9846200 (Ninja)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1634220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3103"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   }
+  ],
+  "id": "N1X-08268",
+  "section": "や行",
+  "section_index": 119,
+  "section_total": 562,
+  "global_index": 119,
+  "global_total": 562,
+  "global_counter": "や · 0119 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3103"
+  ],
+  "pdf_numbers": [
+   3103
+  ],
+  "pdf_pages": [
+   295
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3103"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "それはやぶからぼうだったね。",
+  "display_word": "藪",
+  "voice_word": "やぶ。",
+  "voice_example": "それは藪から棒だったね。"
+ },
+ {
+  "excel_row": 8270,
+  "word": "藪医者",
+  "reading": "やぶいしゃ",
+  "pos": "名",
+  "meaning_zh": "庸医",
+  "meaning_en": "inept doctor; bad doctor; poor doctor; quack",
+  "example_ja": "彼は経験のない藪医者だった。",
+  "example_zh": "他是一个没有经验的庸医。",
+  "example_en": "He was an inept doctor.",
+  "no": "8269",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1709350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08269",
+  "section": "や行",
+  "section_index": 120,
+  "section_total": 562,
+  "global_index": 120,
+  "global_total": 562,
+  "global_counter": "や · 0120 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはけいけんのないやぶいしゃだった。",
+  "display_word": "藪医者",
+  "voice_word": "やぶいしゃ。",
+  "voice_example": "彼は経験のない藪医者だった。"
+ }
+]

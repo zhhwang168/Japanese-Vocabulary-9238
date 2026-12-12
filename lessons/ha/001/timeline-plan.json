@@ -1,0 +1,305 @@
+{
+ "duration": 194.16666666666669,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "葉",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9364583333333334,
+   "example_start": 1.6729166666666666,
+   "example_duration": 2.7457083333333334
+  },
+  {
+   "id": "word02",
+   "word": "歯",
+   "start": 5.5,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 0.9364583333333334,
+   "example_start": 1.6729166666666666,
+   "example_duration": 3.8760416666666666
+  },
+  {
+   "id": "word03",
+   "word": "刃",
+   "start": 11.7,
+   "duration": 9.2,
+   "word_first": 0.3,
+   "word_second": 0.9364583333333334,
+   "example_start": 1.6729166666666666,
+   "example_duration": 6.8755
+  },
+  {
+   "id": "word04",
+   "word": "場合",
+   "start": 20.9,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.1499166666666667,
+   "example_start": 2.099833333333333,
+   "example_duration": 4.244375
+  },
+  {
+   "id": "word05",
+   "word": "把握",
+   "start": 27.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2260416666666667,
+   "example_start": 2.252083333333333,
+   "example_duration": 1.4024583333333334
+  },
+  {
+   "id": "word06",
+   "word": "敗",
+   "start": 33.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0182916666666666,
+   "example_start": 1.8365833333333335,
+   "example_duration": 2.522291666666667
+  },
+  {
+   "id": "word07",
+   "word": "肺",
+   "start": 38.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0182916666666666,
+   "example_start": 1.8365833333333335,
+   "example_duration": 1.1367916666666666
+  },
+  {
+   "id": "word08",
+   "word": "灰",
+   "start": 44.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0182916666666666,
+   "example_start": 1.8365833333333335,
+   "example_duration": 2.3466666666666667
+  },
+  {
+   "id": "word09",
+   "word": "這い上がる",
+   "start": 49.9,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.580375,
+   "example_start": 2.9607500000000004,
+   "example_duration": 3.4005833333333335
+  },
+  {
+   "id": "word10",
+   "word": "廃案",
+   "start": 56.93333333333333,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4133333333333333,
+   "example_start": 2.6266666666666665,
+   "example_duration": 3.688
+  },
+  {
+   "id": "word11",
+   "word": "灰色",
+   "start": 63.9,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.4205416666666666,
+   "example_start": 2.6410833333333334,
+   "example_duration": 3.986125
+  },
+  {
+   "id": "word12",
+   "word": "敗因",
+   "start": 71.2,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2212916666666667,
+   "example_start": 2.242583333333333,
+   "example_duration": 3.7551666666666668
+  },
+  {
+   "id": "word13",
+   "word": "廃液",
+   "start": 77.86666666666667,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3884166666666666,
+   "example_start": 2.5768333333333335,
+   "example_duration": 3.6242083333333333
+  },
+  {
+   "id": "word14",
+   "word": "配下",
+   "start": 84.73333333333333,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.253,
+   "example_start": 2.306,
+   "example_duration": 4.405458333333334
+  },
+  {
+   "id": "word15",
+   "word": "拝賀",
+   "start": 92.1,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.30125,
+   "example_start": 2.4025000000000003,
+   "example_duration": 3.9065833333333333
+  },
+  {
+   "id": "word16",
+   "word": "俳諧",
+   "start": 99.06666666666666,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.618125,
+   "example_start": 3.0362500000000003,
+   "example_duration": 3.7315
+  },
+  {
+   "id": "word17",
+   "word": "徘徊",
+   "start": 106.5,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.618125,
+   "example_start": 3.0362500000000003,
+   "example_duration": 3.131375
+  },
+  {
+   "id": "word18",
+   "word": "媒介",
+   "start": 113.33333333333333,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.197,
+   "example_start": 2.194,
+   "example_duration": 3.0327083333333333
+  },
+  {
+   "id": "word19",
+   "word": "廃刊",
+   "start": 119.23333333333333,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.274625,
+   "example_start": 2.34925,
+   "example_duration": 3.535875
+  },
+  {
+   "id": "word20",
+   "word": "排気",
+   "start": 125.8,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.3800416666666666,
+   "example_start": 2.5600833333333335,
+   "example_duration": 2.7609583333333334
+  },
+  {
+   "id": "word21",
+   "word": "廃棄",
+   "start": 131.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3800416666666666,
+   "example_start": 2.5600833333333335,
+   "example_duration": 1.3807916666666666
+  },
+  {
+   "id": "word22",
+   "word": "配給",
+   "start": 137.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3399583333333334,
+   "example_start": 2.4799166666666665,
+   "example_duration": 1.9369166666666666
+  },
+  {
+   "id": "word23",
+   "word": "ばい菌",
+   "start": 142.8,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2595,
+   "example_start": 2.319,
+   "example_duration": 2.890458333333333
+  },
+  {
+   "id": "word24",
+   "word": "俳句",
+   "start": 148.66666666666669,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3029166666666667,
+   "example_start": 2.4058333333333333,
+   "example_duration": 2.584416666666667
+  },
+  {
+   "id": "word25",
+   "word": "配偶者",
+   "start": 154.33333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5277083333333332,
+   "example_start": 2.8554166666666667,
+   "example_duration": 1.279
+  },
+  {
+   "id": "word26",
+   "word": "拝啓",
+   "start": 159.83333333333334,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5047083333333333,
+   "example_start": 2.809416666666667,
+   "example_duration": 3.3614166666666665
+  },
+  {
+   "id": "word27",
+   "word": "背景",
+   "start": 166.66666666666669,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5047083333333333,
+   "example_start": 2.809416666666667,
+   "example_duration": 3.54075
+  },
+  {
+   "id": "word28",
+   "word": "拝見",
+   "start": 173.70000000000002,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.3984166666666666,
+   "example_start": 2.5968333333333335,
+   "example_duration": 3.02925
+  },
+  {
+   "id": "word29",
+   "word": "背後",
+   "start": 180.00000000000003,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.311875,
+   "example_start": 2.42375,
+   "example_duration": 2.308291666666667
+  },
+  {
+   "id": "word30",
+   "word": "灰皿",
+   "start": 185.50000000000003,
+   "duration": 8.666666666666666,
+   "word_first": 0.3,
+   "word_second": 1.6796250000000001,
+   "example_start": 3.1592500000000006,
+   "example_duration": 4.848375
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "duration": 180.16666666666666,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "肉刺",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0650833333333334,
+   "example_start": 1.9301666666666666,
+   "example_duration": 1.7658333333333334
+  },
+  {
+   "id": "word02",
+   "word": "豆撒き",
+   "start": 5.5,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3639583333333334,
+   "example_start": 2.5279166666666666,
+   "example_duration": 3.269041666666667
+  },
+  {
+   "id": "word03",
+   "word": "まめまめしい",
+   "start": 11.966666666666667,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.7156666666666667,
+   "example_start": 3.231333333333333,
+   "example_duration": 2.693
+  },
+  {
+   "id": "word04",
+   "word": "魔物",
+   "start": 18.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.4303333333333335
+  },
+  {
+   "id": "word05",
+   "word": "守り，護り",
+   "start": 24.066666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.9095833333333334
+  },
+  {
+   "id": "word06",
+   "word": "守る，護る",
+   "start": 29.566666666666666,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2355416666666668,
+   "example_start": 2.2710833333333333,
+   "example_duration": 3.4305416666666666
+  },
+  {
+   "id": "word07",
+   "word": "麻薬",
+   "start": 35.93333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1567083333333332,
+   "example_start": 2.1134166666666667,
+   "example_duration": 1.367625
+  },
+  {
+   "id": "word08",
+   "word": "眉",
+   "start": 41.43333333333333,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0659166666666666,
+   "example_start": 1.9318333333333335,
+   "example_duration": 3.8486666666666665
+  },
+  {
+   "id": "word09",
+   "word": "繭",
+   "start": 47.86666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0659166666666666,
+   "example_start": 1.9318333333333335,
+   "example_duration": 2.899958333333333
+  },
+  {
+   "id": "word10",
+   "word": "眉毛",
+   "start": 53.36666666666666,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.1636666666666666,
+   "example_start": 2.1273333333333335,
+   "example_duration": 2.8048333333333333
+  },
+  {
+   "id": "word11",
+   "word": "迷う",
+   "start": 58.96666666666666,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.14575,
+   "example_start": 2.0915,
+   "example_duration": 3.630708333333333
+  },
+  {
+   "id": "word12",
+   "word": "魔除け",
+   "start": 65.36666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.17525,
+   "example_start": 2.1505,
+   "example_duration": 2.4546666666666668
+  },
+  {
+   "id": "word13",
+   "word": "真夜中",
+   "start": 70.86666666666666,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2925833333333334,
+   "example_start": 2.385166666666667,
+   "example_duration": 2.7702916666666666
+  },
+  {
+   "id": "word14",
+   "word": "迷わす",
+   "start": 76.69999999999999,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.6389583333333335
+  },
+  {
+   "id": "word15",
+   "word": "毬，鞠",
+   "start": 83.19999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0132916666666667,
+   "example_start": 1.8265833333333332,
+   "example_duration": 0.914125
+  },
+  {
+   "id": "word16",
+   "word": "魔力",
+   "start": 88.69999999999999,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.0769166666666665
+  },
+  {
+   "id": "word17",
+   "word": "丸",
+   "start": 94.46666666666665,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.178875,
+   "example_start": 2.15775,
+   "example_duration": 3.589541666666667
+  },
+  {
+   "id": "word18",
+   "word": "丸い，円い",
+   "start": 100.86666666666666,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2297083333333334,
+   "example_start": 2.2594166666666666,
+   "example_duration": 2.9567083333333333
+  },
+  {
+   "id": "word19",
+   "word": "丸木",
+   "start": 106.73333333333332,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.3740833333333333,
+   "example_start": 2.5481666666666665,
+   "example_duration": 3.2772083333333333
+  },
+  {
+   "id": "word20",
+   "word": "丸きり",
+   "start": 113.23333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.36175,
+   "example_start": 2.5235,
+   "example_duration": 1.169
+  },
+  {
+   "id": "word21",
+   "word": "丸腰",
+   "start": 118.73333333333332,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.587625,
+   "example_start": 2.9752500000000004,
+   "example_duration": 3.599458333333333
+  },
+  {
+   "id": "word22",
+   "word": "丸ごと",
+   "start": 125.96666666666665,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4626666666666666,
+   "example_start": 2.7253333333333334,
+   "example_duration": 2.9470833333333335
+  },
+  {
+   "id": "word23",
+   "word": "丸出し",
+   "start": 132.29999999999998,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.2915833333333333,
+   "example_start": 2.383166666666667,
+   "example_duration": 2.9360833333333334
+  },
+  {
+   "id": "word24",
+   "word": "丸で",
+   "start": 138.29999999999998,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.106875,
+   "example_start": 2.01375,
+   "example_duration": 2.097916666666667
+  },
+  {
+   "id": "word25",
+   "word": "丸まる",
+   "start": 143.79999999999998,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3014999999999999,
+   "example_start": 2.403,
+   "example_duration": 3.3695
+  },
+  {
+   "id": "word26",
+   "word": "丸丸",
+   "start": 150.23333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3014999999999999,
+   "example_start": 2.403,
+   "example_duration": 1.5112916666666667
+  },
+  {
+   "id": "word27",
+   "word": "丸み",
+   "start": 155.73333333333332,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.3740833333333333,
+   "example_start": 2.5481666666666665,
+   "example_duration": 3.2732083333333333
+  },
+  {
+   "id": "word28",
+   "word": "丸める",
+   "start": 162.23333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2802916666666666,
+   "example_start": 2.3605833333333335,
+   "example_duration": 1.3745
+  },
+  {
+   "id": "word29",
+   "word": "稀，希",
+   "start": 167.73333333333332,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0547916666666666,
+   "example_start": 1.9095833333333334,
+   "example_duration": 3.5920833333333335
+  },
+  {
+   "id": "word30",
+   "word": "円やか",
+   "start": 173.89999999999998,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4374583333333333,
+   "example_start": 2.674916666666667,
+   "example_duration": 2.9362083333333335
+  }
+ ]
+}

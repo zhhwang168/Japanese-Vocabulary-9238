@@ -1,0 +1,305 @@
+{
+ "duration": 186.06666666666666,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "転換",
+   "start": 0,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.59,
+   "example_start": 2.98,
+   "example_duration": 3.2906666666666666
+  },
+  {
+   "id": "word02",
+   "word": "癲癇",
+   "start": 6.933333333333334,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.59,
+   "example_start": 2.98,
+   "example_duration": 3.06925
+  },
+  {
+   "id": "word03",
+   "word": "天気",
+   "start": 13.633333333333333,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.2382916666666666,
+   "example_start": 2.2765833333333334,
+   "example_duration": 4.26875
+  },
+  {
+   "id": "word04",
+   "word": "転機",
+   "start": 20.833333333333332,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2382916666666666,
+   "example_start": 2.2765833333333334,
+   "example_duration": 3.1314166666666665
+  },
+  {
+   "id": "word05",
+   "word": "伝記",
+   "start": 26.9,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2381666666666666,
+   "example_start": 2.2763333333333335,
+   "example_duration": 3.538625
+  },
+  {
+   "id": "word06",
+   "word": "電気",
+   "start": 33.36666666666667,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2381666666666666,
+   "example_start": 2.2763333333333335,
+   "example_duration": 3.017125
+  },
+  {
+   "id": "word07",
+   "word": "電球",
+   "start": 39.333333333333336,
+   "duration": 7.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4434166666666666,
+   "example_start": 2.6868333333333334,
+   "example_duration": 4.58975
+  },
+  {
+   "id": "word08",
+   "word": "転居",
+   "start": 47.266666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1869583333333333,
+   "example_start": 2.1739166666666665,
+   "example_duration": 2.3092916666666667
+  },
+  {
+   "id": "word09",
+   "word": "転勤",
+   "start": 52.766666666666666,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1593333333333333,
+   "example_start": 2.1186666666666665,
+   "example_duration": 3.739708333333333
+  },
+  {
+   "id": "word10",
+   "word": "天狗",
+   "start": 59.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1052916666666666,
+   "example_start": 2.0105833333333334,
+   "example_duration": 2.05625
+  },
+  {
+   "id": "word11",
+   "word": "天空",
+   "start": 64.8,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1849583333333333,
+   "example_start": 2.1699166666666665,
+   "example_duration": 2.84
+  },
+  {
+   "id": "word12",
+   "word": "典型",
+   "start": 70.46666666666667,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2107083333333333,
+   "example_start": 2.221416666666667,
+   "example_duration": 3.076041666666667
+  },
+  {
+   "id": "word13",
+   "word": "点検",
+   "start": 76.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 1.7430416666666666
+  },
+  {
+   "id": "word14",
+   "word": "電源",
+   "start": 81.93333333333334,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.439125,
+   "example_start": 2.6782500000000002,
+   "example_duration": 2.734166666666667
+  },
+  {
+   "id": "word15",
+   "word": "典故",
+   "start": 88.0,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.251625,
+   "example_start": 2.3032500000000002,
+   "example_duration": 2.8714583333333334
+  },
+  {
+   "id": "word16",
+   "word": "点呼",
+   "start": 93.83333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.251625,
+   "example_start": 2.3032500000000002,
+   "example_duration": 2.28175
+  },
+  {
+   "id": "word17",
+   "word": "天候",
+   "start": 99.33333333333333,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.3195833333333333,
+   "example_start": 2.4391666666666665,
+   "example_duration": 4.393166666666667
+  },
+  {
+   "id": "word18",
+   "word": "転向",
+   "start": 106.83333333333333,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3195833333333333,
+   "example_start": 2.4391666666666665,
+   "example_duration": 3.2695833333333333
+  },
+  {
+   "id": "word19",
+   "word": "転校",
+   "start": 113.19999999999999,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3195833333333333,
+   "example_start": 2.4391666666666665,
+   "example_duration": 3.6674583333333333
+  },
+  {
+   "id": "word20",
+   "word": "電光",
+   "start": 119.96666666666665,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.596,
+   "example_start": 2.9920000000000004,
+   "example_duration": 3.203708333333333
+  },
+  {
+   "id": "word21",
+   "word": "篆刻",
+   "start": 126.83333333333331,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.2879583333333333,
+   "example_start": 2.375916666666667,
+   "example_duration": 2.9535
+  },
+  {
+   "id": "word22",
+   "word": "天国",
+   "start": 132.83333333333331,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2528333333333332,
+   "example_start": 2.3056666666666668,
+   "example_duration": 2.390125
+  },
+  {
+   "id": "word23",
+   "word": "伝言",
+   "start": 138.33333333333331,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2691666666666666,
+   "example_start": 2.3383333333333334,
+   "example_duration": 3.7588333333333335
+  },
+  {
+   "id": "word24",
+   "word": "天才",
+   "start": 145.1,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1762916666666667,
+   "example_start": 2.1525833333333333,
+   "example_duration": 3.012625
+  },
+  {
+   "id": "word25",
+   "word": "天災",
+   "start": 150.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1762916666666667,
+   "example_start": 2.1525833333333333,
+   "example_duration": 1.3825416666666666
+  },
+  {
+   "id": "word26",
+   "word": "点在",
+   "start": 156.43333333333334,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2354166666666666,
+   "example_start": 2.2708333333333335,
+   "example_duration": 2.6459166666666665
+  },
+  {
+   "id": "word27",
+   "word": "添削",
+   "start": 162.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3561666666666667,
+   "example_start": 2.5123333333333338,
+   "example_duration": 1.6074166666666667
+  },
+  {
+   "id": "word28",
+   "word": "天使",
+   "start": 167.53333333333333,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.164,
+   "example_start": 2.128,
+   "example_duration": 3.1740416666666667
+  },
+  {
+   "id": "word29",
+   "word": "展示",
+   "start": 173.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.568
+  },
+  {
+   "id": "word30",
+   "word": "電子",
+   "start": 179.0,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2624583333333332,
+   "example_start": 2.3249166666666667,
+   "example_duration": 4.0835
+  }
+ ]
+}

@@ -1,0 +1,1867 @@
+[
+ {
+  "excel_row": 2142,
+  "word": "差",
+  "reading": "さ",
+  "pos": "名",
+  "meaning_zh": "差别；差数",
+  "meaning_en": "difference; variation",
+  "example_ja": "ほんの数分差で電車に間に合わなかったんだ。",
+  "example_zh": "只差几分钟就没赶上电车了。",
+  "example_en": "I missed the train by only a few minutes.",
+  "no": "2141",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #744316 (CK) & #9648879 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1291070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02141",
+  "section": "さ行",
+  "section_index": 1,
+  "section_total": 1299,
+  "global_index": 1,
+  "global_total": 1299,
+  "global_counter": "さ · 0001 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ほんのすうふんさででんしゃにまにあわなかったんだ。",
+  "display_word": "差",
+  "voice_word": "さ。",
+  "voice_example": "ほんの数分差で電車に間に合わなかったんだ。"
+ },
+ {
+  "excel_row": 2143,
+  "word": "際",
+  "reading": "さい",
+  "pos": "名",
+  "meaning_zh": "之际、时",
+  "meaning_en": "occasion; time; circumstances; (in) case (of); when",
+  "example_ja": "地震の際は、エレベーターは使わないでください。",
+  "example_zh": "地震发生时，请勿使用电梯。",
+  "example_en": "Don't use elevators during earthquakes.",
+  "no": "2142",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #12475809 (CK) & #11512920 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1296300",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02142",
+  "section": "さ行",
+  "section_index": 2,
+  "section_total": 1299,
+  "global_index": 2,
+  "global_total": 1299,
+  "global_counter": "さ · 0002 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じしんのさいは、えれべーたーはつかわないでください。",
+  "display_word": "際",
+  "voice_word": "さい。",
+  "voice_example": "地震の際は、エレベーターは使わないでください。"
+ },
+ {
+  "excel_row": 2144,
+  "word": "最悪",
+  "reading": "さいあく",
+  "pos": "名",
+  "meaning_zh": "最糟、最不利",
+  "meaning_en": "worst; horrible; horrid; awful; terrible; in the worst case; if worst comes to worst",
+  "example_ja": "最悪の事態に陥る。",
+  "example_zh": "陷入最糟糕的境地。",
+  "example_en": "to fall into the worst situation.",
+  "no": "2143",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1293720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1168"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2144,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02143",
+  "section": "さ行",
+  "section_index": 3,
+  "section_total": 1299,
+  "global_index": 3,
+  "global_total": 1299,
+  "global_counter": "さ · 0003 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1168"
+  ],
+  "pdf_numbers": [
+   1168
+  ],
+  "pdf_pages": [
+   120
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1168"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいあくのじたいにおちいる。",
+  "display_word": "最悪",
+  "voice_word": "さいあく。",
+  "voice_example": "最悪の事態に陥る。"
+ },
+ {
+  "excel_row": 2145,
+  "word": "罪悪",
+  "reading": "ざいあく",
+  "pos": "名",
+  "meaning_zh": "罪恶",
+  "meaning_en": "crime; sin; vice",
+  "example_ja": "何も悪いことしてないのに、罪悪感を感じたんだよな。",
+  "example_zh": "明明没做错什么，却感到罪恶感。",
+  "example_en": "I felt guilty, even though I didn't do anything wrong.",
+  "no": "2144",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10287470 (CK) & #10287542 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1296690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "source": "Production editorial correction",
+    "fields": [
+     "example_reading"
+    ],
+    "date": "2026-11-25",
+    "note": "Production kana/reading disambiguation; example replacement removes mismatched compound context where required. Original database retained."
+   }
+  ],
+  "id": "N1X-02144",
+  "section": "さ行",
+  "section_index": 4,
+  "section_total": 1299,
+  "global_index": 4,
+  "global_total": 1299,
+  "global_counter": "ざ · 0004 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なにもわるいことしてないのに、ざいあくかんをかんじたんだよな。",
+  "display_word": "罪悪",
+  "voice_word": "ざいあく。",
+  "voice_example": "何も悪いことしてないのに、罪悪感を感じたんだよな。"
+ },
+ {
+  "excel_row": 2146,
+  "word": "再会",
+  "reading": "さいかい",
+  "pos": "名，サ変",
+  "meaning_zh": "再会",
+  "meaning_en": "meeting again; reunion",
+  "example_ja": "彼女は彼に再会するのを楽しみにしていた。",
+  "example_zh": "她期待着再次见到他。",
+  "example_en": "She was looking forward to seeing him again.",
+  "no": "2145",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #316303 (CK) & #87405 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1292390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02145",
+  "section": "さ行",
+  "section_index": 5,
+  "section_total": 1299,
+  "global_index": 5,
+  "global_total": 1299,
+  "global_counter": "さ · 0005 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはかれにさいかいするのをたのしみにしていた。",
+  "display_word": "再会",
+  "voice_word": "さいかい。",
+  "voice_example": "彼女は彼に再会するのを楽しみにしていた。"
+ },
+ {
+  "excel_row": 2147,
+  "word": "災害",
+  "reading": "さいがい",
+  "pos": "名",
+  "meaning_zh": "灾害",
+  "meaning_en": "calamity; disaster; misfortune",
+  "example_ja": "その洪水は彼らが経験した中で最悪の災害だった。",
+  "example_zh": "那场洪水是他们经历过的最严重的灾害。",
+  "example_en": "The flood was the greatest disaster they had ever had.",
+  "no": "2146",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #47985 (CM) & #1785425 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1295100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02146",
+  "section": "さ行",
+  "section_index": 6,
+  "section_total": 1299,
+  "global_index": 6,
+  "global_total": 1299,
+  "global_counter": "さ · 0006 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのこうずいはかれらがけいけんしたなかでさいあくのさいがいだった。",
+  "display_word": "災害",
+  "voice_word": "さいがい。",
+  "voice_example": "その洪水は彼らが経験した中で最悪の災害だった。"
+ },
+ {
+  "excel_row": 2148,
+  "word": "再起",
+  "reading": "さいき",
+  "pos": "名，サ変",
+  "meaning_zh": "重新出台；恢复、振作",
+  "meaning_en": "comeback; recovery; restoration; rally",
+  "example_ja": "彼は失敗から再起を果たした。",
+  "example_zh": "他从失败中重新振作起来。",
+  "example_en": "He made a comeback after the failure.",
+  "no": "2147",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1292480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02147",
+  "section": "さ行",
+  "section_index": 7,
+  "section_total": 1299,
+  "global_index": 7,
+  "global_total": 1299,
+  "global_counter": "さ · 0007 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはしっぱいからさいきをはたした。",
+  "display_word": "再起",
+  "voice_word": "さいき。",
+  "voice_example": "彼は失敗から再起を果たした。"
+ },
+ {
+  "excel_row": 2149,
+  "word": "最近",
+  "reading": "さいきん",
+  "pos": "名",
+  "meaning_zh": "最近",
+  "meaning_en": "recently; lately; these days; nowadays; right now; nearest; closest",
+  "example_ja": "最近彼女にあったとき、とても幸せそうだった。",
+  "example_zh": "最近见她的时候，她看起来非常幸福。",
+  "example_en": "When I saw her recently, she looked very happy.",
+  "no": "2148",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #243892 (Shiawase) & #170590 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1293780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02148",
+  "section": "さ行",
+  "section_index": 8,
+  "section_total": 1299,
+  "global_index": 8,
+  "global_total": 1299,
+  "global_counter": "さ · 0008 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいきんかのじょにあったとき、とてもしあわせそうだった。",
+  "display_word": "最近",
+  "voice_word": "さいきん。",
+  "voice_example": "最近彼女にあったとき、とても幸せそうだった。"
+ },
+ {
+  "excel_row": 2150,
+  "word": "細工",
+  "reading": "さいく",
+  "pos": "名，サ変",
+  "meaning_zh": "工艺、手工艺品；弄虚作假、做了手脚的",
+  "meaning_en": "work; workmanship; craftsmanship; handiwork; artifice; trick; device; tampering; doctoring",
+  "example_ja": "職人が木に細かい細工を施した。",
+  "example_zh": "工匠对木材进行了精细加工。",
+  "example_en": "The craftsman added intricate details to the wood.",
+  "no": "2149",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #953230 (CK) & #1533046 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained",
+    "production_status": "Original example source retained for history; current production example replaced. See production editorial record."
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required",
+    "production_status": "Original example source retained for history; current production example replaced. See production editorial record."
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1295610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Assistant-authored pedagogical example and translations for this production",
+    "reason": "Original sentence used 不細工, which does not teach the intended standalone meaning of 細工.",
+    "date": "2026-11-25",
+    "status": "Edited for lesson; final listening and proofreading still recommended."
+   }
+  ],
+  "id": "N1X-02149",
+  "section": "さ行",
+  "section_index": 9,
+  "section_total": 1299,
+  "global_index": 9,
+  "global_total": 1299,
+  "global_counter": "さ · 0009 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しょくにんがきにこまかいさいくをほどこした。",
+  "display_word": "細工",
+  "voice_word": "さいく。",
+  "voice_example": "職人が木に細かい細工を施した。"
+ },
+ {
+  "excel_row": 2151,
+  "word": "採決",
+  "reading": "さいけつ",
+  "pos": "名，サ変",
+  "meaning_zh": "表决",
+  "meaning_en": "vote; ballot; division",
+  "example_ja": "議会は重要な法案を採決した。",
+  "example_zh": "议会表决了重要的法案。",
+  "example_en": "The parliament voted on an important bill.",
+  "no": "2150",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1294760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1171"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   }
+  ],
+  "id": "N1X-02150",
+  "section": "さ行",
+  "section_index": 10,
+  "section_total": 1299,
+  "global_index": 10,
+  "global_total": 1299,
+  "global_counter": "さ · 0010 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1171"
+  ],
+  "pdf_numbers": [
+   1171
+  ],
+  "pdf_pages": [
+   120
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1171",
+   "N1PDF-1172"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぎかいはじゅうようなほうあんをさいけつした。",
+  "display_word": "採決",
+  "voice_word": "さいけつ。",
+  "voice_example": "議会は重要な法案を採決した。"
+ },
+ {
+  "excel_row": 2152,
+  "word": "歳月",
+  "reading": "さいげつ",
+  "pos": "名",
+  "meaning_zh": "岁月",
+  "meaning_en": "time; years",
+  "example_ja": "父が死んでから五年の歳月が経った。",
+  "example_zh": "父亲去世后，已经过了五年的时光。",
+  "example_en": "Five years have gone by since my father died.",
+  "no": "2151",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #318846 (CM) & #84868 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1294950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1173"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   }
+  ],
+  "id": "N1X-02151",
+  "section": "さ行",
+  "section_index": 11,
+  "section_total": 1299,
+  "global_index": 11,
+  "global_total": 1299,
+  "global_counter": "さ · 0011 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1173"
+  ],
+  "pdf_numbers": [
+   1173
+  ],
+  "pdf_pages": [
+   120
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1173"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ちちがしんでからごねんのさいげつがたった。",
+  "display_word": "歳月",
+  "voice_word": "さいげつ。",
+  "voice_example": "父が死んでから五年の歳月が経った。"
+ },
+ {
+  "excel_row": 2153,
+  "word": "債券",
+  "reading": "さいけん",
+  "pos": "名",
+  "meaning_zh": "债券",
+  "meaning_en": "bond; debenture",
+  "example_ja": "銀行で債券を購入した。",
+  "example_zh": "在银行购买了债券。",
+  "example_en": "I bought bonds at the bank.",
+  "no": "2152",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1292070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02152",
+  "section": "さ行",
+  "section_index": 12,
+  "section_total": 1299,
+  "global_index": 12,
+  "global_total": 1299,
+  "global_counter": "さ · 0012 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぎんこうでさいけんをこうにゅうした。",
+  "display_word": "債券",
+  "voice_word": "さいけん。",
+  "voice_example": "銀行で債券を購入した。"
+ },
+ {
+  "excel_row": 2154,
+  "word": "再建",
+  "reading": "さいけん",
+  "pos": "名，サ変",
+  "meaning_zh": "重建、改造",
+  "meaning_en": "rebuilding; reconstruction; rehabilitation; protoform reconstruction",
+  "example_ja": "会社を再建する。",
+  "example_zh": "重建公司。",
+  "example_en": "to rebuild a company.",
+  "no": "2153",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1292590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1174"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2154,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02153",
+  "section": "さ行",
+  "section_index": 13,
+  "section_total": 1299,
+  "global_index": 13,
+  "global_total": 1299,
+  "global_counter": "さ · 0013 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1174"
+  ],
+  "pdf_numbers": [
+   1174
+  ],
+  "pdf_pages": [
+   120
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1174"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいしゃをさいけんする。",
+  "display_word": "再建",
+  "voice_word": "さいけん。",
+  "voice_example": "会社を再建する。"
+ },
+ {
+  "excel_row": 2155,
+  "word": "最後",
+  "reading": "さいご",
+  "pos": "名",
+  "meaning_zh": "最后；一旦……就",
+  "meaning_en": "end; conclusion; last; final; latest; most recent; once ...; the moment ... (, that's it); if ... occurs (, ... will follow); do ..., and it's all over; should ... happen, that's that",
+  "example_ja": "もし今日が地球最後の日だとしたら、何をする？",
+  "example_zh": "如果今天是地球末日，你会做什么？",
+  "example_en": "What would you do if this was your last day on Earth?",
+  "no": "2154",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7563046 (Hybrid) & #8875128 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1293810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "source": "Production editorial correction",
+    "fields": [
+     "example_reading"
+    ],
+    "date": "2026-11-25",
+    "note": "Production kana/reading disambiguation; example replacement removes mismatched compound context where required. Original database retained."
+   }
+  ],
+  "id": "N1X-02154",
+  "section": "さ行",
+  "section_index": 14,
+  "section_total": 1299,
+  "global_index": 14,
+  "global_total": 1299,
+  "global_counter": "さ · 0014 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もしきょうがちきゅうさいごのひだとしたら、なにをする？",
+  "display_word": "最後",
+  "voice_word": "さいご。",
+  "voice_example": "もし今日が地球最後の日だとしたら、何をする？"
+ },
+ {
+  "excel_row": 2156,
+  "word": "最期",
+  "reading": "さいご",
+  "pos": "名",
+  "meaning_zh": "临死、临终",
+  "meaning_en": "one's last moment; one's death; one's end",
+  "example_ja": "最期を遂げる。",
+  "example_zh": "死去。去世。",
+  "example_en": "to meet one's end.",
+  "no": "2155",
+  "sources": [
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1293760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1177"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2156,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02155",
+  "section": "さ行",
+  "section_index": 15,
+  "section_total": 1299,
+  "global_index": 15,
+  "global_total": 1299,
+  "global_counter": "さ · 0015 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1177"
+  ],
+  "pdf_numbers": [
+   1177
+  ],
+  "pdf_pages": [
+   120
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1177"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいごをとげる。",
+  "display_word": "最期",
+  "voice_word": "さいご。",
+  "voice_example": "最期を遂げる。"
+ },
+ {
+  "excel_row": 2157,
+  "word": "在庫",
+  "reading": "ざいこ",
+  "pos": "名",
+  "meaning_zh": "库存",
+  "meaning_en": "stock; inventory; having in stock; being in stock",
+  "example_ja": "在庫が足りない。",
+  "example_zh": "库存不足。",
+  "example_en": "inventory is insufficient.",
+  "no": "2156",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1296470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1178"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2157,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02156",
+  "section": "さ行",
+  "section_index": 16,
+  "section_total": 1299,
+  "global_index": 16,
+  "global_total": 1299,
+  "global_counter": "ざ · 0016 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1178"
+  ],
+  "pdf_numbers": [
+   1178
+  ],
+  "pdf_pages": [
+   120
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1178"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ざいこがたりない。",
+  "display_word": "在庫",
+  "voice_word": "ざいこ。",
+  "voice_example": "在庫が足りない。"
+ },
+ {
+  "excel_row": 2158,
+  "word": "最高",
+  "reading": "さいこう",
+  "pos": "名，形動",
+  "meaning_zh": "最高的；最好的、最了不起的",
+  "meaning_en": "best; supreme; wonderful; finest; highest; maximum; most; uppermost",
+  "example_ja": "彼らは史上最高のロックバンドと目されている。",
+  "example_zh": "他们被认为是历史上最伟大的摇滚乐队。",
+  "example_en": "They're considered the greatest rock band in history.",
+  "no": "2157",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9759259 (CK) & #1771690 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1293850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02157",
+  "section": "さ行",
+  "section_index": 17,
+  "section_total": 1299,
+  "global_index": 17,
+  "global_total": 1299,
+  "global_counter": "さ · 0017 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれらはしじょうさいこうのろっくばんどともくされている。",
+  "display_word": "最高",
+  "voice_word": "さいこう。",
+  "voice_example": "彼らは史上最高のロックバンドと目されている。"
+ },
+ {
+  "excel_row": 2159,
+  "word": "再三",
+  "reading": "さいさん",
+  "pos": "副",
+  "meaning_zh": "再三、多次",
+  "meaning_en": "again and again; repeatedly",
+  "example_ja": "彼は私に、再三電話をかけてきた。",
+  "example_zh": "他多次给我打电话。",
+  "example_en": "He telephoned me again and again.",
+  "no": "2158",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #297445 (CM) & #106241 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1292760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02158",
+  "section": "さ行",
+  "section_index": 18,
+  "section_total": 1299,
+  "global_index": 18,
+  "global_total": 1299,
+  "global_counter": "さ · 0018 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはわたくしに、さいさんでんわをかけてきた。",
+  "display_word": "再三",
+  "voice_word": "さいさん。",
+  "voice_example": "彼は私に、再三電話をかけてきた。"
+ },
+ {
+  "excel_row": 2160,
+  "word": "採算",
+  "reading": "さいさん",
+  "pos": "名",
+  "meaning_zh": "核算、核对",
+  "meaning_en": "profit",
+  "example_ja": "この企画は採算が取れないかもしれない。",
+  "example_zh": "这个项目可能无法盈利。",
+  "example_en": "This project may not pay off.",
+  "no": "2159",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #59876 (CK) & #222546 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1294780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1179"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   }
+  ],
+  "id": "N1X-02159",
+  "section": "さ行",
+  "section_index": 19,
+  "section_total": 1299,
+  "global_index": 19,
+  "global_total": 1299,
+  "global_counter": "さ · 0019 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1179"
+  ],
+  "pdf_numbers": [
+   1179
+  ],
+  "pdf_pages": [
+   120
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1179"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このきかくはさいさんがとれないかもしれない。",
+  "display_word": "採算",
+  "voice_word": "さいさん。",
+  "voice_example": "この企画は採算が取れないかもしれない。"
+ },
+ {
+  "excel_row": 2161,
+  "word": "財産",
+  "reading": "ざいさん",
+  "pos": "名",
+  "meaning_zh": "财产",
+  "meaning_en": "property; fortune; assets",
+  "example_ja": "彼はこの２、３年でばく大な財産を手に入れた。",
+  "example_zh": "他在两三年内获得了巨额财富。",
+  "example_en": "In these two or three years, he acquired a large amount of wealth.",
+  "no": "2160",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1316817 (CM) & #113812 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1296820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02160",
+  "section": "さ行",
+  "section_index": 20,
+  "section_total": 1299,
+  "global_index": 20,
+  "global_total": 1299,
+  "global_counter": "ざ · 0020 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはこのにさんねんでばくだいなざいさんをてにいれた。",
+  "display_word": "財産",
+  "voice_word": "ざいさん。",
+  "voice_example": "彼はこの２、３年でばく大な財産を手に入れた。"
+ },
+ {
+  "excel_row": 2162,
+  "word": "際して",
+  "reading": "さいして",
+  "pos": "連語",
+  "meaning_zh": "适值……之际",
+  "meaning_en": "on the occasion of; at the time of; when; during",
+  "example_ja": "出発に際して、家族に挨拶した。",
+  "example_zh": "临行时，向家人道别了。",
+  "example_en": "I said goodbye to my family before leaving.",
+  "no": "2161",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1657790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02161",
+  "section": "さ行",
+  "section_index": 21,
+  "section_total": 1299,
+  "global_index": 21,
+  "global_total": 1299,
+  "global_counter": "さ · 0021 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しゅっぱつにさいして、かぞくにあいさつした。",
+  "display_word": "際して",
+  "voice_word": "さいして。",
+  "voice_example": "出発に際して、家族に挨拶した。"
+ },
+ {
+  "excel_row": 2163,
+  "word": "最終",
+  "reading": "さいしゅう",
+  "pos": "名",
+  "meaning_zh": "最终",
+  "meaning_en": "last; final; closing; last train (bus, flight, etc.; of the day)",
+  "example_ja": "あと数秒ってとこで、最終バスに間に合ったよ。",
+  "example_zh": "在最后几秒，我赶上了末班车。",
+  "example_en": "I made the last bus by a few seconds.",
+  "no": "2162",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #252513 (CK) & #10099896 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1293940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02162",
+  "section": "さ行",
+  "section_index": 22,
+  "section_total": 1299,
+  "global_index": 22,
+  "global_total": 1299,
+  "global_counter": "さ · 0022 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あとすうびょうってとこで、さいしゅうばすにまにあったよ。",
+  "display_word": "最終",
+  "voice_word": "さいしゅう。",
+  "voice_example": "あと数秒ってとこで、最終バスに間に合ったよ。"
+ },
+ {
+  "excel_row": 2164,
+  "word": "採集",
+  "reading": "さいしゅう",
+  "pos": "名，サ変",
+  "meaning_zh": "采集",
+  "meaning_en": "collecting; gathering",
+  "example_ja": "昆虫を採集する。",
+  "example_zh": "采集昆虫。",
+  "example_en": "to collect insects.",
+  "no": "2163",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1294810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1180"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2164,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02163",
+  "section": "さ行",
+  "section_index": 23,
+  "section_total": 1299,
+  "global_index": 23,
+  "global_total": 1299,
+  "global_counter": "さ · 0023 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1180"
+  ],
+  "pdf_numbers": [
+   1180
+  ],
+  "pdf_pages": [
+   120,
+   121
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1180"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こんちゅうをさいしゅうする。",
+  "display_word": "採集",
+  "voice_word": "さいしゅう。",
+  "voice_example": "昆虫を採集する。"
+ },
+ {
+  "excel_row": 2165,
+  "word": "最初",
+  "reading": "さいしょ",
+  "pos": "名",
+  "meaning_zh": "最初",
+  "meaning_en": "beginning; outset; first; onset",
+  "example_ja": "私たちが最初に会った日のことを覚えていますか。",
+  "example_zh": "你还记得我们第一次见面的那天吗？",
+  "example_en": "Do you remember the day we met?",
+  "no": "2164",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7156416 (Kiwi) & #167249 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1293990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02164",
+  "section": "さ行",
+  "section_index": 24,
+  "section_total": 1299,
+  "global_index": 24,
+  "global_total": 1299,
+  "global_counter": "さ · 0024 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちがさいしょにあったひのことをおぼえていますか。",
+  "display_word": "最初",
+  "voice_word": "さいしょ。",
+  "voice_example": "私たちが最初に会った日のことを覚えていますか。"
+ },
+ {
+  "excel_row": 2166,
+  "word": "最小",
+  "reading": "さいしょう",
+  "pos": "名",
+  "meaning_zh": "最小",
+  "meaning_en": "smallest (in size, degree, etc.); least; minimum; minimal",
+  "example_ja": "コストを最小限に抑えなければいけません。",
+  "example_zh": "我们必须将成本降到最低限度。",
+  "example_en": "We have to reduce the cost to a minimum.",
+  "no": "2165",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #23015 (CK) & #10807077 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1294000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02165",
+  "section": "さ行",
+  "section_index": 25,
+  "section_total": 1299,
+  "global_index": 25,
+  "global_total": 1299,
+  "global_counter": "さ · 0025 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こすとをさいしょうげんにおさえなければいけません。",
+  "display_word": "最小",
+  "voice_word": "さいしょう。",
+  "voice_example": "コストを最小限に抑えなければいけません。"
+ },
+ {
+  "excel_row": 2167,
+  "word": "最少",
+  "reading": "さいしょう",
+  "pos": "名",
+  "meaning_zh": "最少",
+  "meaning_en": "fewest; least; smallest (number); lowest; minimum; youngest",
+  "example_ja": "最少の人数で作業を進めた。",
+  "example_zh": "用最少的人数开展了工作。",
+  "example_en": "We proceeded with the work using the fewest people possible.",
+  "no": "2166",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1294070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02166",
+  "section": "さ行",
+  "section_index": 26,
+  "section_total": 1299,
+  "global_index": 26,
+  "global_total": 1299,
+  "global_counter": "さ · 0026 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいしょうのにんずうでさぎょうをすすめた。",
+  "display_word": "最少",
+  "voice_word": "さいしょう。",
+  "voice_example": "最少の人数で作業を進めた。"
+ },
+ {
+  "excel_row": 2168,
+  "word": "最上",
+  "reading": "さいじょう",
+  "pos": "名",
+  "meaning_zh": "最高；最好",
+  "meaning_en": "highest (e.g. floor); top; best; finest; supreme; highest (quality)",
+  "example_ja": "最上の贈り物",
+  "example_zh": "最好的礼物",
+  "example_en": "the best gift",
+  "no": "2167",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1579200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1181"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2168,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02167",
+  "section": "さ行",
+  "section_index": 27,
+  "section_total": 1299,
+  "global_index": 27,
+  "global_total": 1299,
+  "global_counter": "さ · 0027 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1181"
+  ],
+  "pdf_numbers": [
+   1181
+  ],
+  "pdf_pages": [
+   121
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1181"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいじょうのおくりもの",
+  "display_word": "最上",
+  "voice_word": "さいじょう。",
+  "voice_example": "最上の贈り物"
+ },
+ {
+  "excel_row": 2169,
+  "word": "最新",
+  "reading": "さいしん",
+  "pos": "名",
+  "meaning_zh": "最新",
+  "meaning_en": "latest; newest; late-breaking (news)",
+  "example_ja": "だぼっとしたジャケットが最新の流行なんだよ。",
+  "example_zh": "那种宽松的夹克是最新的流行款式。",
+  "example_en": "Loose jackets are the latest fad.",
+  "no": "2168",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #40604 (CM) & #10783914 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1294090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02168",
+  "section": "さ行",
+  "section_index": 28,
+  "section_total": 1299,
+  "global_index": 28,
+  "global_total": 1299,
+  "global_counter": "さ · 0028 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "だぼっとしたじゃけっとがさいしんのりゅうこうなんだよ。",
+  "display_word": "最新",
+  "voice_word": "さいしん。",
+  "voice_example": "だぼっとしたジャケットが最新の流行なんだよ。"
+ },
+ {
+  "excel_row": 2170,
+  "word": "細心",
+  "reading": "さいしん",
+  "pos": "名，形動",
+  "meaning_zh": "细心、周密",
+  "meaning_en": "meticulous; careful; discreet; scrupulous; prudent",
+  "example_ja": "細心の注意を払う。",
+  "example_zh": "倾注极大的注意。",
+  "example_en": "to pay utmost attention.",
+  "no": "2169",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1295650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1182"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2170,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02169",
+  "section": "さ行",
+  "section_index": 29,
+  "section_total": 1299,
+  "global_index": 29,
+  "global_total": 1299,
+  "global_counter": "さ · 0029 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1182"
+  ],
+  "pdf_numbers": [
+   1182
+  ],
+  "pdf_pages": [
+   121
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1182"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいしんのちゅういをはらう。",
+  "display_word": "細心",
+  "voice_word": "さいしん。",
+  "voice_example": "細心の注意を払う。"
+ },
+ {
+  "excel_row": 2171,
+  "word": "再生",
+  "reading": "さいせい",
+  "pos": "名，サ変",
+  "meaning_zh": "起死回生；废品的再利用；录音等的播放",
+  "meaning_en": "restoration to life; coming to life again; resuscitation; regeneration; reformation; rehabilitation; recycling; reclamation; recovery",
+  "example_ja": "音楽を再生する。",
+  "example_zh": "播放音乐。",
+  "example_en": "to play music.",
+  "no": "2170",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1292960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1183"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2171,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-02170",
+  "section": "さ行",
+  "section_index": 30,
+  "section_total": 1299,
+  "global_index": 30,
+  "global_total": 1299,
+  "global_counter": "さ · 0030 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1183"
+  ],
+  "pdf_numbers": [
+   1183
+  ],
+  "pdf_pages": [
+   121
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1183"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おんがくをさいせいする。",
+  "display_word": "再生",
+  "voice_word": "さいせい。",
+  "voice_example": "音楽を再生する。"
+ }
+]

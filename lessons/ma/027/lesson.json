@@ -1,0 +1,1693 @@
+[
+ {
+  "excel_row": 8028,
+  "word": "もぎ取る",
+  "reading": "もぎとる",
+  "pos": "他五",
+  "meaning_zh": "摘、扭、拧掉；夺取",
+  "meaning_en": "to pluck off (esp. by twisting); to pick; to break off; to tear off; to wrest (away from); to wrench free; to snatch (away)",
+  "example_ja": "桃をもぎ取る。",
+  "example_zh": "摘桃子。",
+  "example_en": "Pick a peach.",
+  "no": "8027",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1949640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3053"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8028,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "word/example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08027",
+  "section": "ま行",
+  "section_index": 781,
+  "section_total": 903,
+  "global_index": 781,
+  "global_total": 903,
+  "global_counter": "も · 0781 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3053"
+  ],
+  "pdf_numbers": [
+   3053
+  ],
+  "pdf_pages": [
+   291
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3053"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ももをもぎとる。",
+  "display_word": "もぎ取る",
+  "voice_word": "もぎとる。",
+  "voice_example": "桃をもぎ取る。"
+ },
+ {
+  "excel_row": 8029,
+  "word": "目撃",
+  "reading": "もくげき",
+  "pos": "名，サ変",
+  "meaning_zh": "目击、目睹",
+  "meaning_en": "witnessing; observing; sighting",
+  "example_ja": "我々はその事故を実際に目撃したわけではない。",
+  "example_zh": "我们并没有亲眼看到那场事故。",
+  "example_en": "We didn't actually see the accident.",
+  "no": "8028",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #23183 (CK) & #186050 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08028",
+  "section": "ま行",
+  "section_index": 782,
+  "section_total": 903,
+  "global_index": 782,
+  "global_total": 903,
+  "global_counter": "も · 0782 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "われわれはそのじこをじっさいにもくげきしたわけではない。",
+  "display_word": "目撃",
+  "voice_word": "もくげき。",
+  "voice_example": "我々はその事故を実際に目撃したわけではない。"
+ },
+ {
+  "excel_row": 8030,
+  "word": "木材",
+  "reading": "もくざい",
+  "pos": "名",
+  "meaning_zh": "木材、木料",
+  "meaning_en": "lumber; timber; wood",
+  "example_ja": "乾いた木材はよく燃える。",
+  "example_zh": "干燥的木材很容易燃烧。",
+  "example_en": "Dry wood burns quickly.",
+  "no": "8029",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21184 (Denizar) & #184056 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1534660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08029",
+  "section": "ま行",
+  "section_index": 783,
+  "section_total": 903,
+  "global_index": 783,
+  "global_total": 903,
+  "global_counter": "も · 0783 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かわいたもくざいはよくもえる。",
+  "display_word": "木材",
+  "voice_word": "もくざい。",
+  "voice_example": "乾いた木材はよく燃える。"
+ },
+ {
+  "excel_row": 8031,
+  "word": "黙殺",
+  "reading": "もくさつ",
+  "pos": "名，サ変",
+  "meaning_zh": "完全无视、置之不理",
+  "meaning_en": "ignoring; disregarding; taking no notice of; refusing to comment on; turning a deaf ear to",
+  "example_ja": "その不正な行為は黙殺された。",
+  "example_zh": "那种不正当的行为被无视了。",
+  "example_en": "That improper act was ignored.",
+  "no": "8030",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1534970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08030",
+  "section": "ま行",
+  "section_index": 784,
+  "section_total": 903,
+  "global_index": 784,
+  "global_total": 903,
+  "global_counter": "も · 0784 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのふせいなこういはもくさつされた。",
+  "display_word": "黙殺",
+  "voice_word": "もくさつ。",
+  "voice_example": "その不正な行為は黙殺された。"
+ },
+ {
+  "excel_row": 8032,
+  "word": "目次",
+  "reading": "もくじ",
+  "pos": "名",
+  "meaning_zh": "目次、目录",
+  "meaning_en": "table of contents; contents",
+  "example_ja": "この本の目次を見てほしい。",
+  "example_zh": "请看这本书的目录。",
+  "example_en": "Please look at the table of contents of this book.",
+  "no": "8031",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535460",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08031",
+  "section": "ま行",
+  "section_index": 785,
+  "section_total": 903,
+  "global_index": 785,
+  "global_total": 903,
+  "global_counter": "も · 0785 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このほんのもくじをみてほしい。",
+  "display_word": "目次",
+  "voice_word": "もくじ。",
+  "voice_example": "この本の目次を見てほしい。"
+ },
+ {
+  "excel_row": 8033,
+  "word": "藻屑",
+  "reading": "もくず",
+  "pos": "名",
+  "meaning_zh": "海中藻类的碎屑",
+  "meaning_en": "scraps of seaweed",
+  "example_ja": "海底には藻屑が漂っている。",
+  "example_zh": "海底漂浮着海藻碎屑。",
+  "example_en": "Scraps of seaweed float on the sea floor.",
+  "no": "8032",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1819280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08032",
+  "section": "ま行",
+  "section_index": 786,
+  "section_total": 903,
+  "global_index": 786,
+  "global_total": 903,
+  "global_counter": "も · 0786 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいていにはもくずがただよっている。",
+  "display_word": "藻屑",
+  "voice_word": "もくず。",
+  "voice_example": "海底には藻屑が漂っている。"
+ },
+ {
+  "excel_row": 8034,
+  "word": "木製",
+  "reading": "もくせい",
+  "pos": "名",
+  "meaning_zh": "木制",
+  "meaning_en": "wooden; made of wood",
+  "example_ja": "彼は古い木製のオールを壁にかけて飾っている。",
+  "example_zh": "他把一根古老的木制桨挂在墙上作为装饰。",
+  "example_en": "He hung an old, wooden oar on his wall as a decoration.",
+  "no": "8033",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #718480 (darinmex) & #1202482 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1534690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08033",
+  "section": "ま行",
+  "section_index": 787,
+  "section_total": 903,
+  "global_index": 787,
+  "global_total": 903,
+  "global_counter": "も · 0787 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはふるいもくせいのおーるをかべにかけてかざっている。",
+  "display_word": "木製",
+  "voice_word": "もくせい。",
+  "voice_example": "彼は古い木製のオールを壁にかけて飾っている。"
+ },
+ {
+  "excel_row": 8035,
+  "word": "目前",
+  "reading": "もくぜん",
+  "pos": "名",
+  "meaning_zh": "目前、眼前",
+  "meaning_en": "before one's very eyes; under one's nose; imminence; close at hand",
+  "example_ja": "彼は目前の危機に直面した。",
+  "example_zh": "他面临眼前的危机。",
+  "example_en": "He faced the crisis at hand.",
+  "no": "8034",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08034",
+  "section": "ま行",
+  "section_index": 788,
+  "section_total": 903,
+  "global_index": 788,
+  "global_total": 903,
+  "global_counter": "も · 0788 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはもくぜんのききにちょくめんした。",
+  "display_word": "目前",
+  "voice_word": "もくぜん。",
+  "voice_example": "彼は目前の危機に直面した。"
+ },
+ {
+  "excel_row": 8036,
+  "word": "木造",
+  "reading": "もくぞう",
+  "pos": "名",
+  "meaning_zh": "木造",
+  "meaning_en": "wooden; made of wood; wooden construction",
+  "example_ja": "どちらかといえば木造住宅に住みたい。",
+  "example_zh": "我比较想住木造房屋。",
+  "example_en": "I'd rather live in a wooden house.",
+  "no": "8035",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #38018 (CK) & #200816 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1534740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08035",
+  "section": "ま行",
+  "section_index": 789,
+  "section_total": 903,
+  "global_index": 789,
+  "global_total": 903,
+  "global_counter": "も · 0789 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "どちらかといえばもくぞうじゅうたくにすみたい。",
+  "display_word": "木造",
+  "voice_word": "もくぞう。",
+  "voice_example": "どちらかといえば木造住宅に住みたい。"
+ },
+ {
+  "excel_row": 8037,
+  "word": "目的",
+  "reading": "もくてき",
+  "pos": "名",
+  "meaning_zh": "目标、意图",
+  "meaning_en": "purpose; goal; aim; objective; intention; motive",
+  "example_ja": "目的は必ずしも手段を正当化するものではない。",
+  "example_zh": "目的并不总是能证明手段的正当性。",
+  "example_en": "The end does not always justify the means.",
+  "no": "8036",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #323820 (CK) & #10608454 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08036",
+  "section": "ま行",
+  "section_index": 790,
+  "section_total": 903,
+  "global_index": 790,
+  "global_total": 903,
+  "global_counter": "も · 0790 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もくてきはかならずしもしゅだんをせいとうかするものではない。",
+  "display_word": "目的",
+  "voice_word": "もくてき。",
+  "voice_example": "目的は必ずしも手段を正当化するものではない。"
+ },
+ {
+  "excel_row": 8038,
+  "word": "黙認",
+  "reading": "もくにん",
+  "pos": "名，サ変",
+  "meaning_zh": "默认、默许",
+  "meaning_en": "tacit approval; tacit permission; connivance; acquiescence; toleration; overlooking",
+  "example_ja": "その噂は黙認されたようだ。",
+  "example_zh": "那个传闻似乎被默许了。",
+  "example_en": "That rumor seems to have been tacitly approved.",
+  "no": "8037",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08037",
+  "section": "ま行",
+  "section_index": 791,
+  "section_total": 903,
+  "global_index": 791,
+  "global_total": 903,
+  "global_counter": "も · 0791 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのうわさはもくにんされたようだ。",
+  "display_word": "黙認",
+  "voice_word": "もくにん。",
+  "voice_example": "その噂は黙認されたようだ。"
+ },
+ {
+  "excel_row": 8039,
+  "word": "目標",
+  "reading": "もくひょう",
+  "pos": "名",
+  "meaning_zh": "目标、指挥；记号",
+  "meaning_en": "goal; target; aim; objective; mark; sign; landmark",
+  "example_ja": "年末までに30件の家を建てることが目標です。",
+  "example_zh": "到年底建成三十栋房屋是我们的目标。",
+  "example_en": "Our goal is to build thirty houses before the end of the year.",
+  "no": "8038",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9736033 (CK) & #9736288 (Ninja)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08038",
+  "section": "ま行",
+  "section_index": 792,
+  "section_total": 903,
+  "global_index": 792,
+  "global_total": 903,
+  "global_counter": "も · 0792 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ねんまつまでに30けんのいえをたてることがもくひょうです。",
+  "display_word": "目標",
+  "voice_word": "もくひょう。",
+  "voice_example": "年末までに30件の家を建てることが目標です。"
+ },
+ {
+  "excel_row": 8040,
+  "word": "黙々",
+  "reading": "もくもく",
+  "pos": "形動",
+  "meaning_zh": "默默地、不声不响地",
+  "meaning_en": "silent; mute; dumb",
+  "example_ja": "黙々と働く。",
+  "example_zh": "默默地工作。",
+  "example_en": "Work silently.",
+  "no": "8039",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3054"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8040,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08039",
+  "section": "ま行",
+  "section_index": 793,
+  "section_total": 903,
+  "global_index": 793,
+  "global_total": 903,
+  "global_counter": "も · 0793 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3054"
+  ],
+  "pdf_numbers": [
+   3054
+  ],
+  "pdf_pages": [
+   291
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3054"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もくもくとはたらく。",
+  "display_word": "黙々",
+  "voice_word": "もくもく。",
+  "voice_example": "黙々と働く。"
+ },
+ {
+  "excel_row": 8041,
+  "word": "潜る",
+  "reading": "もぐる",
+  "pos": "自五",
+  "meaning_zh": "潜入水中；钻进、钻入；隐藏",
+  "meaning_en": "to dive (into or under water); to get under; to get into; to get in; to creep into; to crawl under; to bury oneself; to burrow into; to dig oneself into; to snuggle under",
+  "example_ja": "深く潜れば潜るほど、水は冷たくなった。",
+  "example_zh": "潜得越深，水就越冷。",
+  "example_en": "The deeper we dove, the colder the water became.",
+  "no": "8040",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8937859 (AlanF_US) & #8937899 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1609715",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08040",
+  "section": "ま行",
+  "section_index": 794,
+  "section_total": 903,
+  "global_index": 794,
+  "global_total": 903,
+  "global_counter": "も · 0794 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふかくもぐればもぐるほど、みずはつめたくなった。",
+  "display_word": "潜る",
+  "voice_word": "もぐる。",
+  "voice_example": "深く潜れば潜るほど、水は冷たくなった。"
+ },
+ {
+  "excel_row": 8042,
+  "word": "目録",
+  "reading": "もくろく",
+  "pos": "名",
+  "meaning_zh": "产品、目录；目次",
+  "meaning_en": "catalogue; catalog; inventory; list of betrothal presents; gift register; (table of) contents",
+  "example_ja": "結納の目録",
+  "example_zh": "聘礼目录",
+  "example_en": "Engagement gift list",
+  "no": "8041",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3055"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8042,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08041",
+  "section": "ま行",
+  "section_index": 795,
+  "section_total": 903,
+  "global_index": 795,
+  "global_total": 903,
+  "global_counter": "も · 0795 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3055"
+  ],
+  "pdf_numbers": [
+   3055
+  ],
+  "pdf_pages": [
+   291
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3055"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆいのうのもくろく",
+  "display_word": "目録",
+  "voice_word": "もくろく。",
+  "voice_example": "結納の目録"
+ },
+ {
+  "excel_row": 8043,
+  "word": "目論見",
+  "reading": "もくろみ",
+  "pos": "名",
+  "meaning_zh": "计划、策划、企图",
+  "meaning_en": "plan; scheme; plot; design; project; intention; aim",
+  "example_ja": "目論見が外れる。",
+  "example_zh": "计划落空。",
+  "example_en": "The plan went awry.",
+  "no": "8042",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3056"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8043,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08042",
+  "section": "ま行",
+  "section_index": 796,
+  "section_total": 903,
+  "global_index": 796,
+  "global_total": 903,
+  "global_counter": "も · 0796 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3056"
+  ],
+  "pdf_numbers": [
+   3056
+  ],
+  "pdf_pages": [
+   291
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3056"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もくろみがはずれる。",
+  "display_word": "目論見",
+  "voice_word": "もくろみ。",
+  "voice_example": "目論見が外れる。"
+ },
+ {
+  "excel_row": 8044,
+  "word": "目論む",
+  "reading": "もくろむ",
+  "pos": "他五",
+  "meaning_zh": "企图、图谋、策划、筹划",
+  "meaning_en": "to plan; to form a plan; to scheme; to envision; to intend to do",
+  "example_ja": "トムが何を目論んでいるのか分からない。",
+  "example_zh": "搞不清楚汤姆到底图谋什么。",
+  "example_en": "I don't know what Tom is planning to do.",
+  "no": "8043",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2318340 (CK) & #2321157 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1535720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08043",
+  "section": "ま行",
+  "section_index": 797,
+  "section_total": 903,
+  "global_index": 797,
+  "global_total": 903,
+  "global_counter": "も · 0797 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむがなんをもくろんでいるのかわからない。",
+  "display_word": "目論む",
+  "voice_word": "もくろむ。",
+  "voice_example": "トムが何を目論んでいるのか分からない。"
+ },
+ {
+  "excel_row": 8045,
+  "word": "模型",
+  "reading": "もけい",
+  "pos": "名",
+  "meaning_zh": "模型",
+  "meaning_en": "model; dummy; maquette",
+  "example_ja": "模型飛行機を作ることが彼の唯一の楽しみです。",
+  "example_zh": "制作模型飞机是他唯一的乐趣。",
+  "example_en": "Making model planes is his only hobby.",
+  "no": "8044",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #323534 (CK) & #80183 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08044",
+  "section": "ま行",
+  "section_index": 798,
+  "section_total": 903,
+  "global_index": 798,
+  "global_total": 903,
+  "global_counter": "も · 0798 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もけいひこうきをつくることがかれのゆいいつのたのしみです。",
+  "display_word": "模型",
+  "voice_word": "もけい。",
+  "voice_example": "模型飛行機を作ることが彼の唯一の楽しみです。"
+ },
+ {
+  "excel_row": 8046,
+  "word": "模糊",
+  "reading": "もこ",
+  "pos": "副",
+  "meaning_zh": "模糊、不清楚",
+  "meaning_en": "dim; vague; indistinct; faint; obscure",
+  "example_ja": "視界が雨で模糊になった。",
+  "example_zh": "视野因雨而变得模糊。",
+  "example_en": "The view became dim due to the rain.",
+  "no": "8045",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1641960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08045",
+  "section": "ま行",
+  "section_index": 799,
+  "section_total": 903,
+  "global_index": 799,
+  "global_total": 903,
+  "global_counter": "も · 0799 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しかいがあめでもこになった。",
+  "display_word": "模糊",
+  "voice_word": "もこ。",
+  "voice_example": "視界が雨で模糊になった。"
+ },
+ {
+  "excel_row": 8047,
+  "word": "模索",
+  "reading": "もさく",
+  "pos": "名，サ変",
+  "meaning_zh": "摸索",
+  "meaning_en": "groping (for); fumbling around (for); searching (for an answer, solution, etc.); trying to find",
+  "example_ja": "暗中模索する。",
+  "example_zh": "在黑暗中摸索。",
+  "example_en": "To grope in the dark.",
+  "no": "8046",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3057"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8047,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08046",
+  "section": "ま行",
+  "section_index": 800,
+  "section_total": 903,
+  "global_index": 800,
+  "global_total": 903,
+  "global_counter": "も · 0800 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3057"
+  ],
+  "pdf_numbers": [
+   3057
+  ],
+  "pdf_pages": [
+   291
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3057"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あんちゅうもさくする。",
+  "display_word": "模索",
+  "voice_word": "もさく。",
+  "voice_example": "暗中模索する。"
+ },
+ {
+  "excel_row": 8048,
+  "word": "若し",
+  "reading": "もし",
+  "pos": "副",
+  "meaning_zh": "如果、万一",
+  "meaning_en": "if; in case; supposing",
+  "example_ja": "もし私が若い頃一生懸命に働いていたならば、今頃は成功しているだろうに。",
+  "example_zh": "如果我在年轻时曾努力工作，如今想必已经成功了。",
+  "example_en": "If I'd worked hard when I was young, I'd be successful now.",
+  "no": "8047",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10561114 (CK) & #236737 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08047",
+  "section": "ま行",
+  "section_index": 801,
+  "section_total": 903,
+  "global_index": 801,
+  "global_total": 903,
+  "global_counter": "も · 0801 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もしわたくしがわかいころいっしょうけんめいにはたらいていたならば、いまごろはせいこうしているだろうに。",
+  "display_word": "若し",
+  "voice_word": "もし。",
+  "voice_example": "もし私が若い頃一生懸命に働いていたならば、今頃は成功しているだろうに。"
+ },
+ {
+  "excel_row": 8049,
+  "word": "文字",
+  "reading": "もじ",
+  "pos": "名",
+  "meaning_zh": "文字",
+  "meaning_en": "letter (of an alphabet); character; writing",
+  "example_ja": "恋人たちは自分たちの頭文字をかしの木に刻んだ。",
+  "example_zh": "恋人们在橡树上刻下了他们名字的首字母。",
+  "example_en": "The couples carved their initials in oak trees.",
+  "no": "8048",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1428418 (CM) & #77435 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1505390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08048",
+  "section": "ま行",
+  "section_index": 802,
+  "section_total": 903,
+  "global_index": 802,
+  "global_total": 903,
+  "global_counter": "も · 0802 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こいびとたちはじぶんたちのあたまもじをかしのきにきざんだ。",
+  "display_word": "文字",
+  "voice_word": "もじ。",
+  "voice_example": "恋人たちは自分たちの頭文字をかしの木に刻んだ。"
+ },
+ {
+  "excel_row": 8050,
+  "word": "若しくは",
+  "reading": "もしくは",
+  "pos": "接続",
+  "meaning_zh": "或、或者",
+  "meaning_en": "or; otherwise",
+  "example_ja": "黒もしくは青でお書きください。",
+  "example_zh": "请用黑色或蓝色书写。",
+  "example_en": "Please write in black or blue.",
+  "no": "8049",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1324320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3058"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8050,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08049",
+  "section": "ま行",
+  "section_index": 803,
+  "section_total": 903,
+  "global_index": 803,
+  "global_total": 903,
+  "global_counter": "も · 0803 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-3058"
+  ],
+  "pdf_numbers": [
+   3058
+  ],
+  "pdf_pages": [
+   291,
+   292
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3058"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くろもしくはあおでおかきください。",
+  "display_word": "若しくは",
+  "voice_word": "もしくは。",
+  "voice_example": "黒もしくは青でお書きください。"
+ },
+ {
+  "excel_row": 8051,
+  "word": "若しも",
+  "reading": "もしも",
+  "pos": "副",
+  "meaning_zh": "假使、万一",
+  "meaning_en": "if; in case; supposing; worst (case); unexpected (occurence); unforeseen",
+  "example_ja": "若しも雨が降ったらどうするか。",
+  "example_zh": "如果下雨该怎么办。",
+  "example_en": "What if it rains?",
+  "no": "8050",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1612050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08050",
+  "section": "ま行",
+  "section_index": 804,
+  "section_total": 903,
+  "global_index": 804,
+  "global_total": 903,
+  "global_counter": "も · 0804 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もしもあめがふったらどうするか。",
+  "display_word": "若しも",
+  "voice_word": "もしも。",
+  "voice_example": "若しも雨が降ったらどうするか。"
+ },
+ {
+  "excel_row": 8052,
+  "word": "もしもし",
+  "reading": "もしもし",
+  "pos": "感",
+  "meaning_zh": "（打招呼适用语）唉；（电话用语）喂喂",
+  "meaning_en": "hello (e.g. on phone); excuse me! (when calling out to someone)",
+  "example_ja": "もしもし。ジャクソンさんのお宅ですか？",
+  "example_zh": "喂喂。是杰克逊先生家吗？",
+  "example_en": "Hello. Is this the Jacksons' residence?",
+  "no": "8051",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10287349 (CK) & #10287397 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08051",
+  "section": "ま行",
+  "section_index": 805,
+  "section_total": 903,
+  "global_index": 805,
+  "global_total": 903,
+  "global_counter": "も · 0805 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もしもし。じゃくそんさんのおたくですか？",
+  "display_word": "もしもし",
+  "voice_word": "もしもし。",
+  "voice_example": "もしもし。ジャクソンさんのお宅ですか？"
+ },
+ {
+  "excel_row": 8053,
+  "word": "模写",
+  "reading": "もしゃ",
+  "pos": "名，サ変",
+  "meaning_zh": "摹本、临本、摹写",
+  "meaning_en": "copy (of the real thing); copying; reproduction; tracing",
+  "example_ja": "彼はゴッホの模写をした。",
+  "example_zh": "他临摹了梵高的作品。",
+  "example_en": "He imitated the works of Van Gogh.",
+  "no": "8052",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #289854 (CK) & #113819 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08052",
+  "section": "ま行",
+  "section_index": 806,
+  "section_total": 903,
+  "global_index": 806,
+  "global_total": 903,
+  "global_counter": "も · 0806 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはごっほのもしゃをした。",
+  "display_word": "模写",
+  "voice_word": "もしゃ。",
+  "voice_example": "彼はゴッホの模写をした。"
+ },
+ {
+  "excel_row": 8054,
+  "word": "模造",
+  "reading": "もぞう",
+  "pos": "名，サ変",
+  "meaning_zh": "仿制、仿照",
+  "meaning_en": "imitation; counterfeit; fake; sham; ersatz (object)",
+  "example_ja": "これは模造ダイヤモンドです。",
+  "example_zh": "这是人造钻石。",
+  "example_en": "This is an imitation diamond.",
+  "no": "8053",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4296844 (AlanF_US) & #9176825 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1533680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08053",
+  "section": "ま行",
+  "section_index": 807,
+  "section_total": 903,
+  "global_index": 807,
+  "global_total": 903,
+  "global_counter": "も · 0807 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "これはもぞうだいやもんどです。",
+  "display_word": "模造",
+  "voice_word": "もぞう。",
+  "voice_example": "これは模造ダイヤモンドです。"
+ },
+ {
+  "excel_row": 8055,
+  "word": "悶える",
+  "reading": "もだえる",
+  "pos": "自下一",
+  "meaning_zh": "痛苦、挣扎；苦闷、苦恼",
+  "meaning_en": "to writhe (in pain); to be in agony; to be anguished; to be agonized; to be troubled",
+  "example_ja": "彼は激しい痛みで床に悶える。",
+  "example_zh": "他因剧烈疼痛而痛苦地挣扎在床上。",
+  "example_en": "He writhes on the bed in severe pain.",
+  "no": "8054",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08054",
+  "section": "ま行",
+  "section_index": 808,
+  "section_total": 903,
+  "global_index": 808,
+  "global_total": 903,
+  "global_counter": "も · 0808 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれははげしいいたみでゆかにもだえる。",
+  "display_word": "悶える",
+  "voice_word": "もだえる。",
+  "voice_example": "彼は激しい痛みで床に悶える。"
+ },
+ {
+  "excel_row": 8056,
+  "word": "擡げる",
+  "reading": "もたげる",
+  "pos": "他下一",
+  "meaning_zh": "拿起、举起；抬头、得势",
+  "meaning_en": "to raise (one's head)",
+  "example_ja": "彼は頭を擡げて前を見つめた。",
+  "example_zh": "他抬起头向前看。",
+  "example_en": "He raised his head and looked forward.",
+  "no": "8055",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1567780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08055",
+  "section": "ま行",
+  "section_index": 809,
+  "section_total": 903,
+  "global_index": 809,
+  "global_total": 903,
+  "global_counter": "も · 0809 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはあたまをもたげてまえをみつめた。",
+  "display_word": "擡げる",
+  "voice_word": "もたげる。",
+  "voice_example": "彼は頭を擡げて前を見つめた。"
+ },
+ {
+  "excel_row": 8057,
+  "word": "もたもた",
+  "reading": "もたもた",
+  "pos": "副，サ変",
+  "meaning_zh": "态度不明朗、行动缓慢、慢腾腾",
+  "meaning_en": "slowly; inefficiently; tardily; dawdling",
+  "example_ja": "もたもたしていると、電車に乗り遅れるよ。",
+  "example_zh": "再磨磨蹭蹭就赶不上电车了。",
+  "example_en": "If you keep dawdling, you will miss the train.",
+  "no": "8056",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-08056",
+  "section": "ま行",
+  "section_index": 810,
+  "section_total": 903,
+  "global_index": 810,
+  "global_total": 903,
+  "global_counter": "も · 0810 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もたもたしていると、でんしゃにのりおくれるよ。",
+  "display_word": "もたもた",
+  "voice_word": "もたもた。",
+  "voice_example": "もたもたしていると、電車に乗り遅れるよ。"
+ }
+]

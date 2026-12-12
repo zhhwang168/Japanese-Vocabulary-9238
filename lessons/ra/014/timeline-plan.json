@@ -1,0 +1,95 @@
+{
+ "duration": 61.56666666666666,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "論",
+   "start": 0,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0797916666666667,
+   "example_start": 1.9595833333333332,
+   "example_duration": 4.011541666666667
+  },
+  {
+   "id": "word02",
+   "word": "論外",
+   "start": 6.633333333333334,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.4182916666666667,
+   "example_start": 2.6365833333333337,
+   "example_duration": 3.1117916666666665
+  },
+  {
+   "id": "word03",
+   "word": "論議",
+   "start": 13.033333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2794166666666666,
+   "example_start": 2.3588333333333336,
+   "example_duration": 1.0365833333333334
+  },
+  {
+   "id": "word04",
+   "word": "論語",
+   "start": 18.533333333333335,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.1636666666666666,
+   "example_start": 2.1273333333333335,
+   "example_duration": 3.1081666666666665
+  },
+  {
+   "id": "word05",
+   "word": "論じる",
+   "start": 24.433333333333337,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.2494583333333333,
+   "example_start": 2.2989166666666665,
+   "example_duration": 4.549791666666667
+  },
+  {
+   "id": "word06",
+   "word": "論説",
+   "start": 31.933333333333337,
+   "duration": 7.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5165,
+   "example_start": 2.833,
+   "example_duration": 4.029166666666667
+  },
+  {
+   "id": "word07",
+   "word": "論争",
+   "start": 39.46666666666667,
+   "duration": 7.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5227083333333333,
+   "example_start": 2.8454166666666665,
+   "example_duration": 4.053375
+  },
+  {
+   "id": "word08",
+   "word": "論文",
+   "start": 47.03333333333333,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.590083333333333
+  },
+  {
+   "id": "word09",
+   "word": "論理",
+   "start": 54.3,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.237,
+   "example_start": 2.274,
+   "example_duration": 4.3129583333333334
+  }
+ ]
+}

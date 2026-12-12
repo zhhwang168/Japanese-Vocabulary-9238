@@ -1,0 +1,305 @@
+{
+ "duration": 190.03333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "解釈",
+   "start": 0,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4675416666666667,
+   "example_start": 2.7350833333333333,
+   "example_duration": 3.070708333333333
+  },
+  {
+   "id": "word02",
+   "word": "回収",
+   "start": 6.466666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4037916666666665,
+   "example_start": 2.6075833333333334,
+   "example_duration": 1.38275
+  },
+  {
+   "id": "word03",
+   "word": "外出",
+   "start": 11.966666666666667,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4349166666666666,
+   "example_start": 2.6698333333333335,
+   "example_duration": 3.821375
+  },
+  {
+   "id": "word04",
+   "word": "解消",
+   "start": 19.133333333333333,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.3245833333333332,
+   "example_start": 2.4491666666666667,
+   "example_duration": 3.77525
+  },
+  {
+   "id": "word05",
+   "word": "会場",
+   "start": 26.03333333333333,
+   "duration": 7.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5585,
+   "example_start": 2.9170000000000003,
+   "example_duration": 4.297958333333334
+  },
+  {
+   "id": "word06",
+   "word": "外食",
+   "start": 33.9,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.402,
+   "example_start": 2.604,
+   "example_duration": 3.840291666666667
+  },
+  {
+   "id": "word07",
+   "word": "外人",
+   "start": 41.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3445,
+   "example_start": 2.4890000000000003,
+   "example_duration": 1.512125
+  },
+  {
+   "id": "word08",
+   "word": "回数",
+   "start": 46.5,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.59,
+   "example_start": 2.98,
+   "example_duration": 3.250208333333333
+  },
+  {
+   "id": "word09",
+   "word": "快晴",
+   "start": 53.4,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.3577916666666667,
+   "example_start": 2.5155833333333333,
+   "example_duration": 3.90475
+  },
+  {
+   "id": "word10",
+   "word": "改正",
+   "start": 60.5,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.3577916666666667,
+   "example_start": 2.5155833333333333,
+   "example_duration": 2.5082916666666666
+  },
+  {
+   "id": "word11",
+   "word": "解説",
+   "start": 66.2,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.294625
+  },
+  {
+   "id": "word12",
+   "word": "開設",
+   "start": 72.33333333333334,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.77225
+  },
+  {
+   "id": "word13",
+   "word": "改善",
+   "start": 78.96666666666668,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.45425,
+   "example_start": 2.7085000000000004,
+   "example_duration": 3.43525
+  },
+  {
+   "id": "word14",
+   "word": "階層",
+   "start": 85.76666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5141666666666667,
+   "example_start": 2.8283333333333336,
+   "example_duration": 1.4015
+  },
+  {
+   "id": "word15",
+   "word": "改造",
+   "start": 91.26666666666668,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3171666666666666,
+   "example_start": 2.4343333333333335,
+   "example_duration": 2.761
+  },
+  {
+   "id": "word16",
+   "word": "解体",
+   "start": 97.13333333333334,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2839583333333333,
+   "example_start": 2.367916666666667,
+   "example_duration": 3.305458333333333
+  },
+  {
+   "id": "word17",
+   "word": "開拓",
+   "start": 103.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4184583333333334,
+   "example_start": 2.6369166666666666,
+   "example_duration": 1.3745416666666668
+  },
+  {
+   "id": "word18",
+   "word": "階段",
+   "start": 108.96666666666667,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2586249999999999,
+   "example_start": 2.31725,
+   "example_duration": 3.68925
+  },
+  {
+   "id": "word19",
+   "word": "会談",
+   "start": 115.63333333333334,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2586249999999999,
+   "example_start": 2.31725,
+   "example_duration": 4.156166666666667
+  },
+  {
+   "id": "word20",
+   "word": "改築",
+   "start": 122.76666666666668,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.2625416666666667,
+   "example_start": 2.325083333333333,
+   "example_duration": 2.8038333333333334
+  },
+  {
+   "id": "word21",
+   "word": "懐中",
+   "start": 128.5666666666667,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3872916666666666,
+   "example_start": 2.5745833333333334,
+   "example_duration": 3.728666666666667
+  },
+  {
+   "id": "word22",
+   "word": "快調",
+   "start": 135.53333333333336,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3579166666666667,
+   "example_start": 2.5158333333333336,
+   "example_duration": 3.0458333333333334
+  },
+  {
+   "id": "word23",
+   "word": "開通",
+   "start": 141.76666666666668,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3285416666666667,
+   "example_start": 2.4570833333333337,
+   "example_duration": 2.532958333333333
+  },
+  {
+   "id": "word24",
+   "word": "改定",
+   "start": 147.43333333333334,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.0640833333333335
+  },
+  {
+   "id": "word25",
+   "word": "外敵",
+   "start": 153.33333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3174583333333334,
+   "example_start": 2.4349166666666666,
+   "example_duration": 2.3760833333333333
+  },
+  {
+   "id": "word26",
+   "word": "回転",
+   "start": 158.83333333333334,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4578333333333333,
+   "example_start": 2.715666666666667,
+   "example_duration": 3.3547083333333334
+  },
+  {
+   "id": "word27",
+   "word": "解答",
+   "start": 165.56666666666666,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.3191666666666666,
+   "example_start": 2.4383333333333335,
+   "example_duration": 3.9855
+  },
+  {
+   "id": "word28",
+   "word": "回答",
+   "start": 172.66666666666666,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3191666666666666,
+   "example_start": 2.4383333333333335,
+   "example_duration": 3.266
+  },
+  {
+   "id": "word29",
+   "word": "該当",
+   "start": 179.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3447083333333334,
+   "example_start": 2.4894166666666666,
+   "example_duration": 1.5565416666666667
+  },
+  {
+   "id": "word30",
+   "word": "介入",
+   "start": 184.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.340125,
+   "example_start": 2.4802500000000003,
+   "example_duration": 1.6667083333333332
+  }
+ ]
+}

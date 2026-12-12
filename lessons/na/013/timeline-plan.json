@@ -1,0 +1,305 @@
+{
+ "duration": 175.83333333333334,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "認定",
+   "start": 0,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.391375,
+   "example_start": 2.5827500000000003,
+   "example_duration": 2.4845
+  },
+  {
+   "id": "word02",
+   "word": "大蒜",
+   "start": 5.733333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3107083333333334,
+   "example_start": 2.421416666666667,
+   "example_duration": 2.2560416666666665
+  },
+  {
+   "id": "word03",
+   "word": "人夫",
+   "start": 11.233333333333334,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3267083333333334,
+   "example_start": 2.453416666666667,
+   "example_duration": 2.5209166666666665
+  },
+  {
+   "id": "word04",
+   "word": "妊婦",
+   "start": 16.866666666666667,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3267083333333334,
+   "example_start": 2.453416666666667,
+   "example_duration": 2.82275
+  },
+  {
+   "id": "word05",
+   "word": "任務",
+   "start": 22.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2143333333333333,
+   "example_start": 2.228666666666667,
+   "example_duration": 1.4974583333333333
+  },
+  {
+   "id": "word06",
+   "word": "任命",
+   "start": 28.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3792916666666666,
+   "example_start": 2.5585833333333334,
+   "example_duration": 1.7917083333333332
+  },
+  {
+   "id": "word07",
+   "word": "任免",
+   "start": 33.8,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3287916666666666,
+   "example_start": 2.4575833333333335,
+   "example_duration": 2.899583333333333
+  },
+  {
+   "id": "word08",
+   "word": "任用",
+   "start": 39.83333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1979583333333332,
+   "example_start": 2.1959166666666667,
+   "example_duration": 2.5072083333333333
+  },
+  {
+   "id": "word09",
+   "word": "縫いぐるみ",
+   "start": 45.33333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.542375,
+   "example_start": 2.88475,
+   "example_duration": 2.548625
+  },
+  {
+   "id": "word10",
+   "word": "縫い物",
+   "start": 51.43333333333333,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3347083333333334,
+   "example_start": 2.469416666666667,
+   "example_duration": 3.4375
+  },
+  {
+   "id": "word11",
+   "word": "縫う",
+   "start": 58.0,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1,
+   "example_start": 2.0,
+   "example_duration": 3.105125
+  },
+  {
+   "id": "word12",
+   "word": "糠",
+   "start": 63.766666666666666,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.107,
+   "example_start": 2.0140000000000002,
+   "example_duration": 2.955
+  },
+  {
+   "id": "word13",
+   "word": "泥濘",
+   "start": 69.4,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3237083333333333,
+   "example_start": 2.447416666666667,
+   "example_duration": 3.5377083333333332
+  },
+  {
+   "id": "word14",
+   "word": "抜かす，吐かす",
+   "start": 76.06666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1674166666666665,
+   "example_start": 2.1348333333333334,
+   "example_duration": 2.6454583333333335
+  },
+  {
+   "id": "word15",
+   "word": "抜き",
+   "start": 81.56666666666668,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0872083333333333,
+   "example_start": 1.9744166666666665,
+   "example_duration": 3.2371666666666665
+  },
+  {
+   "id": "word16",
+   "word": "抜き出す",
+   "start": 87.43333333333334,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.3752916666666666,
+   "example_start": 2.5505833333333334,
+   "example_duration": 3.1670833333333333
+  },
+  {
+   "id": "word17",
+   "word": "抜き取る",
+   "start": 93.83333333333334,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3440833333333333,
+   "example_start": 2.488166666666667,
+   "example_duration": 2.3867083333333334
+  },
+  {
+   "id": "word18",
+   "word": "抜きん出る",
+   "start": 99.36666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4452083333333334,
+   "example_start": 2.690416666666667,
+   "example_duration": 1.4330833333333333
+  },
+  {
+   "id": "word19",
+   "word": "抜く",
+   "start": 104.86666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.0547083333333334,
+   "example_start": 1.9094166666666665,
+   "example_duration": 3.7116666666666664
+  },
+  {
+   "id": "word20",
+   "word": "脱ぐ",
+   "start": 111.16666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.0495833333333333,
+   "example_start": 1.8991666666666664,
+   "example_duration": 3.73825
+  },
+  {
+   "id": "word21",
+   "word": "拭う",
+   "start": 117.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.142875,
+   "example_start": 2.08575,
+   "example_duration": 2.35175
+  },
+  {
+   "id": "word22",
+   "word": "温もり",
+   "start": 122.96666666666667,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2771666666666666,
+   "example_start": 2.3543333333333334,
+   "example_duration": 3.1162083333333332
+  },
+  {
+   "id": "word23",
+   "word": "抜け殻",
+   "start": 129.1,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.327625,
+   "example_start": 2.45525,
+   "example_duration": 3.2074166666666666
+  },
+  {
+   "id": "word24",
+   "word": "抜け出す",
+   "start": 135.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3555,
+   "example_start": 2.511,
+   "example_duration": 1.3415833333333333
+  },
+  {
+   "id": "word25",
+   "word": "抜け出る",
+   "start": 140.93333333333334,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3586666666666667,
+   "example_start": 2.5173333333333336,
+   "example_duration": 3.139875
+  },
+  {
+   "id": "word26",
+   "word": "抜け目",
+   "start": 147.26666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2472916666666667,
+   "example_start": 2.294583333333333,
+   "example_duration": 1.3875416666666667
+  },
+  {
+   "id": "word27",
+   "word": "抜ける",
+   "start": 152.76666666666668,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2089583333333334,
+   "example_start": 2.2179166666666665,
+   "example_duration": 3.2760833333333332
+  },
+  {
+   "id": "word28",
+   "word": "脱げる",
+   "start": 158.93333333333334,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.1855833333333332,
+   "example_start": 2.1711666666666667,
+   "example_duration": 3.0561666666666665
+  },
+  {
+   "id": "word29",
+   "word": "主",
+   "start": 164.83333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1591666666666667,
+   "example_start": 2.118333333333333,
+   "example_duration": 0.9884583333333333
+  },
+  {
+   "id": "word30",
+   "word": "～主",
+   "start": 170.33333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1336666666666666,
+   "example_start": 2.0673333333333335,
+   "example_duration": 0.8637083333333333
+  }
+ ]
+}

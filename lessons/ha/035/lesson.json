@@ -1,0 +1,1598 @@
+[
+ {
+  "excel_row": 6441,
+  "word": "普請",
+  "reading": "ふしん",
+  "pos": "名，サ変",
+  "meaning_zh": "建筑、施工、修缮",
+  "meaning_en": "construction; building (e.g. a house); communal construction labor (in Zen Buddhism); building with the help of many people (e.g. a temple or shrine)",
+  "example_ja": "寺の普請には、村人たちも力を貸した。",
+  "example_zh": "村民们也出力参与了寺院的修建。",
+  "example_en": "The villagers also helped with the construction of the temple.",
+  "no": "6440",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1497150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06440",
+  "section": "は行",
+  "section_index": 1021,
+  "section_total": 1827,
+  "global_index": 1021,
+  "global_total": 1827,
+  "global_counter": "ふ · 1021 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てらのふしんには、むらびとたちもちからをかした。",
+  "display_word": "普請",
+  "voice_word": "ふしん。",
+  "voice_example": "寺の普請には、村人たちも力を貸した。"
+ },
+ {
+  "excel_row": 6442,
+  "word": "夫人",
+  "reading": "ふじん",
+  "pos": "名",
+  "meaning_zh": "（敬）夫人",
+  "meaning_en": "wife; Mrs; Madam; wife of a nobleman; consort (of the emperor) of the third rank (ritsuryō system)",
+  "example_ja": "招待客の中には市長とその夫人がいた。",
+  "example_zh": "招待客中有市长和他的夫人。",
+  "example_en": "Among the guests were the mayor and his wife.",
+  "no": "6441",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268119 (CM) & #146444 (wat)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06441",
+  "section": "は行",
+  "section_index": 1022,
+  "section_total": 1827,
+  "global_index": 1022,
+  "global_total": 1827,
+  "global_counter": "ふ · 1022 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しょうたいきゃくのなかにはしちょうとそのふじんがいた。",
+  "display_word": "夫人",
+  "voice_word": "ふじん。",
+  "voice_example": "招待客の中には市長とその夫人がいた。"
+ },
+ {
+  "excel_row": 6443,
+  "word": "婦人",
+  "reading": "ふじん",
+  "pos": "名",
+  "meaning_zh": "妇女、女子",
+  "meaning_en": "woman; lady; adult female",
+  "example_ja": "「飲み物は無料ですか」「ご婦人に限ってです」",
+  "example_zh": "\"饮料免费吗？\" \"仅限女士。\"",
+  "example_en": "\"Are the drinks free?\" \"Only for ladies.\"",
+  "no": "6442",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #73763 (Zifre) & #236398 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06442",
+  "section": "は行",
+  "section_index": 1023,
+  "section_total": 1827,
+  "global_index": 1023,
+  "global_total": 1827,
+  "global_counter": "ふ · 1023 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "「のみものはむりょうですか」「ごふじんにかぎってです」",
+  "display_word": "婦人",
+  "voice_word": "ふじん。",
+  "voice_example": "「飲み物は無料ですか」「ご婦人に限ってです」"
+ },
+ {
+  "excel_row": 6444,
+  "word": "付随，附随",
+  "reading": "ふずい",
+  "pos": "名，サ変",
+  "meaning_zh": "附带、随着",
+  "meaning_en": "being incident to; being accompanied by; being collateral with; being attached to",
+  "example_ja": "この仕事には多くの責任が付随する。",
+  "example_zh": "这项工作伴随着许多责任。",
+  "example_en": "This job comes with many responsibilities.",
+  "no": "6443",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06443",
+  "section": "は行",
+  "section_index": 1024,
+  "section_total": 1827,
+  "global_index": 1024,
+  "global_total": 1827,
+  "global_counter": "ふ · 1024 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このしごとにはおおくのせきにんがふずいする。",
+  "display_word": "付随",
+  "voice_word": "ふずい。",
+  "voice_example": "この仕事には多くの責任が付随する。"
+ },
+ {
+  "excel_row": 6445,
+  "word": "不随",
+  "reading": "ふずい",
+  "pos": "名，サ変",
+  "meaning_zh": "不遂、不自由",
+  "meaning_en": "paralysis; palsy",
+  "example_ja": "彼は事故で手足の不随を訴えた。",
+  "example_zh": "他因事故诉说了手脚的不遂。",
+  "example_en": "He complained of paralysis in his limbs due to an accident.",
+  "no": "6444",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1493250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06444",
+  "section": "は行",
+  "section_index": 1025,
+  "section_total": 1827,
+  "global_index": 1025,
+  "global_total": 1827,
+  "global_counter": "ふ · 1025 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはじこでてあしのふずいをうったえた。",
+  "display_word": "不随",
+  "voice_word": "ふずい。",
+  "voice_example": "彼は事故で手足の不随を訴えた。"
+ },
+ {
+  "excel_row": 6446,
+  "word": "負数",
+  "reading": "ふすう",
+  "pos": "名",
+  "meaning_zh": "负数",
+  "meaning_en": "negative number",
+  "example_ja": "銀行口座の残高は負数だった。",
+  "example_zh": "银行账户的余额是负数。",
+  "example_en": "The bank account balance was a negative number.",
+  "no": "6445",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1625050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06445",
+  "section": "は行",
+  "section_index": 1026,
+  "section_total": 1827,
+  "global_index": 1026,
+  "global_total": 1827,
+  "global_counter": "ふ · 1026 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぎんこうこうざのざんだかはふすうだった。",
+  "display_word": "負数",
+  "voice_word": "ふすう。",
+  "voice_example": "銀行口座の残高は負数だった。"
+ },
+ {
+  "excel_row": 6447,
+  "word": "部数",
+  "reading": "ぶすう",
+  "pos": "名",
+  "meaning_zh": "（出版物的）部数、册数",
+  "meaning_en": "number of copies; circulation",
+  "example_ja": "５部はあるがその２倍の部数欲しい。",
+  "example_zh": "我有五本，但想要两倍的数量。",
+  "example_en": "I have five copies, but I need twice as many.",
+  "no": "6446",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #72480 (CK) & #235102 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1499410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06446",
+  "section": "は行",
+  "section_index": 1027,
+  "section_total": 1827,
+  "global_index": 1027,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1027 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "５ぶはあるがその２ばいのぶすうほしい。",
+  "display_word": "部数",
+  "voice_word": "ぶすう。",
+  "voice_example": "５部はあるがその２倍の部数欲しい。"
+ },
+ {
+  "excel_row": 6448,
+  "word": "襖",
+  "reading": "ふすま",
+  "pos": "名",
+  "meaning_zh": "隔扇、拉门",
+  "meaning_en": "fusuma; Japanese sliding screen",
+  "example_ja": "襖の向こう側から音が聞こえた。",
+  "example_zh": "从隔扇那边传来了声音。",
+  "example_en": "A sound was heard from behind the fusuma.",
+  "no": "6447",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1181720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06447",
+  "section": "は行",
+  "section_index": 1028,
+  "section_total": 1827,
+  "global_index": 1028,
+  "global_total": 1827,
+  "global_counter": "ふ · 1028 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふすまのむこうがわからおとがきこえた。",
+  "display_word": "襖",
+  "voice_word": "ふすま。",
+  "voice_example": "襖の向こう側から音が聞こえた。"
+ },
+ {
+  "excel_row": 6449,
+  "word": "付する，附する",
+  "reading": "ふする",
+  "pos": "サ変",
+  "meaning_zh": "附加；提交、交给",
+  "meaning_en": "to affix; to append; to attach; to entrust; to refer; to handle (as such); to follow (the leader)",
+  "example_ja": "書類を提出する前に署名を付する。",
+  "example_zh": "提交文件前需附加签名。",
+  "example_en": "Affix a signature before submitting the documents.",
+  "no": "6448",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1495570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06448",
+  "section": "は行",
+  "section_index": 1029,
+  "section_total": 1827,
+  "global_index": 1029,
+  "global_total": 1827,
+  "global_counter": "ふ · 1029 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しょるいをていしゅつするまえにしょめいをふする。",
+  "display_word": "付する",
+  "voice_word": "ふする。",
+  "voice_example": "書類を提出する前に署名を付する。"
+ },
+ {
+  "excel_row": 6450,
+  "word": "布施",
+  "reading": "ふせ",
+  "pos": "名",
+  "meaning_zh": "布施、施舍",
+  "meaning_en": "alms-giving; charity; offerings (usu. money) to a priest (for reading sutras, etc.)",
+  "example_ja": "寺院で仏像に金を布施した。",
+  "example_zh": "在寺庙向佛像布施了金钱。",
+  "example_en": "He gave alms to the Buddha statue at the temple.",
+  "no": "6449",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06449",
+  "section": "は行",
+  "section_index": 1030,
+  "section_total": 1827,
+  "global_index": 1030,
+  "global_total": 1827,
+  "global_counter": "ふ · 1030 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じいんでぶつぞうにかねをふせした。",
+  "display_word": "布施",
+  "voice_word": "ふせ。",
+  "voice_example": "寺院で仏像に金を布施した。"
+ },
+ {
+  "excel_row": 6451,
+  "word": "不正",
+  "reading": "ふせい",
+  "pos": "名，形動",
+  "meaning_zh": "不正、不正派、坏行为",
+  "meaning_en": "injustice; unfairness; wrongdoing; iniquity; impropriety; irregularity; dishonesty; illegality; fraud",
+  "example_ja": "その取引は明らかに不正だった。",
+  "example_zh": "那笔交易明显是不正当的。",
+  "example_en": "That transaction was clearly unjust.",
+  "no": "6450",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1493370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06450",
+  "section": "は行",
+  "section_index": 1031,
+  "section_total": 1827,
+  "global_index": 1031,
+  "global_total": 1827,
+  "global_counter": "ふ · 1031 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのとりひきはあきらかにふせいだった。",
+  "display_word": "不正",
+  "voice_word": "ふせい。",
+  "voice_example": "その取引は明らかに不正だった。"
+ },
+ {
+  "excel_row": 6452,
+  "word": "風情",
+  "reading": "ふぜい",
+  "pos": "名，接尾",
+  "meaning_zh": "情趣、风趣；款待；样子；（表示轻视或自谦）……之类、……的样子",
+  "meaning_en": "taste; elegance; charm; appearance; air",
+  "example_ja": "この店の風情が気に入らない。",
+  "example_zh": "这家店的风格我不喜欢。",
+  "example_en": "I don't like the charm of this shop.",
+  "no": "6451",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1499900",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06451",
+  "section": "は行",
+  "section_index": 1032,
+  "section_total": 1827,
+  "global_index": 1032,
+  "global_total": 1827,
+  "global_counter": "ふ · 1032 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このみせのふぜいがきにはいらない。",
+  "display_word": "風情",
+  "voice_word": "ふぜい。",
+  "voice_example": "この店の風情が気に入らない。"
+ },
+ {
+  "excel_row": 6453,
+  "word": "無勢",
+  "reading": "ぶぜい",
+  "pos": "名，形動",
+  "meaning_zh": "人少、力量单薄",
+  "meaning_en": "numerical inferiority; being outnumbered",
+  "example_ja": "敵に無勢だと戦うのは危険だ。",
+  "example_zh": "敌少力薄地作战很危险。",
+  "example_en": "It is dangerous to fight when outnumbered.",
+  "no": "6452",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1673270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06452",
+  "section": "は行",
+  "section_index": 1033,
+  "section_total": 1827,
+  "global_index": 1033,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1033 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てきにぶぜいだとたたかうのはきけんだ。",
+  "display_word": "無勢",
+  "voice_word": "ぶぜい。",
+  "voice_example": "敵に無勢だと戦うのは危険だ。"
+ },
+ {
+  "excel_row": 6454,
+  "word": "布石",
+  "reading": "ふせき",
+  "pos": "名",
+  "meaning_zh": "（围棋）布局；（喻）准备（的手段）、布置、部署",
+  "meaning_en": "strategic arrangement of go stones at the beginning of a game; opening moves; preparations; preparatory steps; arrangements; (laying the) groundwork (for)",
+  "example_ja": "彼は囲碁の布石を研究している。",
+  "example_zh": "他在研究围棋的布局。",
+  "example_en": "He is studying opening strategies in Go.",
+  "no": "6453",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06453",
+  "section": "は行",
+  "section_index": 1034,
+  "section_total": 1827,
+  "global_index": 1034,
+  "global_total": 1827,
+  "global_counter": "ふ · 1034 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはいごのふせきをけんきゅうしている。",
+  "display_word": "布石",
+  "voice_word": "ふせき。",
+  "voice_example": "彼は囲碁の布石を研究している。"
+ },
+ {
+  "excel_row": 6455,
+  "word": "防ぐ",
+  "reading": "ふせぐ",
+  "pos": "他五",
+  "meaning_zh": "防御、防止、预防",
+  "meaning_en": "to defend against; to protect against; to prevent; to avert; to avoid",
+  "example_ja": "彼女はそのうわさが広がるのを防ごうと努力した。",
+  "example_zh": "她努力防止那个谣言扩散。",
+  "example_en": "She tried to prevent the rumor from spreading.",
+  "no": "6454",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #311086 (CK) & #92623 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1520190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06454",
+  "section": "は行",
+  "section_index": 1035,
+  "section_total": 1827,
+  "global_index": 1035,
+  "global_total": 1827,
+  "global_counter": "ふ · 1035 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはそのうわさがひろがるのをふせごうとどりょくした。",
+  "display_word": "防ぐ",
+  "voice_word": "ふせぐ。",
+  "voice_example": "彼女はそのうわさが広がるのを防ごうと努力した。"
+ },
+ {
+  "excel_row": 6456,
+  "word": "敷設",
+  "reading": "ふせつ",
+  "pos": "名，サ変",
+  "meaning_zh": "架设、铺设",
+  "meaning_en": "laying (a railroad, pipes, naval mines, etc.); construction",
+  "example_ja": "地下鉄の敷設工事が始まった。",
+  "example_zh": "地铁铺设工程开始了。",
+  "example_en": "Construction of the subway line has begun.",
+  "no": "6455",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1497050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06455",
+  "section": "は行",
+  "section_index": 1036,
+  "section_total": 1827,
+  "global_index": 1036,
+  "global_total": 1827,
+  "global_counter": "ふ · 1036 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ちかてつのふせつこうじがはじまった。",
+  "display_word": "敷設",
+  "voice_word": "ふせつ。",
+  "voice_example": "地下鉄の敷設工事が始まった。"
+ },
+ {
+  "excel_row": 6457,
+  "word": "不摂生",
+  "reading": "ふせっせい",
+  "pos": "名，形動",
+  "meaning_zh": "不注意健康、没有节制",
+  "meaning_en": "neglect of one's health; unhealthy living; intemperance",
+  "example_ja": "不摂生で健康を損なう。",
+  "example_zh": "因生活不节制而损害健康。",
+  "example_en": "Damaging one's health due to an unhealthy lifestyle.",
+  "no": "6456",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1493550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2676"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6457,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06456",
+  "section": "は行",
+  "section_index": 1037,
+  "section_total": 1827,
+  "global_index": 1037,
+  "global_total": 1827,
+  "global_counter": "ふ · 1037 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2676"
+  ],
+  "pdf_numbers": [
+   2676
+  ],
+  "pdf_pages": [
+   256
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2676"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふせっせいでけんこうをそこなう。",
+  "display_word": "不摂生",
+  "voice_word": "ふせっせい。",
+  "voice_example": "不摂生で健康を損なう。"
+ },
+ {
+  "excel_row": 6458,
+  "word": "臥せる",
+  "reading": "ふせる",
+  "pos": "自五",
+  "meaning_zh": "躺、卧、卧床",
+  "meaning_en": "to lie down (and sleep); to go to bed (with an illness)",
+  "example_ja": "彼は病気でベッドに臥せた。",
+  "example_zh": "他因病卧床。",
+  "example_en": "He lay in bed due to illness.",
+  "no": "6457",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1197670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06457",
+  "section": "は行",
+  "section_index": 1038,
+  "section_total": 1827,
+  "global_index": 1038,
+  "global_total": 1827,
+  "global_counter": "ふ · 1038 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはびょうきでべっどにふせた。",
+  "display_word": "臥せる",
+  "voice_word": "ふせる。",
+  "voice_example": "彼は病気でベッドに臥せた。"
+ },
+ {
+  "excel_row": 6459,
+  "word": "伏せる",
+  "reading": "ふせる",
+  "pos": "他下一",
+  "meaning_zh": "翻（过来）、扣（过来）；向下、伏下；隐藏、埋伏、不张扬",
+  "meaning_en": "to lie down (and sleep); to go to bed (with an illness)",
+  "example_ja": "カードを伏せる。",
+  "example_zh": "把牌扣过来。",
+  "example_en": "Turn the card face down.",
+  "no": "6458",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1197670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2677"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6459,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06458",
+  "section": "は行",
+  "section_index": 1039,
+  "section_total": 1827,
+  "global_index": 1039,
+  "global_total": 1827,
+  "global_counter": "ふ · 1039 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2677"
+  ],
+  "pdf_numbers": [
+   2677
+  ],
+  "pdf_pages": [
+   256
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2677"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かーどをふせる。",
+  "display_word": "伏せる",
+  "voice_word": "ふせる。",
+  "voice_example": "カードを伏せる。"
+ },
+ {
+  "excel_row": 6460,
+  "word": "武装",
+  "reading": "ぶそう",
+  "pos": "名，サ変",
+  "meaning_zh": "武装",
+  "meaning_en": "arms; armament; taking up arms; arming oneself",
+  "example_ja": "武装勢力",
+  "example_zh": "武装组织",
+  "example_en": "Armed forces",
+  "no": "6459",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1498740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2678"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6460,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06459",
+  "section": "は行",
+  "section_index": 1040,
+  "section_total": 1827,
+  "global_index": 1040,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1040 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2678"
+  ],
+  "pdf_numbers": [
+   2678
+  ],
+  "pdf_pages": [
+   256
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2678"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぶそうせいりょく",
+  "display_word": "武装",
+  "voice_word": "ぶそう。",
+  "voice_example": "武装勢力"
+ },
+ {
+  "excel_row": 6461,
+  "word": "不相応",
+  "reading": "ふそうおう",
+  "pos": "名，形動",
+  "meaning_zh": "不相称、不合适",
+  "meaning_en": "unsuited; inappropriate; improper; undeserved",
+  "example_ja": "その行為は不相応だ。",
+  "example_zh": "那行为不相称。",
+  "example_en": "That act is inappropriate.",
+  "no": "6460",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1493640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06460",
+  "section": "は行",
+  "section_index": 1041,
+  "section_total": 1827,
+  "global_index": 1041,
+  "global_total": 1827,
+  "global_counter": "ふ · 1041 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのこういはふそうおうだ。",
+  "display_word": "不相応",
+  "voice_word": "ふそうおう。",
+  "voice_example": "その行為は不相応だ。"
+ },
+ {
+  "excel_row": 6462,
+  "word": "不足",
+  "reading": "ふそく",
+  "pos": "名，形動",
+  "meaning_zh": "不足、缺少；不满意",
+  "meaning_en": "insufficiency; deficiency; shortage; lack; scarcity; deficit; dissatisfaction; discontent; complaint",
+  "example_ja": "大都会に住んでいる人は運動不足になりがちだ。",
+  "example_zh": "住在大都市的人容易缺乏运动。",
+  "example_en": "People living in a big city tend to lack exercise.",
+  "no": "6461",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #275853 (CM) & #137383 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1493700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06461",
+  "section": "は行",
+  "section_index": 1042,
+  "section_total": 1827,
+  "global_index": 1042,
+  "global_total": 1827,
+  "global_counter": "ふ · 1042 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "だいとかいにすんでいるひとはうんどうふそくになりがちだ。",
+  "display_word": "不足",
+  "voice_word": "ふそく。",
+  "voice_example": "大都会に住んでいる人は運動不足になりがちだ。"
+ },
+ {
+  "excel_row": 6463,
+  "word": "付則，附則",
+  "reading": "ふそく",
+  "pos": "名",
+  "meaning_zh": "附则",
+  "meaning_en": "additional rules; by-laws; supplementary provisions; additional clauses",
+  "example_ja": "法律の付則を熟読した。",
+  "example_zh": "熟读法律附则。",
+  "example_en": "He read the supplementary provisions carefully.",
+  "no": "6462",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06462",
+  "section": "は行",
+  "section_index": 1043,
+  "section_total": 1827,
+  "global_index": 1043,
+  "global_total": 1827,
+  "global_counter": "ふ · 1043 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ほうりつのふそくをじゅくどくした。",
+  "display_word": "付則",
+  "voice_word": "ふそく。",
+  "voice_example": "法律の付則を熟読した。"
+ },
+ {
+  "excel_row": 6464,
+  "word": "付属，附属",
+  "reading": "ふぞく",
+  "pos": "名，サ変",
+  "meaning_zh": "附属",
+  "meaning_en": "being attached (to); being affiliated (to); belonging (to); going with",
+  "example_ja": "この機器は付属品が多い。",
+  "example_zh": "此设备附属品多。",
+  "example_en": "This device has many accessories.",
+  "no": "6463",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06463",
+  "section": "は行",
+  "section_index": 1044,
+  "section_total": 1827,
+  "global_index": 1044,
+  "global_total": 1827,
+  "global_counter": "ふ · 1044 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このききはふぞくひんがおおい。",
+  "display_word": "付属",
+  "voice_word": "ふぞく。",
+  "voice_example": "この機器は付属品が多い。"
+ },
+ {
+  "excel_row": 6465,
+  "word": "蓋",
+  "reading": "ふた",
+  "pos": "名",
+  "meaning_zh": "盖子、揭晓",
+  "meaning_en": "cover; lid; cap",
+  "example_ja": "１００円玉じゃなくて、ボトルの蓋だったよ。",
+  "example_zh": "不是 100 日元硬币，而是瓶盖。",
+  "example_en": "It wasn't a 100 yen coin, it was a bottle cap.",
+  "no": "6464",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #327978 (CK) & #9444460 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1204540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06464",
+  "section": "は行",
+  "section_index": 1045,
+  "section_total": 1827,
+  "global_index": 1045,
+  "global_total": 1827,
+  "global_counter": "ふ · 1045 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "１００えんたまじゃなくて、ぼとるのふただったよ。",
+  "display_word": "蓋",
+  "voice_word": "ふた。",
+  "voice_example": "１００円玉じゃなくて、ボトルの蓋だったよ。"
+ },
+ {
+  "excel_row": 6466,
+  "word": "札",
+  "reading": "ふだ",
+  "pos": "名",
+  "meaning_zh": "牌子、条子；告示牌",
+  "meaning_en": "ticket; token; check; receipt; label; tag; sign; card; plate",
+  "example_ja": "ある朝僕が目覚めると、財布の中のお札が全部二千円札に変わっていた。",
+  "example_zh": "有一天早上我醒来，发现钱包里的纸币全都变成了两千日元面额的钞票。",
+  "example_en": "I woke up one morning to find that all the bills in my wallet had turned into two-thousand yen bills.",
+  "no": "6465",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2458441 (CM) & #2271259 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1298970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06465",
+  "section": "は行",
+  "section_index": 1046,
+  "section_total": 1827,
+  "global_index": 1046,
+  "global_total": 1827,
+  "global_counter": "ふ · 1046 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あるあさぼくがめざめると、さいふのなかのおふだがぜんぶにせんえんさつにかわっていた。",
+  "display_word": "札",
+  "voice_word": "ふだ。",
+  "voice_example": "ある朝僕が目覚めると、財布の中のお札が全部二千円札に変わっていた。"
+ },
+ {
+  "excel_row": 6467,
+  "word": "豚",
+  "reading": "ぶた",
+  "pos": "名",
+  "meaning_zh": "猪",
+  "meaning_en": "pig (Sus scrofa domesticus); pork",
+  "example_ja": "豚インフルエンザのことが気に掛かるんですか？",
+  "example_zh": "您是在担心猪流感吗？",
+  "example_en": "Are you concerned about swine flu?",
+  "no": "6466",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7131628 (CM) & #8758035 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1457390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06466",
+  "section": "は行",
+  "section_index": 1047,
+  "section_total": 1827,
+  "global_index": 1047,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1047 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぶたいんふるえんざのことがきにかかるんですか？",
+  "display_word": "豚",
+  "voice_word": "ぶた。",
+  "voice_example": "豚インフルエンザのことが気に掛かるんですか？"
+ },
+ {
+  "excel_row": 6468,
+  "word": "付帯，附帯",
+  "reading": "ふたい",
+  "pos": "名，サ変",
+  "meaning_zh": "附带",
+  "meaning_en": "incidental; ancillary; accessory; secondary; collateral",
+  "example_ja": "主契約の付帯条件がある。",
+  "example_zh": "主合同有附带条件。",
+  "example_en": "There are ancillary conditions in the main contract.",
+  "no": "6467",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06467",
+  "section": "は行",
+  "section_index": 1048,
+  "section_total": 1827,
+  "global_index": 1048,
+  "global_total": 1827,
+  "global_counter": "ふ · 1048 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しゅけいやくのふたいじょうけんがある。",
+  "display_word": "付帯",
+  "voice_word": "ふたい。",
+  "voice_example": "主契約の付帯条件がある。"
+ },
+ {
+  "excel_row": 6469,
+  "word": "舞台",
+  "reading": "ぶたい",
+  "pos": "名",
+  "meaning_zh": "舞台；活动的场所、舞台",
+  "meaning_en": "stage (of a theatre, concert hall, etc.); stage performance; stage production; theatrical production; play; show; setting (of a story); scene",
+  "example_ja": "彼女が初舞台を踏んだのは1969年であった。",
+  "example_zh": "她初次登台是在1969年。",
+  "example_en": "Her first appearance on the stage was in 1969.",
+  "no": "6468",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #308363 (CM) & #95343 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1499150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06468",
+  "section": "は行",
+  "section_index": 1049,
+  "section_total": 1827,
+  "global_index": 1049,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1049 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょがはつぶたいをふんだのは1969ねんであった。",
+  "display_word": "舞台",
+  "voice_word": "ぶたい。",
+  "voice_example": "彼女が初舞台を踏んだのは1969年であった。"
+ },
+ {
+  "excel_row": 6470,
+  "word": "部隊",
+  "reading": "ぶたい",
+  "pos": "名",
+  "meaning_zh": "部队；队伍",
+  "meaning_en": "force; unit; corps; squad; troops; party",
+  "example_ja": "それは五千人の兵員を擁する大部隊なのです。",
+  "example_zh": "那是一个拥有五千名士兵的大部队。",
+  "example_en": "That is a large force with 5,000 soldiers.",
+  "no": "6469",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #327118 (CM) & #76603 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1499430",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06469",
+  "section": "は行",
+  "section_index": 1050,
+  "section_total": 1827,
+  "global_index": 1050,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1050 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "それはごせんにんのへいいんをようするだいぶたいなのです。",
+  "display_word": "部隊",
+  "voice_word": "ぶたい。",
+  "voice_example": "それは五千人の兵員を擁する大部隊なのです。"
+ }
+]

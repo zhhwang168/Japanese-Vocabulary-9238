@@ -1,0 +1,305 @@
+{
+ "duration": 181.53333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "臍",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0759166666666666,
+   "example_start": 1.9518333333333335,
+   "example_duration": 2.5917916666666665
+  },
+  {
+   "id": "word02",
+   "word": "細い",
+   "start": 5.5,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.187375,
+   "example_start": 2.17475,
+   "example_duration": 3.1782916666666665
+  },
+  {
+   "id": "word03",
+   "word": "舗装",
+   "start": 11.533333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3235416666666666,
+   "example_start": 2.4470833333333335,
+   "example_duration": 2.0767083333333334
+  },
+  {
+   "id": "word04",
+   "word": "補足",
+   "start": 17.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.253375,
+   "example_start": 2.30675,
+   "example_duration": 1.4655416666666667
+  },
+  {
+   "id": "word05",
+   "word": "ぼそぼそ",
+   "start": 22.53333333333333,
+   "duration": 7.8,
+   "word_first": 0.3,
+   "word_second": 1.3367083333333334,
+   "example_start": 2.4734166666666666,
+   "example_duration": 4.662583333333333
+  },
+  {
+   "id": "word06",
+   "word": "細目",
+   "start": 30.333333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2567083333333333,
+   "example_start": 2.313416666666667,
+   "example_duration": 2.2903333333333333
+  },
+  {
+   "id": "word07",
+   "word": "細める",
+   "start": 35.83333333333333,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.333375,
+   "example_start": 2.46675,
+   "example_duration": 2.422083333333333
+  },
+  {
+   "id": "word08",
+   "word": "保存",
+   "start": 41.39999999999999,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2115,
+   "example_start": 2.223,
+   "example_duration": 3.7133333333333334
+  },
+  {
+   "id": "word09",
+   "word": "菩提",
+   "start": 47.99999999999999,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2182083333333333,
+   "example_start": 2.2364166666666665,
+   "example_duration": 2.66875
+  },
+  {
+   "id": "word10",
+   "word": "絆される",
+   "start": 53.56666666666666,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3545416666666668,
+   "example_start": 2.5090833333333333,
+   "example_duration": 3.5517916666666665
+  },
+  {
+   "id": "word11",
+   "word": "牡丹餅",
+   "start": 60.3,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3896249999999999,
+   "example_start": 2.57925,
+   "example_duration": 2.4794583333333335
+  },
+  {
+   "id": "word12",
+   "word": "蛍",
+   "start": 66.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1758333333333333,
+   "example_start": 2.151666666666667,
+   "example_duration": 1.8298333333333334
+  },
+  {
+   "id": "word13",
+   "word": "牡丹",
+   "start": 71.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.2100416666666667
+  },
+  {
+   "id": "word14",
+   "word": "墓地",
+   "start": 77.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0705416666666667,
+   "example_start": 1.9410833333333333,
+   "example_duration": 1.1003333333333334
+  },
+  {
+   "id": "word15",
+   "word": "歩調",
+   "start": 82.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2646249999999999,
+   "example_start": 2.32925,
+   "example_duration": 1.3314166666666667
+  },
+  {
+   "id": "word16",
+   "word": "補聴器",
+   "start": 88.03333333333333,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4030833333333332,
+   "example_start": 2.6061666666666667,
+   "example_duration": 2.396875
+  },
+  {
+   "id": "word17",
+   "word": "発起",
+   "start": 93.7,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2389583333333334,
+   "example_start": 2.2779166666666666,
+   "example_duration": 3.4749166666666667
+  },
+  {
+   "id": "word18",
+   "word": "北極",
+   "start": 100.13333333333334,
+   "duration": 7.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 4.43125
+  },
+  {
+   "id": "word19",
+   "word": "没後",
+   "start": 107.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2784166666666668,
+   "example_start": 2.356833333333334,
+   "example_duration": 2.4760833333333334
+  },
+  {
+   "id": "word20",
+   "word": "発作",
+   "start": 113.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2125416666666666,
+   "example_start": 2.2250833333333335,
+   "example_duration": 1.7930416666666666
+  },
+  {
+   "id": "word21",
+   "word": "没収",
+   "start": 118.9,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.261625,
+   "example_start": 2.32325,
+   "example_duration": 3.343
+  },
+  {
+   "id": "word22",
+   "word": "発心",
+   "start": 125.23333333333333,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2705833333333334,
+   "example_start": 2.3411666666666666,
+   "example_duration": 3.5501666666666667
+  },
+  {
+   "id": "word23",
+   "word": "欲する",
+   "start": 131.8,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2450416666666666,
+   "example_start": 2.2900833333333335,
+   "example_duration": 2.712083333333333
+  },
+  {
+   "id": "word24",
+   "word": "没する",
+   "start": 137.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4232083333333334,
+   "example_start": 2.6464166666666666,
+   "example_duration": 1.7710833333333333
+  },
+  {
+   "id": "word25",
+   "word": "勃然",
+   "start": 142.96666666666667,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.2591666666666665,
+   "example_start": 2.3183333333333334,
+   "example_duration": 3.9133333333333336
+  },
+  {
+   "id": "word26",
+   "word": "発足",
+   "start": 149.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.348125,
+   "example_start": 2.4962500000000003,
+   "example_duration": 1.4986666666666666
+  },
+  {
+   "id": "word27",
+   "word": "ほっそり",
+   "start": 155.36666666666667,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.2879166666666666,
+   "example_start": 2.3758333333333335,
+   "example_duration": 4.1582083333333335
+  },
+  {
+   "id": "word28",
+   "word": "ほったらかす",
+   "start": 162.56666666666666,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.5678750000000001,
+   "example_start": 2.93575,
+   "example_duration": 2.8924166666666666
+  },
+  {
+   "id": "word29",
+   "word": "発端",
+   "start": 169.06666666666666,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.337125,
+   "example_start": 2.47425,
+   "example_duration": 3.345875
+  },
+  {
+   "id": "word30",
+   "word": "坊ちゃん",
+   "start": 175.56666666666666,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.239375,
+   "example_start": 2.27875,
+   "example_duration": 3.0149583333333334
+  }
+ ]
+}

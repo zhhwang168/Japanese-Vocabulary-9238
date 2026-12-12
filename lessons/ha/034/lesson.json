@@ -1,0 +1,1649 @@
+[
+ {
+  "excel_row": 6411,
+  "word": "武士",
+  "reading": "ぶし",
+  "pos": "名",
+  "meaning_zh": "武士",
+  "meaning_en": "samurai; warrior",
+  "example_ja": "武士は食わねど高楊枝。",
+  "example_zh": "武士即使没吃饭，也会剔牙装作吃饱的样子。",
+  "example_en": "Even a hungry samurai picks his teeth as though he has eaten his fill.",
+  "no": "6410",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #319452 (CK) & #84263 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1583680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06410",
+  "section": "は行",
+  "section_index": 991,
+  "section_total": 1827,
+  "global_index": 991,
+  "global_total": 1827,
+  "global_counter": "ぶ · 0991 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぶしはくわねどこうようじ。",
+  "display_word": "武士",
+  "voice_word": "ぶし。",
+  "voice_example": "武士は食わねど高楊枝。"
+ },
+ {
+  "excel_row": 6412,
+  "word": "無事",
+  "reading": "ぶじ",
+  "pos": "名，形動",
+  "meaning_zh": "健康；平安、太平无事",
+  "meaning_en": "safety; security; peace; quiet; safely; without incident; successfully; good health",
+  "example_ja": "私たちは彼が無事に戻った知らせを聞いて喜んだ。",
+  "example_zh": "我们听到他平安回来的消息很高兴。",
+  "example_en": "We were glad to hear that he got back safely.",
+  "no": "6411",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4635833 (CH) & #1099142 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1530030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06411",
+  "section": "は行",
+  "section_index": 992,
+  "section_total": 1827,
+  "global_index": 992,
+  "global_total": 1827,
+  "global_counter": "ぶ · 0992 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちはかれがぶじにもどったしらせをきいてよろこんだ。",
+  "display_word": "無事",
+  "voice_word": "ぶじ。",
+  "voice_example": "私たちは彼が無事に戻った知らせを聞いて喜んだ。"
+ },
+ {
+  "excel_row": 6413,
+  "word": "不思議",
+  "reading": "ふしぎ",
+  "pos": "名，形動",
+  "meaning_zh": "不可思议、奇怪",
+  "meaning_en": "wonderful; marvelous; strange; incredible; amazing; curious; miraculous; mysterious; strangely enough; oddly enough; for some reason; curiously",
+  "example_ja": "なぜみんなが私を見つめているのか不思議だった。",
+  "example_zh": "大家都盯着我看，我感到很奇怪。",
+  "example_en": "I wondered why people were staring at me.",
+  "no": "6412",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #38650 (CK) & #1144622 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06412",
+  "section": "は行",
+  "section_index": 993,
+  "section_total": 1827,
+  "global_index": 993,
+  "global_total": 1827,
+  "global_counter": "ふ · 0993 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なぜみんながわたくしをみつめているのかふしぎだった。",
+  "display_word": "不思議",
+  "voice_word": "ふしぎ。",
+  "voice_example": "なぜみんなが私を見つめているのか不思議だった。"
+ },
+ {
+  "excel_row": 6414,
+  "word": "不自然",
+  "reading": "ふしぜん",
+  "pos": "名，形動",
+  "meaning_zh": "不自然",
+  "meaning_en": "unnatural; artificial; affected; strained",
+  "example_ja": "彼の態度は少し不自然だ。",
+  "example_zh": "他的态度有点不自然。",
+  "example_en": "His attitude was a bit unnatural.",
+  "no": "6413",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06413",
+  "section": "は行",
+  "section_index": 994,
+  "section_total": 1827,
+  "global_index": 994,
+  "global_total": 1827,
+  "global_counter": "ふ · 0994 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのたいどはすこしふしぜんだ。",
+  "display_word": "不自然",
+  "voice_word": "ふしぜん。",
+  "voice_example": "彼の態度は少し不自然だ。"
+ },
+ {
+  "excel_row": 6415,
+  "word": "ふしだら",
+  "reading": "ふしだら",
+  "pos": "名，形動",
+  "meaning_zh": "放荡、行为不检点",
+  "meaning_en": "loose; immoral; dissolute; dissipated; licentious; fast; slovenly; untidy; messy",
+  "example_ja": "彼はふしだらな生活を送った。",
+  "example_zh": "他过着放荡的生活。",
+  "example_en": "He lived a dissolute life.",
+  "no": "6414",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1011010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06414",
+  "section": "は行",
+  "section_index": 995,
+  "section_total": 1827,
+  "global_index": 995,
+  "global_total": 1827,
+  "global_counter": "ふ · 0995 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはふしだらなせいかつをおくった。",
+  "display_word": "ふしだら",
+  "voice_word": "ふしだら。",
+  "voice_example": "彼はふしだらな生活を送った。"
+ },
+ {
+  "excel_row": 6416,
+  "word": "部室",
+  "reading": "ぶしつ",
+  "pos": "名",
+  "meaning_zh": "俱乐部活动用的房间",
+  "meaning_en": "clubroom",
+  "example_ja": "部室で仲間と話し合った。",
+  "example_zh": "在俱乐部房间里和同伴们商量了。",
+  "example_en": "We discussed things with our teammates in the clubroom.",
+  "no": "6415",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1954560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06415",
+  "section": "は行",
+  "section_index": 996,
+  "section_total": 1827,
+  "global_index": 996,
+  "global_total": 1827,
+  "global_counter": "ぶ · 0996 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぶしつでなかまとはなしあった。",
+  "display_word": "部室",
+  "voice_word": "ぶしつ。",
+  "voice_example": "部室で仲間と話し合った。"
+ },
+ {
+  "excel_row": 6417,
+  "word": "節節",
+  "reading": "ふしぶし",
+  "pos": "名",
+  "meaning_zh": "各个关节；各点、许多地方",
+  "meaning_en": "joints; points (of a speech)",
+  "example_ja": "風邪をひいて、体の節々が痛い。",
+  "example_zh": "感冒了，全身关节疼。",
+  "example_en": "I have a cold, and my joints ache.",
+  "no": "6416",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06416",
+  "section": "は行",
+  "section_index": 997,
+  "section_total": 1827,
+  "global_index": 997,
+  "global_total": 1827,
+  "global_counter": "ふ · 0997 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぜをひいて、からだのふしぶしがいたい。",
+  "display_word": "節節",
+  "voice_word": "ふしぶし。",
+  "voice_example": "風邪をひいて、体の節々が痛い。"
+ },
+ {
+  "excel_row": 6418,
+  "word": "節回し",
+  "reading": "ふしまわし",
+  "pos": "名",
+  "meaning_zh": "曲调、旋律",
+  "meaning_en": "melody; intonation",
+  "example_ja": "この曲の節回しは良い。",
+  "example_zh": "这首歌的旋律很好。",
+  "example_en": "The melody of this song is good.",
+  "no": "6417",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1655970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06417",
+  "section": "は行",
+  "section_index": 998,
+  "section_total": 1827,
+  "global_index": 998,
+  "global_total": 1827,
+  "global_counter": "ふ · 0998 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このきょくのふしまわしはよい。",
+  "display_word": "節回し",
+  "voice_word": "ふしまわし。",
+  "voice_example": "この曲の節回しは良い。"
+ },
+ {
+  "excel_row": 6419,
+  "word": "節目",
+  "reading": "ふしめ",
+  "pos": "名",
+  "meaning_zh": "节眼；阶段、段落",
+  "meaning_en": "turning point; critical juncture; knot (in a tree, etc.)",
+  "example_ja": "節目ごとに写真を撮る。",
+  "example_zh": "在每个阶段都拍照。",
+  "example_en": "Take photos at each turning point.",
+  "no": "6418",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1722070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06418",
+  "section": "は行",
+  "section_index": 999,
+  "section_total": 1827,
+  "global_index": 999,
+  "global_total": 1827,
+  "global_counter": "ふ · 0999 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふしめごとにしゃしんをとる。",
+  "display_word": "節目",
+  "voice_word": "ふしめ。",
+  "voice_example": "節目ごとに写真を撮る。"
+ },
+ {
+  "excel_row": 6420,
+  "word": "伏目",
+  "reading": "ふしめ",
+  "pos": "名",
+  "meaning_zh": "低头、眼睛朝下看",
+  "meaning_en": "downcast look",
+  "example_ja": "彼は伏目で謝った。",
+  "example_zh": "他低着头道歉。",
+  "example_en": "He apologized with a downcast look.",
+  "no": "6419",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06419",
+  "section": "は行",
+  "section_index": 1000,
+  "section_total": 1827,
+  "global_index": 1000,
+  "global_total": 1827,
+  "global_counter": "ふ · 1000 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはふしめであやまった。",
+  "display_word": "伏目",
+  "voice_word": "ふしめ。",
+  "voice_example": "彼は伏目で謝った。"
+ },
+ {
+  "excel_row": 6421,
+  "word": "不自由",
+  "reading": "ふじゆう",
+  "pos": "名，形動",
+  "meaning_zh": "不自由、不如意、不充裕；不好使",
+  "meaning_en": "discomfort; inconvenience; poverty; want; destitution; lack; inability; disability; impairment (physical, mental, etc.); nonfluency (in a language)",
+  "example_ja": "１人の老婆が不自由な足で通りを歩いていた。",
+  "example_zh": "一位老妇人拖着不灵活的腿走在街上。",
+  "example_en": "An old woman limped along the street.",
+  "no": "6420",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #73110 (CK) & #235730 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06420",
+  "section": "は行",
+  "section_index": 1001,
+  "section_total": 1827,
+  "global_index": 1001,
+  "global_total": 1827,
+  "global_counter": "ふ · 1001 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひとりのろうばがふじゆうなあしでとおりをあるいていた。",
+  "display_word": "不自由",
+  "voice_word": "ふじゆう。",
+  "voice_example": "１人の老婆が不自由な足で通りを歩いていた。"
+ },
+ {
+  "excel_row": 6422,
+  "word": "不十分",
+  "reading": "ふじゅうぶん",
+  "pos": "名，形動",
+  "meaning_zh": "不充分、不完全",
+  "meaning_en": "insufficient; inadequate; imperfect",
+  "example_ja": "その説明は不十分で、よくわからない。",
+  "example_zh": "那个解释不充分，不太明白。",
+  "example_en": "The explanation was insufficient, so I didn't understand well.",
+  "no": "6421",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06421",
+  "section": "は行",
+  "section_index": 1002,
+  "section_total": 1827,
+  "global_index": 1002,
+  "global_total": 1827,
+  "global_counter": "ふ · 1002 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのせつめいはふじゅうぶんで、よくわからない。",
+  "display_word": "不十分",
+  "voice_word": "ふじゅうぶん。",
+  "voice_example": "その説明は不十分で、よくわからない。"
+ },
+ {
+  "excel_row": 6423,
+  "word": "武術",
+  "reading": "ぶじゅつ",
+  "pos": "名",
+  "meaning_zh": "武术",
+  "meaning_en": "martial arts; military arts; wushu (Chinese martial art)",
+  "example_ja": "彼は空手の武術を練習している。",
+  "example_zh": "他正在练习空手武术。",
+  "example_en": "He is practicing karate martial arts.",
+  "no": "6422",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1498690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06422",
+  "section": "は行",
+  "section_index": 1003,
+  "section_total": 1827,
+  "global_index": 1003,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1003 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはからてのぶじゅつをれんしゅうしている。",
+  "display_word": "武術",
+  "voice_word": "ぶじゅつ。",
+  "voice_example": "彼は空手の武術を練習している。"
+ },
+ {
+  "excel_row": 6424,
+  "word": "不純",
+  "reading": "ふじゅん",
+  "pos": "名，形動",
+  "meaning_zh": "不纯",
+  "meaning_en": "impure; adulterated; foul; mixed; dishonest",
+  "example_ja": "その食材は不純で、食べられない。",
+  "example_zh": "那种食材不纯，不能吃。",
+  "example_en": "That ingredient is impure and cannot be eaten.",
+  "no": "6423",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06423",
+  "section": "は行",
+  "section_index": 1004,
+  "section_total": 1827,
+  "global_index": 1004,
+  "global_total": 1827,
+  "global_counter": "ふ · 1004 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのしょくざいはふじゅんで、たべられない。",
+  "display_word": "不純",
+  "voice_word": "ふじゅん。",
+  "voice_example": "その食材は不純で、食べられない。"
+ },
+ {
+  "excel_row": 6425,
+  "word": "不順",
+  "reading": "ふじゅん",
+  "pos": "名，形動",
+  "meaning_zh": "不顺、不正常",
+  "meaning_en": "irregular; unseasonable; changeable; unsettled; abnormal",
+  "example_ja": "天候不順で穀物がだめになる。",
+  "example_zh": "天气不顺导致庄稼歉收。",
+  "example_en": "The unfavorable weather caused the crops to fail.",
+  "no": "6424",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2670"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6425,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06424",
+  "section": "は行",
+  "section_index": 1005,
+  "section_total": 1827,
+  "global_index": 1005,
+  "global_total": 1827,
+  "global_counter": "ふ · 1005 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2670"
+  ],
+  "pdf_numbers": [
+   2670
+  ],
+  "pdf_pages": [
+   255
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2670"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "てんこうふじゅんでこくもつがだめになる。",
+  "display_word": "不順",
+  "voice_word": "ふじゅん。",
+  "voice_example": "天候不順で穀物がだめになる。"
+ },
+ {
+  "excel_row": 6426,
+  "word": "婦女",
+  "reading": "ふじょ",
+  "pos": "名",
+  "meaning_zh": "妇女、女子",
+  "meaning_en": "woman; womankind",
+  "example_ja": "婦女の権利を守る法律がある。",
+  "example_zh": "有保护妇女权利的法律。",
+  "example_en": "There are laws to protect women's rights.",
+  "no": "6425",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06425",
+  "section": "は行",
+  "section_index": 1006,
+  "section_total": 1827,
+  "global_index": 1006,
+  "global_total": 1827,
+  "global_counter": "ふ · 1006 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふじょのけんりをまもるほうりつがある。",
+  "display_word": "婦女",
+  "voice_word": "ふじょ。",
+  "voice_example": "婦女の権利を守る法律がある。"
+ },
+ {
+  "excel_row": 6427,
+  "word": "扶助",
+  "reading": "ふじょ",
+  "pos": "名，サ変",
+  "meaning_zh": "扶助、帮助",
+  "meaning_en": "aid; help; assistance; support",
+  "example_ja": "生活に困っている人を扶助する制度がある。",
+  "example_zh": "有援助生活困难者的制度。",
+  "example_en": "There is a system to assist people in financial difficulty.",
+  "no": "6426",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1496980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06426",
+  "section": "は行",
+  "section_index": 1007,
+  "section_total": 1827,
+  "global_index": 1007,
+  "global_total": 1827,
+  "global_counter": "ふ · 1007 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せいかつにこまっているひとをふじょするせいどがある。",
+  "display_word": "扶助",
+  "voice_word": "ふじょ。",
+  "voice_example": "生活に困っている人を扶助する制度がある。"
+ },
+ {
+  "excel_row": 6428,
+  "word": "部署",
+  "reading": "ぶしょ",
+  "pos": "名",
+  "meaning_zh": "部署、工作岗位、职守",
+  "meaning_en": "one's post; one's station; department; bureau; section",
+  "example_ja": "問題の原因は部署間のコミュニケーションの欠如にある。",
+  "example_zh": "问题的原因在于部门之间的沟通缺失。",
+  "example_en": "The root of the problem is a lack of communication between departments.",
+  "no": "6427",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #323856 (CK) & #79861 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1603140",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06427",
+  "section": "は行",
+  "section_index": 1008,
+  "section_total": 1827,
+  "global_index": 1008,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1008 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もんだいのげんいんはぶしょかんのこみゅにけーしょんのけつじょにある。",
+  "display_word": "部署",
+  "voice_word": "ぶしょ。",
+  "voice_example": "問題の原因は部署間のコミュニケーションの欠如にある。"
+ },
+ {
+  "excel_row": 6429,
+  "word": "不肖",
+  "reading": "ふしょう",
+  "pos": "名，代",
+  "meaning_zh": "不肖；（谦）鄙人、不才",
+  "meaning_en": "unworthy (of one's father, teacher, etc.); I; me; incompetent; unskilled; inexperienced; foolish",
+  "example_ja": "不肖の息子、父を悲しませた。",
+  "example_zh": "不肖的儿子让父亲伤心了。",
+  "example_en": "The unworthy son made his father sad.",
+  "no": "6428",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06428",
+  "section": "は行",
+  "section_index": 1009,
+  "section_total": 1827,
+  "global_index": 1009,
+  "global_total": 1827,
+  "global_counter": "ふ · 1009 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふしょうのむすこ、ちちをかなしませた。",
+  "display_word": "不肖",
+  "voice_word": "ふしょう。",
+  "voice_example": "不肖の息子、父を悲しませた。"
+ },
+ {
+  "excel_row": 6430,
+  "word": "不詳",
+  "reading": "ふしょう",
+  "pos": "名，形動",
+  "meaning_zh": "不详、不清楚",
+  "meaning_en": "unknown; unidentified; unspecified",
+  "example_ja": "犯人の名前は不詳でわからない。",
+  "example_zh": "犯人的名字不详，不知道。",
+  "example_en": "The criminal's name is unknown.",
+  "no": "6429",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06429",
+  "section": "は行",
+  "section_index": 1010,
+  "section_total": 1827,
+  "global_index": 1010,
+  "global_total": 1827,
+  "global_counter": "ふ · 1010 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はんにんのなまえはふしょうでわからない。",
+  "display_word": "不詳",
+  "voice_word": "ふしょう。",
+  "voice_example": "犯人の名前は不詳でわからない。"
+ },
+ {
+  "excel_row": 6431,
+  "word": "不祥",
+  "reading": "ふしょう",
+  "pos": "名，形動",
+  "meaning_zh": "不祥、不吉利、不幸",
+  "meaning_en": "disgraceful; inauspicious; ill-omened; ominous; scandalous",
+  "example_ja": "この不祥事は会社の評判に傷をつけた。",
+  "example_zh": "这起不祥之事损害了公司的声誉。",
+  "example_en": "The scandal hurt the company's reputation.",
+  "no": "6430",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #52296 (CK) & #10899714 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06430",
+  "section": "は行",
+  "section_index": 1011,
+  "section_total": 1827,
+  "global_index": 1011,
+  "global_total": 1827,
+  "global_counter": "ふ · 1011 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このふしょうじはかいしゃのひょうばんにきずをつけた。",
+  "display_word": "不祥",
+  "voice_word": "ふしょう。",
+  "voice_example": "この不祥事は会社の評判に傷をつけた。"
+ },
+ {
+  "excel_row": 6432,
+  "word": "負傷",
+  "reading": "ふしょう",
+  "pos": "名，サ変",
+  "meaning_zh": "负伤、受伤",
+  "meaning_en": "injury; wound",
+  "example_ja": "その事故でその電車の乗客数人が負傷した。",
+  "example_zh": "在那次事故中，电车上的几名乘客受了伤。",
+  "example_en": "Several passengers on the train were injured in the accident.",
+  "no": "6431",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #501278 (blay_paul) & #211520 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1498100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06431",
+  "section": "は行",
+  "section_index": 1012,
+  "section_total": 1827,
+  "global_index": 1012,
+  "global_total": 1827,
+  "global_counter": "ふ · 1012 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのじこでそのでんしゃのじょうきゃくすうにんがふしょうした。",
+  "display_word": "負傷",
+  "voice_word": "ふしょう。",
+  "voice_example": "その事故でその電車の乗客数人が負傷した。"
+ },
+ {
+  "excel_row": 6433,
+  "word": "不精",
+  "reading": "ぶしょう",
+  "pos": "名，サ変",
+  "meaning_zh": "懒、怠惰",
+  "meaning_en": "indolence; laziness; sloth",
+  "example_ja": "彼は不精で、部屋を片付けようとしない。",
+  "example_zh": "他很懒，不肯收拾房间。",
+  "example_en": "He is lazy and will not tidy his room.",
+  "no": "6432",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1603150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06432",
+  "section": "は行",
+  "section_index": 1013,
+  "section_total": 1827,
+  "global_index": 1013,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1013 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはぶしょうで、へやをかたづけようとしない。",
+  "display_word": "不精",
+  "voice_word": "ぶしょう。",
+  "voice_example": "彼は不精で、部屋を片付けようとしない。"
+ },
+ {
+  "excel_row": 6434,
+  "word": "武将",
+  "reading": "ぶしょう",
+  "pos": "名",
+  "meaning_zh": "武将",
+  "meaning_en": "military commander",
+  "example_ja": "その武将は、多くの兵を率いていた。",
+  "example_zh": "那位武将率领着许多士兵。",
+  "example_en": "That military commander led a large number of soldiers.",
+  "no": "6433",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1498700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06433",
+  "section": "は行",
+  "section_index": 1014,
+  "section_total": 1827,
+  "global_index": 1014,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1014 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのぶしょうは、おおくのへいをひきいていた。",
+  "display_word": "武将",
+  "voice_word": "ぶしょう。",
+  "voice_example": "その武将は、多くの兵を率いていた。"
+ },
+ {
+  "excel_row": 6435,
+  "word": "不承不承",
+  "reading": "ふしょうぶしょう",
+  "pos": "副，形動",
+  "meaning_zh": "勉强答应",
+  "meaning_en": "reluctantly; grudgingly; unwillingly",
+  "example_ja": "彼は不承不承、その仕事を引き受けた。",
+  "example_zh": "他勉勉强强地接下了那份工作。",
+  "example_en": "He reluctantly accepted the job.",
+  "no": "6434",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1492890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06434",
+  "section": "は行",
+  "section_index": 1015,
+  "section_total": 1827,
+  "global_index": 1015,
+  "global_total": 1827,
+  "global_counter": "ふ · 1015 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはふしょうふしょう、そのしごとをひきうけた。",
+  "display_word": "不承不承",
+  "voice_word": "ふしょうぶしょう。",
+  "voice_example": "彼は不承不承、その仕事を引き受けた。"
+ },
+ {
+  "excel_row": 6436,
+  "word": "腐食，腐蝕",
+  "reading": "ふしょく",
+  "pos": "名，サ変",
+  "meaning_zh": "腐蚀",
+  "meaning_en": "rot; decay; erosion; corrosion; etching; rust; saprophagy",
+  "example_ja": "海水によって金属の腐食が進んだ。",
+  "example_zh": "海水使金属的腐蚀加剧。",
+  "example_en": "Seawater accelerated the corrosion of the metal.",
+  "no": "6435",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1497840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06435",
+  "section": "は行",
+  "section_index": 1016,
+  "section_total": 1827,
+  "global_index": 1016,
+  "global_total": 1827,
+  "global_counter": "ふ · 1016 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいすいによってきんぞくのふしょくがすすんだ。",
+  "display_word": "腐食",
+  "voice_word": "ふしょく。",
+  "voice_example": "海水によって金属の腐食が進んだ。"
+ },
+ {
+  "excel_row": 6437,
+  "word": "侮辱",
+  "reading": "ぶじょく",
+  "pos": "名，サ変",
+  "meaning_zh": "侮辱",
+  "meaning_en": "insult; affront; slight; contempt (e.g. of court)",
+  "example_ja": "人前で侮辱される。",
+  "example_zh": "在众人面前受侮辱。",
+  "example_en": "To be humiliated in public.",
+  "no": "6436",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1498260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2672"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6437,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06436",
+  "section": "は行",
+  "section_index": 1017,
+  "section_total": 1827,
+  "global_index": 1017,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1017 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2672"
+  ],
+  "pdf_numbers": [
+   2672
+  ],
+  "pdf_pages": [
+   255
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2672"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひとまえでぶじょくされる。",
+  "display_word": "侮辱",
+  "voice_word": "ぶじょく。",
+  "voice_example": "人前で侮辱される。"
+ },
+ {
+  "excel_row": 6438,
+  "word": "不信",
+  "reading": "ふしん",
+  "pos": "名，形動",
+  "meaning_zh": "不信任；没有信仰心；不守信用、不诚实",
+  "meaning_en": "distrust; mistrust; disbelief; discredit; insincerity; impiety; faithlessness",
+  "example_ja": "度重なる嘘が、彼への不信を招いた。",
+  "example_zh": "一次次撒谎让人对他产生了不信任。",
+  "example_en": "Repeated lies led to distrust of him.",
+  "no": "6437",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1493000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06437",
+  "section": "は行",
+  "section_index": 1018,
+  "section_total": 1827,
+  "global_index": 1018,
+  "global_total": 1827,
+  "global_counter": "ふ · 1018 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たびかさなるうそが、かれへのふしんをまねいた。",
+  "display_word": "不信",
+  "voice_word": "ふしん。",
+  "voice_example": "度重なる嘘が、彼への不信を招いた。"
+ },
+ {
+  "excel_row": 6439,
+  "word": "不審",
+  "reading": "ふしん",
+  "pos": "名，形動",
+  "meaning_zh": "怀疑、疑问",
+  "meaning_en": "doubt; suspicion; question; strangeness",
+  "example_ja": "不審な人物",
+  "example_zh": "可疑的人物",
+  "example_en": "A suspicious person",
+  "no": "6438",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1493120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2674"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6439,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06438",
+  "section": "は行",
+  "section_index": 1019,
+  "section_total": 1827,
+  "global_index": 1019,
+  "global_total": 1827,
+  "global_counter": "ふ · 1019 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2674"
+  ],
+  "pdf_numbers": [
+   2674
+  ],
+  "pdf_pages": [
+   255
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2674"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふしんなじんぶつ",
+  "display_word": "不審",
+  "voice_word": "ふしん。",
+  "voice_example": "不審な人物"
+ },
+ {
+  "excel_row": 6440,
+  "word": "不振",
+  "reading": "ふしん",
+  "pos": "名，形動",
+  "meaning_zh": "不振、不兴旺",
+  "meaning_en": "dullness; slump; stagnation; inactivity; depression",
+  "example_ja": "会社が経営不振に陥る。",
+  "example_zh": "公司陷入经营不振。",
+  "example_en": "The company fell into financial decline.",
+  "no": "6439",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1493150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2673"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6440,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06439",
+  "section": "は行",
+  "section_index": 1020,
+  "section_total": 1827,
+  "global_index": 1020,
+  "global_total": 1827,
+  "global_counter": "ふ · 1020 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2673"
+  ],
+  "pdf_numbers": [
+   2673
+  ],
+  "pdf_pages": [
+   255
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2673"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいしゃがけいえいふしんにおちいる。",
+  "display_word": "不振",
+  "voice_word": "ふしん。",
+  "voice_example": "会社が経営不振に陥る。"
+ }
+]

@@ -1,0 +1,305 @@
+{
+ "duration": 187.00000000000003,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "差",
+   "start": 0,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 0.971625,
+   "example_start": 1.7432500000000002,
+   "example_duration": 3.6529166666666666
+  },
+  {
+   "id": "word02",
+   "word": "際",
+   "start": 6.066666666666666,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0871666666666666,
+   "example_start": 1.9743333333333335,
+   "example_duration": 3.722
+  },
+  {
+   "id": "word03",
+   "word": "最悪",
+   "start": 12.433333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3946666666666667,
+   "example_start": 2.5893333333333337,
+   "example_duration": 2.0024583333333332
+  },
+  {
+   "id": "word04",
+   "word": "罪悪",
+   "start": 17.933333333333334,
+   "duration": 7.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.448875,
+   "example_start": 2.69775,
+   "example_duration": 4.300083333333333
+  },
+  {
+   "id": "word05",
+   "word": "再会",
+   "start": 25.6,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.268,
+   "example_start": 2.336,
+   "example_duration": 3.7745416666666665
+  },
+  {
+   "id": "word06",
+   "word": "災害",
+   "start": 32.36666666666667,
+   "duration": 7.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3060416666666665,
+   "example_start": 2.4120833333333334,
+   "example_duration": 4.592375
+  },
+  {
+   "id": "word07",
+   "word": "再起",
+   "start": 40.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.244125,
+   "example_start": 2.28825,
+   "example_duration": 2.3992916666666666
+  },
+  {
+   "id": "word08",
+   "word": "最近",
+   "start": 45.53333333333333,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.296125,
+   "example_start": 2.39225,
+   "example_duration": 4.019583333333333
+  },
+  {
+   "id": "word09",
+   "word": "細工",
+   "start": 52.599999999999994,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.218625,
+   "example_start": 2.23725,
+   "example_duration": 2.9872916666666667
+  },
+  {
+   "id": "word10",
+   "word": "採決",
+   "start": 58.49999999999999,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3922083333333333,
+   "example_start": 2.584416666666667,
+   "example_duration": 2.77825
+  },
+  {
+   "id": "word11",
+   "word": "歳月",
+   "start": 64.53333333333333,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.4246666666666667,
+   "example_start": 2.6493333333333333,
+   "example_duration": 3.2689583333333334
+  },
+  {
+   "id": "word12",
+   "word": "債券",
+   "start": 71.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3198333333333334,
+   "example_start": 2.439666666666667,
+   "example_duration": 2.1363333333333334
+  },
+  {
+   "id": "word13",
+   "word": "再建",
+   "start": 76.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3198333333333334,
+   "example_start": 2.439666666666667,
+   "example_duration": 1.441375
+  },
+  {
+   "id": "word14",
+   "word": "最後",
+   "start": 82.13333333333333,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.1962083333333333,
+   "example_start": 2.192416666666667,
+   "example_duration": 4.131208333333333
+  },
+  {
+   "id": "word15",
+   "word": "最期",
+   "start": 89.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1962083333333333,
+   "example_start": 2.192416666666667,
+   "example_duration": 1.2697916666666667
+  },
+  {
+   "id": "word16",
+   "word": "在庫",
+   "start": 94.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3060833333333333,
+   "example_start": 2.412166666666667,
+   "example_duration": 1.216625
+  },
+  {
+   "id": "word17",
+   "word": "最高",
+   "start": 100.13333333333333,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.377875,
+   "example_start": 2.55575,
+   "example_duration": 3.6670416666666665
+  },
+  {
+   "id": "word18",
+   "word": "再三",
+   "start": 107.03333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.2764583333333333,
+   "example_start": 2.3529166666666668,
+   "example_duration": 3.2677916666666667
+  },
+  {
+   "id": "word19",
+   "word": "採算",
+   "start": 113.33333333333333,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.2764583333333333,
+   "example_start": 2.3529166666666668,
+   "example_duration": 3.183333333333333
+  },
+  {
+   "id": "word20",
+   "word": "財産",
+   "start": 119.53333333333333,
+   "duration": 7.6,
+   "word_first": 0.3,
+   "word_second": 1.3385833333333332,
+   "example_start": 2.4771666666666667,
+   "example_duration": 4.4591666666666665
+  },
+  {
+   "id": "word21",
+   "word": "際して",
+   "start": 127.13333333333333,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4219166666666667,
+   "example_start": 2.6438333333333337,
+   "example_duration": 3.133
+  },
+  {
+   "id": "word22",
+   "word": "最終",
+   "start": 133.56666666666666,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.881
+  },
+  {
+   "id": "word23",
+   "word": "採集",
+   "start": 140.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.6689166666666666
+  },
+  {
+   "id": "word24",
+   "word": "最初",
+   "start": 145.96666666666667,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 3.2570833333333336
+  },
+  {
+   "id": "word25",
+   "word": "最小",
+   "start": 151.76666666666668,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3119166666666666,
+   "example_start": 2.4238333333333335,
+   "example_duration": 3.0332083333333335
+  },
+  {
+   "id": "word26",
+   "word": "最少",
+   "start": 157.9,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.3119166666666666,
+   "example_start": 2.4238333333333335,
+   "example_duration": 2.6995833333333334
+  },
+  {
+   "id": "word27",
+   "word": "最上",
+   "start": 163.70000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.294125,
+   "example_start": 2.38825,
+   "example_duration": 1.7674166666666666
+  },
+  {
+   "id": "word28",
+   "word": "最新",
+   "start": 169.20000000000002,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.325375,
+   "example_start": 2.45075,
+   "example_duration": 3.674166666666667
+  },
+  {
+   "id": "word29",
+   "word": "細心",
+   "start": 176.00000000000003,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.325375,
+   "example_start": 2.45075,
+   "example_duration": 1.76725
+  },
+  {
+   "id": "word30",
+   "word": "再生",
+   "start": 181.50000000000003,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.413375,
+   "example_start": 2.62675,
+   "example_duration": 1.547
+  }
+ ]
+}

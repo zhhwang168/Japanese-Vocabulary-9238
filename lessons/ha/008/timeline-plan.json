@@ -1,0 +1,305 @@
+{
+ "duration": 195.9,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "はっきり",
+   "start": 0,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3385,
+   "example_start": 2.477,
+   "example_duration": 3.7070416666666666
+  },
+  {
+   "id": "word02",
+   "word": "罰金",
+   "start": 6.866666666666666,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.371375,
+   "example_start": 2.5427500000000003,
+   "example_duration": 3.4907083333333335
+  },
+  {
+   "id": "word03",
+   "word": "発掘",
+   "start": 13.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5505416666666667,
+   "example_start": 2.9010833333333337,
+   "example_duration": 1.5120416666666667
+  },
+  {
+   "id": "word04",
+   "word": "発見",
+   "start": 19.066666666666666,
+   "duration": 8.0,
+   "word_first": 0.3,
+   "word_second": 1.343875,
+   "example_start": 2.48775,
+   "example_duration": 4.839583333333334
+  },
+  {
+   "id": "word05",
+   "word": "発言",
+   "start": 27.066666666666666,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.256,
+   "example_start": 2.312,
+   "example_duration": 3.6844166666666665
+  },
+  {
+   "id": "word06",
+   "word": "発現",
+   "start": 33.733333333333334,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.256,
+   "example_start": 2.312,
+   "example_duration": 3.43525
+  },
+  {
+   "id": "word07",
+   "word": "初恋",
+   "start": 40.13333333333333,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.24425,
+   "example_start": 2.2885,
+   "example_duration": 4.391666666666667
+  },
+  {
+   "id": "word08",
+   "word": "発酵",
+   "start": 47.46666666666667,
+   "duration": 7.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.609,
+   "example_start": 3.0180000000000002,
+   "example_duration": 3.8909583333333333
+  },
+  {
+   "id": "word09",
+   "word": "発行",
+   "start": 55.03333333333333,
+   "duration": 7.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.609,
+   "example_start": 3.0180000000000002,
+   "example_duration": 4.157958333333333
+  },
+  {
+   "id": "word10",
+   "word": "発散",
+   "start": 62.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4718333333333333,
+   "example_start": 2.7436666666666665,
+   "example_duration": 1.8000833333333333
+  },
+  {
+   "id": "word11",
+   "word": "発射",
+   "start": 68.36666666666667,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.29875,
+   "example_start": 2.3975000000000004,
+   "example_duration": 3.722
+  },
+  {
+   "id": "word12",
+   "word": "発車",
+   "start": 75.16666666666667,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.29875,
+   "example_start": 2.3975000000000004,
+   "example_duration": 4.380833333333333
+  },
+  {
+   "id": "word13",
+   "word": "発祥",
+   "start": 82.60000000000001,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4835833333333333,
+   "example_start": 2.7671666666666668,
+   "example_duration": 2.2266666666666666
+  },
+  {
+   "id": "word14",
+   "word": "抜粋",
+   "start": 88.26666666666668,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2922916666666666,
+   "example_start": 2.3845833333333335,
+   "example_duration": 3.0657083333333333
+  },
+  {
+   "id": "word15",
+   "word": "発する",
+   "start": 94.40000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4270416666666668,
+   "example_start": 2.654083333333334,
+   "example_duration": 1.4965
+  },
+  {
+   "id": "word16",
+   "word": "発生",
+   "start": 99.90000000000002,
+   "duration": 7.8,
+   "word_first": 0.3,
+   "word_second": 1.547625,
+   "example_start": 2.8952500000000003,
+   "example_duration": 4.241708333333333
+  },
+  {
+   "id": "word17",
+   "word": "発声",
+   "start": 107.70000000000002,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.547625,
+   "example_start": 2.8952500000000003,
+   "example_duration": 2.906
+  },
+  {
+   "id": "word18",
+   "word": "発想",
+   "start": 114.16666666666669,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.4650833333333333,
+   "example_start": 2.730166666666667,
+   "example_duration": 3.11275
+  },
+  {
+   "id": "word19",
+   "word": "発送",
+   "start": 120.66666666666669,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.4650833333333333,
+   "example_start": 2.730166666666667,
+   "example_duration": 3.005541666666667
+  },
+  {
+   "id": "word20",
+   "word": "罰則",
+   "start": 127.06666666666669,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2674166666666666,
+   "example_start": 2.3348333333333335,
+   "example_duration": 2.5884583333333335
+  },
+  {
+   "id": "word21",
+   "word": "発達",
+   "start": 132.66666666666669,
+   "duration": 7.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 5.101791666666666
+  },
+  {
+   "id": "word22",
+   "word": "はったり",
+   "start": 140.60000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.239875,
+   "example_start": 2.27975,
+   "example_duration": 2.3524583333333333
+  },
+  {
+   "id": "word23",
+   "word": "ばったり",
+   "start": 146.10000000000002,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.2039166666666667,
+   "example_start": 2.2078333333333333,
+   "example_duration": 4.336166666666666
+  },
+  {
+   "id": "word24",
+   "word": "発着",
+   "start": 153.3,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.5185416666666667,
+   "example_start": 2.8370833333333336,
+   "example_duration": 3.109375
+  },
+  {
+   "id": "word25",
+   "word": "発注",
+   "start": 159.9,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.695875
+  },
+  {
+   "id": "word26",
+   "word": "抜擢",
+   "start": 165.43333333333334,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3211666666666666,
+   "example_start": 2.4423333333333335,
+   "example_duration": 2.8288333333333333
+  },
+  {
+   "id": "word27",
+   "word": "発展",
+   "start": 171.36666666666667,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.435875,
+   "example_start": 2.67175,
+   "example_duration": 4.0725
+  },
+  {
+   "id": "word28",
+   "word": "発電",
+   "start": 178.76666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.527416666666667
+  },
+  {
+   "id": "word29",
+   "word": "発動",
+   "start": 184.26666666666668,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.3395,
+   "example_start": 2.479,
+   "example_duration": 2.845
+  },
+  {
+   "id": "word30",
+   "word": "発売",
+   "start": 190.26666666666668,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4044583333333334,
+   "example_start": 2.608916666666667,
+   "example_duration": 2.353625
+  }
+ ]
+}

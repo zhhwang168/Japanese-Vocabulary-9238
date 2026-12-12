@@ -1,0 +1,1898 @@
+[
+ {
+  "part": "a/001",
+  "kana": "あ",
+  "entries": 5,
+  "audio_sha256": "1b630e709eff9f4407fdaf19fcaba18658fd3d3e465175c70d2fd102154a8fe6"
+ },
+ {
+  "part": "a/002",
+  "kana": "あ",
+  "entries": 10,
+  "audio_sha256": "5a26027e367922618d0950962327c52647e533fa027d2f0cc3dc2e0ee494a241"
+ },
+ {
+  "part": "a/003",
+  "kana": "あ",
+  "entries": 30,
+  "audio_sha256": "784738d72bda75350738168d21f7b60ee52d5b34e4d52b843b6263686f1af1d2"
+ },
+ {
+  "part": "a/004",
+  "kana": "あ",
+  "entries": 30,
+  "audio_sha256": "13c13cb11f44d2c5a02dfbf64945d8e4076700d62065e6a86000f0369b049b49"
+ },
+ {
+  "part": "a/005",
+  "kana": "あ",
+  "entries": 30,
+  "audio_sha256": "5dc31ecde0ff3219aa08185397a216eb889930ff52e18cb30856febb87c823fe"
+ },
+ {
+  "part": "a/006",
+  "kana": "あ",
+  "entries": 30,
+  "audio_sha256": "33bb2bf53715bad41b1a2f02dc48b3aa4549b743bc8fe462f21bd653e8ede218"
+ },
+ {
+  "part": "a/007",
+  "kana": "あ",
+  "entries": 30,
+  "audio_sha256": "1ece279b39ec806167241b49ba5d54a355b6e44830989b2a2a9489b60fb9ac4d"
+ },
+ {
+  "part": "a/008",
+  "kana": "あ",
+  "entries": 30,
+  "audio_sha256": "d56c03dca890707b5ad660d01c4c0b9a1c5c921227075fc59f9a26d3e6b95719"
+ },
+ {
+  "part": "a/009",
+  "kana": "あ",
+  "entries": 30,
+  "audio_sha256": "2d7c66f9c928752a451d7de6a3ef6d9c5ed44bd53c275e8f764ec2e7a0381fda"
+ },
+ {
+  "part": "a/010",
+  "kana": "あ",
+  "entries": 30,
+  "audio_sha256": "9389d86b9e551db2ea47acc98c995072b4a96e75051e836f0f92a6c4fd5a998b"
+ },
+ {
+  "part": "a/011",
+  "kana": "あ",
+  "entries": 30,
+  "audio_sha256": "627b9a497ebdb5d82d2962da38dd963ffeab2b2b6c375a9962340011fda68ff5"
+ },
+ {
+  "part": "a/012",
+  "kana": "あ",
+  "entries": 24,
+  "audio_sha256": "425385bcd4cf392caaa3600fd6654acde6d28d5c625537f9759a2bf37e8fed66"
+ },
+ {
+  "part": "a/013",
+  "kana": "い",
+  "entries": 30,
+  "audio_sha256": "d5508e6cc8b979c0bae1f305e2d102dc23174fccebd693de28dd5b24d5dfd2e4"
+ },
+ {
+  "part": "a/014",
+  "kana": "い",
+  "entries": 30,
+  "audio_sha256": "cc95a64972bb80e83781876f4256aff4b502da309d552d311fc97f675e2fee64"
+ },
+ {
+  "part": "a/015",
+  "kana": "い",
+  "entries": 30,
+  "audio_sha256": "c8f97acfe8fdfd0ba2fc8b72093963c0569128d18605b74bfa49020084977eb2"
+ },
+ {
+  "part": "a/016",
+  "kana": "い",
+  "entries": 30,
+  "audio_sha256": "627ec76d8467d5bcf56144e95ccf2159fc0146768d036bd65419d40f7254e1cb"
+ },
+ {
+  "part": "a/017",
+  "kana": "い",
+  "entries": 30,
+  "audio_sha256": "c3c5e037aca5503fa5b13569becca468d1f12cd1b649d847060702f2c382614e"
+ },
+ {
+  "part": "a/018",
+  "kana": "い",
+  "entries": 30,
+  "audio_sha256": "bfef5f03b901092e252a38af4033b1d3858075b5e529a1369717bd354d6d911c"
+ },
+ {
+  "part": "a/019",
+  "kana": "い",
+  "entries": 30,
+  "audio_sha256": "6a49ce31356fd004bfc47d45241e579c70bd1afaa1d18db25dcc316937da7f97"
+ },
+ {
+  "part": "a/020",
+  "kana": "い",
+  "entries": 18,
+  "audio_sha256": "eb272ae0edb5330c3c50ba4d36bd61035edabe44e887c3b6e26b270e35d0da1f"
+ },
+ {
+  "part": "a/021",
+  "kana": "う",
+  "entries": 30,
+  "audio_sha256": "df45eb0a81d5b148c2174f610afcc3caf0a17bda93dbe0a2530aba959d0ac0af"
+ },
+ {
+  "part": "a/022",
+  "kana": "う",
+  "entries": 30,
+  "audio_sha256": "b7475c30543c77f6b32bb4e67c3e9ebddd15fcff55bf69ac2bd9328a27d2b11e"
+ },
+ {
+  "part": "a/023",
+  "kana": "う",
+  "entries": 30,
+  "audio_sha256": "88bc9efefa4ab9b4e230a8301619b24cfc4d18f8e37152e96d1271a1c43e99e0"
+ },
+ {
+  "part": "a/024",
+  "kana": "う",
+  "entries": 22,
+  "audio_sha256": "6aae8115ee0da6f35d8e3f0704460b34cba939e05bf7a78d244250dfdfa99fb8"
+ },
+ {
+  "part": "a/025",
+  "kana": "え",
+  "entries": 30,
+  "audio_sha256": "8187f8a2815e167c14a9ee11884fffdb53864235463200eb9544a7cbe48a6afe"
+ },
+ {
+  "part": "a/026",
+  "kana": "え",
+  "entries": 26,
+  "audio_sha256": "a4c24cd0922129929fec068b64f6285fb14828654ee3b64dce3ae319ab3a0503"
+ },
+ {
+  "part": "a/027",
+  "kana": "お",
+  "entries": 30,
+  "audio_sha256": "56de975f7dbf4467fa7f0f79c22201283a86aa88c9e8acf9ba258a199fbe9a54"
+ },
+ {
+  "part": "a/028",
+  "kana": "お",
+  "entries": 30,
+  "audio_sha256": "194990ff381691e567240b77149f627d065889f495a1b24ba49b43271a28266d"
+ },
+ {
+  "part": "a/029",
+  "kana": "お",
+  "entries": 30,
+  "audio_sha256": "e51917a67e5f033fe3e06e47a4f34b9385bcb70cc0159ded88873a9adc581aed"
+ },
+ {
+  "part": "a/030",
+  "kana": "お",
+  "entries": 30,
+  "audio_sha256": "d31ca4e6bc47ac58c86128985e595219d417ff6efa340f69057eef35cfec3730"
+ },
+ {
+  "part": "a/031",
+  "kana": "お",
+  "entries": 30,
+  "audio_sha256": "ff2fdd06e770ac2f07e0c35dd6ba01602385a9ba1e2580bae9195cc64fc51afa"
+ },
+ {
+  "part": "a/032",
+  "kana": "お",
+  "entries": 30,
+  "audio_sha256": "9888282bbf2a428d005ce9d0966d1283da86b5e54c478d0c7ee0320c843224f3"
+ },
+ {
+  "part": "a/033",
+  "kana": "お",
+  "entries": 9,
+  "audio_sha256": "42fbe5dafe45674eedb090c0b9d6d1cf5fa6e626b379c8c4e1f02ba41b529755"
+ },
+ {
+  "part": "ka/001",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "00a008f6e6207b47807d4e2c898c94eb52c5df29d92c09bb6878ed72fca2dffb"
+ },
+ {
+  "part": "ka/002",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "6d894dc4aa35ce10cd138dee8e6bcd8c7a5ce1f57a09a03b8d76334aeaf8399e"
+ },
+ {
+  "part": "ka/003",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "d8210d8370390114c748cc3a5ba3f16b5e01c4d74860861916993c9d031eeff4"
+ },
+ {
+  "part": "ka/004",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "631e6a6d18857c494b665c81d56fae0118221747e1710474da9fa8fb63f8901c"
+ },
+ {
+  "part": "ka/005",
+  "kana": "が",
+  "entries": 30,
+  "audio_sha256": "e61bb7eab559eefbd28b2639bdf89e96f87721c38a13a8b2206c9e271da187c0"
+ },
+ {
+  "part": "ka/006",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "bc2701e3e394fb88868a4d3e9c64adf4930fb65f30f5ee0afb1c006ee8452d68"
+ },
+ {
+  "part": "ka/007",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "5f71638dce9017fba7d1f7a771f5a4e37624f73578402e4d72ccf1948d87e848"
+ },
+ {
+  "part": "ka/008",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "5d7fd794b9f13e44a787fc97b0ca99aaf6425ab721bffd96571e33eea8992c8c"
+ },
+ {
+  "part": "ka/009",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "e0cb7a799216e965b27be615f37232e5aa636a0837803d2fecbcfc0e0baf66f8"
+ },
+ {
+  "part": "ka/010",
+  "kana": "が",
+  "entries": 30,
+  "audio_sha256": "cce93ac1a8b27b003f9bbebe621326722b27cdf656d14c5e886364da47152329"
+ },
+ {
+  "part": "ka/011",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "93222d74eeba2bbac947637117b0ccb1b05990687bc895b55319df4698e13fdb"
+ },
+ {
+  "part": "ka/012",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "1415dc0f75a9405ba963f905760965d3c15b8a3156b5c2a617d8d68edc2a2ff7"
+ },
+ {
+  "part": "ka/013",
+  "kana": "が",
+  "entries": 30,
+  "audio_sha256": "56f4568e58cb88bdf807b78307cdf0f382dc7193b8a510a6c9d0365a45489a69"
+ },
+ {
+  "part": "ka/014",
+  "kana": "か",
+  "entries": 30,
+  "audio_sha256": "fa89525b9f957299a593f989c347f5ac8a992fd06c568af6da3d8cab007b80aa"
+ },
+ {
+  "part": "ka/015",
+  "kana": "き",
+  "entries": 30,
+  "audio_sha256": "6d445dff532e697755ae9b197601eb88c324831adf69b37b94d0000b8868d42a"
+ },
+ {
+  "part": "ka/016",
+  "kana": "き",
+  "entries": 30,
+  "audio_sha256": "006fcdfbdb099fc0c80d6f4bd7259a3592a9aff38ab50f9ef2681398d55228c3"
+ },
+ {
+  "part": "ka/017",
+  "kana": "き",
+  "entries": 30,
+  "audio_sha256": "4be4b7e8604a8141cbd2b3c223edf06d81e2baca049eea0c10e68266f2a06514"
+ },
+ {
+  "part": "ka/018",
+  "kana": "き",
+  "entries": 30,
+  "audio_sha256": "5e1a8d61d6fdec25bd38645180820835547b8b9266f4f769b0ce5ee93dcab0c5"
+ },
+ {
+  "part": "ka/019",
+  "kana": "ぎ",
+  "entries": 30,
+  "audio_sha256": "306f6d6b64d99515cff097ead5822dd528ebbca145546153ae15030aa083a79f"
+ },
+ {
+  "part": "ka/020",
+  "kana": "き",
+  "entries": 30,
+  "audio_sha256": "b720c77dd6aa0c6a46a814a6b54201aeb0ab9b7a5884350fc541ebb443742acf"
+ },
+ {
+  "part": "ka/021",
+  "kana": "き",
+  "entries": 30,
+  "audio_sha256": "2607a2e20e7fd120b1628197c9b78f43e34f56f894f9ba3eada1d76346476e7a"
+ },
+ {
+  "part": "ka/022",
+  "kana": "き",
+  "entries": 30,
+  "audio_sha256": "c33284b28ffe4bb144f4852e08c20da73c963641e27f91eec9babd8d7a6f7639"
+ },
+ {
+  "part": "ka/023",
+  "kana": "き",
+  "entries": 30,
+  "audio_sha256": "6a2f09948b63c0fb5332b8ba216f7ff7417a89010b5b483ae83f900fd46bc735"
+ },
+ {
+  "part": "ka/024",
+  "kana": "く",
+  "entries": 30,
+  "audio_sha256": "15b6737cbf534135a8647421b7fb48c69e55aff0ec6265327d4ed0bbd96d262a"
+ },
+ {
+  "part": "ka/025",
+  "kana": "く",
+  "entries": 30,
+  "audio_sha256": "7c1457e079a618ef4c2e52fa83cb6ed6a200b78cc996cd8a3448d7db8ce7c2c2"
+ },
+ {
+  "part": "ka/026",
+  "kana": "く",
+  "entries": 30,
+  "audio_sha256": "a15963b328e6123464056e61c3573f5c141824fe3fe54f04ba2b4b9ed24911e8"
+ },
+ {
+  "part": "ka/027",
+  "kana": "く",
+  "entries": 30,
+  "audio_sha256": "f8eb3c483b24827f4afd37713f55cb6fa4a269fe295cc9dda011d06795110c11"
+ },
+ {
+  "part": "ka/028",
+  "kana": "け",
+  "entries": 30,
+  "audio_sha256": "30752546937cc02fefb1b5d0cad45b46f7c9b44a54c22f3260d8359fa73e7ae7"
+ },
+ {
+  "part": "ka/029",
+  "kana": "げ",
+  "entries": 30,
+  "audio_sha256": "0c2cd79dfc728884e7a4aef7942f21fd7fc0798ee136b415093a419599ff70b9"
+ },
+ {
+  "part": "ka/030",
+  "kana": "け",
+  "entries": 30,
+  "audio_sha256": "6e840394be309755ced45761e3b6313c81c9d1d8421ecfaf143aa451fcc146b2"
+ },
+ {
+  "part": "ka/031",
+  "kana": "げ",
+  "entries": 30,
+  "audio_sha256": "b2f706a677c8a35a4f94cd5605f20c5a66cec8e1000d636a4afa309991462c4f"
+ },
+ {
+  "part": "ka/032",
+  "kana": "げ",
+  "entries": 30,
+  "audio_sha256": "1e6e3a49f7d5a682baf34d83560a53f6e91999e967edd61a5fa8145bd19dd494"
+ },
+ {
+  "part": "ka/033",
+  "kana": "け",
+  "entries": 30,
+  "audio_sha256": "42a9bdb6b592197f0d09c6a89416734bc8b3e06e970068bf9df3f290c1a430e2"
+ },
+ {
+  "part": "ka/034",
+  "kana": "こ",
+  "entries": 30,
+  "audio_sha256": "4e9d3075292430f383b390df11dd225cebf2ba3286d54779fa2e51ab9e636691"
+ },
+ {
+  "part": "ka/035",
+  "kana": "こ",
+  "entries": 30,
+  "audio_sha256": "644607fe32655303dff42d2a996e99bdc791f6c90125c1560fc38d559d7c4df2"
+ },
+ {
+  "part": "ka/036",
+  "kana": "こ",
+  "entries": 30,
+  "audio_sha256": "a447fda77dff80a36765a8815e4834b6c7dcf16e5fbab1a087119220e055178e"
+ },
+ {
+  "part": "ka/037",
+  "kana": "こ",
+  "entries": 30,
+  "audio_sha256": "079ff6f391462f13b1dd4fd135969810e24efca5ebcba7d51f521138e1dc40fe"
+ },
+ {
+  "part": "ka/038",
+  "kana": "こ",
+  "entries": 30,
+  "audio_sha256": "711cf5432305750bd8604d8932e47e0cce64ba1cc5e1d15e88e8ce5881b310d1"
+ },
+ {
+  "part": "ka/039",
+  "kana": "ご",
+  "entries": 30,
+  "audio_sha256": "91f6cb259ea624ce2392644c0426d0b65684622363b509f50ee2694e55d634b5"
+ },
+ {
+  "part": "ka/040",
+  "kana": "こ",
+  "entries": 30,
+  "audio_sha256": "8e95f32d2edac1c4c9bd81f94e32444d7e3cd043c659d645bd072b623feeebb5"
+ },
+ {
+  "part": "ka/041",
+  "kana": "こ",
+  "entries": 30,
+  "audio_sha256": "9e542addfd5d7aac90f36fdb3408d172bd88a5fb5254b349ff505c26178b5773"
+ },
+ {
+  "part": "ka/042",
+  "kana": "ご",
+  "entries": 16,
+  "audio_sha256": "f77d7f5e0ff23dc0a00b0b6b6236dde6686e1d316ccf77be7986403b23d13081"
+ },
+ {
+  "part": "sa/001",
+  "kana": "さ",
+  "entries": 30,
+  "audio_sha256": "9cae207402a5fea405fed1a6bf022aa18b7c90c493d7817dbbe7f3e43d7c0759"
+ },
+ {
+  "part": "sa/002",
+  "kana": "ざ",
+  "entries": 30,
+  "audio_sha256": "6b5ffb16861e39baa057f2c64685a6f4ddf818879b17c47ef4682154cb7be896"
+ },
+ {
+  "part": "sa/003",
+  "kana": "さ",
+  "entries": 30,
+  "audio_sha256": "a63e18c6466bd0d2ff52941c2203249485aa69d82486565266f544ee5cf3ddcf"
+ },
+ {
+  "part": "sa/004",
+  "kana": "さ",
+  "entries": 30,
+  "audio_sha256": "a511f594f56d9f94a49a91f8d54c368920ce6725d2ea7c9a04f1bc0053f0b5ae"
+ },
+ {
+  "part": "sa/005",
+  "kana": "ざ",
+  "entries": 30,
+  "audio_sha256": "ab27488f3a44ec533d2c34f003f72a211db84a877d066c19ba5008334cf46182"
+ },
+ {
+  "part": "sa/006",
+  "kana": "さ",
+  "entries": 30,
+  "audio_sha256": "4d629a01212a3d89f9e75f49fc689d309d1d82f45c63f647500617aeb775e71c"
+ },
+ {
+  "part": "sa/007",
+  "kana": "さ",
+  "entries": 30,
+  "audio_sha256": "ebd132a7e6d98d1b38be11fd1b0fc5719fd8502f33d0c716820e7d4feb6995c6"
+ },
+ {
+  "part": "sa/008",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "b3e1750445c1170c582c997b6b42c48a2650217c3f16d00ce7d8f53226720228"
+ },
+ {
+  "part": "sa/009",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "84f6a85e48d6672d29e360329255e1563e086114f868fbf39fdb29dee29926c3"
+ },
+ {
+  "part": "sa/010",
+  "kana": "じ",
+  "entries": 30,
+  "audio_sha256": "068b090f4b0d3ff99ddd0d32d96c3d36fc8228cbeb1dd0d33f7beed1a471d095"
+ },
+ {
+  "part": "sa/011",
+  "kana": "じ",
+  "entries": 30,
+  "audio_sha256": "bf218581ab0f73d0778794aa62c86baf4960a43178595ce7c2fceab741e6d43b"
+ },
+ {
+  "part": "sa/012",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "a415084cdea08ae94151f26fd27453d9a94a6933a7393bf99af8b95c3beab333"
+ },
+ {
+  "part": "sa/013",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "674bc9473fe5f7b27c91b012526ee0317d832fe7248af48cab96af6ef331776f"
+ },
+ {
+  "part": "sa/014",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "3556c5eb08ad397aedc662b0c8620a38c1fd5bde2d9878e9c8497c34b5ebe03d"
+ },
+ {
+  "part": "sa/015",
+  "kana": "じ",
+  "entries": 30,
+  "audio_sha256": "42e7ea5b837fb7ef1c3b7141305d3c6ef476fed634162b8a31764a65cc2066b0"
+ },
+ {
+  "part": "sa/016",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "4b27938fc45ee91d538447d413da02542d0eb704fcefb86045db6dc4302e46ec"
+ },
+ {
+  "part": "sa/017",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "53db0533933602d66ecd7f29b0b5d8ab9113a66447e1bd572dfc47313a433dd0"
+ },
+ {
+  "part": "sa/018",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "57f8efcf8be40d92e057e9a505df1882b3f4a95cce8f6376116f5c327596c51e"
+ },
+ {
+  "part": "sa/019",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "078350dcd3a5061c9afc9c71b92699747a9874ccf413253b02dab8b9a1005c67"
+ },
+ {
+  "part": "sa/020",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "f41945d5e45b1dfc7419396724091bdb267ec6e9d4d5869089aa92527f6bc7a8"
+ },
+ {
+  "part": "sa/021",
+  "kana": "じ",
+  "entries": 30,
+  "audio_sha256": "268b8c780a4c5f75d86178bdb81b5f1e558e28969c8c85afa8cc5764fe8df5a5"
+ },
+ {
+  "part": "sa/022",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "4e8c6f240168e43bef03aba95ea44362b1ac45a9abf8d783ad75927bd5f75262"
+ },
+ {
+  "part": "sa/023",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "89bbda62cea9895b4dd14630eb79a45297f0c90ba5e01c828a835daabde6fad5"
+ },
+ {
+  "part": "sa/024",
+  "kana": "じ",
+  "entries": 30,
+  "audio_sha256": "5c72845ecae564e553f239b9eb95ecae4c2f97e6ac4bbc9bccb6f7dc4812133b"
+ },
+ {
+  "part": "sa/025",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "2d2606b3df73b75e7ef60c83be5ff038c9c911b74f2be75a2ca5f9e7b420e0a8"
+ },
+ {
+  "part": "sa/026",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "72d6d3f99f1c4e69c5780dd483f363f6462e36f2bd67d28aada407be2021e533"
+ },
+ {
+  "part": "sa/027",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "f71eead9520b9acef1852160f8ce9c28ea43cfa7bbe19cfcf2aec7ad64c8daaa"
+ },
+ {
+  "part": "sa/028",
+  "kana": "じ",
+  "entries": 30,
+  "audio_sha256": "9b5a2c68931724f90b057cf1a9d6c94de10f8350fe8667a02d19dff5cb9bc1f1"
+ },
+ {
+  "part": "sa/029",
+  "kana": "し",
+  "entries": 30,
+  "audio_sha256": "63f27a050d9b21b98235dc20ed70ee565337ab7ddb38900722d5310d16bc3de1"
+ },
+ {
+  "part": "sa/030",
+  "kana": "す",
+  "entries": 30,
+  "audio_sha256": "cc53e788e55bea731e7e4015f7a71d0436b12213b180ae7c22c71843080f9faf"
+ },
+ {
+  "part": "sa/031",
+  "kana": "す",
+  "entries": 30,
+  "audio_sha256": "df599d5b8706b60d8c493b598c7331bcc75252e2e776fbda2d785e6de71b756e"
+ },
+ {
+  "part": "sa/032",
+  "kana": "す",
+  "entries": 30,
+  "audio_sha256": "9f41e3480a9a4c0c14a0d7dace05b90de24e865d5201ab9c437161878cb33e4c"
+ },
+ {
+  "part": "sa/033",
+  "kana": "す",
+  "entries": 30,
+  "audio_sha256": "506f1ab5e8ae1fea9f6521eb57230ec106de25c4f367096943425827e5e474f5"
+ },
+ {
+  "part": "sa/034",
+  "kana": "せ",
+  "entries": 30,
+  "audio_sha256": "e7e439bd1235f01e8451dfec6e1ab8c78375f0d04c2a7451bb58052c9ee94e9a"
+ },
+ {
+  "part": "sa/035",
+  "kana": "せ",
+  "entries": 30,
+  "audio_sha256": "872bf6a75b2cc7d6e04020b86ca589c4f1eeaf752d7e98c5f629808de138c9c0"
+ },
+ {
+  "part": "sa/036",
+  "kana": "せ",
+  "entries": 30,
+  "audio_sha256": "3720c137e97c58065f118f903b7e9a582a758a324bd4ac057573f022d5c0dab1"
+ },
+ {
+  "part": "sa/037",
+  "kana": "せ",
+  "entries": 30,
+  "audio_sha256": "bf9d9dbf974a5a07d794561d2a6dfadf8a8d0f42d0592a09936e983d1cbf84e2"
+ },
+ {
+  "part": "sa/038",
+  "kana": "せ",
+  "entries": 30,
+  "audio_sha256": "b5f8c2a7e7242c6fbd732ea52c9bc4ca9daeb281662ec4f62000d197d657394d"
+ },
+ {
+  "part": "sa/039",
+  "kana": "ぜ",
+  "entries": 30,
+  "audio_sha256": "bae138fac9d223354919b8ca18de240d6b337d1494373789a06e150c11d16c25"
+ },
+ {
+  "part": "sa/040",
+  "kana": "せ",
+  "entries": 30,
+  "audio_sha256": "8a2bd10340842c18b20064c0076010e0e80dda20c493eae14ea0dbc3232c9efa"
+ },
+ {
+  "part": "sa/041",
+  "kana": "そ",
+  "entries": 30,
+  "audio_sha256": "b6283421205fa412aee4649de8fbe60775631e208cc5953e4487d87f9987ac75"
+ },
+ {
+  "part": "sa/042",
+  "kana": "ぞ",
+  "entries": 30,
+  "audio_sha256": "24e219d31452635d40419252682af9c291117d8075ecc827ea1d09b17f067936"
+ },
+ {
+  "part": "sa/043",
+  "kana": "そ",
+  "entries": 30,
+  "audio_sha256": "32443d88b1f0d53a50e560c19470f1a3354c2d5d05212a2c0d378f0b8eaf4c4e"
+ },
+ {
+  "part": "sa/044",
+  "kana": "そ",
+  "entries": 9,
+  "audio_sha256": "62b7f4b7f232f42cb6be1c857f66e13b984e3eba5e88dfa47bc16d049b274a02"
+ },
+ {
+  "part": "ta/001",
+  "kana": "た",
+  "entries": 30,
+  "audio_sha256": "5b291a1d545cc5cee59a709c61a57269702abd6260137b27b56877a388754db5"
+ },
+ {
+  "part": "ta/002",
+  "kana": "た",
+  "entries": 30,
+  "audio_sha256": "364d70113c1e7fac1e19936ab5e54bb1571110d451d4481b70a1f19928234356"
+ },
+ {
+  "part": "ta/003",
+  "kana": "た",
+  "entries": 30,
+  "audio_sha256": "dc9afc16cf28eee19c7c5972a0ae6525f20deb5bba349f97db0850a62d4b03b2"
+ },
+ {
+  "part": "ta/004",
+  "kana": "た",
+  "entries": 30,
+  "audio_sha256": "07dede7ed26cd8d2cad781bd1a4bc5441fac36dc4b0f00a51acfe4edb26b1750"
+ },
+ {
+  "part": "ta/005",
+  "kana": "た",
+  "entries": 30,
+  "audio_sha256": "9047e42c6f3923c2d074f9b13194a8c84673aabb59d1e1683e0eb4a9bb02770b"
+ },
+ {
+  "part": "ta/006",
+  "kana": "た",
+  "entries": 30,
+  "audio_sha256": "72913ccae37ae66f891086e03a6641680e443769257972abdf9ee240e9963c5d"
+ },
+ {
+  "part": "ta/007",
+  "kana": "た",
+  "entries": 30,
+  "audio_sha256": "559c51353ba91394710060e4297683ddd49973b73351ef2595af362cd63a4b95"
+ },
+ {
+  "part": "ta/008",
+  "kana": "だ",
+  "entries": 30,
+  "audio_sha256": "f193fb0cd78e98ea65e9e0884336169f93efc1536a09472569a4744a217ef1bb"
+ },
+ {
+  "part": "ta/009",
+  "kana": "だ",
+  "entries": 30,
+  "audio_sha256": "10741253dfe1e603bf9e28824e8ddd93754d1a70175e576c9110f06f060092ec"
+ },
+ {
+  "part": "ta/010",
+  "kana": "ち",
+  "entries": 30,
+  "audio_sha256": "7cfd8149f1e252d4704b281b764de6a6987a6242f1a70068a94d08b7057d95b8"
+ },
+ {
+  "part": "ta/011",
+  "kana": "ち",
+  "entries": 30,
+  "audio_sha256": "ac7915d497a86cf800165d3781e3add8e5acf4deb0c08863ab73afa1b43fb96c"
+ },
+ {
+  "part": "ta/012",
+  "kana": "ち",
+  "entries": 30,
+  "audio_sha256": "f87344666df09277c03fceccacbcadc2fe5386cec2ddb4b955e8b2d068f95570"
+ },
+ {
+  "part": "ta/013",
+  "kana": "ち",
+  "entries": 30,
+  "audio_sha256": "76c2ee3c2635a5eb9c87fba41b62a60a10be65aa7280795c12c05ff6de6cddac"
+ },
+ {
+  "part": "ta/014",
+  "kana": "つ",
+  "entries": 30,
+  "audio_sha256": "efcd513a53abb7d774dbfcc9e8c83bd1afbd897d66ed1a34e3ad4bf6f049fd86"
+ },
+ {
+  "part": "ta/015",
+  "kana": "つ",
+  "entries": 30,
+  "audio_sha256": "f0560f8fc3c70e859c085702de72b1394d64b231f209647e44d597482a819da4"
+ },
+ {
+  "part": "ta/016",
+  "kana": "つ",
+  "entries": 30,
+  "audio_sha256": "affc01ce4b091c2a50531c8219116eeb21cccdd727b64f84707a849c78560fdf"
+ },
+ {
+  "part": "ta/017",
+  "kana": "つ",
+  "entries": 30,
+  "audio_sha256": "9d4c8b405b346582acf1e13af04862fe6ebb485c6b3297308c58286a83d5f4ee"
+ },
+ {
+  "part": "ta/018",
+  "kana": "つ",
+  "entries": 30,
+  "audio_sha256": "08fc0cfc9b769c47074913f8019c5dbe67cb0c0b63159ba564765e49192cff07"
+ },
+ {
+  "part": "ta/019",
+  "kana": "つ",
+  "entries": 30,
+  "audio_sha256": "f7861b8b13a0000151f5e1c069535ab80d61ca47395ec3f07c667d3acf057810"
+ },
+ {
+  "part": "ta/020",
+  "kana": "で",
+  "entries": 30,
+  "audio_sha256": "b9f88b7e0f259276c5aaea2e42920e37c1131459bb47799cb8fee2c2ddbeba8d"
+ },
+ {
+  "part": "ta/021",
+  "kana": "て",
+  "entries": 30,
+  "audio_sha256": "f84183166b467f7ffca469ae5d747f6ec21e13d97459c48cdae2c1de72634c18"
+ },
+ {
+  "part": "ta/022",
+  "kana": "て",
+  "entries": 30,
+  "audio_sha256": "c59afec6c5433d94c910c6435a211691f1fc26e4fad579e830306ec35be69d15"
+ },
+ {
+  "part": "ta/023",
+  "kana": "で",
+  "entries": 30,
+  "audio_sha256": "9ef2bebeebd04fcd74ea1004d8ddab5f3092bdf580693f06d8209d85aebe725d"
+ },
+ {
+  "part": "ta/024",
+  "kana": "で",
+  "entries": 30,
+  "audio_sha256": "6c2e672f4b359495cbfce42eabf8614125b17d93af1f9b80965cf5be6bd7ad12"
+ },
+ {
+  "part": "ta/025",
+  "kana": "で",
+  "entries": 30,
+  "audio_sha256": "98baa2d274ddebf0c519841774ba3e132b9a800f54a0418045e980403fbe51f9"
+ },
+ {
+  "part": "ta/026",
+  "kana": "て",
+  "entries": 30,
+  "audio_sha256": "1c05df770f2a192e4f430e2c6c534f65200c8be301a81573762555c30b273130"
+ },
+ {
+  "part": "ta/027",
+  "kana": "て",
+  "entries": 30,
+  "audio_sha256": "03e97c8c1de95e352e47bff9044cad1f128247b6f119d42ee5c5ac61f237eaa2"
+ },
+ {
+  "part": "ta/028",
+  "kana": "で",
+  "entries": 30,
+  "audio_sha256": "19715d6567e7a69446b461d273a970eb32d2928984bb873fad607507cbe704a4"
+ },
+ {
+  "part": "ta/029",
+  "kana": "て",
+  "entries": 30,
+  "audio_sha256": "ee1273a584575a692b0cec186d3c518840e381614846ad541780a24d7a9d4fca"
+ },
+ {
+  "part": "ta/030",
+  "kana": "て",
+  "entries": 30,
+  "audio_sha256": "4dc9b968626578159770bc29e39337294c91168607df2efdbf37dc46a8c557f2"
+ },
+ {
+  "part": "ta/031",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "796a3288cb7042e7cb2f931f516d230a92c7ad8d6c5497cf5b0fdf293557433a"
+ },
+ {
+  "part": "ta/032",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "2f13afa2064a66a6a85afd8c1c9516ed9a549ae4b5af5489cf47375082439dd3"
+ },
+ {
+  "part": "ta/033",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "4f508465cead04c4f2e51e62a29dcc9b1c62ded590059900296d4d67f201e2c5"
+ },
+ {
+  "part": "ta/034",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "32389f6b4ab6bb31fa06512432f8b41b6e1fc64aa6d142ca2125dec863a47791"
+ },
+ {
+  "part": "ta/035",
+  "kana": "ど",
+  "entries": 30,
+  "audio_sha256": "eca73247e5ee0c9271efbc93b69daf437aaa1350ab6bc5b7f751e377edb34f37"
+ },
+ {
+  "part": "ta/036",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "4b730f725a20be93cc981c6096292e4b10e098c158ae1cc99e59e91f06511c8f"
+ },
+ {
+  "part": "ta/037",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "d4e749d3c90a2a9a0250b618f64cc065179e62eb70ccc1218d5ecd834b259607"
+ },
+ {
+  "part": "ta/038",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "326f17925935956d6ec5f09b23b61da1e8f0ff4484449e343dfb8dfa36fc78d1"
+ },
+ {
+  "part": "ta/039",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "ec65f10368fc6fdcccc6d0fdaf85a6a3bdd706652c4c9f31788d56ab997001f7"
+ },
+ {
+  "part": "ta/040",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "cb357ae168f2f300b573f4f4859d3b01177564831d68cba74dda2fe27d4f8376"
+ },
+ {
+  "part": "ta/041",
+  "kana": "ど",
+  "entries": 30,
+  "audio_sha256": "583ec32c68f21fb8031b8a2bfcdb8e217e26e20efdbcd9a3acfe2d1aaa567177"
+ },
+ {
+  "part": "ta/042",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "bace445192b10f9d6360248deae6cf4dbe7d85059e33c05282ed0dc9d113a623"
+ },
+ {
+  "part": "ta/043",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "f9fe4c3eb1567c9bbb9275751baa638cbac962401fbe3b1d28a49e8871cce3ff"
+ },
+ {
+  "part": "ta/044",
+  "kana": "と",
+  "entries": 30,
+  "audio_sha256": "49eb13e35d97ba7254f1bf4d76b8ca8837b08a30ca210a241c7389055f92e8ed"
+ },
+ {
+  "part": "ta/045",
+  "kana": "と",
+  "entries": 28,
+  "audio_sha256": "f7d49a307d7d41f56428f495f06b6493b3fe8d104830952019d26c0ad22e90ba"
+ },
+ {
+  "part": "na/001",
+  "kana": "な",
+  "entries": 30,
+  "audio_sha256": "321fb0706dc9acd692afccf51cdceae8e53ace370f3143a907dc7a1e7643ffaf"
+ },
+ {
+  "part": "na/002",
+  "kana": "な",
+  "entries": 30,
+  "audio_sha256": "c7be1b35d9e593594e199b914c16651d6b8aeefcec2d45ef67f8874387eb4705"
+ },
+ {
+  "part": "na/003",
+  "kana": "な",
+  "entries": 30,
+  "audio_sha256": "9482b518ea12a050959ff487f25f8886a363d8c71f0818b3fb69118070ae11a7"
+ },
+ {
+  "part": "na/004",
+  "kana": "な",
+  "entries": 30,
+  "audio_sha256": "925e6f3d74550d789efb657b95da38ebe7836aa429a33f1fc977792ae2f8bc94"
+ },
+ {
+  "part": "na/005",
+  "kana": "な",
+  "entries": 30,
+  "audio_sha256": "f372a57d5b0fd53325270b47ab5068a48f73971e34e4a29a8946445499a90f1d"
+ },
+ {
+  "part": "na/006",
+  "kana": "な",
+  "entries": 30,
+  "audio_sha256": "71a81db90eb20b6a547cab8f8ce1ea7e8f4ad7de41c738e9a60d211cca654038"
+ },
+ {
+  "part": "na/007",
+  "kana": "な",
+  "entries": 30,
+  "audio_sha256": "41600ef9b75430a89c489faf064b8b8b65779345f1a37517b139c8e9aeec7a19"
+ },
+ {
+  "part": "na/008",
+  "kana": "な",
+  "entries": 30,
+  "audio_sha256": "dcf85ec13324c9461e83f5fe210e149e2e6b40673d3c8210f266a8b72298eec8"
+ },
+ {
+  "part": "na/009",
+  "kana": "に",
+  "entries": 30,
+  "audio_sha256": "a127152f8078538cc1f8dbaa0f4af80ef6c75d3f4cb59c1961531b24e2433fa6"
+ },
+ {
+  "part": "na/010",
+  "kana": "に",
+  "entries": 30,
+  "audio_sha256": "40eee8818b6949943c3b554c067ee16d45778b6c0e657d022b4e5175dafb4298"
+ },
+ {
+  "part": "na/011",
+  "kana": "に",
+  "entries": 30,
+  "audio_sha256": "a71639e480c09f4a53e24d32443044ac73b4de6eb575e10df50109446b0f5164"
+ },
+ {
+  "part": "na/012",
+  "kana": "に",
+  "entries": 30,
+  "audio_sha256": "f538dfb9b49979384f55ccde1be19e19d275e4d69be936fa0456d74d06548fe6"
+ },
+ {
+  "part": "na/013",
+  "kana": "に",
+  "entries": 30,
+  "audio_sha256": "2baa6aad39a01eb173e110ee15c511416eb10a59951868c7f524f14011a694ae"
+ },
+ {
+  "part": "na/014",
+  "kana": "ぬ",
+  "entries": 30,
+  "audio_sha256": "e6ea59e72caa825542b688ca0f4635230f0f6172d7d70a0a385eb56550edff17"
+ },
+ {
+  "part": "na/015",
+  "kana": "ね",
+  "entries": 30,
+  "audio_sha256": "5ee160b610b1d52b35768fe76d3f4c3a7548a917f8e626d4e0b0878b0211a87c"
+ },
+ {
+  "part": "na/016",
+  "kana": "ね",
+  "entries": 30,
+  "audio_sha256": "b3a48730f200519083ca84d2e48e075784e872bd22592d2eb5ab98f398fa9f05"
+ },
+ {
+  "part": "na/017",
+  "kana": "ね",
+  "entries": 30,
+  "audio_sha256": "ef1dda28f27e4012a3c8e0f7898c5890dbda0127a6c940a55ef9e1bb46201e8e"
+ },
+ {
+  "part": "na/018",
+  "kana": "ね",
+  "entries": 30,
+  "audio_sha256": "a0474881a8a80cb249b8e7f5b177cc9b57ce0f92d6317cf3f2768d0a6f6af506"
+ },
+ {
+  "part": "na/019",
+  "kana": "の",
+  "entries": 30,
+  "audio_sha256": "a6377f70990686d7b2fd74322ce929860a58db1647cdc6d4f8121c0e7bf3c729"
+ },
+ {
+  "part": "na/020",
+  "kana": "の",
+  "entries": 30,
+  "audio_sha256": "da97d83e42f990e821040b63a3cb1940b0d4397d36c73c12c86d4673fc67e241"
+ },
+ {
+  "part": "na/021",
+  "kana": "の",
+  "entries": 30,
+  "audio_sha256": "ee2bf9336b185266a3540cf76244068558cc6af363e3f5aa4d608aadebc76bc6"
+ },
+ {
+  "part": "na/022",
+  "kana": "の",
+  "entries": 2,
+  "audio_sha256": "f5ee5cc2078548290fe2dba8233df910e632024ee334a475db615ae28c1e99ff"
+ },
+ {
+  "part": "ha/001",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "b1f75e568953729906277faf46e03d158c4a50bfcd175dc17bddc10ebf4bdc0c"
+ },
+ {
+  "part": "ha/002",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "8032f69106dc50528b0f5b6760d712ae1ff6018225d75460a4b08f9c07b1c8a3"
+ },
+ {
+  "part": "ha/003",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "e3e5f78ab9ca3495faf12c62ec012a9ad86d2888c3bb51df523ead3d8b55daeb"
+ },
+ {
+  "part": "ha/004",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "6bbe03f76e21522f9403f71ad34cb4e7588db83e078cae39a563609e815de569"
+ },
+ {
+  "part": "ha/005",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "922b991431825d80463cad4ab7a5f1062cc8b37cd7524b1ff2bdb6478cbff341"
+ },
+ {
+  "part": "ha/006",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "e7ffb2e33a0d588633d2dd09a97378fa7523cfe651cc8fedf707039487a71fdb"
+ },
+ {
+  "part": "ha/007",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "91fce7b96d30afdde143456e6f81ef24217f391610bbb9569cb9a88bee05ce9f"
+ },
+ {
+  "part": "ha/008",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "d9f854bfccf7585145b308c37025a25c10d8c548b0cc27da1019d8f558e4f961"
+ },
+ {
+  "part": "ha/009",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "e3b575a3a682d257e32da609c5abb3a048506cbf868f22d94b4a39e962fe97ff"
+ },
+ {
+  "part": "ha/010",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "5cea97a06c3ca8af8558c3d724e3ce3706bcd15e03fa93f4c92a40359bf025ee"
+ },
+ {
+  "part": "ha/011",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "074f61a08e16abb1e259814f8a986f5426914908519768518f1b3ecae5c7d086"
+ },
+ {
+  "part": "ha/012",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "d5a4c712866b63c9937743773f8d4518097f32c013065679b8e6fe40c39980c2"
+ },
+ {
+  "part": "ha/013",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "2ea7fde8c1bdeef6877c13dfbca1bdc33dd6512dd04be2c7c6ac312dcc1e15c0"
+ },
+ {
+  "part": "ha/014",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "9c0291355723e36a3f17ec3ca1c63da2c59fbfa3e1c9400481c1f420e876c672"
+ },
+ {
+  "part": "ha/015",
+  "kana": "は",
+  "entries": 30,
+  "audio_sha256": "7a665c297ed91c3701baf9c4a745047bb8773003a01c1b9d9007e64666f88b85"
+ },
+ {
+  "part": "ha/016",
+  "kana": "び",
+  "entries": 30,
+  "audio_sha256": "9189676ba1747169dd94d977b0d0b17de86bfb9e63955066aba1e0cef0000737"
+ },
+ {
+  "part": "ha/017",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "f2bf2a5289b81c651ee67eff80787339e1307f8c2f900056b498a1e682a3380e"
+ },
+ {
+  "part": "ha/018",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "b7e5f9acb436d0733d2f57492e17163532abdab750fcc56126420de051129484"
+ },
+ {
+  "part": "ha/019",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "4236815ce75cd2949ff8f8ce64e2b7f6e79848e66fdd2dd31e36778af57cfb0b"
+ },
+ {
+  "part": "ha/020",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "af3a4e4931f92a6164716f23f1ecf76d75b33d3c7357ea5f97ce818ef6d2c07e"
+ },
+ {
+  "part": "ha/021",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "bbb718780f32babf1abf906fce95f83b788d182be385507765adfbbacd80d26c"
+ },
+ {
+  "part": "ha/022",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "1b491bb11e384576a6c02ff702ef50597e36d6dff6e9687ef7ca21a90b1445ec"
+ },
+ {
+  "part": "ha/023",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "8a6a6a40716af36a9dd60db89fc8224a98b32622a4a3e2be156ada4b5cdfd547"
+ },
+ {
+  "part": "ha/024",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "d4a69a40a56dcac85d4e382fdf0673e4c3586457567990dc0c41567a5c3dbdb7"
+ },
+ {
+  "part": "ha/025",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "298e6922beac8e6b651ebb0731acc9e2fcfeaeb842d814ad408ee1e478a40f25"
+ },
+ {
+  "part": "ha/026",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "a098999858f5750e330ab5e0ffbf9d4f94aaee56f78a388f5c2bc8c5eb2b88be"
+ },
+ {
+  "part": "ha/027",
+  "kana": "び",
+  "entries": 30,
+  "audio_sha256": "6c25f3c9465dab3040463e0d70e857db5f627541e6b3c9ae638b16d0484540b1"
+ },
+ {
+  "part": "ha/028",
+  "kana": "ひ",
+  "entries": 30,
+  "audio_sha256": "10b820cafbef756f13627e6fa819192e20b5639426bc277cc86722d538e7e722"
+ },
+ {
+  "part": "ha/029",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "9d89564684a8d916557738176368afd09f4640efc1928f2b65968dac0545bfbc"
+ },
+ {
+  "part": "ha/030",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "9cd45c4d138c76fec45898f3fad56be6f0f06f0291d9c2379950a80932b1a756"
+ },
+ {
+  "part": "ha/031",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "ce617e89c7f7bdb055851ea3580e7a1e3e57d22cf29e4617ba1f9278b6777fc8"
+ },
+ {
+  "part": "ha/032",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "3a5b10dc668ac9266c81dac7eefcc9af75155effc14b8682e5d4e24d677eeb63"
+ },
+ {
+  "part": "ha/033",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "d528742b537fabcb194b028cb5cf5a436b0446f8ef12aed70accb6f0e477d9f9"
+ },
+ {
+  "part": "ha/034",
+  "kana": "ぶ",
+  "entries": 30,
+  "audio_sha256": "82dab5111f8e866a53780116fb288d0d8776a790182e4230c130f87ecad91cdf"
+ },
+ {
+  "part": "ha/035",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "0fdaa8d34e14911c52d713536013bb7f1a77b7803fcddeecbf2f990fbb9663c9"
+ },
+ {
+  "part": "ha/036",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "84ced891e89ef73b506bce634dd462761747ad4ba5e32d48ffd6ee0fa3f810bc"
+ },
+ {
+  "part": "ha/037",
+  "kana": "ぶ",
+  "entries": 30,
+  "audio_sha256": "811b5bbfc3900b822151e3cbf336a28a0869a1d6169737e9d5bc6110ef34e458"
+ },
+ {
+  "part": "ha/038",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "d52a9be3ca442ce2ad0793dd0dfcbcfade3f7975fa3d3920903882f1bf0acbb8"
+ },
+ {
+  "part": "ha/039",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "ea1b70f28b8f031a9f3a132e10261ddb495a27984f349ce61edecfca63425460"
+ },
+ {
+  "part": "ha/040",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "b2ef3939ffac1542c48de535f2ea690aab8529860ccb5fe55f2d483daa245f21"
+ },
+ {
+  "part": "ha/041",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "864eb1a3fc5697742a1164d56e21572a73d21f82542ea3efcc18caf84514e1dc"
+ },
+ {
+  "part": "ha/042",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "f8c48fe44c66754cfdc18004591bf00055de3130bdb5bf82e9856abab38693ee"
+ },
+ {
+  "part": "ha/043",
+  "kana": "ふ",
+  "entries": 30,
+  "audio_sha256": "32ee6a0b6cd7be6fced8f6d7e462f12a184681ac523a9ef99b0fabdeeeed6d37"
+ },
+ {
+  "part": "ha/044",
+  "kana": "ぶ",
+  "entries": 30,
+  "audio_sha256": "179de98ed62d7c4817105672e823d55f1887ba9addbe68f5617c840ebc4b7819"
+ },
+ {
+  "part": "ha/045",
+  "kana": "へ",
+  "entries": 30,
+  "audio_sha256": "2397605669564d5aad176ec8fa4229ababbd1b812843705f05e22ab718fbf345"
+ },
+ {
+  "part": "ha/046",
+  "kana": "へ",
+  "entries": 30,
+  "audio_sha256": "c3b683bd621d019891c84c5e4970353d173d8132f7c622cbf2d3baefc9c2b9b3"
+ },
+ {
+  "part": "ha/047",
+  "kana": "べ",
+  "entries": 30,
+  "audio_sha256": "adc51f89ff3acefe59cd76199567aba41da76f6942e3d5789ad12c02797c3be5"
+ },
+ {
+  "part": "ha/048",
+  "kana": "へ",
+  "entries": 30,
+  "audio_sha256": "c79ac9c5a3c3acf51213d3c7ece7c32a59f53d99da51ea65737ddb2b0a9dc13f"
+ },
+ {
+  "part": "ha/049",
+  "kana": "へ",
+  "entries": 30,
+  "audio_sha256": "267db1805431127acef7a31eede004d959cc329757f8df5fb03874080eb3b5f3"
+ },
+ {
+  "part": "ha/050",
+  "kana": "へ",
+  "entries": 30,
+  "audio_sha256": "0a0d78bd751a28a3d36760efdde6151edd6ef52b7486a86afa38b0e8bc29b020"
+ },
+ {
+  "part": "ha/051",
+  "kana": "ほ",
+  "entries": 30,
+  "audio_sha256": "4d7410b708e1bd6e8eeac4480ae39fdf4498b4c197a8a4a4979acf67ebfce2a0"
+ },
+ {
+  "part": "ha/052",
+  "kana": "ぼ",
+  "entries": 30,
+  "audio_sha256": "64797c8df8052087b1107c05d99e39942a3ed9d9975da2413501094a9fef7000"
+ },
+ {
+  "part": "ha/053",
+  "kana": "ぼ",
+  "entries": 30,
+  "audio_sha256": "95695abb27e9e7b009f8a9d210795dc5a7837e213e9c5a9fe094ef33a04dffa5"
+ },
+ {
+  "part": "ha/054",
+  "kana": "ほ",
+  "entries": 30,
+  "audio_sha256": "56adc6d92025726c337d2888a63e4a4bfd73c2732993d39f1b9718f087a5d23e"
+ },
+ {
+  "part": "ha/055",
+  "kana": "ほ",
+  "entries": 30,
+  "audio_sha256": "23ac0e72bf82c887d0ee7a43d25383fe4a5abf413d0bcfa1f98c7e808d61445f"
+ },
+ {
+  "part": "ha/056",
+  "kana": "ほ",
+  "entries": 30,
+  "audio_sha256": "42ab8903a607d965c30b437e4ff238514291347b135f61ba72f0cd8232f15c0b"
+ },
+ {
+  "part": "ha/057",
+  "kana": "ほ",
+  "entries": 30,
+  "audio_sha256": "e33f625b09bea5b5841cf466fb128be41a323999b994916adb0af826c60f705e"
+ },
+ {
+  "part": "ha/058",
+  "kana": "ぼ",
+  "entries": 30,
+  "audio_sha256": "eadc0a47ff52a61861bd85ea6330a32dcf5af7e49b95b1f57b0916352bac9f3f"
+ },
+ {
+  "part": "ha/059",
+  "kana": "ほ",
+  "entries": 30,
+  "audio_sha256": "e6cc3d038e258fbda6cbeba239095ebb61d565349d1bbcd4f70a03c900c7d40f"
+ },
+ {
+  "part": "ha/060",
+  "kana": "ほ",
+  "entries": 30,
+  "audio_sha256": "52d1d37cc89d8b9b5e27229261ee0f47322fce0c01ca6d437dd99b91bbf5d78a"
+ },
+ {
+  "part": "ha/061",
+  "kana": "ほ",
+  "entries": 27,
+  "audio_sha256": "f9aa099d86d5eaefe035928bb4dd8b9b78800d024a0d83d9e1d741d2a34db747"
+ },
+ {
+  "part": "ma/001",
+  "kana": "ま",
+  "entries": 30,
+  "audio_sha256": "344e7d8d2abcb911357a6d325e0e8207bcc22fa4dacedbe10e9d595f4f77c8ba"
+ },
+ {
+  "part": "ma/002",
+  "kana": "ま",
+  "entries": 30,
+  "audio_sha256": "99f943291bbe7e028ffdb041b11729cec399e59e85416d9db4b1e9de482375e7"
+ },
+ {
+  "part": "ma/003",
+  "kana": "ま",
+  "entries": 30,
+  "audio_sha256": "a0ea39272c70fc281ca03745371b1aca94eda52f530156913d8f01c47b3d55a8"
+ },
+ {
+  "part": "ma/004",
+  "kana": "ま",
+  "entries": 30,
+  "audio_sha256": "1083015c4e90ae562e9e6e47b33dcda9c7353083006049e765837b41010462cb"
+ },
+ {
+  "part": "ma/005",
+  "kana": "ま",
+  "entries": 30,
+  "audio_sha256": "db5d65afbb09536ca9ec192eca85303a69af7292072864ae5cd4964cf2b50037"
+ },
+ {
+  "part": "ma/006",
+  "kana": "ま",
+  "entries": 30,
+  "audio_sha256": "98772e492a5e6864d216618af62fc586005156af700c81f103eb7c55596dce49"
+ },
+ {
+  "part": "ma/007",
+  "kana": "ま",
+  "entries": 30,
+  "audio_sha256": "c1a803af6fd29f9312b5fd95860846b68fe2f1478ce7ba4ef56206e543dfc451"
+ },
+ {
+  "part": "ma/008",
+  "kana": "ま",
+  "entries": 30,
+  "audio_sha256": "6651b6225d9142f9acd4dcda6392a46615f48fb4b64a11e4aba42c03c1b654c1"
+ },
+ {
+  "part": "ma/009",
+  "kana": "ま",
+  "entries": 30,
+  "audio_sha256": "98fc5745e59f4cf39d9f79127ee42fe0146d1f4c822d3fa3c115f301661af088"
+ },
+ {
+  "part": "ma/010",
+  "kana": "み",
+  "entries": 30,
+  "audio_sha256": "ed45faa08a065c69d195294271abb2583321f9b879bcf83b20eb817e98f82ddc"
+ },
+ {
+  "part": "ma/011",
+  "kana": "み",
+  "entries": 30,
+  "audio_sha256": "d8297e5127f68c37d1af0e998866bc155e1ea2287eb6c96bb2705b9de513a251"
+ },
+ {
+  "part": "ma/012",
+  "kana": "み",
+  "entries": 30,
+  "audio_sha256": "d521ef643ae9a31c24706f45f37f65dca1f33c47abcc011e1f2d06273bec2e71"
+ },
+ {
+  "part": "ma/013",
+  "kana": "み",
+  "entries": 30,
+  "audio_sha256": "082ad45ed8ee50c80503ce67e184ac30529184a2817e8493b23aa000e0f21154"
+ },
+ {
+  "part": "ma/014",
+  "kana": "み",
+  "entries": 30,
+  "audio_sha256": "6f7984f33836aa8fb23014ecbfda34b6f46dd5a322a4b76818e767c9d56eef93"
+ },
+ {
+  "part": "ma/015",
+  "kana": "み",
+  "entries": 30,
+  "audio_sha256": "6a68cbd24e2b4fcf5dad35b6554ccb68c9e5e2bd89255d4835d20ca94971ace4"
+ },
+ {
+  "part": "ma/016",
+  "kana": "み",
+  "entries": 30,
+  "audio_sha256": "df9bfddf54f6d893a3c4e554ba44cb824a9cac32fc6f5f8530357915dbfa1963"
+ },
+ {
+  "part": "ma/017",
+  "kana": "み",
+  "entries": 30,
+  "audio_sha256": "e0eda5993082fe5e0626dc259413cc101a844bdc93809ce2c69b2a00b17d4d94"
+ },
+ {
+  "part": "ma/018",
+  "kana": "む",
+  "entries": 30,
+  "audio_sha256": "f0ba56b3c08a2705762adda071fc0ea1aae14c69f56f218eb510ed7ffd6e8dc1"
+ },
+ {
+  "part": "ma/019",
+  "kana": "む",
+  "entries": 30,
+  "audio_sha256": "4ede7180902fedb3bc69d1123eb2b2a480f4911af1e82ec3fda555c2d1296c40"
+ },
+ {
+  "part": "ma/020",
+  "kana": "む",
+  "entries": 30,
+  "audio_sha256": "11f20ee57e5861ecf8c244cf2dc4f08bf70b1e9c4f73997fa17087dcca577618"
+ },
+ {
+  "part": "ma/021",
+  "kana": "む",
+  "entries": 30,
+  "audio_sha256": "5266d4bfff8db6025c4b408189b6c0bb89ca366abdf1b528da0e788b4f354c64"
+ },
+ {
+  "part": "ma/022",
+  "kana": "め",
+  "entries": 30,
+  "audio_sha256": "80fac4658fd53f5c45ce07bbf70dbb4a660e9c06e9326fb5b6f56f99f88d3094"
+ },
+ {
+  "part": "ma/023",
+  "kana": "め",
+  "entries": 30,
+  "audio_sha256": "00b69e2f418b10fe6d94727b0afb8340e6ed6a818bdf0f2cb4db87ecc24869bf"
+ },
+ {
+  "part": "ma/024",
+  "kana": "め",
+  "entries": 30,
+  "audio_sha256": "5018806acd1dbabda50c28ad1167de33698e6e27ce78b955d6e74870b531c87f"
+ },
+ {
+  "part": "ma/025",
+  "kana": "め",
+  "entries": 30,
+  "audio_sha256": "d57b4ff783a0439820e007473ebcf368ab6c44dd14335ad532b2638a2defa9ec"
+ },
+ {
+  "part": "ma/026",
+  "kana": "も",
+  "entries": 30,
+  "audio_sha256": "7d90b9f1c29e50ad26ce420df6ce447cf3d81feb8f697ac4f48ff8826ee88df4"
+ },
+ {
+  "part": "ma/027",
+  "kana": "も",
+  "entries": 30,
+  "audio_sha256": "0317e4eb1fddffe17386ef26528066a46be4bfa4c8f2a645cf1640b58d2b1f08"
+ },
+ {
+  "part": "ma/028",
+  "kana": "も",
+  "entries": 30,
+  "audio_sha256": "c8632a5b305b81905018f70eb47535e9c2f0790bb358256cccea51300bf3b285"
+ },
+ {
+  "part": "ma/029",
+  "kana": "も",
+  "entries": 30,
+  "audio_sha256": "da2f90fb113b4627c0142fc07763dd2c29ae4dee9aaf1ddf026b698de4f77bf3"
+ },
+ {
+  "part": "ma/030",
+  "kana": "も",
+  "entries": 30,
+  "audio_sha256": "901b676e2a61ff79f01718e7c619f2ad3955dd793b48207515667546bd56a70e"
+ },
+ {
+  "part": "ma/031",
+  "kana": "も",
+  "entries": 3,
+  "audio_sha256": "fc02c730da9d1d7f8899ccdf7520985f0b8e1a1687cd431dc626b7271804e2bf"
+ },
+ {
+  "part": "ya/001",
+  "kana": "や",
+  "entries": 30,
+  "audio_sha256": "134f539bac6ca66d4bb84c2afdc9a8819ea2e1008fe864a719de42d22cc8510b"
+ },
+ {
+  "part": "ya/002",
+  "kana": "や",
+  "entries": 30,
+  "audio_sha256": "818660a924b4566c9f8e0aeccbd50c65d67217a585177592f6453dbdeac0817b"
+ },
+ {
+  "part": "ya/003",
+  "kana": "や",
+  "entries": 30,
+  "audio_sha256": "d82c0de4833b36a75838f49c5e983bed8fd7d64a83a910cc2d07e4066436b480"
+ },
+ {
+  "part": "ya/004",
+  "kana": "や",
+  "entries": 30,
+  "audio_sha256": "ea617a3863dfcd8fbe42884d88f9c84b07112e836cfbe125c81811ae3255dd47"
+ },
+ {
+  "part": "ya/005",
+  "kana": "や",
+  "entries": 30,
+  "audio_sha256": "a587b28910a09d9b609a80a4bf5c66eb4640dcf4d715f3f9a8cbe8938dcef03c"
+ },
+ {
+  "part": "ya/006",
+  "kana": "や",
+  "entries": 30,
+  "audio_sha256": "584a4406d594a8ea0a2699cd5b6d79db0562c9a466c594095dcd78aa9cbeb729"
+ },
+ {
+  "part": "ya/007",
+  "kana": "ゆ",
+  "entries": 30,
+  "audio_sha256": "ee5ca91ef8d3ebefea2a2fb77f69eb628ab7d17fdd1470a0eaf6b7a2b6ab2459"
+ },
+ {
+  "part": "ya/008",
+  "kana": "ゆ",
+  "entries": 30,
+  "audio_sha256": "b7f53708dcd759e43fbf75ca15787c231a990ff6516ef5c64f1bdfcb037255a2"
+ },
+ {
+  "part": "ya/009",
+  "kana": "ゆ",
+  "entries": 30,
+  "audio_sha256": "5377239d0e3ee1b719849f83a0a885047f4ba37d8643f6b8418a190dad3bac04"
+ },
+ {
+  "part": "ya/010",
+  "kana": "ゆ",
+  "entries": 30,
+  "audio_sha256": "931fab3f7abc289dffb3798199f5cbc19567f9f260154cf79d9a822edceba0c1"
+ },
+ {
+  "part": "ya/011",
+  "kana": "ゆ",
+  "entries": 30,
+  "audio_sha256": "5e0a43644162b2e54651b37a2e44902f75206f7065f77bdd83ab6735df9d2d9f"
+ },
+ {
+  "part": "ya/012",
+  "kana": "よ",
+  "entries": 30,
+  "audio_sha256": "b768c63c77cb151ad9db479dfd1292abb22a694b08495b9f907f8f7871d15e00"
+ },
+ {
+  "part": "ya/013",
+  "kana": "よ",
+  "entries": 30,
+  "audio_sha256": "618b5c4ef20b8ed65506f87cb94338692998dccc2d4a80006249250e9eb23738"
+ },
+ {
+  "part": "ya/014",
+  "kana": "よ",
+  "entries": 30,
+  "audio_sha256": "16f55085a4f91f69829ebc6ca331dc5b74052828ebee7123735b9a08b27e68b0"
+ },
+ {
+  "part": "ya/015",
+  "kana": "よ",
+  "entries": 30,
+  "audio_sha256": "bb368cf0abd950269cac22474179307f04a9301fd7c14eed6206dc076453d20c"
+ },
+ {
+  "part": "ya/016",
+  "kana": "よ",
+  "entries": 30,
+  "audio_sha256": "509dca357d90acb10bee64f265334443b27cf42598d8bf038de2591ddc908069"
+ },
+ {
+  "part": "ya/017",
+  "kana": "よ",
+  "entries": 30,
+  "audio_sha256": "361b00f8d9ae4e15cabaa56cd0919b09426c6443e0dedc0dd639cd278500f830"
+ },
+ {
+  "part": "ya/018",
+  "kana": "よ",
+  "entries": 30,
+  "audio_sha256": "1ae057edece82004d689efa30a3084600e18339d76fd28640bf65bd3f6822cdb"
+ },
+ {
+  "part": "ya/019",
+  "kana": "よ",
+  "entries": 22,
+  "audio_sha256": "82327ad340f5303d5c5ac0e867dbb34d498d61a959ea717590a6ce65c0c6e363"
+ },
+ {
+  "part": "ra/001",
+  "kana": "ら",
+  "entries": 30,
+  "audio_sha256": "a38a7c91af3528b01f4e3a5d816803283654ac50b062ca3335a89abcdca36dc6"
+ },
+ {
+  "part": "ra/002",
+  "kana": "ら",
+  "entries": 30,
+  "audio_sha256": "cb586164891723be9ca3a4939aab706ede238a9fd5a0ac543142771dd3971f92"
+ },
+ {
+  "part": "ra/003",
+  "kana": "り",
+  "entries": 30,
+  "audio_sha256": "74f26971b700157a32c465cb9bc4b706dbb5c0ff49431f304f6db075536e9647"
+ },
+ {
+  "part": "ra/004",
+  "kana": "り",
+  "entries": 30,
+  "audio_sha256": "e15d9b1cb5591a61d17ce10714a87a2acb21bdf200267a9e3f0d2a05e428d1a3"
+ },
+ {
+  "part": "ra/005",
+  "kana": "り",
+  "entries": 30,
+  "audio_sha256": "8697fd0fc32b556fd60fb2f22ee1a96abf56fadc838dd88b49f3cc5a7a6f5190"
+ },
+ {
+  "part": "ra/006",
+  "kana": "り",
+  "entries": 30,
+  "audio_sha256": "c9474f712930dc0706e7e643c634d66573c4653ac0430f3a6aab3799a4d0ff2a"
+ },
+ {
+  "part": "ra/007",
+  "kana": "り",
+  "entries": 30,
+  "audio_sha256": "da8b84bdb88b74b55d63f2170bbaadf21ac0634464d5c521a02083dc0fe8ac75"
+ },
+ {
+  "part": "ra/008",
+  "kana": "り",
+  "entries": 30,
+  "audio_sha256": "f43c29555b5536f95029197302e2a73214a62d0d8a274d6e0b4d0f3d640a7183"
+ },
+ {
+  "part": "ra/009",
+  "kana": "る",
+  "entries": 30,
+  "audio_sha256": "71de1d16637a8c08feb16fdbfc85cddf0330e64f2038752d69317a3e2aec91b8"
+ },
+ {
+  "part": "ra/010",
+  "kana": "れ",
+  "entries": 30,
+  "audio_sha256": "de98e1ac522d7caf6644c42c14390c6ab9ccbf56a438beb306fbfbb20e175d7a"
+ },
+ {
+  "part": "ra/011",
+  "kana": "れ",
+  "entries": 30,
+  "audio_sha256": "9d41ec74cff53597c8d1bebf4d427e755f062b94d18336bd31be69111e85e4e1"
+ },
+ {
+  "part": "ra/012",
+  "kana": "れ",
+  "entries": 30,
+  "audio_sha256": "f55541c85d98d1f4344d0a14dbf5f38fb6a3391b0262334c82e53e36c251de3d"
+ },
+ {
+  "part": "ra/013",
+  "kana": "ろ",
+  "entries": 30,
+  "audio_sha256": "0f7fd0b3d1be8d1d1376e6d366beb05ab5d455f5fea7bfe4bf1075674019491e"
+ },
+ {
+  "part": "ra/014",
+  "kana": "ろ",
+  "entries": 9,
+  "audio_sha256": "517243fedd599fc127f0fbf06eda21e5dc9c4daa99b761780c4f5ba062eaf23f"
+ },
+ {
+  "part": "wa/001",
+  "kana": "わ",
+  "entries": 30,
+  "audio_sha256": "1b097559a2edb6f26a487a01cce93b5890fa49d96f077b695af18574a786e8dc"
+ },
+ {
+  "part": "wa/002",
+  "kana": "わ",
+  "entries": 30,
+  "audio_sha256": "f6c962c3e8f669c95dcb0d47efee43b5909ba94ada7b47f44af660fb8907d899"
+ },
+ {
+  "part": "wa/003",
+  "kana": "わ",
+  "entries": 30,
+  "audio_sha256": "e79b41fd8e81f460f94cc7f309f3b67e990befec5ff04f04939e2e4ba74fbe97"
+ },
+ {
+  "part": "wa/004",
+  "kana": "わ",
+  "entries": 30,
+  "audio_sha256": "626a8e9a68628a2c47e5edcc8ea838e0ddfd5d9f4a90058c1d22b8d8367041f5"
+ },
+ {
+  "part": "wa/005",
+  "kana": "わ",
+  "entries": 8,
+  "audio_sha256": "716c6cf5555da926efe2b70e267ca241f228299080cf29973bc73e45974ca7c9"
+ }
+]

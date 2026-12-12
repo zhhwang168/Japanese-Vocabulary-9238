@@ -1,0 +1,41 @@
+<template><style>
+#root{position:absolute;inset:0;font-family:'Lesson Sans',sans-serif;color:#172D3E}
+.scene{position:absolute;inset:0;background:#F5F6F8}
+.header{position:absolute;left:192px;right:192px;top:108px;height:60px;border-bottom:2px solid #CAD3DC;display:flex;justify-content:space-between;font-size:30px}
+.counter{font-size:30px;color:#526574}
+.reading{position:absolute;left:192px;top:210px;z-index:2;font-size:48px;letter-spacing:.08em;color:#526574}
+.word{position:absolute;left:192px;top:278px;font-family:'Lesson Mincho',serif;font-size:180px;line-height:1.12;letter-spacing:.015em}
+.mark{background-image:linear-gradient(#BFE4D9,#BFE4D9);background-repeat:no-repeat;background-position:left 95%;background-size:calc(var(--reveal,0)*100%) .15em}
+.pos{position:absolute;left:192px;top:499px;font-size:30px;color:#526574}
+.alias{margin-left:44px}
+.meanings{position:absolute;left:192px;right:192px;top:551px}
+.zh{font-size:36px;line-height:1.45;color:#172D3E}
+.en{font-size:32px;line-height:1.45;color:#526574;text-wrap:pretty}
+.example{position:absolute;left:192px;right:192px;top:688px}
+.sentence{font-size:52px;line-height:1.5;white-space:nowrap}
+.sentence-reading{font-size:30px;line-height:1.5;color:#526574;margin-top:5px}
+.example-meaning{position:absolute;left:192px;right:192px;top:852px}
+.phase{position:absolute;left:1360px;top:235px;width:368px;color:#1C6A62}
+.phase-cn{font-size:38px;line-height:1.5}
+.phase-en{font-size:30px;line-height:1.5;letter-spacing:.03em}
+.progress{position:absolute;left:192px;right:192px;top:990px;height:6px;background:#D4DFDE;overflow:hidden}
+.progress-fill{width:100%;height:100%;background:#1C6A62;transform-origin:left center}
+.meanings .zh{font-size:36px}.meanings .en{font-size:32px}.example-meaning .zh{font-size:36px}.example-meaning .en{font-size:32px}</style><div id="root" data-composition-id="word26" data-width="1920" data-height="1080">
+<div id="word26-scene" class="scene clip" data-start="0" data-duration="6.466667" data-track-index="0">
+<div class="header"><span style="color:#172D3E;font-weight:400">日语常用词汇 / EVERYDAY JAPANESE VOCABULARY</span><span class="counter">す · 0926 / 1299</span></div>
+<div class="reading">すぐれる</div>
+<div class="word"><span id="word26-word-mark" class="mark">優れる</span></div>
+<div class="pos">自下一</div>
+<div class="meanings"><div class="zh">出色、优秀、卓越</div><div class="en">to be better (than); to be superior; to surpass; to excel; to be excellent</div></div>
+<div class="example"><div class="sentence"><span id="word26-example-mark" class="mark">このほうが比べものにならないほど優れている。</span></div><div class="sentence-reading">このほうがくらべものにならないほどすぐれている。</div></div>
+<div class="example-meaning"><div class="zh">这个要好得多，完全没法比。</div><div class="en">This one is definitely better.</div></div>
+<div class="progress"><div id="word26-progress" class="progress-fill"></div></div>
+</div><div id="word26-word-phase" class="phase clip" data-start="0.000000" data-duration="2.611667" data-track-index="3"><div class="phase-cn">单词</div><div class="phase-en">WORD</div></div><div id="word26-example-phase" class="phase clip" data-start="2.611667" data-duration="3.855000" data-track-index="3"><div class="phase-cn">例句</div><div class="phase-en">EXAMPLE</div></div></div><script>
+const variables=window.__hyperframes?.getVariables?.()||{};
+document.getElementById('word26-scene').dataset.translation='both';
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#word26-word-mark',{'--reveal':0},{'--reveal':1,duration:.3,ease:'power2.out'},0.3);
+tl.fromTo('#word26-example-mark',{'--reveal':0},{'--reveal':1,duration:3.188500,ease:'none'},2.611667);
+tl.fromTo('#word26-progress',{scaleX:0},{scaleX:1,duration:6.466667,ease:'none'},0);
+window.__timelines['word26']=tl;
+</script></template>

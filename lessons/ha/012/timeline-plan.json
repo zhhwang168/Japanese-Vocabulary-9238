@@ -1,0 +1,305 @@
+{
+ "duration": 179.4333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "早める",
+   "start": 0,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2934166666666667,
+   "example_start": 2.386833333333333,
+   "example_duration": 2.793125
+  },
+  {
+   "id": "word02",
+   "word": "流行",
+   "start": 5.833333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.0644583333333335
+  },
+  {
+   "id": "word03",
+   "word": "流行る",
+   "start": 11.333333333333332,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1595,
+   "example_start": 2.119,
+   "example_duration": 3.260291666666667
+  },
+  {
+   "id": "word04",
+   "word": "原",
+   "start": 17.366666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0695833333333333,
+   "example_start": 1.9391666666666665,
+   "example_duration": 2.3445833333333335
+  },
+  {
+   "id": "word05",
+   "word": "腹",
+   "start": 22.866666666666667,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0695833333333333,
+   "example_start": 1.9391666666666665,
+   "example_duration": 3.365458333333333
+  },
+  {
+   "id": "word06",
+   "word": "薔薇",
+   "start": 28.833333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9450000000000001,
+   "example_start": 1.69,
+   "example_duration": 2.7941666666666665
+  },
+  {
+   "id": "word07",
+   "word": "払う",
+   "start": 34.333333333333336,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.1430416666666667,
+   "example_start": 2.0860833333333333,
+   "example_duration": 3.441375
+  },
+  {
+   "id": "word08",
+   "word": "祓う",
+   "start": 40.53333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1430416666666667,
+   "example_start": 2.0860833333333333,
+   "example_duration": 2.448
+  },
+  {
+   "id": "word09",
+   "word": "腹黒い",
+   "start": 46.03333333333334,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.3839583333333334,
+   "example_start": 2.5679166666666666,
+   "example_duration": 2.8546666666666667
+  },
+  {
+   "id": "word10",
+   "word": "腹ごしらえ",
+   "start": 52.13333333333334,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5170416666666666,
+   "example_start": 2.8340833333333335,
+   "example_duration": 2.960958333333333
+  },
+  {
+   "id": "word11",
+   "word": "腹ごなし",
+   "start": 58.60000000000001,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4962916666666666,
+   "example_start": 2.7925833333333334,
+   "example_duration": 3.0745
+  },
+  {
+   "id": "word12",
+   "word": "腫らす",
+   "start": 65.13333333333334,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1639166666666667,
+   "example_start": 2.1278333333333332,
+   "example_duration": 3.3840833333333333
+  },
+  {
+   "id": "word13",
+   "word": "晴らす",
+   "start": 71.30000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1639166666666667,
+   "example_start": 2.1278333333333332,
+   "example_duration": 1.4042916666666667
+  },
+  {
+   "id": "word14",
+   "word": "ばらす",
+   "start": 76.80000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.198625,
+   "example_start": 2.19725,
+   "example_duration": 1.0045833333333334
+  },
+  {
+   "id": "word15",
+   "word": "腹立たしい",
+   "start": 82.30000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5800416666666668,
+   "example_start": 2.960083333333334,
+   "example_duration": 1.3801666666666668
+  },
+  {
+   "id": "word16",
+   "word": "ばらつく",
+   "start": 87.80000000000001,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3774583333333332,
+   "example_start": 2.5549166666666667,
+   "example_duration": 2.9249583333333335
+  },
+  {
+   "id": "word17",
+   "word": "はらはら",
+   "start": 93.93333333333335,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2880416666666668,
+   "example_start": 2.3760833333333333,
+   "example_duration": 3.433333333333333
+  },
+  {
+   "id": "word18",
+   "word": "ばらばら",
+   "start": 100.40000000000002,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.233875,
+   "example_start": 2.26775,
+   "example_duration": 3.218583333333333
+  },
+  {
+   "id": "word19",
+   "word": "孕む",
+   "start": 106.56666666666669,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2938749999999999,
+   "example_start": 2.38775,
+   "example_duration": 3.555125
+  },
+  {
+   "id": "word20",
+   "word": "腸",
+   "start": 113.16666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4129166666666666,
+   "example_start": 2.6258333333333335,
+   "example_duration": 2.067083333333333
+  },
+  {
+   "id": "word21",
+   "word": "波瀾",
+   "start": 118.66666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1513333333333333,
+   "example_start": 2.102666666666667,
+   "example_duration": 2.5067083333333335
+  },
+  {
+   "id": "word22",
+   "word": "針",
+   "start": 124.16666666666669,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.0487916666666668,
+   "example_start": 1.8975833333333334,
+   "example_duration": 3.6410416666666667
+  },
+  {
+   "id": "word23",
+   "word": "鍼",
+   "start": 130.36666666666667,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0487916666666668,
+   "example_start": 1.8975833333333334,
+   "example_duration": 4.581625
+  },
+  {
+   "id": "word24",
+   "word": "張り",
+   "start": 137.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0487916666666668,
+   "example_start": 1.8975833333333334,
+   "example_duration": 1.9078333333333333
+  },
+  {
+   "id": "word25",
+   "word": "梁",
+   "start": 143.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0487916666666668,
+   "example_start": 1.8975833333333334,
+   "example_duration": 2.894625
+  },
+  {
+   "id": "word26",
+   "word": "張り合う",
+   "start": 148.5,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.3424583333333333,
+   "example_start": 2.484916666666667,
+   "example_duration": 2.5437916666666665
+  },
+  {
+   "id": "word27",
+   "word": "張り切る",
+   "start": 154.2,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3463333333333334,
+   "example_start": 2.492666666666667,
+   "example_duration": 2.584625
+  },
+  {
+   "id": "word28",
+   "word": "張り子",
+   "start": 159.9333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2080416666666667,
+   "example_start": 2.216083333333333,
+   "example_duration": 2.50025
+  },
+  {
+   "id": "word29",
+   "word": "張り出す",
+   "start": 165.4333333333333,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 4.142333333333333
+  },
+  {
+   "id": "word30",
+   "word": "春",
+   "start": 172.4333333333333,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.0659166666666666,
+   "example_start": 1.9318333333333335,
+   "example_duration": 4.407166666666667
+  }
+ ]
+}

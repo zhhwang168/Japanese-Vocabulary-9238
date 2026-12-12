@@ -1,0 +1,305 @@
+{
+ "duration": 183.46666666666664,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "ところが",
+   "start": 0,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.2442083333333334,
+   "example_start": 2.2884166666666665,
+   "example_duration": 4.041791666666667
+  },
+  {
+   "id": "word02",
+   "word": "所狭しと",
+   "start": 7.0,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6145833333333335,
+   "example_start": 3.0291666666666672,
+   "example_duration": 2.7704583333333335
+  },
+  {
+   "id": "word03",
+   "word": "ところで",
+   "start": 13.466666666666667,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.2395833333333333,
+   "example_start": 2.279166666666667,
+   "example_duration": 3.546125
+  },
+  {
+   "id": "word04",
+   "word": "所々",
+   "start": 19.96666666666667,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.449,
+   "example_start": 2.698,
+   "example_duration": 3.8281666666666667
+  },
+  {
+   "id": "word05",
+   "word": "鶏冠",
+   "start": 27.166666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1825833333333333,
+   "example_start": 2.165166666666667,
+   "example_duration": 2.5060416666666665
+  },
+  {
+   "id": "word06",
+   "word": "鎖す，閉ざす",
+   "start": 32.66666666666667,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.1733333333333333,
+   "example_start": 2.1466666666666665,
+   "example_duration": 3.7876666666666665
+  },
+  {
+   "id": "word07",
+   "word": "登山",
+   "start": 39.26666666666667,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.06425,
+   "example_start": 1.9285,
+   "example_duration": 3.5300416666666665
+  },
+  {
+   "id": "word08",
+   "word": "都市",
+   "start": 45.400000000000006,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.0783333333333334,
+   "example_start": 1.9566666666666666,
+   "example_duration": 3.6759166666666667
+  },
+  {
+   "id": "word09",
+   "word": "年",
+   "start": 51.7,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.0783333333333334,
+   "example_start": 1.9566666666666666,
+   "example_duration": 3.767333333333333
+  },
+  {
+   "id": "word10",
+   "word": "年上",
+   "start": 58.1,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3423333333333334,
+   "example_start": 2.484666666666667,
+   "example_duration": 3.976
+  },
+  {
+   "id": "word11",
+   "word": "年越し",
+   "start": 65.23333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2915416666666666,
+   "example_start": 2.3830833333333334,
+   "example_duration": 2.3329583333333335
+  },
+  {
+   "id": "word12",
+   "word": "閉じ込める",
+   "start": 70.73333333333333,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.397625,
+   "example_start": 2.59525,
+   "example_duration": 3.1239583333333334
+  },
+  {
+   "id": "word13",
+   "word": "閉じ籠る",
+   "start": 77.13333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4035416666666667,
+   "example_start": 2.607083333333333,
+   "example_duration": 1.5180416666666667
+  },
+  {
+   "id": "word14",
+   "word": "年頃",
+   "start": 82.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2478333333333333,
+   "example_start": 2.2956666666666665,
+   "example_duration": 1.5921666666666667
+  },
+  {
+   "id": "word15",
+   "word": "年下",
+   "start": 88.13333333333334,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.71025
+  },
+  {
+   "id": "word16",
+   "word": "年玉",
+   "start": 94.86666666666667,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2485,
+   "example_start": 2.297,
+   "example_duration": 3.3160416666666666
+  },
+  {
+   "id": "word17",
+   "word": "年の瀬",
+   "start": 101.13333333333334,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.396875,
+   "example_start": 2.5937500000000004,
+   "example_duration": 3.079375
+  },
+  {
+   "id": "word18",
+   "word": "土砂降り",
+   "start": 107.46666666666667,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3379166666666666,
+   "example_start": 2.4758333333333336,
+   "example_duration": 2.711625
+  },
+  {
+   "id": "word19",
+   "word": "図書",
+   "start": 113.33333333333333,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 3.356375
+  },
+  {
+   "id": "word20",
+   "word": "途上",
+   "start": 119.19999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1560833333333334,
+   "example_start": 2.1121666666666665,
+   "example_duration": 2.4299583333333334
+  },
+  {
+   "id": "word21",
+   "word": "土壌",
+   "start": 124.69999999999999,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3435833333333334,
+   "example_start": 2.4871666666666665,
+   "example_duration": 3.403
+  },
+  {
+   "id": "word22",
+   "word": "年寄り",
+   "start": 131.26666666666665,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2839583333333333,
+   "example_start": 2.367916666666667,
+   "example_duration": 3.2015416666666665
+  },
+  {
+   "id": "word23",
+   "word": "綴じる",
+   "start": 137.49999999999997,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.2025833333333333
+  },
+  {
+   "id": "word24",
+   "word": "閉じる",
+   "start": 142.99999999999997,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.5340416666666665
+  },
+  {
+   "id": "word25",
+   "word": "都心",
+   "start": 149.2333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1580416666666666,
+   "example_start": 2.1160833333333335,
+   "example_duration": 2.533375
+  },
+  {
+   "id": "word26",
+   "word": "途絶，杜絶",
+   "start": 154.7333333333333,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.173375,
+   "example_start": 2.14675,
+   "example_duration": 3.105208333333333
+  },
+  {
+   "id": "word27",
+   "word": "塗装",
+   "start": 160.66666666666663,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1477083333333333,
+   "example_start": 2.0954166666666665,
+   "example_duration": 3.268375
+  },
+  {
+   "id": "word28",
+   "word": "土足",
+   "start": 166.69999999999996,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3234583333333334,
+   "example_start": 2.446916666666667,
+   "example_duration": 2.649583333333333
+  },
+  {
+   "id": "word29",
+   "word": "土台",
+   "start": 172.46666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.146,
+   "example_start": 2.092,
+   "example_duration": 1.7215833333333332
+  },
+  {
+   "id": "word30",
+   "word": "途絶える，跡絶える",
+   "start": 177.96666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.238375,
+   "example_start": 2.27675,
+   "example_duration": 1.305
+  }
+ ]
+}

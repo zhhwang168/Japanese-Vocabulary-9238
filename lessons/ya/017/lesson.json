@@ -1,0 +1,1677 @@
+[
+ {
+  "excel_row": 8631,
+  "word": "予想",
+  "reading": "よそう",
+  "pos": "名，サ変",
+  "meaning_zh": "预计、预测；预料",
+  "meaning_en": "expectation; anticipation; prediction; forecast; conjecture",
+  "example_ja": "誰もがその実験は失敗に終わると予想していた。",
+  "example_zh": "大家都预料到那次实验会失败。",
+  "example_en": "Everybody expected that the experiment would result in failure.",
+  "no": "8630",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #276531 (CM) & #136705 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1543130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08630",
+  "section": "や行",
+  "section_index": 481,
+  "section_total": 562,
+  "global_index": 481,
+  "global_total": 562,
+  "global_counter": "よ · 0481 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "だれもがそのじっけんはしっぱいにおわるとよそうしていた。",
+  "display_word": "予想",
+  "voice_word": "よそう。",
+  "voice_example": "誰もがその実験は失敗に終わると予想していた。"
+ },
+ {
+  "excel_row": 8632,
+  "word": "装い",
+  "reading": "よそおい",
+  "pos": "名",
+  "meaning_zh": "打扮、服装；风情；装饰",
+  "meaning_en": "dress; outfit; equipment; makeup; adornment; guise; get-up",
+  "example_ja": "彼女の装いはとてもエレガントだ。",
+  "example_zh": "她的装扮非常优雅。",
+  "example_en": "Her outfit is very elegant.",
+  "no": "8631",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1855190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08631",
+  "section": "や行",
+  "section_index": 482,
+  "section_total": 562,
+  "global_index": 482,
+  "global_total": 562,
+  "global_counter": "よ · 0482 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょのよそおいはとてもえれがんとだ。",
+  "display_word": "装い",
+  "voice_word": "よそおい。",
+  "voice_example": "彼女の装いはとてもエレガントだ。"
+ },
+ {
+  "excel_row": 8633,
+  "word": "装う",
+  "reading": "よそおう",
+  "pos": "他五",
+  "meaning_zh": "穿着、打扮；乔装、化妆",
+  "meaning_en": "to dress (oneself in); to attire oneself in; to adorn; to decorate; to pretend; to feign; to affect; to disguise oneself as",
+  "example_ja": "派手に装う。",
+  "example_zh": "盛装打扮。",
+  "example_en": "Dress up flamboyantly.",
+  "no": "8632",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1402280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3185"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8633,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08632",
+  "section": "や行",
+  "section_index": 483,
+  "section_total": 562,
+  "global_index": 483,
+  "global_total": 562,
+  "global_counter": "よ · 0483 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3185"
+  ],
+  "pdf_numbers": [
+   3185
+  ],
+  "pdf_pages": [
+   305
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3185"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はでによそおう。",
+  "display_word": "装う",
+  "voice_word": "よそおう。",
+  "voice_example": "派手に装う。"
+ },
+ {
+  "excel_row": 8634,
+  "word": "予測",
+  "reading": "よそく",
+  "pos": "名，サ変",
+  "meaning_zh": "预见、预测",
+  "meaning_en": "prediction; estimation",
+  "example_ja": "今年の冬は非常に寒くなることが予測されます。",
+  "example_zh": "预计今年冬天会非常寒冷。",
+  "example_en": "We expect a very cold winter this year.",
+  "no": "8633",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #243112 (CK) & #9032587 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1543200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08633",
+  "section": "や行",
+  "section_index": 484,
+  "section_total": 562,
+  "global_index": 484,
+  "global_total": 562,
+  "global_counter": "よ · 0484 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ことしのふゆはひじょうにさむくなることがよそくされます。",
+  "display_word": "予測",
+  "voice_word": "よそく。",
+  "voice_example": "今年の冬は非常に寒くなることが予測されます。"
+ },
+ {
+  "excel_row": 8635,
+  "word": "余所見",
+  "reading": "よそみ",
+  "pos": "名，サ変",
+  "meaning_zh": "东张西望、往旁出看",
+  "meaning_en": "looking away; looking aside; outsider's perspective; observer's view",
+  "example_ja": "余所見しながら歩く。",
+  "example_zh": "边走边东张西望。",
+  "example_en": "Walk while looking around.",
+  "no": "8634",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1544190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3186"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8635,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08634",
+  "section": "や行",
+  "section_index": 485,
+  "section_total": 562,
+  "global_index": 485,
+  "global_total": 562,
+  "global_counter": "よ · 0485 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3186"
+  ],
+  "pdf_numbers": [
+   3186
+  ],
+  "pdf_pages": [
+   305
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3186"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "よそみしながらあるく。",
+  "display_word": "余所見",
+  "voice_word": "よそみ。",
+  "voice_example": "余所見しながら歩く。"
+ },
+ {
+  "excel_row": 8636,
+  "word": "余所者",
+  "reading": "よそもの",
+  "pos": "名",
+  "meaning_zh": "外来的人；局外人、圈外人",
+  "meaning_en": "stranger; outsider",
+  "example_ja": "余所者は歓迎されなかった。",
+  "example_zh": "局外人没有被欢迎。",
+  "example_en": "The outsider was not welcomed.",
+  "no": "8635",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1544210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08635",
+  "section": "や行",
+  "section_index": 486,
+  "section_total": 562,
+  "global_index": 486,
+  "global_total": 562,
+  "global_counter": "よ · 0486 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "よそものはかんげいされなかった。",
+  "display_word": "余所者",
+  "voice_word": "よそもの。",
+  "voice_example": "余所者は歓迎されなかった。"
+ },
+ {
+  "excel_row": 8637,
+  "word": "よそよそしい",
+  "reading": "よそよそしい",
+  "pos": "形",
+  "meaning_zh": "疏远、冷淡、见外",
+  "meaning_en": "distant; cold; formal",
+  "example_ja": "彼女の態度はよそよそしかった。",
+  "example_zh": "她的态度很冷淡。",
+  "example_en": "Her manner was cold.",
+  "no": "8636",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #309552 (CM) & #94153 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1544250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08636",
+  "section": "や行",
+  "section_index": 487,
+  "section_total": 562,
+  "global_index": 487,
+  "global_total": 562,
+  "global_counter": "よ · 0487 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょのたいどはよそよそしかった。",
+  "display_word": "よそよそしい",
+  "voice_word": "よそよそしい。",
+  "voice_example": "彼女の態度はよそよそしかった。"
+ },
+ {
+  "excel_row": 8638,
+  "word": "夜空",
+  "reading": "よぞら",
+  "pos": "名",
+  "meaning_zh": "夜空",
+  "meaning_en": "night sky",
+  "example_ja": "何かとても明るいものが夜空を横切って飛ぶのが見えた。",
+  "example_zh": "看到有非常明亮的东西横穿夜空。",
+  "example_en": "I saw something very bright fly across the night sky.",
+  "no": "8637",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #25226 (CK) & #188088 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08637",
+  "section": "や行",
+  "section_index": 488,
+  "section_total": 562,
+  "global_index": 488,
+  "global_total": 562,
+  "global_counter": "よ · 0488 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なんかとてもあかるいものがよぞらをよこぎってとぶのがみえた。",
+  "display_word": "夜空",
+  "voice_word": "よぞら。",
+  "voice_example": "何かとても明るいものが夜空を横切って飛ぶのが見えた。"
+ },
+ {
+  "excel_row": 8639,
+  "word": "与太者",
+  "reading": "よたもの",
+  "pos": "名",
+  "meaning_zh": "愚者；坏蛋、流氓",
+  "meaning_en": "hooligan; layabout; good-for-nothing; gangster",
+  "example_ja": "与太者はすぐに追い出された。",
+  "example_zh": "坏蛋很快被赶走了。",
+  "example_en": "The hooligan was quickly kicked out.",
+  "no": "8638",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08638",
+  "section": "や行",
+  "section_index": 489,
+  "section_total": 562,
+  "global_index": 489,
+  "global_total": 562,
+  "global_counter": "よ · 0489 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "よたものはすぐにおいだされた。",
+  "display_word": "与太者",
+  "voice_word": "よたもの。",
+  "voice_example": "与太者はすぐに追い出された。"
+ },
+ {
+  "excel_row": 8640,
+  "word": "涎",
+  "reading": "よだれ",
+  "pos": "名",
+  "meaning_zh": "口水",
+  "meaning_en": "drool",
+  "example_ja": "子供は熱くて涎を流した。",
+  "example_zh": "孩子发烧流口水了。",
+  "example_en": "The child drooled from the fever.",
+  "no": "8639",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1013160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08639",
+  "section": "や行",
+  "section_index": 490,
+  "section_total": 562,
+  "global_index": 490,
+  "global_total": 562,
+  "global_counter": "よ · 0490 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こどもはあつくてよだれをながした。",
+  "display_word": "涎",
+  "voice_word": "よだれ。",
+  "voice_example": "子供は熱くて涎を流した。"
+ },
+ {
+  "excel_row": 8641,
+  "word": "余談",
+  "reading": "よだん",
+  "pos": "名",
+  "meaning_zh": "闲话、题外话、废话",
+  "meaning_en": "digression",
+  "example_ja": "その話は余談になり、本題に戻った。",
+  "example_zh": "那段话变成了闲话，又回到了正题。",
+  "example_en": "That conversation turned into a digression, and we returned to the main topic.",
+  "no": "8640",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1544370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08640",
+  "section": "や行",
+  "section_index": 491,
+  "section_total": 562,
+  "global_index": 491,
+  "global_total": 562,
+  "global_counter": "よ · 0491 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのはなしはよだんになり、ほんだいにもどった。",
+  "display_word": "余談",
+  "voice_word": "よだん。",
+  "voice_example": "その話は余談になり、本題に戻った。"
+ },
+ {
+  "excel_row": 8642,
+  "word": "よち",
+  "reading": "よち",
+  "pos": "名，サ変",
+  "meaning_zh": "预知",
+  "meaning_en": "foresight; foreknowledge; intimation; premonition; prediction",
+  "example_ja": "彼は将来の変化を予知して、準備を始めた。",
+  "example_zh": "他预料到将来的变化，开始做准备。",
+  "example_en": "He foresaw future changes and began preparing.",
+  "no": "8641",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1543220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-08641",
+  "section": "や行",
+  "section_index": 492,
+  "section_total": 562,
+  "global_index": 492,
+  "global_total": 562,
+  "global_counter": "よ · 0492 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはしょうらいのへんかをよちして、じゅんびをはじめた。",
+  "display_word": "よち",
+  "voice_word": "よち。",
+  "voice_example": "彼は将来の変化を予知して、準備を始めた。"
+ },
+ {
+  "excel_row": 8643,
+  "word": "余地",
+  "reading": "よち",
+  "pos": "名",
+  "meaning_zh": "空地；余地",
+  "meaning_en": "space; room; unused land; room (for reconsideration, doubt, etc.); leeway; margin",
+  "example_ja": "立錐の余地もない。",
+  "example_zh": "连立足之地都没有。",
+  "example_en": "There is no room at all to stand.",
+  "no": "8642",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1544380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3187"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8643,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08642",
+  "section": "や行",
+  "section_index": 493,
+  "section_total": 562,
+  "global_index": 493,
+  "global_total": 562,
+  "global_counter": "よ · 0493 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3187"
+  ],
+  "pdf_numbers": [
+   3187
+  ],
+  "pdf_pages": [
+   305
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3187"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りっすいのよちもない。",
+  "display_word": "余地",
+  "voice_word": "よち。",
+  "voice_example": "立錐の余地もない。"
+ },
+ {
+  "excel_row": 8644,
+  "word": "よちよち",
+  "reading": "よちよち",
+  "pos": "副，サ変",
+  "meaning_zh": "踉跄",
+  "meaning_en": "totteringly; with tottering steps; toddling",
+  "example_ja": "子供はよちよちと歩いた。",
+  "example_zh": "孩子踉踉跄跄地走着。",
+  "example_en": "The child walked totteringly.",
+  "no": "8643",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1013170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08643",
+  "section": "や行",
+  "section_index": 494,
+  "section_total": 562,
+  "global_index": 494,
+  "global_total": 562,
+  "global_counter": "よ · 0494 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こどもはよちよちとあるいた。",
+  "display_word": "よちよち",
+  "voice_word": "よちよち。",
+  "voice_example": "子供はよちよちと歩いた。"
+ },
+ {
+  "excel_row": 8645,
+  "word": "四日",
+  "reading": "よっか",
+  "pos": "名",
+  "meaning_zh": "四天；四号",
+  "meaning_en": "4th day of the month; four days",
+  "example_ja": "四日は金曜日だった。",
+  "example_zh": "四天是星期五。",
+  "example_en": "The fourth day was Friday.",
+  "no": "8644",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1307320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "よっかはきんようびだった。",
+  "id": "N1X-08644",
+  "section": "や行",
+  "section_index": 495,
+  "section_total": 562,
+  "global_index": 495,
+  "global_total": 562,
+  "global_counter": "よ · 0495 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "四日",
+  "voice_word": "よっか。",
+  "voice_example": "四日は金曜日だった。"
+ },
+ {
+  "excel_row": 8646,
+  "word": "欲求",
+  "reading": "よっきゅう",
+  "pos": "名，サ変",
+  "meaning_zh": "强烈的希求、欲望",
+  "meaning_en": "desire; want; will; wish; urge; craving",
+  "example_ja": "欲求を満たす。",
+  "example_zh": "满足欲望。",
+  "example_en": "To satisfy one's desires.",
+  "no": "8645",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1547350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3188"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8646,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08645",
+  "section": "や行",
+  "section_index": 496,
+  "section_total": 562,
+  "global_index": 496,
+  "global_total": 562,
+  "global_counter": "よ · 0496 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3188"
+  ],
+  "pdf_numbers": [
+   3188
+  ],
+  "pdf_pages": [
+   305
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3188"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "よっきゅうをみたす。",
+  "display_word": "欲求",
+  "voice_word": "よっきゅう。",
+  "voice_example": "欲求を満たす。"
+ },
+ {
+  "excel_row": 8647,
+  "word": "因って",
+  "reading": "よって",
+  "pos": "連語",
+  "meaning_zh": "因而、因此；根据；因为；利用",
+  "meaning_en": "therefore; consequently; accordingly; for that reason",
+  "example_ja": "上半期において素晴らしい業績を収めました。よって、これを賞します。",
+  "example_zh": "上半年取得了出色的业绩，因此予以表彰。",
+  "example_en": "Outstanding results were achieved in the first half of the year. Therefore, an award is presented.",
+  "no": "8646",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3189"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8647,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08646",
+  "section": "や行",
+  "section_index": 497,
+  "section_total": 562,
+  "global_index": 497,
+  "global_total": 562,
+  "global_counter": "よ · 0497 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3189"
+  ],
+  "pdf_numbers": [
+   3189
+  ],
+  "pdf_pages": [
+   305
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3189"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じょうはんきにおいてすばらしいぎょうせきをおさめました。よって、これをしょうします。",
+  "display_word": "因って",
+  "voice_word": "よって。",
+  "voice_example": "上半期において素晴らしい業績を収めました。よって、これを賞します。"
+ },
+ {
+  "excel_row": 8648,
+  "word": "酔っ払う",
+  "reading": "よっぱらう",
+  "pos": "自五",
+  "meaning_zh": "喝醉酒；晕车、晕船",
+  "meaning_en": "to get drunk",
+  "example_ja": "３人の酔っ払った男たちは公園で歌っていた。",
+  "example_zh": "那三个喝醉的男人正在公园里唱歌。",
+  "example_en": "Three drunk men were singing in the park.",
+  "no": "8647",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8039804 (CK) & #8040013 (Ninja)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08647",
+  "section": "や行",
+  "section_index": 498,
+  "section_total": 562,
+  "global_index": 498,
+  "global_total": 562,
+  "global_counter": "よ · 0498 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "３にんのよっぱらったおとこたちはこうえんでうたっていた。",
+  "display_word": "酔っ払う",
+  "voice_word": "よっぱらう。",
+  "voice_example": "３人の酔っ払った男たちは公園で歌っていた。"
+ },
+ {
+  "excel_row": 8649,
+  "word": "予定",
+  "reading": "よてい",
+  "pos": "名，サ変",
+  "meaning_zh": "预定、计划",
+  "meaning_en": "plans; arrangement; schedule; program; programme; expectation; estimate",
+  "example_ja": "来年の夏にオーストラリアに行く予定なんです。",
+  "example_zh": "我打算明年夏天去澳大利亚。",
+  "example_en": "I'm going to visit Australia next summer.",
+  "no": "8648",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7159460 (CK) & #11720951 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1543240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08648",
+  "section": "や行",
+  "section_index": 499,
+  "section_total": 562,
+  "global_index": 499,
+  "global_total": 562,
+  "global_counter": "よ · 0499 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "らいねんのなつにおーすとらりあにいくよていなんです。",
+  "display_word": "予定",
+  "voice_word": "よてい。",
+  "voice_example": "来年の夏にオーストラリアに行く予定なんです。"
+ },
+ {
+  "excel_row": 8650,
+  "word": "与党",
+  "reading": "よとう",
+  "pos": "名",
+  "meaning_zh": "同党、朋友；执政党",
+  "meaning_en": "ruling party; government party; party in power; government",
+  "example_ja": "与党は５時現在で５０議席確保している。",
+  "example_zh": "执政党目前保有了 50 个席位。",
+  "example_en": "The ruling party has secured 50 seats as of 5 o'clock.",
+  "no": "8649",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #324782 (CM) & #78934 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1544870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3190"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   }
+  ],
+  "id": "N1X-08649",
+  "section": "や行",
+  "section_index": 500,
+  "section_total": 562,
+  "global_index": 500,
+  "global_total": 562,
+  "global_counter": "よ · 0500 / 562",
+  "pdf_entry_ids": [
+   "N1PDF-3190"
+  ],
+  "pdf_numbers": [
+   3190
+  ],
+  "pdf_pages": [
+   305
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3190"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "よとうは５じげんざいでふぃふてぃーぎせきかくほしている。",
+  "display_word": "与党",
+  "voice_word": "よとう。",
+  "voice_example": "与党は５時現在で５０議席確保している。"
+ },
+ {
+  "excel_row": 8651,
+  "word": "淀む",
+  "reading": "よどむ",
+  "pos": "自五",
+  "meaning_zh": "淤塞、停滞；没有活力；不流利",
+  "meaning_en": "to stagnate; to settle (at the bottom); to deposit; to be sedimented; to become sluggish; to become dull; to become stale",
+  "example_ja": "川は大雨で淀み、魚が死んだ。",
+  "example_zh": "河流因大雨而淤塞，鱼死了。",
+  "example_en": "The river stagnated due to heavy rain, and the fish died.",
+  "no": "8650",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1612590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08650",
+  "section": "や行",
+  "section_index": 501,
+  "section_total": 562,
+  "global_index": 501,
+  "global_total": 562,
+  "global_counter": "よ · 0501 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かわはおおあめでよどみ、さかながしんだ。",
+  "display_word": "淀む",
+  "voice_word": "よどむ。",
+  "voice_example": "川は大雨で淀み、魚が死んだ。"
+ },
+ {
+  "excel_row": 8652,
+  "word": "夜中",
+  "reading": "よなか",
+  "pos": "名",
+  "meaning_zh": "半夜、夜半",
+  "meaning_en": "middle of the night; dead of night",
+  "example_ja": "ボストンは夜中の１２時をちょっと過ぎてるよ。",
+  "example_zh": "波士顿现在过了半夜 12 点了。",
+  "example_en": "It's just after midnight in Boston.",
+  "no": "8651",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5358122 (CK) & #8669789 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536930",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08651",
+  "section": "や行",
+  "section_index": 502,
+  "section_total": 562,
+  "global_index": 502,
+  "global_total": 562,
+  "global_counter": "よ · 0502 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぼすとんはよなかの１２じをちょっとすぎてるよ。",
+  "display_word": "夜中",
+  "voice_word": "よなか。",
+  "voice_example": "ボストンは夜中の１２時をちょっと過ぎてるよ。"
+ },
+ {
+  "excel_row": 8653,
+  "word": "世の中",
+  "reading": "よのなか",
+  "pos": "名",
+  "meaning_zh": "世上、社会；人生；时势、时代",
+  "meaning_en": "society; the world; the times",
+  "example_ja": "良かれ悪しかれ、テレビは世の中を変えた。",
+  "example_zh": "无论好坏，电视都改变了世界。",
+  "example_en": "For better or for worse, television has changed the world.",
+  "no": "8652",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #325871 (CM) & #77847 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1373850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08652",
+  "section": "や行",
+  "section_index": 503,
+  "section_total": 562,
+  "global_index": 503,
+  "global_total": 562,
+  "global_counter": "よ · 0503 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "よかれあしかれ、てれびはよのなかをかえた。",
+  "display_word": "世の中",
+  "voice_word": "よのなか。",
+  "voice_example": "良かれ悪しかれ、テレビは世の中を変えた。"
+ },
+ {
+  "excel_row": 8654,
+  "word": "余波",
+  "reading": "よは",
+  "pos": "名",
+  "meaning_zh": "余波；影响",
+  "meaning_en": "waves that remain after the wind has subsided; after-effect; aftermath",
+  "example_ja": "地震の余波で家が倒れた。",
+  "example_zh": "地震的余波导致房屋倒塌。",
+  "example_en": "The house collapsed due to the aftershocks of the earthquake.",
+  "no": "8653",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1544470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08653",
+  "section": "や行",
+  "section_index": 504,
+  "section_total": 562,
+  "global_index": 504,
+  "global_total": 562,
+  "global_counter": "よ · 0504 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じしんのよはでいえがたおれた。",
+  "display_word": "余波",
+  "voice_word": "よは。",
+  "voice_example": "地震の余波で家が倒れた。"
+ },
+ {
+  "excel_row": 8655,
+  "word": "呼ばわる",
+  "reading": "よばわる",
+  "pos": "自五",
+  "meaning_zh": "叫唤、呼唤",
+  "meaning_en": "to call out; to shout",
+  "example_ja": "彼は遠くから呼ばわる声に気づいた。",
+  "example_zh": "他注意到了远处传来的叫喊声。",
+  "example_en": "He noticed the shouting voice from afar.",
+  "no": "8654",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2477090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08654",
+  "section": "や行",
+  "section_index": 505,
+  "section_total": 562,
+  "global_index": 505,
+  "global_total": 562,
+  "global_counter": "よ · 0505 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはとおくからよばわるこえにきづいた。",
+  "display_word": "呼ばわる",
+  "voice_word": "よばわる。",
+  "voice_example": "彼は遠くから呼ばわる声に気づいた。"
+ },
+ {
+  "excel_row": 8656,
+  "word": "予備",
+  "reading": "よび",
+  "pos": "名",
+  "meaning_zh": "预备、准备",
+  "meaning_en": "reserve; spare; preparation; preliminaries",
+  "example_ja": "彼は予備の部品を次々と調べていった。",
+  "example_zh": "他逐一检查了备用零件。",
+  "example_en": "He examined the spare parts one by one.",
+  "no": "8655",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1009278 (AOCinJAPAN) & #99197 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1543320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08655",
+  "section": "や行",
+  "section_index": 506,
+  "section_total": 562,
+  "global_index": 506,
+  "global_total": 562,
+  "global_counter": "よ · 0506 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはよびのぶひんをつぎつぎとしらべていった。",
+  "display_word": "予備",
+  "voice_word": "よび。",
+  "voice_example": "彼は予備の部品を次々と調べていった。"
+ },
+ {
+  "excel_row": 8657,
+  "word": "呼びかける",
+  "reading": "よびかける",
+  "pos": "他下一",
+  "meaning_zh": "打招呼、呼唤；号召、呼吁",
+  "meaning_en": "to call out to; to hail; to address; to appeal (e.g. to the public); to urge; to exhort; to advise",
+  "example_ja": "労働組合はストを呼びかけた。",
+  "example_zh": "工会号召进行罢工。",
+  "example_en": "The labor union called for a strike.",
+  "no": "8656",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7911080 (CM) & #3364346 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1266280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08656",
+  "section": "や行",
+  "section_index": 507,
+  "section_total": 562,
+  "global_index": 507,
+  "global_total": 562,
+  "global_counter": "よ · 0507 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ろうどうくみあいはすとをよびかけた。",
+  "display_word": "呼びかける",
+  "voice_word": "よびかける。",
+  "voice_example": "労働組合はストを呼びかけた。"
+ },
+ {
+  "excel_row": 8658,
+  "word": "呼び出す",
+  "reading": "よびだす",
+  "pos": "他五",
+  "meaning_zh": "叫来、唤来、传唤",
+  "meaning_en": "to call (someone) to (the door, phone, etc.); to tell (someone) to come; to call up (on the phone); to summon; to page; to invoke (e.g. a spirit); to invoke (e.g. a subroutine); to call",
+  "example_ja": "友達を呼び出してもらいたいんです。",
+  "example_zh": "我想请朋友过来一趟。",
+  "example_en": "Can I have a friend paged?",
+  "no": "8657",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #324431 (CK) & #79286 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1266350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08657",
+  "section": "や行",
+  "section_index": 508,
+  "section_total": 562,
+  "global_index": 508,
+  "global_total": 562,
+  "global_counter": "よ · 0508 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ともだちをよびだしてもらいたいんです。",
+  "display_word": "呼び出す",
+  "voice_word": "よびだす。",
+  "voice_example": "友達を呼び出してもらいたいんです。"
+ },
+ {
+  "excel_row": 8659,
+  "word": "呼び名",
+  "reading": "よびな",
+  "pos": "名",
+  "meaning_zh": "习惯称呼、通称",
+  "meaning_en": "popular name; common name; given name",
+  "example_ja": "その店の呼び名は「お好み焼き屋」。",
+  "example_zh": "那家店的通称是“大阪烧店”。",
+  "example_en": "The shop is commonly called an okonomiyaki restaurant.",
+  "no": "8658",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1612600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08658",
+  "section": "や行",
+  "section_index": 509,
+  "section_total": 562,
+  "global_index": 509,
+  "global_total": 562,
+  "global_counter": "よ · 0509 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのみせのよびなは「おこのみやきや」。",
+  "display_word": "呼び名",
+  "voice_word": "よびな。",
+  "voice_example": "その店の呼び名は「お好み焼き屋」。"
+ },
+ {
+  "excel_row": 8660,
+  "word": "呼び戻す",
+  "reading": "よびもどす",
+  "pos": "他五",
+  "meaning_zh": "叫回来、召回；忆起",
+  "meaning_en": "to call (someone) back; to recall; to call home; to bring back (memories, etc.); to revive",
+  "example_ja": "彼は故郷に呼び戻された。",
+  "example_zh": "他被召回故乡。",
+  "example_en": "He was called back to his hometown.",
+  "no": "8659",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1266410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08659",
+  "section": "や行",
+  "section_index": 510,
+  "section_total": 562,
+  "global_index": 510,
+  "global_total": 562,
+  "global_counter": "よ · 0510 / 562",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはこきょうによびもどされた。",
+  "display_word": "呼び戻す",
+  "voice_word": "よびもどす。",
+  "voice_example": "彼は故郷に呼び戻された。"
+ }
+]

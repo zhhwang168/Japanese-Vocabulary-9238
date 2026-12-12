@@ -1,0 +1,305 @@
+{
+ "duration": 183.4,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "捜索",
+   "start": 0,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3186666666666667,
+   "example_start": 2.4373333333333336,
+   "example_duration": 2.542708333333333
+  },
+  {
+   "id": "word02",
+   "word": "掃除",
+   "start": 5.633333333333334,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2405,
+   "example_start": 2.281,
+   "example_duration": 2.9132083333333334
+  },
+  {
+   "id": "word03",
+   "word": "葬式",
+   "start": 11.5,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.336,
+   "example_start": 2.472,
+   "example_duration": 3.9050833333333332
+  },
+  {
+   "id": "word04",
+   "word": "喪失",
+   "start": 18.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4187083333333332,
+   "example_start": 2.6374166666666667,
+   "example_duration": 1.1827916666666667
+  },
+  {
+   "id": "word05",
+   "word": "装飾",
+   "start": 24.03333333333333,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.4179583333333334,
+   "example_start": 2.635916666666667,
+   "example_duration": 2.60525
+  },
+  {
+   "id": "word06",
+   "word": "騒然",
+   "start": 29.93333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2465416666666667,
+   "example_start": 2.293083333333333,
+   "example_duration": 2.080875
+  },
+  {
+   "id": "word07",
+   "word": "早々",
+   "start": 35.43333333333333,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.32075,
+   "example_start": 2.4415,
+   "example_duration": 3.17225
+  },
+  {
+   "id": "word08",
+   "word": "創造",
+   "start": 41.699999999999996,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3139583333333333,
+   "example_start": 2.427916666666667,
+   "example_duration": 3.1865833333333335
+  },
+  {
+   "id": "word09",
+   "word": "想像",
+   "start": 47.96666666666666,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3139583333333333,
+   "example_start": 2.427916666666667,
+   "example_duration": 3.2420833333333334
+  },
+  {
+   "id": "word10",
+   "word": "相続",
+   "start": 54.3,
+   "duration": 8.1,
+   "word_first": 0.3,
+   "word_second": 1.3610416666666667,
+   "example_start": 2.5220833333333332,
+   "example_duration": 4.903791666666667
+  },
+  {
+   "id": "word11",
+   "word": "早退",
+   "start": 62.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2813333333333332,
+   "example_start": 2.3626666666666667,
+   "example_duration": 1.4515416666666667
+  },
+  {
+   "id": "word12",
+   "word": "相談",
+   "start": 67.9,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1705,
+   "example_start": 2.141,
+   "example_duration": 3.9111666666666665
+  },
+  {
+   "id": "word13",
+   "word": "装置",
+   "start": 74.63333333333334,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.2684583333333332,
+   "example_start": 2.3369166666666668,
+   "example_duration": 3.208083333333333
+  },
+  {
+   "id": "word14",
+   "word": "相当",
+   "start": 80.83333333333334,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.3241666666666667,
+   "example_start": 2.4483333333333337,
+   "example_duration": 3.794
+  },
+  {
+   "id": "word15",
+   "word": "騒動",
+   "start": 87.73333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4955833333333333,
+   "example_start": 2.791166666666667,
+   "example_duration": 1.2733333333333334
+  },
+  {
+   "id": "word16",
+   "word": "遭難",
+   "start": 93.23333333333335,
+   "duration": 7.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2439166666666666,
+   "example_start": 2.2878333333333334,
+   "example_duration": 4.767625
+  },
+  {
+   "id": "word17",
+   "word": "雑煮",
+   "start": 100.96666666666668,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.12675
+  },
+  {
+   "id": "word18",
+   "word": "相場",
+   "start": 106.76666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1765416666666666,
+   "example_start": 2.1530833333333335,
+   "example_duration": 1.75875
+  },
+  {
+   "id": "word19",
+   "word": "装備",
+   "start": 112.26666666666668,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1961249999999999,
+   "example_start": 2.19225,
+   "example_duration": 2.89875
+  },
+  {
+   "id": "word20",
+   "word": "送別",
+   "start": 118.03333333333335,
+   "duration": 7.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4224583333333334,
+   "example_start": 2.6449166666666666,
+   "example_duration": 4.214625
+  },
+  {
+   "id": "word21",
+   "word": "総理大臣",
+   "start": 125.56666666666668,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.6700000000000002,
+   "example_start": 3.14,
+   "example_duration": 3.042333333333333
+  },
+  {
+   "id": "word22",
+   "word": "創立",
+   "start": 132.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4950833333333333,
+   "example_start": 2.790166666666667,
+   "example_duration": 1.2899166666666666
+  },
+  {
+   "id": "word23",
+   "word": "僧侶",
+   "start": 137.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.263375,
+   "example_start": 2.32675,
+   "example_duration": 2.4231666666666665
+  },
+  {
+   "id": "word24",
+   "word": "添える",
+   "start": 143.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.209625,
+   "example_start": 2.21925,
+   "example_duration": 2.298
+  },
+  {
+   "id": "word25",
+   "word": "疎遠",
+   "start": 148.9,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.9594583333333335
+  },
+  {
+   "id": "word26",
+   "word": "疎外",
+   "start": 154.53333333333333,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.267125,
+   "example_start": 2.33425,
+   "example_duration": 2.884
+  },
+  {
+   "id": "word27",
+   "word": "俗",
+   "start": 160.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.102875,
+   "example_start": 2.00575,
+   "example_duration": 2.45875
+  },
+  {
+   "id": "word28",
+   "word": "即座",
+   "start": 165.93333333333334,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.2475,
+   "example_start": 2.295,
+   "example_duration": 2.7474166666666666
+  },
+  {
+   "id": "word29",
+   "word": "続出",
+   "start": 171.63333333333333,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.427,
+   "example_start": 2.6540000000000004,
+   "example_duration": 2.931625
+  },
+  {
+   "id": "word30",
+   "word": "促進",
+   "start": 177.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3764583333333333,
+   "example_start": 2.552916666666667,
+   "example_duration": 1.98925
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "duration": 183.3,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "鼻炎",
+   "start": 0,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.1535,
+   "example_start": 2.107,
+   "example_duration": 3.1239583333333334
+  },
+  {
+   "id": "word02",
+   "word": "被害",
+   "start": 5.9,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2774166666666666,
+   "example_start": 2.3548333333333336,
+   "example_duration": 4.195208333333333
+  },
+  {
+   "id": "word03",
+   "word": "控えめ",
+   "start": 13.133333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.434875,
+   "example_start": 2.66975,
+   "example_duration": 1.772
+  },
+  {
+   "id": "word04",
+   "word": "日帰り",
+   "start": 18.633333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3324166666666666,
+   "example_start": 2.4648333333333334,
+   "example_duration": 1.8829583333333333
+  },
+  {
+   "id": "word05",
+   "word": "控える",
+   "start": 24.133333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.365,
+   "example_start": 2.53,
+   "example_duration": 1.7203333333333333
+  },
+  {
+   "id": "word06",
+   "word": "比較",
+   "start": 29.633333333333333,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3270833333333334,
+   "example_start": 2.454166666666667,
+   "example_duration": 3.575125
+  },
+  {
+   "id": "word07",
+   "word": "皮革",
+   "start": 36.333333333333336,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3270833333333334,
+   "example_start": 2.454166666666667,
+   "example_duration": 3.329125
+  },
+  {
+   "id": "word08",
+   "word": "非核",
+   "start": 42.766666666666666,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3270833333333334,
+   "example_start": 2.454166666666667,
+   "example_duration": 2.896333333333333
+  },
+  {
+   "id": "word09",
+   "word": "日陰",
+   "start": 48.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3432083333333333,
+   "example_start": 2.4864166666666665,
+   "example_duration": 1.161625
+  },
+  {
+   "id": "word10",
+   "word": "日傘",
+   "start": 54.3,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4266666666666667,
+   "example_start": 2.6533333333333338,
+   "example_duration": 2.748375
+  },
+  {
+   "id": "word11",
+   "word": "東",
+   "start": 60.36666666666666,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2905416666666667,
+   "example_start": 2.381083333333333,
+   "example_duration": 3.8902916666666667
+  },
+  {
+   "id": "word12",
+   "word": "僻む",
+   "start": 67.3,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2739166666666666,
+   "example_start": 2.3478333333333334,
+   "example_duration": 2.51175
+  },
+  {
+   "id": "word13",
+   "word": "干からびる",
+   "start": 72.83333333333333,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4324166666666667,
+   "example_start": 2.6648333333333336,
+   "example_duration": 2.188625
+  },
+  {
+   "id": "word14",
+   "word": "光",
+   "start": 78.36666666666666,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.2840416666666667,
+   "example_start": 2.3680833333333333,
+   "example_duration": 3.975416666666667
+  },
+  {
+   "id": "word15",
+   "word": "光る",
+   "start": 85.36666666666666,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1582083333333333,
+   "example_start": 2.116416666666667,
+   "example_duration": 3.7517916666666666
+  },
+  {
+   "id": "word16",
+   "word": "引かれる",
+   "start": 91.89999999999999,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.303125,
+   "example_start": 2.4062500000000004,
+   "example_duration": 2.6598333333333333
+  },
+  {
+   "id": "word17",
+   "word": "悲観",
+   "start": 97.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2008333333333334,
+   "example_start": 2.2016666666666667,
+   "example_duration": 1.5471666666666666
+  },
+  {
+   "id": "word18",
+   "word": "彼岸",
+   "start": 103.13333333333333,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3499166666666667,
+   "example_start": 2.4998333333333336,
+   "example_duration": 3.1931666666666665
+  },
+  {
+   "id": "word19",
+   "word": "悲願",
+   "start": 109.49999999999999,
+   "duration": 8.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3499166666666667,
+   "example_start": 2.4998333333333336,
+   "example_duration": 5.070083333333334
+  },
+  {
+   "id": "word20",
+   "word": "悲喜",
+   "start": 117.73333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1596666666666666,
+   "example_start": 2.1193333333333335,
+   "example_duration": 2.336333333333333
+  },
+  {
+   "id": "word21",
+   "word": "引き上げる",
+   "start": 123.23333333333332,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4642916666666665,
+   "example_start": 2.7285833333333334,
+   "example_duration": 2.7487083333333335
+  },
+  {
+   "id": "word22",
+   "word": "率いる",
+   "start": 129.36666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3465833333333332,
+   "example_start": 2.4931666666666668,
+   "example_duration": 1.1985416666666666
+  },
+  {
+   "id": "word23",
+   "word": "引き受ける",
+   "start": 134.86666666666665,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5489583333333332,
+   "example_start": 2.8979166666666667,
+   "example_duration": 2.893125
+  },
+  {
+   "id": "word24",
+   "word": "引き返す",
+   "start": 141.33333333333331,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3889166666666666,
+   "example_start": 2.5778333333333334,
+   "example_duration": 1.6203333333333334
+  },
+  {
+   "id": "word25",
+   "word": "引き換える",
+   "start": 146.83333333333331,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.470875,
+   "example_start": 2.74175,
+   "example_duration": 2.90525
+  },
+  {
+   "id": "word26",
+   "word": "蟾蜍",
+   "start": 153.13333333333333,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4339583333333332,
+   "example_start": 2.6679166666666667,
+   "example_duration": 2.7024166666666667
+  },
+  {
+   "id": "word27",
+   "word": "引き込む",
+   "start": 159.16666666666666,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3864583333333333,
+   "example_start": 2.5729166666666665,
+   "example_duration": 2.5153333333333334
+  },
+  {
+   "id": "word28",
+   "word": "引きこもる",
+   "start": 164.93333333333334,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5091666666666665,
+   "example_start": 2.8183333333333334,
+   "example_duration": 2.8316666666666666
+  },
+  {
+   "id": "word29",
+   "word": "引き締まる",
+   "start": 171.26666666666668,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4409166666666666,
+   "example_start": 2.6818333333333335,
+   "example_duration": 2.633625
+  },
+  {
+   "id": "word30",
+   "word": "引き締める",
+   "start": 177.23333333333335,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4628333333333334,
+   "example_start": 2.7256666666666667,
+   "example_duration": 2.662541666666667
+  }
+ ]
+}

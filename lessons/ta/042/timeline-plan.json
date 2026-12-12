@@ -1,0 +1,305 @@
+{
+ "duration": 176.8,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "飛び回る",
+   "start": 0,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3211666666666666,
+   "example_start": 2.4423333333333335,
+   "example_duration": 3.310125
+  },
+  {
+   "id": "word02",
+   "word": "土俵",
+   "start": 6.433333333333334,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3847916666666666,
+   "example_start": 2.5695833333333336,
+   "example_duration": 3.452375
+  },
+  {
+   "id": "word03",
+   "word": "扉",
+   "start": 13.133333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0980833333333333,
+   "example_start": 1.9961666666666669,
+   "example_duration": 2.833
+  },
+  {
+   "id": "word04",
+   "word": "跳ぶ",
+   "start": 18.633333333333333,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 0.9937499999999999,
+   "example_start": 1.7875,
+   "example_duration": 3.3157083333333333
+  },
+  {
+   "id": "word05",
+   "word": "飛ぶ",
+   "start": 24.4,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 0.9937499999999999,
+   "example_start": 1.7875,
+   "example_duration": 3.1105
+  },
+  {
+   "id": "word06",
+   "word": "溝",
+   "start": 29.966666666666665,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0682916666666666,
+   "example_start": 1.9365833333333335,
+   "example_duration": 3.2556666666666665
+  },
+  {
+   "id": "word07",
+   "word": "徒歩",
+   "start": 35.83333333333333,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0657916666666667,
+   "example_start": 1.9315833333333332,
+   "example_duration": 4.051291666666667
+  },
+  {
+   "id": "word08",
+   "word": "途方",
+   "start": 42.46666666666666,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.07525,
+   "example_start": 1.9505,
+   "example_duration": 4.277208333333333
+  },
+  {
+   "id": "word09",
+   "word": "土木",
+   "start": 49.36666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3563333333333334,
+   "example_start": 2.5126666666666666,
+   "example_duration": 1.1649166666666666
+  },
+  {
+   "id": "word10",
+   "word": "恍ける，惚ける",
+   "start": 54.86666666666666,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2095833333333332,
+   "example_start": 2.2191666666666667,
+   "example_duration": 2.7240416666666665
+  },
+  {
+   "id": "word11",
+   "word": "乏しい",
+   "start": 60.46666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.24475,
+   "example_start": 2.2895,
+   "example_duration": 1.69075
+  },
+  {
+   "id": "word12",
+   "word": "とぼとぼ",
+   "start": 65.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2581666666666667,
+   "example_start": 2.3163333333333336,
+   "example_duration": 2.1257916666666667
+  },
+  {
+   "id": "word13",
+   "word": "土間",
+   "start": 71.46666666666667,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.154625,
+   "example_start": 2.10925,
+   "example_duration": 3.4155
+  },
+  {
+   "id": "word14",
+   "word": "戸惑い",
+   "start": 77.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1884166666666667,
+   "example_start": 2.176833333333333,
+   "example_duration": 1.4443333333333332
+  },
+  {
+   "id": "word15",
+   "word": "戸惑う",
+   "start": 83.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3412916666666665,
+   "example_start": 2.4825833333333334,
+   "example_duration": 2.2311666666666667
+  },
+  {
+   "id": "word16",
+   "word": "止まる",
+   "start": 88.66666666666667,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.142791666666667
+  },
+  {
+   "id": "word17",
+   "word": "留まる",
+   "start": 95.5,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.6761666666666666
+  },
+  {
+   "id": "word18",
+   "word": "泊まる",
+   "start": 101.86666666666666,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.127083333333333
+  },
+  {
+   "id": "word19",
+   "word": "富む",
+   "start": 107.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9946666666666666,
+   "example_start": 1.7893333333333334,
+   "example_duration": 1.34675
+  },
+  {
+   "id": "word20",
+   "word": "弔う",
+   "start": 113.16666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.7377083333333334
+  },
+  {
+   "id": "word21",
+   "word": "留め金，止め金",
+   "start": 118.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3364583333333333,
+   "example_start": 2.472916666666667,
+   "example_duration": 2.295875
+  },
+  {
+   "id": "word22",
+   "word": "止める",
+   "start": 124.16666666666666,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0805416666666667,
+   "example_start": 1.9610833333333333,
+   "example_duration": 3.2412916666666667
+  },
+  {
+   "id": "word23",
+   "word": "留める",
+   "start": 130.03333333333333,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.0805416666666667,
+   "example_start": 1.9610833333333333,
+   "example_duration": 3.3880833333333333
+  },
+  {
+   "id": "word24",
+   "word": "泊める",
+   "start": 136.03333333333333,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0805416666666667,
+   "example_start": 1.9610833333333333,
+   "example_duration": 3.3423333333333334
+  },
+  {
+   "id": "word25",
+   "word": "供",
+   "start": 142.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.95,
+   "example_start": 1.7000000000000002,
+   "example_duration": 2.9850833333333333
+  },
+  {
+   "id": "word26",
+   "word": "友",
+   "start": 147.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.95,
+   "example_start": 1.7000000000000002,
+   "example_duration": 3.11675
+  },
+  {
+   "id": "word27",
+   "word": "兎も角",
+   "start": 153.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.5893333333333333
+  },
+  {
+   "id": "word28",
+   "word": "ともすると",
+   "start": 158.5,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4035,
+   "example_start": 2.607,
+   "example_duration": 2.760083333333333
+  },
+  {
+   "id": "word29",
+   "word": "ともすれば",
+   "start": 164.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3634166666666667,
+   "example_start": 2.5268333333333337,
+   "example_duration": 2.030708333333333
+  },
+  {
+   "id": "word30",
+   "word": "共倒れ",
+   "start": 170.03333333333333,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.344,
+   "example_start": 2.488,
+   "example_duration": 3.605875
+  }
+ ]
+}

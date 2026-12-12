@@ -1,0 +1,35 @@
+{
+ "duration": 17.0,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "問答",
+   "start": 0,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4099583333333334,
+   "example_start": 2.619916666666667,
+   "example_duration": 2.2462916666666666
+  },
+  {
+   "id": "word02",
+   "word": "門番",
+   "start": 5.533333333333333,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.25775,
+   "example_start": 2.3155,
+   "example_duration": 2.79425
+  },
+  {
+   "id": "word03",
+   "word": "悶々",
+   "start": 11.3,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.2489583333333334,
+   "example_start": 2.2979166666666666,
+   "example_duration": 2.75175
+  }
+ ]
+}

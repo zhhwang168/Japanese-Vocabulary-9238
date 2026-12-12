@@ -1,0 +1,1699 @@
+[
+ {
+  "excel_row": 1736,
+  "word": "劇場",
+  "reading": "げきじょう",
+  "pos": "名",
+  "meaning_zh": "剧场",
+  "meaning_en": "theatre; theater; playhouse",
+  "example_ja": "許可なく劇場内で写真を撮ることはできません。",
+  "example_zh": "未经许可，不能在剧场内拍照。",
+  "example_en": "You can't take pictures in the theater without permission.",
+  "no": "1735",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6873352 (CK) & #182161 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1253410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01735",
+  "section": "か行",
+  "section_index": 841,
+  "section_total": 1246,
+  "global_index": 841,
+  "global_total": 1246,
+  "global_counter": "げ · 0841 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "きょかなくげきじょうないでしゃしんをとることはできません。",
+  "display_word": "劇場",
+  "voice_word": "げきじょう。",
+  "voice_example": "許可なく劇場内で写真を撮ることはできません。"
+ },
+ {
+  "excel_row": 1737,
+  "word": "激励",
+  "reading": "げきれい",
+  "pos": "名，サ変",
+  "meaning_zh": "激励、鼓励",
+  "meaning_en": "encouragement; spurring (on); cheering (on)",
+  "example_ja": "部下を激励する。",
+  "example_zh": "激励部下。",
+  "example_en": "To encourage subordinates.",
+  "no": "1736",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1253760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0923"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 1737,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-01736",
+  "section": "か行",
+  "section_index": 842,
+  "section_total": 1246,
+  "global_index": 842,
+  "global_total": 1246,
+  "global_counter": "げ · 0842 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0923"
+  ],
+  "pdf_numbers": [
+   923
+  ],
+  "pdf_pages": [
+   94
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0923"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ぶかをげきれいする。",
+  "display_word": "激励",
+  "voice_word": "げきれい。",
+  "voice_example": "部下を激励する。"
+ },
+ {
+  "excel_row": 1738,
+  "word": "景色",
+  "reading": "けしき",
+  "pos": "名",
+  "meaning_zh": "景色",
+  "meaning_en": "scenery; scene; landscape",
+  "example_ja": "この国立公園には景色のいい所がたくさんある。",
+  "example_zh": "这个国立公园有许多风景优美的地方。",
+  "example_en": "This national park is full of beautiful scenery.",
+  "no": "1737",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #59240 (CM) & #221914 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1250870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01737",
+  "section": "か行",
+  "section_index": 843,
+  "section_total": 1246,
+  "global_index": 843,
+  "global_total": 1246,
+  "global_counter": "け · 0843 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "このこくりつこうえんにはけしきのいいところがたくさんある。",
+  "display_word": "景色",
+  "voice_word": "けしき。",
+  "voice_example": "この国立公園には景色のいい所がたくさんある。"
+ },
+ {
+  "excel_row": 1739,
+  "word": "下宿",
+  "reading": "げしゅく",
+  "pos": "名，サ変",
+  "meaning_zh": "寄宿",
+  "meaning_en": "boarding; lodging; board and lodging; room and board; boarding house; lodging house; lodgings",
+  "example_ja": "私は下宿しています。",
+  "example_zh": "我寄宿在别人家里。",
+  "example_en": "I live in a rooming house.",
+  "no": "1738",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #256348 (CK) & #158182 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1185290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01738",
+  "section": "か行",
+  "section_index": 844,
+  "section_total": 1246,
+  "global_index": 844,
+  "global_total": 1246,
+  "global_counter": "げ · 0844 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "わたくしはげしゅくしています。",
+  "display_word": "下宿",
+  "voice_word": "げしゅく。",
+  "voice_example": "私は下宿しています。"
+ },
+ {
+  "excel_row": 1740,
+  "word": "化粧",
+  "reading": "けしょう",
+  "pos": "名，サ変",
+  "meaning_zh": "化妆；装饰、点缀",
+  "meaning_en": "make-up; makeup; cosmetics; decoration; dressing; veneer",
+  "example_ja": "化粧してなくても、あの子、めっちゃ可愛いよね。",
+  "example_zh": "即使不化妆，那个女孩也非常可爱。",
+  "example_en": "Even without makeup, she's very cute.",
+  "no": "1739",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #916084 (CM) & #10979771 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1577040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01739",
+  "section": "か行",
+  "section_index": 845,
+  "section_total": 1246,
+  "global_index": 845,
+  "global_total": 1246,
+  "global_counter": "け · 0845 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "けしょうしてなくても、あのこ、めっちゃかわいいよね。",
+  "display_word": "化粧",
+  "voice_word": "けしょう。",
+  "voice_example": "化粧してなくても、あの子、めっちゃ可愛いよね。"
+ },
+ {
+  "excel_row": 1741,
+  "word": "消す",
+  "reading": "けす",
+  "pos": "他五",
+  "meaning_zh": "灭火；关灯、关煤气等；删除；包盖、吸收；消失；杀死",
+  "meaning_en": "to erase; to rub out; to rub off; to cross out; to delete; to turn off (a light, TV, heater, etc.); to switch off; to extinguish (a fire, candle, etc.); to put out",
+  "example_ja": "電気を消してもらえたら、ありがたいのですが。",
+  "example_zh": "如果您能帮我关灯，那就太感谢了。",
+  "example_en": "I'd appreciate it if you'd turn off the lights.",
+  "no": "1740",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1392643 (CK) & #124841 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1350110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01740",
+  "section": "か行",
+  "section_index": 846,
+  "section_total": 1246,
+  "global_index": 846,
+  "global_total": 1246,
+  "global_counter": "け · 0846 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "でんきをけしてもらえたら、ありがたいのですが。",
+  "display_word": "消す",
+  "voice_word": "けす。",
+  "voice_example": "電気を消してもらえたら、ありがたいのですが。"
+ },
+ {
+  "excel_row": 1742,
+  "word": "下水",
+  "reading": "げすい",
+  "pos": "名",
+  "meaning_zh": "下水、脏水",
+  "meaning_en": "drainage; ditch; gutter; sewerage; sewage; black water",
+  "example_ja": "雨で道が水たまりになり、下水が溢れた。",
+  "example_zh": "雨水使道路积水，下水道溢出。",
+  "example_en": "The rain caused puddles on the road, and the sewer overflowed.",
+  "no": "1741",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1185510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01741",
+  "section": "か行",
+  "section_index": 847,
+  "section_total": 1246,
+  "global_index": 847,
+  "global_total": 1246,
+  "global_counter": "げ · 0847 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "あめでみちがみずたまりになり、げすいがあふれた。",
+  "display_word": "下水",
+  "voice_word": "げすい。",
+  "voice_example": "雨で道が水たまりになり、下水が溢れた。"
+ },
+ {
+  "excel_row": 1743,
+  "word": "削る",
+  "reading": "けずる",
+  "pos": "他五",
+  "meaning_zh": "刀削；削减",
+  "meaning_en": "to shave (wood, leather, etc.); to sharpen (e.g. pencil); to plane; to whittle; to pare; to scrape off; to erode; to cut down (budget, expenses, staff, time, etc.); to curtail; to reduce",
+  "example_ja": "彼はその棒切れを狩猟ナイフで削り尖らせた。",
+  "example_zh": "他用狩猎刀削尖了那根木棍。",
+  "example_en": "He whittled the stick to a sharp point with his hunting knife.",
+  "no": "1742",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #678272 (darinmex) & #2749654 (birdie)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1298090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01742",
+  "section": "か行",
+  "section_index": 848,
+  "section_total": 1246,
+  "global_index": 848,
+  "global_total": 1246,
+  "global_counter": "け · 0848 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれはそのぼうきれをしゅりょうないふでけずりとがらせた。",
+  "display_word": "削る",
+  "voice_word": "けずる。",
+  "voice_example": "彼はその棒切れを狩猟ナイフで削り尖らせた。"
+ },
+ {
+  "excel_row": 1744,
+  "word": "桁",
+  "reading": "けた",
+  "pos": "名",
+  "meaning_zh": "建筑物、桥等的梁；位数",
+  "meaning_en": "column; beam; girder; crossbeam; spar; yard; digit; decade; order of magnitude",
+  "example_ja": "3桁の数",
+  "example_zh": "三位数",
+  "example_en": "A three-digit number.",
+  "no": "1743",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1253800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0925"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 1744,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-01743",
+  "section": "か行",
+  "section_index": 849,
+  "section_total": 1246,
+  "global_index": 849,
+  "global_total": 1246,
+  "global_counter": "け · 0849 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0925"
+  ],
+  "pdf_numbers": [
+   925
+  ],
+  "pdf_pages": [
+   94,
+   95
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0925"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "3けたのかず",
+  "display_word": "桁",
+  "voice_word": "けた。",
+  "voice_example": "3桁の数"
+ },
+ {
+  "excel_row": 1745,
+  "word": "下駄",
+  "reading": "げた",
+  "pos": "名",
+  "meaning_zh": "木屐",
+  "meaning_en": "geta; traditional Japanese wooden sandal; turn (in set-type proofing); upside-down character; net",
+  "example_ja": "脱いだ靴は下駄箱にお入れください。",
+  "example_zh": "脱下的鞋子请放在鞋柜里。",
+  "example_en": "Please put your shoes in the shoebox when you take them off.",
+  "no": "1744",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2595816 (WestofEden) & #2217395 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1185780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01744",
+  "section": "か行",
+  "section_index": 850,
+  "section_total": 1246,
+  "global_index": 850,
+  "global_total": 1246,
+  "global_counter": "げ · 0850 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ぬいだくつはげたばこにおいれください。",
+  "display_word": "下駄",
+  "voice_word": "げた。",
+  "voice_example": "脱いだ靴は下駄箱にお入れください。"
+ },
+ {
+  "excel_row": 1746,
+  "word": "けたたましい",
+  "reading": "けたたましい",
+  "pos": "形",
+  "meaning_zh": "尖锐的、嘈杂的",
+  "meaning_en": "piercing; shrill; noisy; loud; clamorous; wild",
+  "example_ja": "警報がけたたましく鳴り、人々が逃げ出した。",
+  "example_zh": "警报尖锐地响起，人们逃跑了。",
+  "example_en": "The alarm sounded shrilly, and people ran away.",
+  "no": "1745",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1004180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01745",
+  "section": "か行",
+  "section_index": 851,
+  "section_total": 1246,
+  "global_index": 851,
+  "global_total": 1246,
+  "global_counter": "け · 0851 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "けいほうがけたたましくなり、ひとびとがにげだした。",
+  "display_word": "けたたましい",
+  "voice_word": "けたたましい。",
+  "voice_example": "警報がけたたましく鳴り、人々が逃げ出した。"
+ },
+ {
+  "excel_row": 1747,
+  "word": "けち",
+  "reading": "けち",
+  "pos": "名，形動",
+  "meaning_zh": "小气；粗制滥造的；不值一提的",
+  "meaning_en": "stinginess; miserliness; penny-pinching; miser; pinchpenny; frugal; skinflint; cheapskate; tightwad; shabby; cheap; mangy; poor; paltry; petty; narrow-minded; mean-spirited; small-minded",
+  "example_ja": "昔々その村に１人のけちな老人が住んでいました。",
+  "example_zh": "从前，村里住着一个吝啬的老人。",
+  "example_en": "Once upon a time, there lived a stingy old man in the village.",
+  "no": "1746",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #272202 (CM) & #142368 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2234080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01746",
+  "section": "か行",
+  "section_index": 852,
+  "section_total": 1246,
+  "global_index": 852,
+  "global_total": 1246,
+  "global_counter": "け · 0852 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "むかしむかしそのむらにひとりのけちなろうじんがすんでいました。",
+  "display_word": "けち",
+  "voice_word": "けち。",
+  "voice_example": "昔々その村に１人のけちな老人が住んでいました。"
+ },
+ {
+  "excel_row": 1748,
+  "word": "血圧",
+  "reading": "けつあつ",
+  "pos": "名",
+  "meaning_zh": "血压",
+  "meaning_en": "blood pressure",
+  "example_ja": "血圧は健康のバロメーターとして重要である。",
+  "example_zh": "血压是衡量健康的重要指标。",
+  "example_en": "Blood pressure is important as a barometer of health.",
+  "no": "1747",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #238763 (CM) & #175702 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1255110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01747",
+  "section": "か行",
+  "section_index": 853,
+  "section_total": 1246,
+  "global_index": 853,
+  "global_total": 1246,
+  "global_counter": "け · 0853 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "けつあつはけんこうのばろめーたーとしてじゅうようである。",
+  "display_word": "血圧",
+  "voice_word": "けつあつ。",
+  "voice_example": "血圧は健康のバロメーターとして重要である。"
+ },
+ {
+  "excel_row": 1749,
+  "word": "決意",
+  "reading": "けつい",
+  "pos": "名，サ変",
+  "meaning_zh": "坚定自己的想法、决心",
+  "meaning_en": "decision; determination; resolution",
+  "example_ja": "彼が引退を決意したことは私たちみんなを驚かせた。",
+  "example_zh": "他决定引退的消息让我们所有人都很惊讶。",
+  "example_en": "His decision to retire surprised all of us.",
+  "no": "1748",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #283375 (CM) & #236962 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01748",
+  "section": "か行",
+  "section_index": 854,
+  "section_total": 1246,
+  "global_index": 854,
+  "global_total": 1246,
+  "global_counter": "け · 0854 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれがいんたいをけついしたことはわたくしたちみんなをおどろかせた。",
+  "display_word": "決意",
+  "voice_word": "けつい。",
+  "voice_example": "彼が引退を決意したことは私たちみんなを驚かせた。"
+ },
+ {
+  "excel_row": 1750,
+  "word": "血液",
+  "reading": "けつえき",
+  "pos": "名",
+  "meaning_zh": "血液",
+  "meaning_en": "blood",
+  "example_ja": "血液検査を受けていただきたいのですが。",
+  "example_zh": "我想请您做个血液检查。",
+  "example_en": "I'd like you to have a blood test.",
+  "no": "1749",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #238772 (CK) & #1169536 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1255120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01749",
+  "section": "か行",
+  "section_index": 855,
+  "section_total": 1246,
+  "global_index": 855,
+  "global_total": 1246,
+  "global_counter": "け · 0855 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "けつえきけんさをうけていただきたいのですが。",
+  "display_word": "血液",
+  "voice_word": "けつえき。",
+  "voice_example": "血液検査を受けていただきたいのですが。"
+ },
+ {
+  "excel_row": 1751,
+  "word": "結果",
+  "reading": "けっか",
+  "pos": "名",
+  "meaning_zh": "结果",
+  "meaning_en": "result; consequence; outcome; effect; product; consequently; as a result; hence; thus; accordingly; as a result of; following; as a consequence of",
+  "example_ja": "結果は可もなく不可もなしと言ったところです。",
+  "example_zh": "结果可以说是既不算好也不算坏。",
+  "example_en": "The result is neither good nor bad.",
+  "no": "1750",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #238601 (U2FS) & #175864 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01750",
+  "section": "か行",
+  "section_index": 856,
+  "section_total": 1246,
+  "global_index": 856,
+  "global_total": 1246,
+  "global_counter": "け · 0856 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "けっかはかもなくふかもなしといったところです。",
+  "display_word": "結果",
+  "voice_word": "けっか。",
+  "voice_example": "結果は可もなく不可もなしと言ったところです。"
+ },
+ {
+  "excel_row": 1752,
+  "word": "欠陥",
+  "reading": "けっかん",
+  "pos": "名",
+  "meaning_zh": "不完全之处、缺陷",
+  "meaning_en": "defect; fault; flaw; deformity; deficiency; shortage; gap",
+  "example_ja": "この携帯は欠陥品だ。",
+  "example_zh": "这部手机是有缺陷的产品。",
+  "example_en": "This phone is defective.",
+  "no": "1751",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10904973 (CM) & #12652502 (Ninja)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1253950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01751",
+  "section": "か行",
+  "section_index": 857,
+  "section_total": 1246,
+  "global_index": 857,
+  "global_total": 1246,
+  "global_counter": "け · 0857 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "このけいたいはけっかんひんだ。",
+  "display_word": "欠陥",
+  "voice_word": "けっかん。",
+  "voice_example": "この携帯は欠陥品だ。"
+ },
+ {
+  "excel_row": 1753,
+  "word": "血管",
+  "reading": "けっかん",
+  "pos": "名",
+  "meaning_zh": "血管",
+  "meaning_en": "blood vessel; vein",
+  "example_ja": "切れた血管から血がどくどくと流れ出た。",
+  "example_zh": "割破的血管中鲜血喷涌而出。",
+  "example_en": "Blood poured from the cut vein.",
+  "no": "1752",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #272457 (CM) & #142113 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1255180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0928"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   }
+  ],
+  "id": "N1X-01752",
+  "section": "か行",
+  "section_index": 858,
+  "section_total": 1246,
+  "global_index": 858,
+  "global_total": 1246,
+  "global_counter": "け · 0858 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0928"
+  ],
+  "pdf_numbers": [
+   928
+  ],
+  "pdf_pages": [
+   95
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0928"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "きれたけっかんからちがどくどくとながれでた。",
+  "display_word": "血管",
+  "voice_word": "けっかん。",
+  "voice_example": "切れた血管から血がどくどくと流れ出た。"
+ },
+ {
+  "excel_row": 1754,
+  "word": "決議",
+  "reading": "けつぎ",
+  "pos": "名，サ変",
+  "meaning_zh": "决议",
+  "meaning_en": "resolution; vote; decision",
+  "example_ja": "全員で重要な決議を採択した。",
+  "example_zh": "大家共同通过了重要决议。",
+  "example_en": "Everyone adopted an important resolution together.",
+  "no": "1753",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01753",
+  "section": "か行",
+  "section_index": 859,
+  "section_total": 1246,
+  "global_index": 859,
+  "global_total": 1246,
+  "global_counter": "け · 0859 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ぜんいんでじゅうようなけつぎをさいたくした。",
+  "display_word": "決議",
+  "voice_word": "けつぎ。",
+  "voice_example": "全員で重要な決議を採択した。"
+ },
+ {
+  "excel_row": 1755,
+  "word": "月給",
+  "reading": "げっきゅう",
+  "pos": "名",
+  "meaning_zh": "月工资",
+  "meaning_en": "monthly salary",
+  "example_ja": "彼はあんな安月給で暮らしていけるのかしら。",
+  "example_zh": "他居然靠这么低的月薪生活，真让人难以置信。",
+  "example_en": "I wonder if he can live on such a small salary.",
+  "no": "1754",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #288930 (CM) & #114741 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1255560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01754",
+  "section": "か行",
+  "section_index": 860,
+  "section_total": 1246,
+  "global_index": 860,
+  "global_total": 1246,
+  "global_counter": "げ · 0860 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれはあんなやすげっきゅうでくらしていけるのかしら。",
+  "display_word": "月給",
+  "voice_word": "げっきゅう。",
+  "voice_example": "彼はあんな安月給で暮らしていけるのかしら。"
+ },
+ {
+  "excel_row": 1756,
+  "word": "結局",
+  "reading": "けっきょく",
+  "pos": "名，副",
+  "meaning_zh": "结局、结尾；最终",
+  "meaning_en": "after all; in the end; ultimately; eventually; conclusion; end; end of a game of go, shogi, etc.",
+  "example_ja": "私たちの努力の甲斐なく、結局失敗に終わった。",
+  "example_zh": "尽管我们努力了，但最终结果还是失败了。",
+  "example_en": "Despite our efforts, we failed after all.",
+  "no": "1755",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #249102 (CK) & #10727469 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01755",
+  "section": "か行",
+  "section_index": 861,
+  "section_total": 1246,
+  "global_index": 861,
+  "global_total": 1246,
+  "global_counter": "け · 0861 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "わたくしたちのどりょくのかいなく、けっきょくしっぱいにおわった。",
+  "display_word": "結局",
+  "voice_word": "けっきょく。",
+  "voice_example": "私たちの努力の甲斐なく、結局失敗に終わった。"
+ },
+ {
+  "excel_row": 1757,
+  "word": "結構",
+  "reading": "けっこう",
+  "pos": "名，形動",
+  "meaning_zh": "构造；非常好的、无懈可击的；足够的、满足的；不需要",
+  "meaning_en": "splendid; nice; wonderful; delightful; lovely; excellent; fine; sufficient; satisfactory; enough; all right; OK; not needing (any more of something); (already) having enough",
+  "example_ja": "僕のフランス語って結構いいと思うんだけどな。",
+  "example_zh": "我觉得我的法语水平相当不错。",
+  "example_en": "I think my French is pretty good.",
+  "no": "1756",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8370216 (CK) & #9696216 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01756",
+  "section": "か行",
+  "section_index": 862,
+  "section_total": 1246,
+  "global_index": 862,
+  "global_total": 1246,
+  "global_counter": "け · 0862 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ぼくのふらんすごってけっこういいとおもうんだけどな。",
+  "display_word": "結構",
+  "voice_word": "けっこう。",
+  "voice_example": "僕のフランス語って結構いいと思うんだけどな。"
+ },
+ {
+  "excel_row": 1758,
+  "word": "決行",
+  "reading": "けっこう",
+  "pos": "名，サ変",
+  "meaning_zh": "坚决执行",
+  "meaning_en": "doing (with resolve); carrying out (e.g. a plan)",
+  "example_ja": "少年たちは「万難を排して決行しましょう」と言った。",
+  "example_zh": "少年们说：“我们要排除万难，坚决执行。”",
+  "example_en": "The young men said that they would do it despite all of the difficulties.",
+  "no": "1757",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #322621 (CM) & #81094 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01757",
+  "section": "か行",
+  "section_index": 863,
+  "section_total": 1246,
+  "global_index": 863,
+  "global_total": 1246,
+  "global_counter": "け · 0863 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "しょうねんたちは「ばんなんをはいしてけっこうしましょう」といった。",
+  "display_word": "決行",
+  "voice_word": "けっこう。",
+  "voice_example": "少年たちは「万難を排して決行しましょう」と言った。"
+ },
+ {
+  "excel_row": 1759,
+  "word": "血行",
+  "reading": "けっこう",
+  "pos": "名",
+  "meaning_zh": "血液循环",
+  "meaning_en": "circulation (of the blood)",
+  "example_ja": "運動すると血行が良くなる。",
+  "example_zh": "运动时血液循环会变好。",
+  "example_en": "Exercise improves blood circulation.",
+  "no": "1758",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1255230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01758",
+  "section": "か行",
+  "section_index": 864,
+  "section_total": 1246,
+  "global_index": 864,
+  "global_total": 1246,
+  "global_counter": "け · 0864 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "うんどうするとけっこうがよくなる。",
+  "display_word": "血行",
+  "voice_word": "けっこう。",
+  "voice_example": "運動すると血行が良くなる。"
+ },
+ {
+  "excel_row": 1760,
+  "word": "月光",
+  "reading": "げっこう",
+  "pos": "名",
+  "meaning_zh": "月光",
+  "meaning_en": "moonlight; moonbeam",
+  "example_ja": "窓から差し込む柔らかな月光が静寂を包んだ。",
+  "example_zh": "从窗户洒进来的柔和月光笼罩了寂静。",
+  "example_en": "The soft moonlight streaming through the window enveloped the silence.",
+  "no": "1759",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1255650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01759",
+  "section": "か行",
+  "section_index": 865,
+  "section_total": 1246,
+  "global_index": 865,
+  "global_total": 1246,
+  "global_counter": "げ · 0865 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "まどからさしこむやわらかなげっこうがせいじゃくをつつんだ。",
+  "display_word": "月光",
+  "voice_word": "げっこう。",
+  "voice_example": "窓から差し込む柔らかな月光が静寂を包んだ。"
+ },
+ {
+  "excel_row": 1761,
+  "word": "結婚",
+  "reading": "けっこん",
+  "pos": "名，サ変",
+  "meaning_zh": "结婚",
+  "meaning_en": "marriage",
+  "example_ja": "ハリウッドスターの結婚は、大抵長続きしない。",
+  "example_zh": "好莱坞明星的婚姻大多难以长久。",
+  "example_en": "Hollywood marriages rarely last.",
+  "no": "1760",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #729864 (darinmex) & #875888 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01760",
+  "section": "か行",
+  "section_index": 866,
+  "section_total": 1246,
+  "global_index": 866,
+  "global_total": 1246,
+  "global_counter": "け · 0866 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "はりうっどすたーのけっこんは、たいていながつづきしない。",
+  "display_word": "結婚",
+  "voice_word": "けっこん。",
+  "voice_example": "ハリウッドスターの結婚は、大抵長続きしない。"
+ },
+ {
+  "excel_row": 1762,
+  "word": "傑作",
+  "reading": "けっさく",
+  "pos": "名，形動",
+  "meaning_zh": "杰作；离奇、滑稽的",
+  "meaning_en": "masterpiece; masterwork; chef d'oeuvre; fine piece of work",
+  "example_ja": "この本はこの詩人の最高傑作の一つだ。",
+  "example_zh": "这本书是这位诗人的杰作之一。",
+  "example_en": "This book is one of the poet's best works.",
+  "no": "1761",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241968 (CM) & #172507 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1253840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01761",
+  "section": "か行",
+  "section_index": 867,
+  "section_total": 1246,
+  "global_index": 867,
+  "global_total": 1246,
+  "global_counter": "け · 0867 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "このほんはこのしじんのさいこうけっさくのひとつだ。",
+  "display_word": "傑作",
+  "voice_word": "けっさく。",
+  "voice_example": "この本はこの詩人の最高傑作の一つだ。"
+ },
+ {
+  "excel_row": 1763,
+  "word": "決して",
+  "reading": "けっして",
+  "pos": "副",
+  "meaning_zh": "决不",
+  "meaning_en": "(not) ever; (not) by any means; (not) in the least; (not) in any way; (not) at all",
+  "example_ja": "私は生物学は決して好きではありませんでした。",
+  "example_zh": "我从来不喜欢生物学。",
+  "example_en": "I never liked biology.",
+  "no": "1762",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1317 (brauliobezerra) & #454420 (qahwa)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01762",
+  "section": "か行",
+  "section_index": 868,
+  "section_total": 1246,
+  "global_index": 868,
+  "global_total": 1246,
+  "global_counter": "け · 0868 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "わたくしはせいぶつがくはけっしてすきではありませんでした。",
+  "display_word": "決して",
+  "voice_word": "けっして。",
+  "voice_example": "私は生物学は決して好きではありませんでした。"
+ },
+ {
+  "excel_row": 1764,
+  "word": "月謝",
+  "reading": "げっしゃ",
+  "pos": "名",
+  "meaning_zh": "学费",
+  "meaning_en": "monthly tuition fee",
+  "example_ja": "月謝を払う。",
+  "example_zh": "支付学费。",
+  "example_en": "To pay tuition fees.",
+  "no": "1763",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1255690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0931"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 1764,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-01763",
+  "section": "か行",
+  "section_index": 869,
+  "section_total": 1246,
+  "global_index": 869,
+  "global_total": 1246,
+  "global_counter": "げ · 0869 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0931"
+  ],
+  "pdf_numbers": [
+   931
+  ],
+  "pdf_pages": [
+   95
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0931"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "げっしゃをはらう。",
+  "display_word": "月謝",
+  "voice_word": "げっしゃ。",
+  "voice_example": "月謝を払う。"
+ },
+ {
+  "excel_row": 1765,
+  "word": "決勝",
+  "reading": "けっしょう",
+  "pos": "名，サ変",
+  "meaning_zh": "决胜",
+  "meaning_en": "decision of a contest; finals",
+  "example_ja": "２チームは決勝戦で競った。",
+  "example_zh": "两支球队在决赛中展开了较量。",
+  "example_en": "The two teams competed in the final game.",
+  "no": "1764",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #72932 (CM) & #235553 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-01764",
+  "section": "か行",
+  "section_index": 870,
+  "section_total": 1246,
+  "global_index": 870,
+  "global_total": 1246,
+  "global_counter": "け · 0870 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "２ちーむはけっしょうせんできそった。",
+  "display_word": "決勝",
+  "voice_word": "けっしょう。",
+  "voice_example": "２チームは決勝戦で競った。"
+ }
+]

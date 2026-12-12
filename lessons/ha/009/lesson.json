@@ -1,0 +1,1658 @@
+[
+ {
+  "excel_row": 5661,
+  "word": "発病",
+  "reading": "はつびょう",
+  "pos": "名，サ変",
+  "meaning_zh": "发病、得病",
+  "meaning_en": "onset of an illness; falling ill",
+  "example_ja": "再度発病した。",
+  "example_zh": "再次发病了。",
+  "example_en": "I fell ill again.",
+  "no": "5660",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2489"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5661,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05660",
+  "section": "は行",
+  "section_index": 241,
+  "section_total": 1827,
+  "global_index": 241,
+  "global_total": 1827,
+  "global_counter": "は · 0241 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2489"
+  ],
+  "pdf_numbers": [
+   2489
+  ],
+  "pdf_pages": [
+   239
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2489"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいどはつびょうした。",
+  "display_word": "発病",
+  "voice_word": "はつびょう。",
+  "voice_example": "再度発病した。"
+ },
+ {
+  "excel_row": 5662,
+  "word": "発表",
+  "reading": "はっぴょう",
+  "pos": "名，サ変",
+  "meaning_zh": "发表、表明",
+  "meaning_en": "announcement; publication; presenting; statement; communique; making known; breaking (news story); expressing (one's opinion); releasing; unveiling",
+  "example_ja": "彼女は引退するつもりでいることを発表した。",
+  "example_zh": "她发表了打算引退的声明。",
+  "example_en": "She announced her intention to retire.",
+  "no": "5661",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #312615 (CK) & #91099 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05661",
+  "section": "は行",
+  "section_index": 242,
+  "section_total": 1827,
+  "global_index": 242,
+  "global_total": 1827,
+  "global_counter": "は · 0242 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはいんたいするつもりでいることをはっぴょうした。",
+  "display_word": "発表",
+  "voice_word": "はっぴょう。",
+  "voice_example": "彼女は引退するつもりでいることを発表した。"
+ },
+ {
+  "excel_row": 5663,
+  "word": "初舞台",
+  "reading": "はつぶたい",
+  "pos": "名",
+  "meaning_zh": "初登舞台",
+  "meaning_en": "debut; initial stage appearance",
+  "example_ja": "彼女が初舞台を踏んだのは1969年であった。",
+  "example_zh": "她初次登台是在1969年。",
+  "example_en": "Her first appearance on the stage was in 1969.",
+  "no": "5662",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #308363 (CM) & #95343 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1626380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05662",
+  "section": "は行",
+  "section_index": 243,
+  "section_total": 1827,
+  "global_index": 243,
+  "global_total": 1827,
+  "global_counter": "は · 0243 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょがはつぶたいをふんだのは1969ねんであった。",
+  "display_word": "初舞台",
+  "voice_word": "はつぶたい。",
+  "voice_example": "彼女が初舞台を踏んだのは1969年であった。"
+ },
+ {
+  "excel_row": 5664,
+  "word": "発奮",
+  "reading": "はっぷん",
+  "pos": "名，サ変",
+  "meaning_zh": "发奋、振奋起来",
+  "meaning_en": "being roused; being stimulated; being inspired; being spurred on",
+  "example_ja": "彼の言葉で私は発奮した。",
+  "example_zh": "他的话让我振奋起来。",
+  "example_en": "His words inspired me.",
+  "no": "5663",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05663",
+  "section": "は行",
+  "section_index": 244,
+  "section_total": 1827,
+  "global_index": 244,
+  "global_total": 1827,
+  "global_counter": "は · 0244 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのことばでわたくしははっぷんした。",
+  "display_word": "発奮",
+  "voice_word": "はっぷん。",
+  "voice_example": "彼の言葉で私は発奮した。"
+ },
+ {
+  "excel_row": 5665,
+  "word": "八方",
+  "reading": "はっぽう",
+  "pos": "名",
+  "meaning_zh": "四面八方、各方面",
+  "meaning_en": "all sides; the four cardinal directions and the four ordinal directions",
+  "example_ja": "彼らは四方八方に散らばった。",
+  "example_zh": "他们向四面八方散开了。",
+  "example_en": "They were scattered in all directions.",
+  "no": "5664",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #306624 (CM) & #97080 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477020",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05664",
+  "section": "は行",
+  "section_index": 245,
+  "section_total": 1827,
+  "global_index": 245,
+  "global_total": 1827,
+  "global_counter": "は · 0245 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれらはしほうはっぽうにちらばった。",
+  "display_word": "八方",
+  "voice_word": "はっぽう。",
+  "voice_example": "彼らは四方八方に散らばった。"
+ },
+ {
+  "excel_row": 5666,
+  "word": "抜本",
+  "reading": "ばっぽん",
+  "pos": "名",
+  "meaning_zh": "彻底、治本",
+  "meaning_en": "eradication; drastic",
+  "example_ja": "この問題は抜本的な解決が必要だ。",
+  "example_zh": "这个问题需要彻底的解决。",
+  "example_en": "This problem requires a drastic solution.",
+  "no": "5665",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2178130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05665",
+  "section": "は行",
+  "section_index": 246,
+  "section_total": 1827,
+  "global_index": 246,
+  "global_total": 1827,
+  "global_counter": "ば · 0246 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このもんだいはばっぽんてきなかいけつがひつようだ。",
+  "display_word": "抜本",
+  "voice_word": "ばっぽん。",
+  "voice_example": "この問題は抜本的な解決が必要だ。"
+ },
+ {
+  "excel_row": 5667,
+  "word": "初耳",
+  "reading": "はつみみ",
+  "pos": "名",
+  "meaning_zh": "初次听到",
+  "meaning_en": "something heard for the first time; hearing something for the first time",
+  "example_ja": "彼が結婚したとは初耳だ。",
+  "example_zh": "听说他结婚了，这还是头一回听说的。",
+  "example_en": "I've never heard that he got married before.",
+  "no": "5666",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1342770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2490"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5667,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05666",
+  "section": "は行",
+  "section_index": 247,
+  "section_total": 1827,
+  "global_index": 247,
+  "global_total": 1827,
+  "global_counter": "は · 0247 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2490"
+  ],
+  "pdf_numbers": [
+   2490
+  ],
+  "pdf_pages": [
+   239,
+   240
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2490"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれがけっこんしたとははつみみだ。",
+  "display_word": "初耳",
+  "voice_word": "はつみみ。",
+  "voice_example": "彼が結婚したとは初耳だ。"
+ },
+ {
+  "excel_row": 5668,
+  "word": "発明",
+  "reading": "はつめい",
+  "pos": "名，サ変，形動",
+  "meaning_zh": "发明；聪明、伶俐",
+  "meaning_en": "invention",
+  "example_ja": "ベルが電話を発明したことは誰でも知っている。",
+  "example_zh": "贝尔发明电话这件事人人皆知。",
+  "example_en": "Everyone knows Bell invented the telephone.",
+  "no": "5667",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7513472 (CK) & #136822 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05667",
+  "section": "は行",
+  "section_index": 248,
+  "section_total": 1827,
+  "global_index": 248,
+  "global_total": 1827,
+  "global_counter": "は · 0248 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "べるがでんわをはつめいしたことはだれでもしっている。",
+  "display_word": "発明",
+  "voice_word": "はつめい。",
+  "voice_example": "ベルが電話を発明したことは誰でも知っている。"
+ },
+ {
+  "excel_row": 5669,
+  "word": "初詣で",
+  "reading": "はつもうで",
+  "pos": "名",
+  "meaning_zh": "新年第一次去神社或寺院参拜",
+  "meaning_en": "first shrine visit of the New Year",
+  "example_ja": "家族で神社へ初詣でに出かけた。",
+  "example_zh": "一家人去神社进行新年的首次参拜。",
+  "example_en": "Our family went to a shrine for the first visit of the New Year.",
+  "no": "5668",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1342720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05668",
+  "section": "は行",
+  "section_index": 249,
+  "section_total": 1827,
+  "global_index": 249,
+  "global_total": 1827,
+  "global_counter": "は · 0249 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぞくでじんじゃへはつもうでにでかけた。",
+  "display_word": "初詣で",
+  "voice_word": "はつもうで。",
+  "voice_example": "家族で神社へ初詣でに出かけた。"
+ },
+ {
+  "excel_row": 5670,
+  "word": "溌剌",
+  "reading": "はつらつ",
+  "pos": "形動",
+  "meaning_zh": "活泼、精力充沛",
+  "meaning_en": "lively; vigorous; sprightly; animated; vivid",
+  "example_ja": "彼は溌剌として走り回っている。",
+  "example_zh": "他活泼地跑来跑去。",
+  "example_en": "He is running around vigorously.",
+  "no": "5669",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1679860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05669",
+  "section": "は行",
+  "section_index": 250,
+  "section_total": 1827,
+  "global_index": 250,
+  "global_total": 1827,
+  "global_counter": "は · 0250 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれははつらつとしてはしりまわっている。",
+  "display_word": "溌剌",
+  "voice_word": "はつらつ。",
+  "voice_example": "彼は溌剌として走り回っている。"
+ },
+ {
+  "excel_row": 5671,
+  "word": "果て",
+  "reading": "はて",
+  "pos": "名",
+  "meaning_zh": "边际、尽头；最后、末了、结局",
+  "meaning_en": "end; extremity; limit; result; outcome; upshot; consequence",
+  "example_ja": "世界の果てまで追いかける。",
+  "example_zh": "追到世界的尽头。",
+  "example_en": "Chase to the end of the world.",
+  "no": "5670",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1192860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2491"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5671,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05670",
+  "section": "は行",
+  "section_index": 251,
+  "section_total": 1827,
+  "global_index": 251,
+  "global_total": 1827,
+  "global_counter": "は · 0251 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2491"
+  ],
+  "pdf_numbers": [
+   2491
+  ],
+  "pdf_pages": [
+   240
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2491"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せかいのはてまでおいかける。",
+  "display_word": "果て",
+  "voice_word": "はて。",
+  "voice_example": "世界の果てまで追いかける。"
+ },
+ {
+  "excel_row": 5672,
+  "word": "派手",
+  "reading": "はで",
+  "pos": "形動",
+  "meaning_zh": "鲜艳、华美；铺张、显眼",
+  "meaning_en": "showy; loud; flashy; gaudy",
+  "example_ja": "派手な靴を履いた男の子なら見たよ。",
+  "example_zh": "我见过一个穿着花哨鞋子的男孩。",
+  "example_en": "I saw a boy with colorful shoes.",
+  "no": "5671",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9472323 (DJ_Saidez) & #9479784 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1471140",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05671",
+  "section": "は行",
+  "section_index": 252,
+  "section_total": 1827,
+  "global_index": 252,
+  "global_total": 1827,
+  "global_counter": "は · 0252 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はでなくつをはいたおとこのこならみたよ。",
+  "display_word": "派手",
+  "voice_word": "はで。",
+  "voice_example": "派手な靴を履いた男の子なら見たよ。"
+ },
+ {
+  "excel_row": 5673,
+  "word": "果てる",
+  "reading": "はてる",
+  "pos": "自下一",
+  "meaning_zh": "终、尽、完毕；死；（接动词连用形后）达到极点",
+  "meaning_en": "to end; to be finished; to be exhausted; to die; to perish; to do utterly; to do completely",
+  "example_ja": "息が果てる。",
+  "example_zh": "气绝。",
+  "example_en": "To lose breath.",
+  "no": "5672",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1192910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2492"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5673,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05672",
+  "section": "は行",
+  "section_index": 253,
+  "section_total": 1827,
+  "global_index": 253,
+  "global_total": 1827,
+  "global_counter": "は · 0253 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2492"
+  ],
+  "pdf_numbers": [
+   2492
+  ],
+  "pdf_pages": [
+   240
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2492"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いきがはてる。",
+  "display_word": "果てる",
+  "voice_word": "はてる。",
+  "voice_example": "息が果てる。"
+ },
+ {
+  "excel_row": 5674,
+  "word": "破天荒",
+  "reading": "はてんこう",
+  "pos": "名，形動",
+  "meaning_zh": "破天荒、未曾有过",
+  "meaning_en": "unheard-of; unprecedented; daring; wild; uninhibited; unconventional; reckless",
+  "example_ja": "破天荒のアイデアを提案した。",
+  "example_zh": "提出了一个前所未有的想法。",
+  "example_en": "I proposed an unprecedented idea.",
+  "no": "5673",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1471410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05673",
+  "section": "は行",
+  "section_index": 254,
+  "section_total": 1827,
+  "global_index": 254,
+  "global_total": 1827,
+  "global_counter": "は · 0254 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はてんこうのあいであをていあんした。",
+  "display_word": "破天荒",
+  "voice_word": "はてんこう。",
+  "voice_example": "破天荒のアイデアを提案した。"
+ },
+ {
+  "excel_row": 5675,
+  "word": "鳩",
+  "reading": "はと",
+  "pos": "名",
+  "meaning_zh": "鸽",
+  "meaning_en": "pigeon; dove",
+  "example_ja": "屋根に白い鳩がとまってるよ。",
+  "example_zh": "一只白鸽停在屋顶上。",
+  "example_en": "A white dove is on the roof.",
+  "no": "5674",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1521752 (steve) & #11619901 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1478330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05674",
+  "section": "は行",
+  "section_index": 255,
+  "section_total": 1827,
+  "global_index": 255,
+  "global_total": 1827,
+  "global_counter": "は · 0255 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やねにしろいはとがとまってるよ。",
+  "display_word": "鳩",
+  "voice_word": "はと。",
+  "voice_example": "屋根に白い鳩がとまってるよ。"
+ },
+ {
+  "excel_row": 5676,
+  "word": "波止場",
+  "reading": "はとば",
+  "pos": "名",
+  "meaning_zh": "码头",
+  "meaning_en": "wharf; quay; landing-stage; jetty",
+  "example_ja": "船は波止場で荷物を降ろす。",
+  "example_zh": "船在码头卸货。",
+  "example_en": "The ship unloads cargo at the wharf.",
+  "no": "5675",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1471000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05675",
+  "section": "は行",
+  "section_index": 256,
+  "section_total": 1827,
+  "global_index": 256,
+  "global_total": 1827,
+  "global_counter": "は · 0256 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふねははとばでにもつをおろす。",
+  "display_word": "波止場",
+  "voice_word": "はとば。",
+  "voice_example": "船は波止場で荷物を降ろす。"
+ },
+ {
+  "excel_row": 5677,
+  "word": "歯止め",
+  "reading": "はどめ",
+  "pos": "名",
+  "meaning_zh": "车闸；制止",
+  "meaning_en": "brake; drag; skid; pawl; brake (on inflation, spending, etc.); check; restraint; (imposed) limit",
+  "example_ja": "予算の歯止めをかける必要がある。",
+  "example_zh": "有必要控制预算。",
+  "example_en": "We need to put a check on the budget.",
+  "no": "5676",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1313330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05676",
+  "section": "は行",
+  "section_index": 257,
+  "section_total": 1827,
+  "global_index": 257,
+  "global_total": 1827,
+  "global_counter": "は · 0257 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "よさんのはどめをかけるひつようがある。",
+  "display_word": "歯止め",
+  "voice_word": "はどめ。",
+  "voice_example": "予算の歯止めをかける必要がある。"
+ },
+ {
+  "excel_row": 5678,
+  "word": "花",
+  "reading": "はな",
+  "pos": "名",
+  "meaning_zh": "花；樱花；花道；黄金时代；最好的；精华",
+  "meaning_en": "flower; blossom; bloom; petal; cherry blossom; beauty",
+  "example_ja": "彼は自分の服のボタンホールに花を差し込んだ。",
+  "example_zh": "他把一朵花别在自己的衬衫纽扣孔里。",
+  "example_en": "He stuck a flower in his buttonhole.",
+  "no": "5677",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #292740 (CK) & #1259755 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1194500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05677",
+  "section": "は行",
+  "section_index": 258,
+  "section_total": 1827,
+  "global_index": 258,
+  "global_total": 1827,
+  "global_counter": "は · 0258 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはじぶんのふくのぼたんほーるにはなをさしこんだ。",
+  "display_word": "花",
+  "voice_word": "はな。",
+  "voice_example": "彼は自分の服のボタンホールに花を差し込んだ。"
+ },
+ {
+  "excel_row": 5679,
+  "word": "鼻",
+  "reading": "はな",
+  "pos": "名",
+  "meaning_zh": "鼻子；鼻涕",
+  "meaning_en": "nose",
+  "example_ja": "私たちは鼻でにおいを感じるのです。",
+  "example_zh": "我们用鼻子闻气味。",
+  "example_en": "We smell with our noses.",
+  "no": "5678",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #22686 (CK) & #10115684 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1486720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05678",
+  "section": "は行",
+  "section_index": 259,
+  "section_total": 1827,
+  "global_index": 259,
+  "global_total": 1827,
+  "global_counter": "は · 0259 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちははなでにおいをかんじるのです。",
+  "display_word": "鼻",
+  "voice_word": "はな。",
+  "voice_example": "私たちは鼻でにおいを感じるのです。"
+ },
+ {
+  "excel_row": 5680,
+  "word": "鼻息",
+  "reading": "はないき",
+  "pos": "名",
+  "meaning_zh": "用鼻子呼气、鼻息",
+  "meaning_en": "nasal breathing; breathing through one's nose; person's pleasure; excitement",
+  "example_ja": "彼は鼻息も荒く、試合への意気込みを語った。",
+  "example_zh": "他情绪高昂，劲头十足地谈起了对比赛的决心。",
+  "example_en": "He spoke eagerly and forcefully about his determination to win the match.",
+  "no": "5679",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1583350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05679",
+  "section": "は行",
+  "section_index": 260,
+  "section_total": 1827,
+  "global_index": 260,
+  "global_total": 1827,
+  "global_counter": "は · 0260 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれははないきもあらく、しあいへのいきこみをかたった。",
+  "display_word": "鼻息",
+  "voice_word": "はないき。",
+  "voice_example": "彼は鼻息も荒く、試合への意気込みを語った。"
+ },
+ {
+  "excel_row": 5681,
+  "word": "花形",
+  "reading": "はながた",
+  "pos": "名",
+  "meaning_zh": "花纹；名演员；有名的人物、红人",
+  "meaning_en": "floral pattern; flourish; ornament; star (actor, player, etc.)",
+  "example_ja": "彼は映画界の花形だ。",
+  "example_zh": "他是电影界的明星。",
+  "example_en": "He is a star in the film industry.",
+  "no": "5680",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1194640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05680",
+  "section": "は行",
+  "section_index": 261,
+  "section_total": 1827,
+  "global_index": 261,
+  "global_total": 1827,
+  "global_counter": "は · 0261 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはえいがかいのはながただ。",
+  "display_word": "花形",
+  "voice_word": "はながた。",
+  "voice_example": "彼は映画界の花形だ。"
+ },
+ {
+  "excel_row": 5682,
+  "word": "花盛り",
+  "reading": "はなざかり",
+  "pos": "名",
+  "meaning_zh": "花盛开；最盛的时候",
+  "meaning_en": "flowers in full bloom; time of year in which flowers are in full bloom; the age at which someone (esp. a woman) is at the peak of their beauty; booming or peaking (in popularity)",
+  "example_ja": "桜が花盛りで美しい。",
+  "example_zh": "樱花盛开，非常美丽。",
+  "example_en": "The cherry blossoms are in full bloom and beautiful.",
+  "no": "5681",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1194780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05681",
+  "section": "は行",
+  "section_index": 262,
+  "section_total": 1827,
+  "global_index": 262,
+  "global_total": 1827,
+  "global_counter": "は · 0262 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さくらがはなざかりでうつくしい。",
+  "display_word": "花盛り",
+  "voice_word": "はなざかり。",
+  "voice_example": "桜が花盛りで美しい。"
+ },
+ {
+  "excel_row": 5683,
+  "word": "話",
+  "reading": "はなし",
+  "pos": "名",
+  "meaning_zh": "谈话、话题；商量、商谈；故事；传言、谣传；道理；事情",
+  "meaning_en": "talk; speech; chat; conversation; topic; subject; discussions; negotiation; argument",
+  "example_ja": "くれぐれも、ここだけの話にしておいてくれよ。",
+  "example_zh": "千万只当是咱们两个人的悄悄话，别告诉别人。",
+  "example_en": "This is strictly between us.",
+  "no": "5682",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #276483 (CK) & #9836321 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600900",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05682",
+  "section": "は行",
+  "section_index": 263,
+  "section_total": 1827,
+  "global_index": 263,
+  "global_total": 1827,
+  "global_counter": "は · 0263 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くれぐれも、ここだけのはなしにしておいてくれよ。",
+  "display_word": "話",
+  "voice_word": "はなし。",
+  "voice_example": "くれぐれも、ここだけの話にしておいてくれよ。"
+ },
+ {
+  "excel_row": 5684,
+  "word": "話し合い",
+  "reading": "はなしあい",
+  "pos": "名",
+  "meaning_zh": "商量、协商",
+  "meaning_en": "discussion; talk; tête-à-tête; conference",
+  "example_ja": "この件については、あとで話し合いましょう。",
+  "example_zh": "关于这件事，我们稍后再商量吧。",
+  "example_en": "Let's talk about this later.",
+  "no": "5683",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1841603 (CK) & #3362382 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05683",
+  "section": "は行",
+  "section_index": 264,
+  "section_total": 1827,
+  "global_index": 264,
+  "global_total": 1827,
+  "global_counter": "は · 0264 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このけんについては、あとではなしあいましょう。",
+  "display_word": "話し合い",
+  "voice_word": "はなしあい。",
+  "voice_example": "この件については、あとで話し合いましょう。"
+ },
+ {
+  "excel_row": 5685,
+  "word": "話し手",
+  "reading": "はなして",
+  "pos": "名",
+  "meaning_zh": "说话者、谈天的伙伴；健谈的人",
+  "meaning_en": "speaker; one who is skilled at speaking",
+  "example_ja": "話し手の周りには人だかりがしていた。",
+  "example_zh": "演讲者周围聚集了一群人。",
+  "example_en": "A crowd of people gathered around the speaker.",
+  "no": "5684",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #326540 (CK) & #77179 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1562330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05684",
+  "section": "は行",
+  "section_index": 265,
+  "section_total": 1827,
+  "global_index": 265,
+  "global_total": 1827,
+  "global_counter": "は · 0265 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はなしてのまわりにはひとだかりがしていた。",
+  "display_word": "話し手",
+  "voice_word": "はなして。",
+  "voice_example": "話し手の周りには人だかりがしていた。"
+ },
+ {
+  "excel_row": 5686,
+  "word": "放す",
+  "reading": "はなす",
+  "pos": "他五",
+  "meaning_zh": "放开、撤开；放掉、放走",
+  "meaning_en": "to release; to let go; to free; to set free; to let loose; to turn loose; to add (pieces of eggplant, potato, etc.) to water, broth, etc.",
+  "example_ja": "私がいいって言うまでロープを放さないでね。",
+  "example_zh": "在我说“好”之前，别松开绳子。",
+  "example_en": "Don't let go of the rope till I tell you.",
+  "no": "5685",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #321305 (CK) & #167372 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516460",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05685",
+  "section": "は行",
+  "section_index": 266,
+  "section_total": 1827,
+  "global_index": 266,
+  "global_total": 1827,
+  "global_counter": "は · 0266 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしがいいっていうまでろーぷをはなさないでね。",
+  "display_word": "放す",
+  "voice_word": "はなす。",
+  "voice_example": "私がいいって言うまでロープを放さないでね。"
+ },
+ {
+  "excel_row": 5687,
+  "word": "離す",
+  "reading": "はなす",
+  "pos": "他五",
+  "meaning_zh": "分离、离开；间隔、隔开",
+  "meaning_en": "to separate; to part; to divide; to keep apart",
+  "example_ja": "シスター、この患者から目を離さないでください。",
+  "example_zh": "修女，请一直盯着这位病人，不要让他离开您的视线。",
+  "example_en": "Sister, don't let this patient out of your sight.",
+  "no": "5686",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1642023 (CM) & #1642045 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1550830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05686",
+  "section": "は行",
+  "section_index": 267,
+  "section_total": 1827,
+  "global_index": 267,
+  "global_total": 1827,
+  "global_counter": "は · 0267 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しすたー、このかんじゃからめをはなさないでください。",
+  "display_word": "離す",
+  "voice_word": "はなす。",
+  "voice_example": "シスター、この患者から目を離さないでください。"
+ },
+ {
+  "excel_row": 5688,
+  "word": "話す",
+  "reading": "はなす",
+  "pos": "他五",
+  "meaning_zh": "说、讲；商量、商谈；说（外语等）",
+  "meaning_en": "to talk; to speak; to converse; to chat; to tell; to explain; to narrate; to mention; to describe; to discuss; to speak (a language)",
+  "example_ja": "彼はフランス語を話すことも書くこともできる。",
+  "example_zh": "他会说法语，也能用法语写作。",
+  "example_en": "He can speak and write French.",
+  "no": "5687",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1582519 (marcelostockle) & #111051 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1562350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05687",
+  "section": "は行",
+  "section_index": 268,
+  "section_total": 1827,
+  "global_index": 268,
+  "global_total": 1827,
+  "global_counter": "は · 0268 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはふらんすごをはなすこともかくこともできる。",
+  "display_word": "話す",
+  "voice_word": "はなす。",
+  "voice_example": "彼はフランス語を話すことも書くこともできる。"
+ },
+ {
+  "excel_row": 5689,
+  "word": "鼻血",
+  "reading": "はなぢ",
+  "pos": "名",
+  "meaning_zh": "鼻血",
+  "meaning_en": "nosebleed",
+  "example_ja": "鼻血が止まりません。",
+  "example_zh": "鼻血止不住。",
+  "example_en": "I can't stop my nosebleed.",
+  "no": "5688",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #318201 (CK) & #85512 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1583300",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05688",
+  "section": "は行",
+  "section_index": 269,
+  "section_total": 1827,
+  "global_index": 269,
+  "global_total": 1827,
+  "global_counter": "は · 0269 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はなぢがとまりません。",
+  "display_word": "鼻血",
+  "voice_word": "はなぢ。",
+  "voice_example": "鼻血が止まりません。"
+ },
+ {
+  "excel_row": 5690,
+  "word": "放つ",
+  "reading": "はなつ",
+  "pos": "他五",
+  "meaning_zh": "派遣；射箭；放；防（火）；放开、解放",
+  "meaning_en": "to fire (gun, arrow, questions, etc.); to shoot; to hit (e.g. baseball); to break wind; to set free; to release; to let loose; to emit (e.g. light); to give off (e.g. a scent)",
+  "example_ja": "姉ちゃんが僕のこと放っとかないんだよ。",
+  "example_zh": "姐姐不会让我不管我的。",
+  "example_en": "My older sister won't leave me alone.",
+  "no": "5689",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9510333 (DJ_Saidez) & #9510355 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1516490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05689",
+  "section": "は行",
+  "section_index": 270,
+  "section_total": 1827,
+  "global_index": 270,
+  "global_total": 1827,
+  "global_counter": "は · 0270 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あねちゃんがぼくのことはなっとかないんだよ。",
+  "display_word": "放つ",
+  "voice_word": "はなつ。",
+  "voice_example": "姉ちゃんが僕のこと放っとかないんだよ。"
+ }
+]

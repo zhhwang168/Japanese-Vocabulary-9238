@@ -1,0 +1,305 @@
+{
+ "duration": 178.56666666666663,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "仄か",
+   "start": 0,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.8365416666666667
+  },
+  {
+   "id": "word02",
+   "word": "ほの暗い",
+   "start": 5.533333333333333,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.3639999999999999,
+   "example_start": 2.528,
+   "example_duration": 2.8184583333333335
+  },
+  {
+   "id": "word03",
+   "word": "仄々",
+   "start": 11.533333333333333,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.3174166666666667,
+   "example_start": 2.434833333333333,
+   "example_duration": 3.7917083333333332
+  },
+  {
+   "id": "word04",
+   "word": "仄めかす",
+   "start": 18.433333333333334,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4995416666666666,
+   "example_start": 2.7990833333333334,
+   "example_duration": 2.9815
+  },
+  {
+   "id": "word05",
+   "word": "歩兵",
+   "start": 24.866666666666667,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5664583333333333,
+   "example_start": 2.932916666666667,
+   "example_duration": 3.2540833333333334
+  },
+  {
+   "id": "word06",
+   "word": "頬",
+   "start": 31.733333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0750416666666667,
+   "example_start": 1.9500833333333332,
+   "example_duration": 2.5721666666666665
+  },
+  {
+   "id": "word07",
+   "word": "保母",
+   "start": 37.233333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0370833333333334,
+   "example_start": 1.8741666666666665,
+   "example_duration": 2.405875
+  },
+  {
+   "id": "word08",
+   "word": "略",
+   "start": 42.733333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0370833333333334,
+   "example_start": 1.8741666666666665,
+   "example_duration": 1.53675
+  },
+  {
+   "id": "word09",
+   "word": "微笑ましい",
+   "start": 48.233333333333334,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.5852916666666668,
+   "example_start": 2.9705833333333334,
+   "example_duration": 3.048125
+  },
+  {
+   "id": "word10",
+   "word": "微笑む",
+   "start": 54.93333333333334,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4255,
+   "example_start": 2.6510000000000002,
+   "example_duration": 3.8361666666666667
+  },
+  {
+   "id": "word11",
+   "word": "誉れ",
+   "start": 62.1,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.246875,
+   "example_start": 2.29375,
+   "example_duration": 2.2924166666666665
+  },
+  {
+   "id": "word12",
+   "word": "褒める，誉める",
+   "start": 67.6,
+   "duration": 7.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1983333333333333,
+   "example_start": 2.1966666666666668,
+   "example_duration": 4.87625
+  },
+  {
+   "id": "word13",
+   "word": "ぼやく",
+   "start": 75.33333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.163625,
+   "example_start": 2.12725,
+   "example_duration": 2.215708333333333
+  },
+  {
+   "id": "word14",
+   "word": "ぼやける",
+   "start": 80.83333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.293,
+   "example_start": 2.386,
+   "example_duration": 1.4920833333333334
+  },
+  {
+   "id": "word15",
+   "word": "ほやほや",
+   "start": 86.33333333333333,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 2.4287916666666667
+  },
+  {
+   "id": "word16",
+   "word": "保有",
+   "start": 92.1,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1523333333333334,
+   "example_start": 2.1046666666666667,
+   "example_duration": 3.4631666666666665
+  },
+  {
+   "id": "word17",
+   "word": "保養",
+   "start": 98.33333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2035833333333332,
+   "example_start": 2.2071666666666667,
+   "example_duration": 1.4739166666666668
+  },
+  {
+   "id": "word18",
+   "word": "ほら",
+   "start": 103.83333333333333,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.002,
+   "example_start": 1.8039999999999998,
+   "example_duration": 3.497375
+  },
+  {
+   "id": "word19",
+   "word": "洞",
+   "start": 109.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.002,
+   "example_start": 1.8039999999999998,
+   "example_duration": 2.7935833333333333
+  },
+  {
+   "id": "word20",
+   "word": "法螺",
+   "start": 115.3,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.002,
+   "example_start": 1.8039999999999998,
+   "example_duration": 3.10275
+  },
+  {
+   "id": "word21",
+   "word": "洞穴",
+   "start": 120.86666666666666,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3154166666666667,
+   "example_start": 2.4308333333333336,
+   "example_duration": 3.063833333333333
+  },
+  {
+   "id": "word22",
+   "word": "堀，濠",
+   "start": 127.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9968333333333333,
+   "example_start": 1.7936666666666667,
+   "example_duration": 2.6605
+  },
+  {
+   "id": "word23",
+   "word": "掘り炬燵",
+   "start": 132.53333333333333,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.4489166666666666,
+   "example_start": 2.6978333333333335,
+   "example_duration": 3.025875
+  },
+  {
+   "id": "word24",
+   "word": "彫り物",
+   "start": 138.93333333333334,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2879583333333333,
+   "example_start": 2.375916666666667,
+   "example_duration": 2.7023333333333333
+  },
+  {
+   "id": "word25",
+   "word": "保留",
+   "start": 144.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.068125,
+   "example_start": 1.9362499999999998,
+   "example_duration": 2.436916666666667
+  },
+  {
+   "id": "word26",
+   "word": "捕虜",
+   "start": 150.16666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1867083333333333,
+   "example_start": 2.1734166666666668,
+   "example_duration": 1.474125
+  },
+  {
+   "id": "word27",
+   "word": "掘る",
+   "start": 155.66666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.082875,
+   "example_start": 1.9657499999999999,
+   "example_duration": 3.5641666666666665
+  },
+  {
+   "id": "word28",
+   "word": "彫る",
+   "start": 161.86666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.082875,
+   "example_start": 1.9657499999999999,
+   "example_duration": 2.4478333333333335
+  },
+  {
+   "id": "word29",
+   "word": "惚れ込む",
+   "start": 167.36666666666665,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.294125,
+   "example_start": 2.38825,
+   "example_duration": 2.6332916666666666
+  },
+  {
+   "id": "word30",
+   "word": "惚れ惚れ",
+   "start": 173.06666666666663,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.243625,
+   "example_start": 2.2872500000000002,
+   "example_duration": 2.2960833333333333
+  }
+ ]
+}

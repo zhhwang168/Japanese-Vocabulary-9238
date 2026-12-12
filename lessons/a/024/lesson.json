@@ -1,0 +1,974 @@
+[
+ {
+  "excel_row": 629,
+  "word": "潤う",
+  "reading": "うるおう",
+  "pos": "自五",
+  "meaning_zh": "湿润；受益、受惠 1",
+  "meaning_en": "to become moist; to be moistened; to become damp; to get wet; to profit (from); to benefit; to become prosperous; to flourish; to be made rich; to be refreshed (of one's mind)",
+  "example_ja": "雨で草木が潤う。",
+  "example_zh": "雨湿洞了草木 。",
+  "example_en": "Rain moistens the plants and trees.",
+  "no": 628,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1341790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00628",
+  "display_word": "潤う",
+  "voice_word": "うるおう。",
+  "voice_example": "雨で草木が潤う。",
+  "example_reading": "あめでくさきがうるおう。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "う · 0628 / 0894",
+  "global_index": 628,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0275",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 630,
+  "word": "煩い，五月蝿い",
+  "reading": "うるさい",
+  "pos": "形",
+  "meaning_zh": "吵闹；讨厌、烦人；纠缠不休；议论纷纷",
+  "meaning_en": "noisy; loud; annoying; troublesome; tiresome; persistent; importunate; fussy; finicky; picky; particular; nagging; fastidious; bossy",
+  "example_ja": "隣人の音は煩くて眠れない。",
+  "example_zh": "邻居的声音太吵了，睡不着。",
+  "example_en": "The neighbor's noise is so loud that I can't sleep.",
+  "no": 629,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1481920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00629",
+  "display_word": "煩い",
+  "voice_word": "うるさい。",
+  "voice_example": "隣人の音は煩くて眠れない。",
+  "example_reading": "りんじんのおとはうるさくてねむれない。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0629 / 0894",
+  "global_index": 629,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 631,
+  "word": "漆",
+  "reading": "うるし",
+  "pos": "名",
+  "meaning_zh": "漆 1",
+  "meaning_en": "East Asian lacquer; japan; Chinese lacquer tree (Toxicodendron vernicifluum, formerly Rhus verniciflua)",
+  "example_ja": "漆で塗った木箱が美しい。",
+  "example_zh": "涂了漆的木箱很美。",
+  "example_en": "The lacquered wooden box is beautiful.",
+  "no": 630,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1320520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00630",
+  "display_word": "漆",
+  "voice_word": "うるし。",
+  "voice_example": "漆で塗った木箱が美しい。",
+  "example_reading": "うるしでぬったきばこがうつくしい。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0630 / 0894",
+  "global_index": 630,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 632,
+  "word": "潤む",
+  "reading": "うるむ",
+  "pos": "自五",
+  "meaning_zh": "湿润 1",
+  "meaning_en": "to be wet (with tears); to be moist; to get dim; to become blurred; to get cloudy; to get muddy; to be bleared; to become tear-choked",
+  "example_ja": "雨で地面が潤み、足元が滑りやすくなった。",
+  "example_zh": "雨水使地面湿润，脚底变得易滑。",
+  "example_en": "The rain made the ground damp, making it slippery underfoot.",
+  "no": 631,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1341820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00631",
+  "display_word": "潤む",
+  "voice_word": "うるむ。",
+  "voice_example": "雨で地面が潤み、足元が滑りやすくなった。",
+  "example_reading": "あめでじめんがうるみ、あしもとがすべりやすくなった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0631 / 0894",
+  "global_index": 631,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 633,
+  "word": "麗しい",
+  "reading": "うるわしい",
+  "pos": "形",
+  "meaning_zh": "美丽、动人；晴朗；健康 1",
+  "meaning_en": "beautiful (of one's appearance, voice, bearing, etc.); lovely; heartwarming (of a relationship, state of affairs, etc.); beautiful; wonderful; admirable",
+  "example_ja": "朝の空は麗しく、雲が白く輝いていた。",
+  "example_zh": "清晨天空美丽，云朵洁白闪耀。",
+  "example_en": "The morning sky was beautiful, with white clouds shining brightly.",
+  "no": 632,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1557920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00632",
+  "display_word": "麗しい",
+  "voice_word": "うるわしい。",
+  "voice_example": "朝の空は麗しく、雲が白く輝いていた。",
+  "example_reading": "あさのそらはうるわしく、くもがしろくかがやいていた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0632 / 0894",
+  "global_index": 632,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 634,
+  "word": "憂い",
+  "reading": "うれい",
+  "pos": "名",
+  "meaning_zh": "担心、忧虑 1",
+  "meaning_en": "sorrow; grief; anguish; distress; anxiety; worry; trouble; affliction; fear; misgivings",
+  "example_ja": "憂いを帯びた顔",
+  "example_zh": "带着忧愁的面容。",
+  "example_en": "A face tinged with sorrow.",
+  "no": 633,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1540740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00633",
+  "display_word": "憂い",
+  "voice_word": "うれい。",
+  "voice_example": "憂いを帯びた顔",
+  "example_reading": "うれいをおびたかお",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "う · 0633 / 0894",
+  "global_index": 633,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0276",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 635,
+  "word": "嬉しい",
+  "reading": "うれしい",
+  "pos": "形",
+  "meaning_zh": "高兴、快活",
+  "meaning_en": "happy; glad; pleased; delighted; overjoyed; joyful; delightful; gratifying; pleasant",
+  "example_ja": "「なんでニコニコしてるの？」「嬉しいからよ」",
+  "example_zh": "“为什么笑眯眯的？”“因为我很开心呀。”",
+  "example_en": "\"Why are you smiling?\" \"Because I'm happy.\"",
+  "no": 634,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1219510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9819434 (DJ_Saidez) & #9819436 (Sim5634)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00634",
+  "display_word": "嬉しい",
+  "voice_word": "うれしい。",
+  "voice_example": "「なんでニコニコしてるの？」「嬉しいからよ」",
+  "example_reading": "「なんでにこにこしてるの？」「うれしいからよ」",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0634 / 0894",
+  "global_index": 634,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 636,
+  "word": "売れ行き",
+  "reading": "うれゆき",
+  "pos": "名",
+  "meaning_zh": "（商品的）销售情况、销路",
+  "meaning_en": "sales; demand",
+  "example_ja": "冷夏のおかげで、ビールの売れ行きはよくなかった。",
+  "example_zh": "多亏了凉爽的夏天，啤酒销量不佳。",
+  "example_en": "Thanks to a cold summer, beer has sold poorly.",
+  "no": 635,
+  "original_cells": [
+   "売れ行き  うれゆき",
+   "名",
+   "（商品的）销售情况、销路",
+   null
+  ],
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1588590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #326061 (CM) & #77657 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00635",
+  "display_word": "売れ行き",
+  "voice_word": "うれゆき。",
+  "voice_example": "冷夏のおかげで、ビールの売れ行きはよくなかった。",
+  "example_reading": "れいかのおかげで、びーるのうれゆきはよくなかった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0635 / 0894",
+  "global_index": 635,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 637,
+  "word": "うろうろ",
+  "reading": "うろうろ",
+  "pos": "副，サ変",
+  "meaning_zh": "徘徊、彷徨；心神不安、不知所措 1",
+  "meaning_en": "restlessly; aimlessly; without purpose; to loiter; to drift; to hang about doing nothing; to wander aimlessly; to be restless; to fuss; to be in a fidget",
+  "example_ja": "繁華街を当てもなくウロウロした。",
+  "example_zh": "我在繁华街区漫无目的地徘徊。",
+  "example_en": "We wandered aimlessly around the shopping district.",
+  "no": 636,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1001060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #282813 (CK) & #121193 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00636",
+  "display_word": "うろうろ",
+  "voice_word": "うろうろ。",
+  "voice_example": "繁華街を当てもなくウロウロした。",
+  "example_reading": "はんかがいをあてもなくうろうろした。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0636 / 0894",
+  "global_index": 636,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 638,
+  "word": "浮気",
+  "reading": "うわき",
+  "pos": "名",
+  "meaning_zh": "见异思迁、对爱情不专一",
+  "meaning_en": "extramarital sex; affair; fooling around; infidelity; wantonness; unfaithfulness; inconstancy; fickleness; caprice",
+  "example_ja": "浮気な性分",
+  "example_zh": "心思不寺",
+  "example_en": "A fickle nature.",
+  "no": 637,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1497450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00637",
+  "display_word": "浮気",
+  "voice_word": "うわき。",
+  "voice_example": "浮気な性分",
+  "example_reading": "うわきなしょうぶん",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "う · 0637 / 0894",
+  "global_index": 637,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0279",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 639,
+  "word": "噂",
+  "reading": "うわさ",
+  "pos": "名",
+  "meaning_zh": "闲谈、传言、风言风语 1",
+  "meaning_en": "rumour; rumor; report; hearsay; gossip; common talk",
+  "example_ja": "そこには財宝が隠されているという噂がある。",
+  "example_zh": "那里有藏宝的传言。",
+  "example_en": "It's rumored there are treasures hidden there.",
+  "no": 638,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1172590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9026023 (CK) & #10791874 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00638",
+  "display_word": "噂",
+  "voice_word": "うわさ。",
+  "voice_example": "そこには財宝が隠されているという噂がある。",
+  "example_reading": "そこにはざいほうがかくされているといううわさがある。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0638 / 0894",
+  "global_index": 638,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 640,
+  "word": "上滑り",
+  "reading": "うわすべり",
+  "pos": "名，形動，サ変",
+  "meaning_zh": "表面光滑；肤浅、皮毛 1",
+  "meaning_en": "superficial; shallow; frivolous; careless; thoughtless; sliding along a surface; being slippery",
+  "example_ja": "彼の態度は上滑りで、本質を捉えられていない。",
+  "example_zh": "他的态度肤浅，未抓住本质。",
+  "example_en": "His attitude was superficial, failing to grasp the essence.",
+  "no": 639,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1352820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00639",
+  "display_word": "上滑り",
+  "voice_word": "うわすべり。",
+  "voice_example": "彼の態度は上滑りで、本質を捉えられていない。",
+  "example_reading": "かれのたいどはうわすべりで、ほんしつをとらえられていない。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0639 / 0894",
+  "global_index": 639,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 641,
+  "word": "上手",
+  "reading": "うわて",
+  "pos": "名",
+  "meaning_zh": "强手；高明 1",
+  "meaning_en": "upper part; upper stream; upper course of a river; right side of the stage (audience's or camera's POV); stage left (actor's POV)",
+  "example_ja": "上手な料理を食べて喜んだ。",
+  "example_zh": "吃了美味的菜很高兴。",
+  "example_en": "I was delighted to eat a dish prepared by a skilled chef.",
+  "no": 640,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1580400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00640",
+  "display_word": "上手",
+  "voice_word": "うわて。",
+  "voice_example": "上手な料理を食べて喜んだ。",
+  "example_reading": "じょうずなりょうりをたべてよろこんだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0640 / 0894",
+  "global_index": 640,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 642,
+  "word": "運",
+  "reading": "うん",
+  "pos": "名",
+  "meaning_zh": "运气 ",
+  "meaning_en": "fortune; luck; chance",
+  "example_ja": "彼は自分の成功を運がいいからだと考えている。",
+  "example_zh": "他认为自己的成功是因为运气好。",
+  "example_en": "He attributes his success to good luck.",
+  "no": 641,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1172610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #298794 (CK) & #1075638 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00641",
+  "display_word": "運",
+  "voice_word": "うん。",
+  "voice_example": "彼は自分の成功を運がいいからだと考えている。",
+  "example_reading": "かれはじぶんのせいこうをうんがいいからだとかんがえている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0641 / 0894",
+  "global_index": 641,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 643,
+  "word": "運営",
+  "reading": "うんえい",
+  "pos": "名，他サ",
+  "meaning_zh": "运作、管理 1",
+  "meaning_en": "management; administration; operation",
+  "example_ja": "企業を運営する。",
+  "example_zh": "返営企此。",
+  "example_en": "To run a company.",
+  "no": 642,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1172690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00642",
+  "display_word": "運営",
+  "voice_word": "うんえい。",
+  "voice_example": "企業を運営する。",
+  "example_reading": "きぎょうをうんえいする。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "う · 0642 / 0894",
+  "global_index": 642,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0282",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 644,
+  "word": "うんざり",
+  "reading": "うんざり",
+  "pos": "副，サ変",
+  "meaning_zh": "厌烦、腻 1",
+  "meaning_en": "tedious; boring; being fed up with",
+  "example_ja": "うんざりするような説教",
+  "example_zh": "令人灰煉的悦教",
+  "example_en": "Preaching that makes one sick of it.",
+  "no": 643,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1001110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00643",
+  "display_word": "うんざり",
+  "voice_word": "うんざり。",
+  "voice_example": "うんざりするような説教",
+  "example_reading": "うんざりするようなせっきょう",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "う · 0643 / 0894",
+  "global_index": 643,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0283",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 645,
+  "word": "運送",
+  "reading": "うんそう",
+  "pos": "名，サ変",
+  "meaning_zh": "运送 1",
+  "meaning_en": "transport; freight; shipping; moving (goods)",
+  "example_ja": "運送業者",
+  "example_zh": "搬家公司，返諭公司",
+  "example_en": "Shipping company.",
+  "no": 644,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1588620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00644",
+  "display_word": "運送",
+  "voice_word": "うんそう。",
+  "voice_example": "運送業者",
+  "example_reading": "うんそうぎょうしゃ",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "う · 0644 / 0894",
+  "global_index": 644,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0284",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 646,
+  "word": "運転",
+  "reading": "うんてん",
+  "pos": "名，サ変",
+  "meaning_zh": "驾驶；操纵；运转、周转 1",
+  "meaning_en": "operation (of a machine); running; working; driving (a vehicle); use (of capital, funds, etc.); management; investment",
+  "example_ja": "車を運転する人はシートベルトを着用すべきだ。",
+  "example_zh": "开车的人应该系好安全带。",
+  "example_en": "Drivers should wear seat belts.",
+  "no": 645,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1172830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #26592 (CK) & #148962 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00645",
+  "display_word": "運転",
+  "voice_word": "うんてん。",
+  "voice_example": "車を運転する人はシートベルトを着用すべきだ。",
+  "example_reading": "くるまをうんてんするひとはしーとべるとをちゃくようすべきだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0645 / 0894",
+  "global_index": 645,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 647,
+  "word": "運動",
+  "reading": "うんどう",
+  "pos": "名，サ変",
+  "meaning_zh": "运动",
+  "meaning_en": "exercise; physical training; workout; sports; athletics; appeal; campaign; drive; crusade; movement; lobbying; motion",
+  "example_ja": "大都会に住んでいる人は運動不足になりがちだ。",
+  "example_zh": "住在都市里的人容易缺乏运动。",
+  "example_en": "People living in a big city tend to lack exercise.",
+  "no": 646,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1172910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #275853 (CM) & #137383 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00646",
+  "display_word": "運動",
+  "voice_word": "うんどう。",
+  "voice_example": "大都会に住んでいる人は運動不足になりがちだ。",
+  "example_reading": "だいとかいにすんでいるひとはうんどうふそくになりがちだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0646 / 0894",
+  "global_index": 646,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 648,
+  "word": "運命",
+  "reading": "うんめい",
+  "pos": "名",
+  "meaning_zh": "命运",
+  "meaning_en": "fate; destiny; lot",
+  "example_ja": "あなたの運命は私の手の内にあるのよ。",
+  "example_zh": "你的命运掌握在我手中。",
+  "example_en": "Your fate is in my hands.",
+  "no": 647,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1173030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6704016 (AlanF_US) & #10618124 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00647",
+  "display_word": "運命",
+  "voice_word": "うんめい。",
+  "voice_example": "あなたの運命は私の手の内にあるのよ。",
+  "example_reading": "あなたのうんめいはわたくしのてのうちにあるのよ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0647 / 0894",
+  "global_index": 647,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 649,
+  "word": "運輸",
+  "reading": "うんゆ",
+  "pos": "名",
+  "meaning_zh": "运输 1",
+  "meaning_en": "transportation",
+  "example_ja": "荷物を安全に運ぶための運輸会社を探している。",
+  "example_zh": "正在寻找一家能安全运送货物的运输公司。",
+  "example_en": "I am looking for a shipping company that can transport goods safely.",
+  "no": 648,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1173050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00648",
+  "display_word": "運輸",
+  "voice_word": "うんゆ。",
+  "voice_example": "荷物を安全に運ぶための運輸会社を探している。",
+  "example_reading": "にもつをあんぜんにはこぶためのうんゆかいしゃをさがしている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "う · 0648 / 0894",
+  "global_index": 648,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 650,
+  "word": "運用",
+  "reading": "うんよう",
+  "pos": "名，他サ",
+  "meaning_zh": "运用",
+  "meaning_en": "making use of; application; practical use; effective management (e.g. of funds); operation (esp. of a boat); steering",
+  "example_ja": "資金を運用する。",
+  "example_zh": "返用炭金．",
+  "example_en": "To manage funds.",
+  "no": 649,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1173090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00649",
+  "display_word": "運用",
+  "voice_word": "うんよう。",
+  "voice_example": "資金を運用する。",
+  "example_reading": "しきんをうんようする。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "う · 0649 / 0894",
+  "global_index": 649,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0287",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ }
+]

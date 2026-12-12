@@ -1,0 +1,305 @@
+{
+ "duration": 185.83333333333334,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "判子",
+   "start": 0,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.286375,
+   "example_start": 2.3727500000000004,
+   "example_duration": 3.5919583333333334
+  },
+  {
+   "id": "word02",
+   "word": "反抗",
+   "start": 6.633333333333334,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.482125,
+   "example_start": 2.76425,
+   "example_duration": 2.5152916666666667
+  },
+  {
+   "id": "word03",
+   "word": "反攻",
+   "start": 12.566666666666666,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.482125,
+   "example_start": 2.76425,
+   "example_duration": 3.7820833333333335
+  },
+  {
+   "id": "word04",
+   "word": "犯行",
+   "start": 19.766666666666666,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.482125,
+   "example_start": 2.76425,
+   "example_duration": 2.4054583333333333
+  },
+  {
+   "id": "word05",
+   "word": "番号",
+   "start": 25.599999999999998,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4891666666666667,
+   "example_start": 2.7783333333333338,
+   "example_duration": 2.908375
+  },
+  {
+   "id": "word06",
+   "word": "犯罪",
+   "start": 31.966666666666665,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3002083333333334,
+   "example_start": 2.400416666666667,
+   "example_duration": 3.904541666666667
+  },
+  {
+   "id": "word07",
+   "word": "万歳",
+   "start": 38.93333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2372916666666667,
+   "example_start": 2.274583333333333,
+   "example_duration": 3.39075
+  },
+  {
+   "id": "word08",
+   "word": "煩雑",
+   "start": 45.266666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3710833333333334,
+   "example_start": 2.542166666666667,
+   "example_duration": 2.200458333333333
+  },
+  {
+   "id": "word09",
+   "word": "万事",
+   "start": 50.766666666666666,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1670416666666668,
+   "example_start": 2.1340833333333333,
+   "example_duration": 2.734125
+  },
+  {
+   "id": "word10",
+   "word": "反射",
+   "start": 56.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2389166666666667,
+   "example_start": 2.277833333333333,
+   "example_duration": 2.2135
+  },
+  {
+   "id": "word11",
+   "word": "晩酌",
+   "start": 61.8,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.2362916666666666,
+   "example_start": 2.2725833333333334,
+   "example_duration": 3.3561666666666667
+  },
+  {
+   "id": "word12",
+   "word": "繁盛",
+   "start": 68.1,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.0396666666666667
+  },
+  {
+   "id": "word13",
+   "word": "繁殖",
+   "start": 74.13333333333333,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3762083333333333,
+   "example_start": 2.552416666666667,
+   "example_duration": 3.6999166666666667
+  },
+  {
+   "id": "word14",
+   "word": "反する",
+   "start": 81.06666666666666,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2983333333333333,
+   "example_start": 2.396666666666667,
+   "example_duration": 3.414625
+  },
+  {
+   "id": "word15",
+   "word": "判ずる",
+   "start": 87.53333333333333,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.2932916666666667,
+   "example_start": 2.3865833333333337,
+   "example_duration": 2.949625
+  },
+  {
+   "id": "word16",
+   "word": "反省",
+   "start": 93.53333333333333,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3878333333333333,
+   "example_start": 2.5756666666666668,
+   "example_duration": 2.6590833333333332
+  },
+  {
+   "id": "word17",
+   "word": "半生",
+   "start": 99.43333333333334,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3878333333333333,
+   "example_start": 2.5756666666666668,
+   "example_duration": 3.2075
+  },
+  {
+   "id": "word18",
+   "word": "万全",
+   "start": 105.86666666666667,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.236,
+   "example_start": 2.2720000000000002,
+   "example_duration": 2.7836666666666665
+  },
+  {
+   "id": "word19",
+   "word": "反訴",
+   "start": 111.60000000000001,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3337083333333333,
+   "example_start": 2.467416666666667,
+   "example_duration": 3.4835833333333333
+  },
+  {
+   "id": "word20",
+   "word": "伴奏",
+   "start": 118.23333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.42325,
+   "example_start": 2.6465,
+   "example_duration": 1.6756666666666666
+  },
+  {
+   "id": "word21",
+   "word": "反則",
+   "start": 123.73333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4130833333333332,
+   "example_start": 2.6261666666666668,
+   "example_duration": 1.3019583333333333
+  },
+  {
+   "id": "word22",
+   "word": "反対",
+   "start": 129.23333333333335,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2762499999999999,
+   "example_start": 2.3525,
+   "example_duration": 3.432916666666667
+  },
+  {
+   "id": "word23",
+   "word": "判断",
+   "start": 135.70000000000002,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.2434583333333333,
+   "example_start": 2.2869166666666665,
+   "example_duration": 3.5454583333333334
+  },
+  {
+   "id": "word24",
+   "word": "番地",
+   "start": 142.20000000000002,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1636666666666666,
+   "example_start": 2.1273333333333335,
+   "example_duration": 3.7561666666666667
+  },
+  {
+   "id": "word25",
+   "word": "範疇",
+   "start": 148.76666666666668,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4318333333333333,
+   "example_start": 2.663666666666667,
+   "example_duration": 3.115875
+  },
+  {
+   "id": "word26",
+   "word": "番付",
+   "start": 155.20000000000002,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 2.552125
+  },
+  {
+   "id": "word27",
+   "word": "判定",
+   "start": 160.76666666666668,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.947208333333333
+  },
+  {
+   "id": "word28",
+   "word": "半纏",
+   "start": 167.73333333333335,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.299,
+   "example_start": 2.398,
+   "example_duration": 2.8859166666666667
+  },
+  {
+   "id": "word29",
+   "word": "斑点",
+   "start": 173.70000000000002,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.299,
+   "example_start": 2.398,
+   "example_duration": 2.935208333333333
+  },
+  {
+   "id": "word30",
+   "word": "反騰",
+   "start": 179.70000000000002,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.41675,
+   "example_start": 2.6335,
+   "example_duration": 2.8489166666666668
+  }
+ ]
+}

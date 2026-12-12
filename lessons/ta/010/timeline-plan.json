@@ -1,0 +1,305 @@
+{
+ "duration": 178.83333333333334,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "近い",
+   "start": 0,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1696666666666666,
+   "example_start": 2.1393333333333335,
+   "example_duration": 3.7532083333333333
+  },
+  {
+   "id": "word02",
+   "word": "誓う",
+   "start": 6.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.085125,
+   "example_start": 1.97025,
+   "example_duration": 2.5027083333333335
+  },
+  {
+   "id": "word03",
+   "word": "違う",
+   "start": 12.066666666666666,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.212375,
+   "example_start": 2.2247500000000002,
+   "example_duration": 3.5748333333333333
+  },
+  {
+   "id": "word04",
+   "word": "近頃",
+   "start": 18.53333333333333,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.254,
+   "example_start": 2.308,
+   "example_duration": 3.6841666666666666
+  },
+  {
+   "id": "word05",
+   "word": "近付く",
+   "start": 25.2,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1760416666666667,
+   "example_start": 2.1520833333333336,
+   "example_duration": 2.760291666666667
+  },
+  {
+   "id": "word06",
+   "word": "近道",
+   "start": 30.766666666666666,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3336666666666666,
+   "example_start": 2.4673333333333334,
+   "example_duration": 3.191666666666667
+  },
+  {
+   "id": "word07",
+   "word": "力",
+   "start": 37.1,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.320666666666667
+  },
+  {
+   "id": "word08",
+   "word": "地球",
+   "start": 43.1,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.220625,
+   "example_start": 2.24125,
+   "example_duration": 3.7517916666666666
+  },
+  {
+   "id": "word09",
+   "word": "蓄積",
+   "start": 49.766666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4063333333333332,
+   "example_start": 2.6126666666666667,
+   "example_duration": 1.4345416666666666
+  },
+  {
+   "id": "word10",
+   "word": "地形",
+   "start": 55.266666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3479166666666667,
+   "example_start": 2.4958333333333336,
+   "example_duration": 1.4649166666666666
+  },
+  {
+   "id": "word11",
+   "word": "遅刻",
+   "start": 60.766666666666666,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.2149583333333334,
+   "example_start": 2.2299166666666665,
+   "example_duration": 3.5889583333333333
+  },
+  {
+   "id": "word12",
+   "word": "知識",
+   "start": 67.26666666666667,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3009583333333332,
+   "example_start": 2.4019166666666667,
+   "example_duration": 3.475416666666667
+  },
+  {
+   "id": "word13",
+   "word": "地上",
+   "start": 73.8,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1380833333333333,
+   "example_start": 2.0761666666666665,
+   "example_duration": 2.7929166666666667
+  },
+  {
+   "id": "word14",
+   "word": "知人",
+   "start": 79.33333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.2083333333333333,
+   "example_start": 2.216666666666667,
+   "example_duration": 3.4078333333333335
+  },
+  {
+   "id": "word15",
+   "word": "地図",
+   "start": 85.63333333333333,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.198,
+   "example_start": 2.196,
+   "example_duration": 3.8825
+  },
+  {
+   "id": "word16",
+   "word": "知性",
+   "start": 92.36666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1476666666666666,
+   "example_start": 2.0953333333333335,
+   "example_duration": 1.3222916666666666
+  },
+  {
+   "id": "word17",
+   "word": "地帯",
+   "start": 97.86666666666666,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1811666666666667,
+   "example_start": 2.162333333333333,
+   "example_duration": 3.548875
+  },
+  {
+   "id": "word18",
+   "word": "父",
+   "start": 104.23333333333332,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1610416666666667,
+   "example_start": 2.1220833333333333,
+   "example_duration": 3.132458333333333
+  },
+  {
+   "id": "word19",
+   "word": "縮まる",
+   "start": 110.16666666666666,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2452916666666667,
+   "example_start": 2.290583333333333,
+   "example_duration": 2.7704583333333335
+  },
+  {
+   "id": "word20",
+   "word": "縮む",
+   "start": 115.89999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.109375,
+   "example_start": 2.01875,
+   "example_duration": 2.786375
+  },
+  {
+   "id": "word21",
+   "word": "縮める",
+   "start": 121.39999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2372083333333332,
+   "example_start": 2.2744166666666668,
+   "example_duration": 2.11175
+  },
+  {
+   "id": "word22",
+   "word": "地中",
+   "start": 126.89999999999999,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3435833333333334,
+   "example_start": 2.4871666666666665,
+   "example_duration": 2.398125
+  },
+  {
+   "id": "word23",
+   "word": "秩序",
+   "start": 132.46666666666667,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.217125,
+   "example_start": 2.23425,
+   "example_duration": 2.6959166666666667
+  },
+  {
+   "id": "word24",
+   "word": "窒息",
+   "start": 138.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2547916666666667,
+   "example_start": 2.3095833333333333,
+   "example_duration": 1.3889583333333333
+  },
+  {
+   "id": "word25",
+   "word": "知能",
+   "start": 143.56666666666666,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.234125,
+   "example_start": 2.26825,
+   "example_duration": 3.10225
+  },
+  {
+   "id": "word26",
+   "word": "血の気",
+   "start": 149.6,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.3065,
+   "example_start": 2.413,
+   "example_duration": 3.231875
+  },
+  {
+   "id": "word27",
+   "word": "地方",
+   "start": 155.9,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1983333333333333,
+   "example_start": 2.1966666666666668,
+   "example_duration": 3.561916666666667
+  },
+  {
+   "id": "word28",
+   "word": "粽",
+   "start": 162.33333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2609166666666667,
+   "example_start": 2.321833333333333,
+   "example_duration": 2.2195416666666667
+  },
+  {
+   "id": "word29",
+   "word": "巷",
+   "start": 167.83333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2560416666666667,
+   "example_start": 2.3120833333333333,
+   "example_duration": 2.200125
+  },
+  {
+   "id": "word30",
+   "word": "致命",
+   "start": 173.33333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.207875,
+   "example_start": 2.21575,
+   "example_duration": 2.488583333333333
+  }
+ ]
+}

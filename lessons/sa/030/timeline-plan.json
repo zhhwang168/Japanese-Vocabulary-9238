@@ -1,0 +1,305 @@
+{
+ "duration": 188.56666666666666,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "巣",
+   "start": 0,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0316666666666667,
+   "example_start": 1.8633333333333333,
+   "example_duration": 3.508958333333333
+  },
+  {
+   "id": "word02",
+   "word": "酢",
+   "start": 6.033333333333333,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.0316666666666667,
+   "example_start": 1.8633333333333333,
+   "example_duration": 3.4590833333333335
+  },
+  {
+   "id": "word03",
+   "word": "素足",
+   "start": 12.033333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3273333333333333,
+   "example_start": 2.4546666666666668,
+   "example_duration": 1.788375
+  },
+  {
+   "id": "word04",
+   "word": "水泳",
+   "start": 17.53333333333333,
+   "duration": 7.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.6575,
+   "example_start": 3.1149999999999998,
+   "example_duration": 3.8366666666666664
+  },
+  {
+   "id": "word05",
+   "word": "水害",
+   "start": 25.166666666666664,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3623333333333334,
+   "example_start": 2.524666666666667,
+   "example_duration": 2.7502916666666666
+  },
+  {
+   "id": "word06",
+   "word": "推敲",
+   "start": 31.099999999999998,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.403,
+   "example_start": 2.6060000000000003,
+   "example_duration": 2.8935833333333334
+  },
+  {
+   "id": "word07",
+   "word": "遂行",
+   "start": 37.266666666666666,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.403,
+   "example_start": 2.6060000000000003,
+   "example_duration": 3.3974166666666665
+  },
+  {
+   "id": "word08",
+   "word": "随行",
+   "start": 43.93333333333333,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.4337916666666666,
+   "example_start": 2.6675833333333334,
+   "example_duration": 3.6658333333333335
+  },
+  {
+   "id": "word09",
+   "word": "吸い込む",
+   "start": 50.93333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3731666666666666,
+   "example_start": 2.5463333333333336,
+   "example_duration": 2.284666666666667
+  },
+  {
+   "id": "word10",
+   "word": "炊事",
+   "start": 56.43333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.318375,
+   "example_start": 2.4367500000000004,
+   "example_duration": 2.0925
+  },
+  {
+   "id": "word11",
+   "word": "衰弱",
+   "start": 61.93333333333333,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4759583333333333,
+   "example_start": 2.751916666666667,
+   "example_duration": 2.6606666666666667
+  },
+  {
+   "id": "word12",
+   "word": "水準",
+   "start": 68.0,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3741666666666668,
+   "example_start": 2.5483333333333333,
+   "example_duration": 2.7649583333333334
+  },
+  {
+   "id": "word13",
+   "word": "水上",
+   "start": 73.96666666666667,
+   "duration": 9.666666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4076666666666666,
+   "example_start": 2.6153333333333335,
+   "example_duration": 6.3959166666666665
+  },
+  {
+   "id": "word14",
+   "word": "水蒸気",
+   "start": 83.63333333333334,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4272916666666666,
+   "example_start": 2.6545833333333335,
+   "example_duration": 2.8465
+  },
+  {
+   "id": "word15",
+   "word": "推進",
+   "start": 89.80000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.341625,
+   "example_start": 2.4832500000000004,
+   "example_duration": 1.483
+  },
+  {
+   "id": "word16",
+   "word": "推薦",
+   "start": 95.30000000000001,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 3.4160416666666666
+  },
+  {
+   "id": "word17",
+   "word": "推測",
+   "start": 101.86666666666667,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3636666666666666,
+   "example_start": 2.5273333333333334,
+   "example_duration": 2.569375
+  },
+  {
+   "id": "word18",
+   "word": "垂直",
+   "start": 107.63333333333334,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2480833333333332,
+   "example_start": 2.2961666666666667,
+   "example_duration": 3.5792916666666668
+  },
+  {
+   "id": "word19",
+   "word": "吸い付く",
+   "start": 114.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.9012083333333334
+  },
+  {
+   "id": "word20",
+   "word": "推定",
+   "start": 119.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.276375,
+   "example_start": 2.35275,
+   "example_duration": 1.860125
+  },
+  {
+   "id": "word21",
+   "word": "水道",
+   "start": 125.16666666666667,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3064583333333333,
+   "example_start": 2.412916666666667,
+   "example_duration": 2.7705416666666665
+  },
+  {
+   "id": "word22",
+   "word": "吸い取る",
+   "start": 131.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3768333333333334,
+   "example_start": 2.553666666666667,
+   "example_duration": 2.154125
+  },
+  {
+   "id": "word23",
+   "word": "随筆",
+   "start": 136.53333333333333,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.7003333333333335,
+   "example_start": 3.200666666666667,
+   "example_duration": 2.402833333333333
+  },
+  {
+   "id": "word24",
+   "word": "随分",
+   "start": 142.8,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.244375,
+   "example_start": 2.28875,
+   "example_duration": 4.39275
+  },
+  {
+   "id": "word25",
+   "word": "水平",
+   "start": 150.13333333333335,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4578333333333333,
+   "example_start": 2.715666666666667,
+   "example_duration": 3.276708333333333
+  },
+  {
+   "id": "word26",
+   "word": "睡眠",
+   "start": 156.8,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.33975,
+   "example_start": 2.4795000000000003,
+   "example_duration": 3.8009583333333334
+  },
+  {
+   "id": "word27",
+   "word": "水面",
+   "start": 163.73333333333335,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.328125,
+   "example_start": 2.4562500000000003,
+   "example_duration": 4.022125
+  },
+  {
+   "id": "word28",
+   "word": "推理",
+   "start": 170.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1659583333333334,
+   "example_start": 2.1319166666666667,
+   "example_duration": 1.1517083333333333
+  },
+  {
+   "id": "word29",
+   "word": "推量",
+   "start": 176.36666666666667,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4181666666666666,
+   "example_start": 2.6363333333333334,
+   "example_duration": 2.426875
+  },
+  {
+   "id": "word30",
+   "word": "吸う",
+   "start": 182.1,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.137875,
+   "example_start": 2.07575,
+   "example_duration": 3.7203333333333335
+  }
+ ]
+}

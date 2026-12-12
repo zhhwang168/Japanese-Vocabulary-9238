@@ -1,0 +1,25 @@
+{
+ "duration": 11.533333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "飲んだくれ",
+   "start": 0,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.3856249999999999,
+   "example_start": 2.57125,
+   "example_duration": 2.5472083333333333
+  },
+  {
+   "id": "word02",
+   "word": "のんびり",
+   "start": 5.8,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2489166666666667,
+   "example_start": 2.297833333333333,
+   "example_duration": 2.769416666666667
+  }
+ ]
+}

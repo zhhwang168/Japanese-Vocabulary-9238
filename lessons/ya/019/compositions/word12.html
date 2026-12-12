@@ -1,0 +1,41 @@
+<template><style>
+#root{position:absolute;inset:0;font-family:'Lesson Sans',sans-serif;color:#172D3E}
+.scene{position:absolute;inset:0;background:#F5F6F8}
+.header{position:absolute;left:192px;right:192px;top:108px;height:60px;border-bottom:2px solid #CAD3DC;display:flex;justify-content:space-between;font-size:30px}
+.counter{font-size:30px;color:#526574}
+.reading{position:absolute;left:192px;top:210px;z-index:2;font-size:48px;letter-spacing:.08em;color:#526574}
+.word{position:absolute;left:192px;top:278px;font-family:'Lesson Mincho',serif;font-size:180px;line-height:1.12;letter-spacing:.015em}
+.mark{background-image:linear-gradient(#BFE4D9,#BFE4D9);background-repeat:no-repeat;background-position:left 95%;background-size:calc(var(--reveal,0)*100%) .15em}
+.pos{position:absolute;left:192px;top:499px;font-size:30px;color:#526574}
+.alias{margin-left:44px}
+.meanings{position:absolute;left:192px;right:192px;top:551px}
+.zh{font-size:36px;line-height:1.45;color:#172D3E}
+.en{font-size:32px;line-height:1.45;color:#526574;text-wrap:pretty}
+.example{position:absolute;left:192px;right:192px;top:688px}
+.sentence{font-size:52px;line-height:1.5;white-space:nowrap}
+.sentence-reading{font-size:30px;line-height:1.5;color:#526574;margin-top:5px}
+.example-meaning{position:absolute;left:192px;right:192px;top:852px}
+.phase{position:absolute;left:1360px;top:235px;width:368px;color:#1C6A62}
+.phase-cn{font-size:38px;line-height:1.5}
+.phase-en{font-size:30px;line-height:1.5;letter-spacing:.03em}
+.progress{position:absolute;left:192px;right:192px;top:990px;height:6px;background:#D4DFDE;overflow:hidden}
+.progress-fill{width:100%;height:100%;background:#1C6A62;transform-origin:left center}
+.meanings .zh{font-size:31px}.meanings .en{font-size:28px}.example-meaning .zh{font-size:36px}.example-meaning .en{font-size:32px}</style><div id="root" data-composition-id="word12" data-width="1920" data-height="1080">
+<div id="word12-scene" class="scene clip" data-start="0" data-duration="6.200000" data-track-index="0">
+<div class="header"><span style="color:#172D3E;font-weight:400">日语常用词汇 / EVERYDAY JAPANESE VOCABULARY</span><span class="counter">よ · 0552 / 562</span></div>
+<div class="reading">よろめく</div>
+<div class="word"><span id="word12-word-mark" class="mark">よろめく</span></div>
+<div class="pos">自動詞 / godan verb</div>
+<div class="meanings"><div class="zh">东倒西歪、踉跄；（俗）陷入迷魂阵</div><div class="en">to stagger; to stumble; to totter; to reel; to waver; to be in two minds; to have an affair (with); to fall (for someone)</div></div>
+<div class="example"><div class="sentence"><span id="word12-example-mark" class="mark">彼は酔ってよろめいて倒れそうになった。</span></div><div class="sentence-reading">かれはよってよろめいてたおれそうになった。</div></div>
+<div class="example-meaning"><div class="zh">他喝醉了，踉跄着快要摔倒。</div><div class="en">He staggered and seemed about to fall after getting drunk.</div></div>
+<div class="progress"><div id="word12-progress" class="progress-fill"></div></div>
+</div><div id="word12-word-phase" class="phase clip" data-start="0.000000" data-duration="2.535083" data-track-index="3"><div class="phase-cn">单词</div><div class="phase-en">WORD</div></div><div id="word12-example-phase" class="phase clip" data-start="2.535083" data-duration="3.664917" data-track-index="3"><div class="phase-cn">例句</div><div class="phase-en">EXAMPLE</div></div></div><script>
+const variables=window.__hyperframes?.getVariables?.()||{};
+document.getElementById('word12-scene').dataset.translation='both';
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#word12-word-mark',{'--reveal':0},{'--reveal':1,duration:.3,ease:'power2.out'},0.3);
+tl.fromTo('#word12-example-mark',{'--reveal':0},{'--reveal':1,duration:2.996708,ease:'none'},2.535083);
+tl.fromTo('#word12-progress',{scaleX:0},{scaleX:1,duration:6.200000,ease:'none'},0);
+window.__timelines['word12']=tl;
+</script></template>

@@ -1,0 +1,1672 @@
+[
+ {
+  "excel_row": 5601,
+  "word": "裸",
+  "reading": "はだか",
+  "pos": "名",
+  "meaning_zh": "裸体；身无分文；毫不隐瞒、坦诚",
+  "meaning_en": "nakedness; nudity; bareness; baldness; being uncovered; being penniless",
+  "example_ja": "彼女はその子を裸にして、お風呂に入れた。",
+  "example_zh": "她让那个孩子脱了衣服，把他放进浴缸里。",
+  "example_en": "She stripped the child and put him in the bath.",
+  "no": "5600",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #311249 (Zifre) & #92462 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1547600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05600",
+  "section": "は行",
+  "section_index": 181,
+  "section_total": 1827,
+  "global_index": 181,
+  "global_total": 1827,
+  "global_counter": "は · 0181 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはそのこをはだかにして、おふろにいれた。",
+  "display_word": "裸",
+  "voice_word": "はだか。",
+  "voice_example": "彼女はその子を裸にして、お風呂に入れた。"
+ },
+ {
+  "excel_row": 5602,
+  "word": "肌着",
+  "reading": "はだぎ",
+  "pos": "名",
+  "meaning_zh": "（贴身）内衣",
+  "meaning_en": "underwear; underclothes; lingerie; chemise; singlet",
+  "example_ja": "赤ちゃんには肌着を着せて寝かせた。",
+  "example_zh": "让宝宝穿上内衣睡觉。",
+  "example_en": "Put the baby in underwear and let him sleep.",
+  "no": "5601",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1476500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05601",
+  "section": "は行",
+  "section_index": 182,
+  "section_total": 1827,
+  "global_index": 182,
+  "global_total": 1827,
+  "global_counter": "は · 0182 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あかちゃんにははだぎをきせてねかせた。",
+  "display_word": "肌着",
+  "voice_word": "はだぎ。",
+  "voice_example": "赤ちゃんには肌着を着せて寝かせた。"
+ },
+ {
+  "excel_row": 5603,
+  "word": "叩く",
+  "reading": "はたく",
+  "pos": "他五",
+  "meaning_zh": "掸；拍、打；用光、花光",
+  "meaning_en": "to dust; to remove dust; to slap; to hit (with the palm); to use up money",
+  "example_ja": "蝿を叩く",
+  "example_zh": "拍打苍蝇。",
+  "example_en": "Swat a fly.",
+  "no": "5602",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2829135",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2472"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5603,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "はえをはたく。",
+  "id": "N1X-05602",
+  "section": "は行",
+  "section_index": 183,
+  "section_total": 1827,
+  "global_index": 183,
+  "global_total": 1827,
+  "global_counter": "は · 0183 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2472"
+  ],
+  "pdf_numbers": [
+   2472
+  ],
+  "pdf_pages": [
+   238
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2472"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "叩く",
+  "voice_word": "はたく。",
+  "voice_example": "蝿を叩く"
+ },
+ {
+  "excel_row": 5604,
+  "word": "畑",
+  "reading": "はたけ",
+  "pos": "名",
+  "meaning_zh": "田地、旱田；专业领域",
+  "meaning_en": "field (for growing wheat, fruit, vegetables, etc.); cultivated land; vegetable plot; kitchen garden; plantation; field (of specialization); sphere; area; line; womb; birth; birthplace",
+  "example_ja": "春が来ると、彼らは畑を耕し種を蒔く。",
+  "example_zh": "春天来了，他们耕种田地并播种。",
+  "example_en": "When spring comes, they plow the fields and plant seeds.",
+  "no": "5603",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7818707 (CK) & #8623884 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1476520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05603",
+  "section": "は行",
+  "section_index": 184,
+  "section_total": 1827,
+  "global_index": 184,
+  "global_total": 1827,
+  "global_counter": "は · 0184 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はるがくると、かれらははたけをたがやししゅをまく。",
+  "display_word": "畑",
+  "voice_word": "はたけ。",
+  "voice_example": "春が来ると、彼らは畑を耕し種を蒔く。"
+ },
+ {
+  "excel_row": 5605,
+  "word": "旅籠",
+  "reading": "はたご",
+  "pos": "名",
+  "meaning_zh": "（旧时供旅人住宿的）客栈、旅店",
+  "meaning_en": "inn; tavern; hatago; Edo-period lodging for travellers; basket used by travellers to carry food and other supplies; basket used by travellers to carry horse fodder",
+  "example_ja": "旅人は街道沿いの旅籠に泊まった。",
+  "example_zh": "旅人住进了沿街道的客栈。",
+  "example_en": "The traveler stayed at an inn along the highway.",
+  "no": "5604",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1839410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05604",
+  "section": "は行",
+  "section_index": 185,
+  "section_total": 1827,
+  "global_index": 185,
+  "global_total": 1827,
+  "global_counter": "は · 0185 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たびびとはかいどうそいのはたごにとまった。",
+  "display_word": "旅籠",
+  "voice_word": "はたご。",
+  "voice_example": "旅人は街道沿いの旅籠に泊まった。"
+ },
+ {
+  "excel_row": 5606,
+  "word": "肌触り",
+  "reading": "はだざわり",
+  "pos": "名",
+  "meaning_zh": "触感、手感；与人交往时的感觉",
+  "meaning_en": "feel; touch; texture; manner (with others)",
+  "example_ja": "この布地の肌触りが良い。",
+  "example_zh": "这块布料的手感很好。",
+  "example_en": "The texture of this fabric is good.",
+  "no": "5605",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05605",
+  "section": "は行",
+  "section_index": 186,
+  "section_total": 1827,
+  "global_index": 186,
+  "global_total": 1827,
+  "global_counter": "は · 0186 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このぬのじのはだざわりがよい。",
+  "display_word": "肌触り",
+  "voice_word": "はだざわり。",
+  "voice_example": "この布地の肌触りが良い。"
+ },
+ {
+  "excel_row": 5607,
+  "word": "裸足",
+  "reading": "はだし",
+  "pos": "名",
+  "meaning_zh": "赤足、光着脚；敌不过",
+  "meaning_en": "barefoot; superior to (e.g. a professional); outdoing; outshining",
+  "example_ja": "裸足で出掛ける。",
+  "example_zh": "光着脚出门。",
+  "example_en": "Go out barefoot.",
+  "no": "5606",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1547660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2473"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5607,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05606",
+  "section": "は行",
+  "section_index": 187,
+  "section_total": 1827,
+  "global_index": 187,
+  "global_total": 1827,
+  "global_counter": "は · 0187 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2473"
+  ],
+  "pdf_numbers": [
+   2473
+  ],
+  "pdf_pages": [
+   238
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2473"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はだしででかける。",
+  "display_word": "裸足",
+  "voice_word": "はだし。",
+  "voice_example": "裸足で出掛ける。"
+ },
+ {
+  "excel_row": 5608,
+  "word": "果たして",
+  "reading": "はたして",
+  "pos": "副",
+  "meaning_zh": "果然果真",
+  "meaning_en": "as was expected; just as one thought; sure enough; really; actually; ever",
+  "example_ja": "石油は文明の発達において重要な役割を果たしてきた。",
+  "example_zh": "石油确实在文明的发展中发挥了重要作用。",
+  "example_en": "Oil has played an important part in the progress of civilization.",
+  "no": "5607",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #272259 (CK) & #142311 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05607",
+  "section": "は行",
+  "section_index": 188,
+  "section_total": 1827,
+  "global_index": 188,
+  "global_total": 1827,
+  "global_counter": "は · 0188 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せきゆはぶんめいのはったつにおいてじゅうようなやくわりをはたしてきた。",
+  "display_word": "果たして",
+  "voice_word": "はたして。",
+  "voice_example": "石油は文明の発達において重要な役割を果たしてきた。"
+ },
+ {
+  "excel_row": 5609,
+  "word": "果たす",
+  "reading": "はたす",
+  "pos": "他五",
+  "meaning_zh": "实现；光、尽",
+  "meaning_en": "to accomplish; to achieve; to carry out; to fulfill; to fulfil; to realize; to execute; to perform; to do; to do ... completely; to do ... entirely",
+  "example_ja": "言語学習には、反復が重要な役割を果たします。",
+  "example_zh": "语言学习中，反复练习发挥着重要作用。",
+  "example_en": "Repetition plays an important role in language study.",
+  "no": "5608",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #239774 (CK) & #10203501 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1192850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05608",
+  "section": "は行",
+  "section_index": 189,
+  "section_total": 1827,
+  "global_index": 189,
+  "global_total": 1827,
+  "global_counter": "は · 0189 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "げんごがくしゅうには、はんぷくがじゅうようなやくわりをはたします。",
+  "display_word": "果たす",
+  "voice_word": "はたす。",
+  "voice_example": "言語学習には、反復が重要な役割を果たします。"
+ },
+ {
+  "excel_row": 5610,
+  "word": "二十，二十歳",
+  "reading": "はたち",
+  "pos": "名",
+  "meaning_zh": "二十岁",
+  "meaning_en": "20 years old; twenty",
+  "example_ja": "彼は今年二十で就職した。",
+  "example_zh": "他今年二十岁就找到了工作。",
+  "example_en": "He was twenty and got a job this year.",
+  "no": "5609",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "かれはことしはたちでしゅうしょくした。",
+  "id": "N1X-05609",
+  "section": "は行",
+  "section_index": 190,
+  "section_total": 1827,
+  "global_index": 190,
+  "global_total": 1827,
+  "global_counter": "は · 0190 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "二十",
+  "voice_word": "はたち。",
+  "voice_example": "彼は今年二十で就職した。"
+ },
+ {
+  "excel_row": 5611,
+  "word": "働き",
+  "reading": "はたらき",
+  "pos": "名",
+  "meaning_zh": "工作；机能、作用；才能",
+  "meaning_en": "work; labor; labour; achievement; performance; ability; talent; salary; income; earnings",
+  "example_ja": "母親が働きに出ている子供達がたくさんいます。",
+  "example_zh": "有很多孩子的母亲外出工作。",
+  "example_en": "There are many children whose mothers go out to work.",
+  "no": "5610",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #320892 (CM) & #82824 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1451040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05610",
+  "section": "は行",
+  "section_index": 191,
+  "section_total": 1827,
+  "global_index": 191,
+  "global_total": 1827,
+  "global_counter": "は · 0191 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ははおやがはたらきにでているこどもたちがたくさんいます。",
+  "display_word": "働き",
+  "voice_word": "はたらき。",
+  "voice_example": "母親が働きに出ている子供達がたくさんいます。"
+ },
+ {
+  "excel_row": 5612,
+  "word": "働きかける",
+  "reading": "はたらきかける",
+  "pos": "自下一",
+  "meaning_zh": "发动；对……做工作",
+  "meaning_en": "to work on (someone); to appeal to; to make approaches to; to pressure; to exert influence on; to seek action from; to begin to work",
+  "example_ja": "親が子供に働きかける。",
+  "example_zh": "父母对孩子施加影响。",
+  "example_en": "Parents exert influence on their children.",
+  "no": "5611",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1451060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05611",
+  "section": "は行",
+  "section_index": 192,
+  "section_total": 1827,
+  "global_index": 192,
+  "global_total": 1827,
+  "global_counter": "は · 0192 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おやがこどもにはたらきかける。",
+  "display_word": "働きかける",
+  "voice_word": "はたらきかける。",
+  "voice_example": "親が子供に働きかける。"
+ },
+ {
+  "excel_row": 5613,
+  "word": "働く",
+  "reading": "はたらく",
+  "pos": "自他五",
+  "meaning_zh": "劳动、工作；作用；干坏事",
+  "meaning_en": "to work; to labor; to labour; to function; to operate; to be effective; to work (i.e. ... works); to come into play; to commit (e.g. a crime); to perpetrate; to do; to act; to practise",
+  "example_ja": "私は彼女のボーイフレンドと一緒に働いている。",
+  "example_zh": "我和她的男朋友一起工作。",
+  "example_en": "I work with her boyfriend.",
+  "no": "5612",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #912735 (CM) & #913499 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1451150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05612",
+  "section": "は行",
+  "section_index": 193,
+  "section_total": 1827,
+  "global_index": 193,
+  "global_total": 1827,
+  "global_counter": "は · 0193 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはかのじょのぼーいふれんどといっしょにはたらいている。",
+  "display_word": "働く",
+  "voice_word": "はたらく。",
+  "voice_example": "私は彼女のボーイフレンドと一緒に働いている。"
+ },
+ {
+  "excel_row": 5614,
+  "word": "破綻",
+  "reading": "はたん",
+  "pos": "名，サ変",
+  "meaning_zh": "破绽、失败",
+  "meaning_en": "failure; collapse; breakdown; break-up; bankruptcy; tear (in clothing, etc.); rip; split",
+  "example_ja": "計画が破綻する。",
+  "example_zh": "计划失败。",
+  "example_en": "The plan collapses.",
+  "no": "5613",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1471390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2474"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5614,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05613",
+  "section": "は行",
+  "section_index": 194,
+  "section_total": 1827,
+  "global_index": 194,
+  "global_total": 1827,
+  "global_counter": "は · 0194 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2474"
+  ],
+  "pdf_numbers": [
+   2474
+  ],
+  "pdf_pages": [
+   238
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2474"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "けいかくがはたんする。",
+  "display_word": "破綻",
+  "voice_word": "はたん。",
+  "voice_example": "計画が破綻する。"
+ },
+ {
+  "excel_row": 5615,
+  "word": "鉢",
+  "reading": "はち",
+  "pos": "名",
+  "meaning_zh": "钵；花盆；头盖骨",
+  "meaning_en": "bowl; pot; basin; (plant) pot; flowerpot; crown (of the head); skull",
+  "example_ja": "植木鉢が歩道に落ちて、ガチャンと割れた。",
+  "example_zh": "花盆掉在人行道上，摔得粉碎。",
+  "example_en": "The flower pot crashed to the sidewalk.",
+  "no": "5614",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268582 (CK) & #145980 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05614",
+  "section": "は行",
+  "section_index": 195,
+  "section_total": 1827,
+  "global_index": 195,
+  "global_total": 1827,
+  "global_counter": "は · 0195 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "うえきばちがほどうにおちて、がちゃんとわれた。",
+  "display_word": "鉢",
+  "voice_word": "はち。",
+  "voice_example": "植木鉢が歩道に落ちて、ガチャンと割れた。"
+ },
+ {
+  "excel_row": 5616,
+  "word": "蜂",
+  "reading": "はち",
+  "pos": "名",
+  "meaning_zh": "蜜蜂、蜂",
+  "meaning_en": "bee; wasp; hornet",
+  "example_ja": "私たち、蜂の大群に襲われたんです。",
+  "example_zh": "我们遭到了蜂群的袭击。",
+  "example_en": "We were attacked by swarms of bees.",
+  "no": "5615",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #22666 (CK) & #9985073 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1517840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05615",
+  "section": "は行",
+  "section_index": 196,
+  "section_total": 1827,
+  "global_index": 196,
+  "global_total": 1827,
+  "global_counter": "は · 0196 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたち、はちのたいぐんにおそわれたんです。",
+  "display_word": "蜂",
+  "voice_word": "はち。",
+  "voice_example": "私たち、蜂の大群に襲われたんです。"
+ },
+ {
+  "excel_row": 5617,
+  "word": "鉢合わせ",
+  "reading": "はちあわせ",
+  "pos": "名，サ変",
+  "meaning_zh": "头碰头；邂逅",
+  "meaning_en": "bumping of heads; running into; coming across; encountering",
+  "example_ja": "雨の日に二人が道で鉢合わせになった。",
+  "example_zh": "雨天时两人在路上碰面了。",
+  "example_en": "The two people bumped into each other on a rainy day.",
+  "no": "5616",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05616",
+  "section": "は行",
+  "section_index": 197,
+  "section_total": 1827,
+  "global_index": 197,
+  "global_total": 1827,
+  "global_counter": "は · 0197 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あめのひにふたりがみちではちあわせになった。",
+  "display_word": "鉢合わせ",
+  "voice_word": "はちあわせ。",
+  "voice_example": "雨の日に二人が道で鉢合わせになった。"
+ },
+ {
+  "excel_row": 5618,
+  "word": "はちきれる",
+  "reading": "はちきれる",
+  "pos": "自下一",
+  "meaning_zh": "满满的、撑破",
+  "meaning_en": "to be filled to bursting; to burst",
+  "example_ja": "袋はパンパンで、もう少しではちきれる。",
+  "example_zh": "袋子鼓鼓的，再装一点就要撑破了。",
+  "example_en": "The bag is so full that it will burst if you add a bit more.",
+  "no": "5617",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1638620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05617",
+  "section": "は行",
+  "section_index": 198,
+  "section_total": 1827,
+  "global_index": 198,
+  "global_total": 1827,
+  "global_counter": "は · 0198 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふくろはぱんぱんで、もうすこしではちきれる。",
+  "display_word": "はちきれる",
+  "voice_word": "はちきれる。",
+  "voice_example": "袋はパンパンで、もう少しではちきれる。"
+ },
+ {
+  "excel_row": 5619,
+  "word": "破竹の勢い",
+  "reading": "はちくのいきおい",
+  "pos": "連語",
+  "meaning_zh": "破竹之势",
+  "meaning_en": "(with) great vigour (from the way splitting bamboo goes all down the stick); irresistible force",
+  "example_ja": "彼は破竹の勢いで問題を解決した。",
+  "example_zh": "他以破竹之势解决了问题。",
+  "example_en": "He solved the problem with irresistible force.",
+  "no": "5618",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2274280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05618",
+  "section": "は行",
+  "section_index": 199,
+  "section_total": 1827,
+  "global_index": 199,
+  "global_total": 1827,
+  "global_counter": "は · 0199 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれははちくのいきおいでもんだいをかいけつした。",
+  "display_word": "破竹の勢い",
+  "voice_word": "はちくのいきおい。",
+  "voice_example": "彼は破竹の勢いで問題を解決した。"
+ },
+ {
+  "excel_row": 5620,
+  "word": "鉢巻",
+  "reading": "はちまき",
+  "pos": "名",
+  "meaning_zh": "（用布、毛巾等）缠头",
+  "meaning_en": "headband",
+  "example_ja": "相撲選手は頭に鉢巻を巻いている。",
+  "example_zh": "相扑选手头上缠着头带。",
+  "example_en": "The sumo wrestler is wearing a headband on his head.",
+  "no": "5619",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05619",
+  "section": "は行",
+  "section_index": 200,
+  "section_total": 1827,
+  "global_index": 200,
+  "global_total": 1827,
+  "global_counter": "は · 0200 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すもうせんしゅはあたまにはちまきをまいている。",
+  "display_word": "鉢巻",
+  "voice_word": "はちまき。",
+  "voice_example": "相撲選手は頭に鉢巻を巻いている。"
+ },
+ {
+  "excel_row": 5621,
+  "word": "波長",
+  "reading": "はちょう",
+  "pos": "名",
+  "meaning_zh": "波长",
+  "meaning_en": "wavelength",
+  "example_ja": "この電波の波長は通信に最適だ。",
+  "example_zh": "这个电波的波长最适合通信。",
+  "example_en": "This wavelength of radio waves is ideal for communication.",
+  "no": "5620",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1471060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05620",
+  "section": "は行",
+  "section_index": 201,
+  "section_total": 1827,
+  "global_index": 201,
+  "global_total": 1827,
+  "global_counter": "は · 0201 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このでんぱのはちょうはつうしんにさいてきだ。",
+  "display_word": "波長",
+  "voice_word": "はちょう。",
+  "voice_example": "この電波の波長は通信に最適だ。"
+ },
+ {
+  "excel_row": 5622,
+  "word": "初",
+  "reading": "はつ",
+  "pos": "名",
+  "meaning_zh": "最初；（当年）第一次",
+  "meaning_en": "first; new",
+  "example_ja": "彼女が初舞台を踏んだのは1969年であった。",
+  "example_zh": "她初次登台是在1969年。",
+  "example_en": "Her first appearance on the stage was in 1969.",
+  "no": "5621",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #308363 (CM) & #95343 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1342530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05621",
+  "section": "は行",
+  "section_index": 202,
+  "section_total": 1827,
+  "global_index": 202,
+  "global_total": 1827,
+  "global_counter": "は · 0202 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょがはつぶたいをふんだのは1969ねんであった。",
+  "display_word": "初",
+  "voice_word": "はつ。",
+  "voice_example": "彼女が初舞台を踏んだのは1969年であった。"
+ },
+ {
+  "excel_row": 5623,
+  "word": "罰",
+  "reading": "ばつ",
+  "pos": "名",
+  "meaning_zh": "惩罚、处罚",
+  "meaning_en": "punishment; penalty",
+  "example_ja": "罰を受ける。",
+  "example_zh": "受到惩罚。",
+  "example_en": "To receive punishment.",
+  "no": "5622",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1478060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2476"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5623,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05622",
+  "section": "は行",
+  "section_index": 203,
+  "section_total": 1827,
+  "global_index": 203,
+  "global_total": 1827,
+  "global_counter": "ば · 0203 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2476"
+  ],
+  "pdf_numbers": [
+   2476
+  ],
+  "pdf_pages": [
+   238,
+   239
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2476"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ばつをうける。",
+  "display_word": "罰",
+  "voice_word": "ばつ。",
+  "voice_example": "罰を受ける。"
+ },
+ {
+  "excel_row": 5624,
+  "word": "発案",
+  "reading": "はつあん",
+  "pos": "名，サ変",
+  "meaning_zh": "提议；提案",
+  "meaning_en": "suggestion; proposition; proposal; idea; submission (of a bill); motion",
+  "example_ja": "会議で新しい発案を提出した。",
+  "example_zh": "在会议上提出了新提议。",
+  "example_en": "I submitted a new proposal at the meeting.",
+  "no": "5623",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1679430",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05623",
+  "section": "は行",
+  "section_index": 204,
+  "section_total": 1827,
+  "global_index": 204,
+  "global_total": 1827,
+  "global_counter": "は · 0204 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいぎであたらしいはつあんをていしゅつした。",
+  "display_word": "発案",
+  "voice_word": "はつあん。",
+  "voice_example": "会議で新しい発案を提出した。"
+ },
+ {
+  "excel_row": 5625,
+  "word": "発育",
+  "reading": "はついく",
+  "pos": "名，サ変",
+  "meaning_zh": "发育",
+  "meaning_en": "(physical) growth; development",
+  "example_ja": "発育が遅れている。",
+  "example_zh": "发育迟缓。",
+  "example_en": "Delayed development.",
+  "no": "5624",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477140",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2477"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5625,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05624",
+  "section": "は行",
+  "section_index": 205,
+  "section_total": 1827,
+  "global_index": 205,
+  "global_total": 1827,
+  "global_counter": "は · 0205 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2477"
+  ],
+  "pdf_numbers": [
+   2477
+  ],
+  "pdf_pages": [
+   239
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2477"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はついくがおくれている。",
+  "display_word": "発育",
+  "voice_word": "はついく。",
+  "voice_example": "発育が遅れている。"
+ },
+ {
+  "excel_row": 5626,
+  "word": "発音",
+  "reading": "はつおん",
+  "pos": "名，サ変",
+  "meaning_zh": "发音",
+  "meaning_en": "pronunciation; production of sound",
+  "example_ja": "あなたのフランス語の発音って、ひどすぎるわ。",
+  "example_zh": "你的法语发音太差了。",
+  "example_en": "Your French pronunciation is horrible.",
+  "no": "5625",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9624049 (Cabo) & #9676246 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05625",
+  "section": "は行",
+  "section_index": 206,
+  "section_total": 1827,
+  "global_index": 206,
+  "global_total": 1827,
+  "global_counter": "は · 0206 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あなたのふらんすごのはつおんって、ひどすぎるわ。",
+  "display_word": "発音",
+  "voice_word": "はつおん。",
+  "voice_example": "あなたのフランス語の発音って、ひどすぎるわ。"
+ },
+ {
+  "excel_row": 5627,
+  "word": "薄荷",
+  "reading": "はっか",
+  "pos": "名",
+  "meaning_zh": "薄荷",
+  "meaning_en": "mint (e.g. peppermint, spearmint, etc.); Japanese peppermint (Mentha arvensis var. piperascens)",
+  "example_ja": "夏に薄荷の葉を水に入れて飲む。",
+  "example_zh": "夏天把薄荷叶泡水喝。",
+  "example_en": "In summer, I drink mint leaves steeped in water.",
+  "no": "5626",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1475560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05626",
+  "section": "は行",
+  "section_index": 207,
+  "section_total": 1827,
+  "global_index": 207,
+  "global_total": 1827,
+  "global_counter": "は · 0207 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なつにはっかのはをみずにいれてのむ。",
+  "display_word": "薄荷",
+  "voice_word": "はっか。",
+  "voice_example": "夏に薄荷の葉を水に入れて飲む。"
+ },
+ {
+  "excel_row": 5628,
+  "word": "二十日",
+  "reading": "はつか",
+  "pos": "名",
+  "meaning_zh": "二十号；二十天",
+  "meaning_en": "20th day of the month; 20 days",
+  "example_ja": "二十日経つと花が咲き始めた。",
+  "example_zh": "过了二十天，花开始开了。",
+  "example_en": "After twenty days, the flowers began to bloom.",
+  "no": "5627",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05627",
+  "section": "は行",
+  "section_index": 208,
+  "section_total": 1827,
+  "global_index": 208,
+  "global_total": 1827,
+  "global_counter": "は · 0208 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はつかたつとはながさきはじめた。",
+  "display_word": "二十日",
+  "voice_word": "はつか。",
+  "voice_example": "二十日経つと花が咲き始めた。"
+ },
+ {
+  "excel_row": 5629,
+  "word": "発覚",
+  "reading": "はっかく",
+  "pos": "名，サ変",
+  "meaning_zh": "暴露、被发现",
+  "meaning_en": "detection (of a plot, fraud, etc.); discovery; coming to light; being uncovered",
+  "example_ja": "新たな事実が発覚した。",
+  "example_zh": "新的事实被揭露了。",
+  "example_en": "New facts have been brought to light.",
+  "no": "5628",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #269256 (CM) & #10463620 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05628",
+  "section": "は行",
+  "section_index": 209,
+  "section_total": 1827,
+  "global_index": 209,
+  "global_total": 1827,
+  "global_counter": "は · 0209 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あらたなじじつがはっかくした。",
+  "display_word": "発覚",
+  "voice_word": "はっかく。",
+  "voice_example": "新たな事実が発覚した。"
+ },
+ {
+  "excel_row": 5630,
+  "word": "発揮",
+  "reading": "はっき",
+  "pos": "名，サ変",
+  "meaning_zh": "发挥",
+  "meaning_en": "show (of power, ability, etc.); exhibition; demonstration; display; manifestation",
+  "example_ja": "私の妻は部屋を飾るときに優れた美的感覚を発揮した。",
+  "example_zh": "我的妻子在装饰房间时展现了出色的审美眼光。",
+  "example_en": "My wife showed excellent taste in decorating the room.",
+  "no": "5629",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #250914 (CM) & #163598 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1477250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05629",
+  "section": "は行",
+  "section_index": 210,
+  "section_total": 1827,
+  "global_index": 210,
+  "global_total": 1827,
+  "global_counter": "は · 0210 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしのつまはへやをかざるときにすぐれたびてきかんかくをはっきした。",
+  "display_word": "発揮",
+  "voice_word": "はっき。",
+  "voice_example": "私の妻は部屋を飾るときに優れた美的感覚を発揮した。"
+ }
+]

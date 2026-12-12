@@ -1,0 +1,1742 @@
+[
+ {
+  "excel_row": 926,
+  "word": "解釈",
+  "reading": "かいしゃく",
+  "pos": "名，サ変",
+  "meaning_zh": "解释",
+  "meaning_en": "interpretation; explanation; reading; construction",
+  "example_ja": "彼の言葉をどう解釈していいのか分からない。",
+  "example_zh": "我不知道该如何理解他的话。",
+  "example_en": "I don't know how to interpret his words.",
+  "no": "925",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #286170 (CK) & #117494 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00925",
+  "section": "か行",
+  "section_index": 31,
+  "section_total": 1246,
+  "global_index": 31,
+  "global_total": 1246,
+  "global_counter": "か · 0031 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれのことばをどうかいしゃくしていいのかわからない。",
+  "display_word": "解釈",
+  "voice_word": "かいしゃく。",
+  "voice_example": "彼の言葉をどう解釈していいのか分からない。"
+ },
+ {
+  "excel_row": 927,
+  "word": "回収",
+  "reading": "かいしゅう",
+  "pos": "名，サ変",
+  "meaning_zh": "回收；取回",
+  "meaning_en": "collection; recovery; withdrawal; retrieval",
+  "example_ja": "ゴミを回収する。",
+  "example_zh": "回收垃圾。",
+  "example_en": "Collect garbage.",
+  "no": "926",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0449"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 927,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-00926",
+  "section": "か行",
+  "section_index": 32,
+  "section_total": 1246,
+  "global_index": 32,
+  "global_total": 1246,
+  "global_counter": "か · 0032 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0449"
+  ],
+  "pdf_numbers": [
+   449
+  ],
+  "pdf_pages": [
+   48
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0449"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ごみをかいしゅうする。",
+  "display_word": "回収",
+  "voice_word": "かいしゅう。",
+  "voice_example": "ゴミを回収する。"
+ },
+ {
+  "excel_row": 928,
+  "word": "外出",
+  "reading": "がいしゅつ",
+  "pos": "名，サ変",
+  "meaning_zh": "外出",
+  "meaning_en": "going out; outing; leaving (one's home, office, etc.)",
+  "example_ja": "暗くなってから彼女を外出させては行けません。",
+  "example_zh": "天黑后不能让她出门。",
+  "example_en": "Don't let her go out after dark.",
+  "no": "927",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #28452 (CK) & #191291 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00927",
+  "section": "か行",
+  "section_index": 33,
+  "section_total": 1246,
+  "global_index": 33,
+  "global_total": 1246,
+  "global_counter": "が · 0033 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "くらくなってからかのじょをがいしゅつさせてはいけません。",
+  "display_word": "外出",
+  "voice_word": "がいしゅつ。",
+  "voice_example": "暗くなってから彼女を外出させては行けません。"
+ },
+ {
+  "excel_row": 929,
+  "word": "解消",
+  "reading": "かいしょう",
+  "pos": "名，サ変",
+  "meaning_zh": "接触；消除；组织等的解散",
+  "meaning_en": "cancellation; liquidation; resolution; reduction (e.g. of stress)",
+  "example_ja": "ストレス解消には体を動かすのが一番です。",
+  "example_zh": "运动是消除压力的最佳方式。",
+  "example_en": "Exercise is the best way to get rid of stress.",
+  "no": "928",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2948431 (CK) & #2948337 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00928",
+  "section": "か行",
+  "section_index": 34,
+  "section_total": 1246,
+  "global_index": 34,
+  "global_total": 1246,
+  "global_counter": "か · 0034 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "すとれすかいしょうにはからだをうごかすのがいちばんです。",
+  "display_word": "解消",
+  "voice_word": "かいしょう。",
+  "voice_example": "ストレス解消には体を動かすのが一番です。"
+ },
+ {
+  "excel_row": 930,
+  "word": "会場",
+  "reading": "かいじょう",
+  "pos": "名",
+  "meaning_zh": "会场",
+  "meaning_en": "assembly hall; meeting place; venue; site; grounds",
+  "example_ja": "新入生は希望に胸を膨らませて会場に入った。",
+  "example_zh": "新生满怀希望地走进了会场。",
+  "example_en": "The new students entered the hall full of hope.",
+  "no": "929",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #269351 (CM) & #145212 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00929",
+  "section": "か行",
+  "section_index": 35,
+  "section_total": 1246,
+  "global_index": 35,
+  "global_total": 1246,
+  "global_counter": "か · 0035 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "しんにゅうせいはきぼうにむねをふくらませてかいじょうにはいった。",
+  "display_word": "会場",
+  "voice_word": "かいじょう。",
+  "voice_example": "新入生は希望に胸を膨らませて会場に入った。"
+ },
+ {
+  "excel_row": 931,
+  "word": "外食",
+  "reading": "がいしょく",
+  "pos": "名，サ変",
+  "meaning_zh": "在外吃饭",
+  "meaning_en": "eating out; dining out",
+  "example_ja": "家での食事は外食よりも良いと考える人もいる。",
+  "example_zh": "也有人认为在家吃饭比在外就餐更好。",
+  "example_en": "Some people think eating at home is better for you than eating out.",
+  "no": "930",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #954285 (CK) & #1036796 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00930",
+  "section": "か行",
+  "section_index": 36,
+  "section_total": 1246,
+  "global_index": 36,
+  "global_total": 1246,
+  "global_counter": "が · 0036 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "いえでのしょくじはがいしょくよりもよいとかんがえるひともいる。",
+  "display_word": "外食",
+  "voice_word": "がいしょく。",
+  "voice_example": "家での食事は外食よりも良いと考える人もいる。"
+ },
+ {
+  "excel_row": 932,
+  "word": "外人",
+  "reading": "がいじん",
+  "pos": "名",
+  "meaning_zh": "外人、外国人",
+  "meaning_en": "foreigner (esp. a Westerner); gaijin; outsider",
+  "example_ja": "外人をからかうな。",
+  "example_zh": "不要取笑外国人。",
+  "example_en": "Don't make fun of foreigners.",
+  "no": "931",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21850 (CM) & #184722 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00931",
+  "section": "か行",
+  "section_index": 37,
+  "section_total": 1246,
+  "global_index": 37,
+  "global_total": 1246,
+  "global_counter": "が · 0037 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "がいじんをからかうな。",
+  "display_word": "外人",
+  "voice_word": "がいじん。",
+  "voice_example": "外人をからかうな。"
+ },
+ {
+  "excel_row": 933,
+  "word": "回数",
+  "reading": "かいすう",
+  "pos": "名",
+  "meaning_zh": "次数",
+  "meaning_en": "number of times; frequency; count",
+  "example_ja": "リハの回数増えたから仕事キチキチだよ。",
+  "example_zh": "复健次数增加了，所以工作变得非常紧张。",
+  "example_en": "With the extra rehearsals, work is really tight.",
+  "no": "932",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #327349 (CM) & #76371 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00932",
+  "section": "か行",
+  "section_index": 38,
+  "section_total": 1246,
+  "global_index": 38,
+  "global_total": 1246,
+  "global_counter": "か · 0038 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "りはのかいすうふえたからしごときちきちだよ。",
+  "display_word": "回数",
+  "voice_word": "かいすう。",
+  "voice_example": "リハの回数増えたから仕事キチキチだよ。"
+ },
+ {
+  "excel_row": 934,
+  "word": "快晴",
+  "reading": "かいせい",
+  "pos": "名",
+  "meaning_zh": "天气晴好",
+  "meaning_en": "clear weather; cloudless weather; good weather",
+  "example_ja": "天気予報によると、明日は快晴になるということだ。",
+  "example_zh": "天气预报说明天将是晴朗的好天气。",
+  "example_en": "According to the weather forecast, it will clear up tomorrow.",
+  "no": "933",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #278905 (CK) & #125088 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00933",
+  "section": "か行",
+  "section_index": 39,
+  "section_total": 1246,
+  "global_index": 39,
+  "global_total": 1246,
+  "global_counter": "か · 0039 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "てんきよほうによると、あすはかいせいになるということだ。",
+  "display_word": "快晴",
+  "voice_word": "かいせい。",
+  "voice_example": "天気予報によると、明日は快晴になるということだ。"
+ },
+ {
+  "excel_row": 935,
+  "word": "改正",
+  "reading": "かいせい",
+  "pos": "名，サ変",
+  "meaning_zh": "改正",
+  "meaning_en": "revision; amendment; alteration",
+  "example_ja": "彼は規則の改正を唱えている。",
+  "example_zh": "他主张修改规则。",
+  "example_en": "He advocates a revision of the rules.",
+  "no": "934",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #295132 (CK) & #108554 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200930",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00934",
+  "section": "か行",
+  "section_index": 40,
+  "section_total": 1246,
+  "global_index": 40,
+  "global_total": 1246,
+  "global_counter": "か · 0040 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれはきそくのかいせいをとなえている。",
+  "display_word": "改正",
+  "voice_word": "かいせい。",
+  "voice_example": "彼は規則の改正を唱えている。"
+ },
+ {
+  "excel_row": 936,
+  "word": "解説",
+  "reading": "かいせつ",
+  "pos": "名，サ変",
+  "meaning_zh": "解说",
+  "meaning_en": "explanation; commentary; exposition; elucidation",
+  "example_ja": "彼の解説がわかった人はほとんどいなかった。",
+  "example_zh": "几乎没有人听懂他的解说。",
+  "example_en": "Few people understood his comment.",
+  "no": "935",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #285761 (CK) & #117903 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00935",
+  "section": "か行",
+  "section_index": 41,
+  "section_total": 1246,
+  "global_index": 41,
+  "global_total": 1246,
+  "global_counter": "か · 0041 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれのかいせつがわかったひとはほとんどいなかった。",
+  "display_word": "解説",
+  "voice_word": "かいせつ。",
+  "voice_example": "彼の解説がわかった人はほとんどいなかった。"
+ },
+ {
+  "excel_row": 937,
+  "word": "開設",
+  "reading": "かいせつ",
+  "pos": "名，サ変",
+  "meaning_zh": "开设",
+  "meaning_en": "establishment; opening; setting up; inauguration",
+  "example_ja": "あの会社は、ホームページを開設したばかりなんだ。",
+  "example_zh": "那家公司刚刚开设了网页。",
+  "example_en": "That company just put up a web page.",
+  "no": "936",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #68503 (CK) & #10828627 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1202800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00936",
+  "section": "か行",
+  "section_index": 42,
+  "section_total": 1246,
+  "global_index": 42,
+  "global_total": 1246,
+  "global_counter": "か · 0042 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "あのかいしゃは、ほーむぺーじをかいせつしたばかりなんだ。",
+  "display_word": "開設",
+  "voice_word": "かいせつ。",
+  "voice_example": "あの会社は、ホームページを開設したばかりなんだ。"
+ },
+ {
+  "excel_row": 938,
+  "word": "改善",
+  "reading": "かいぜん",
+  "pos": "名，サ変",
+  "meaning_zh": "改善",
+  "meaning_en": "betterment; improvement; kaizen (Japanese business philosophy of continuous improvement)",
+  "example_ja": "状況を改善するのを手伝ってくれてありがとう。",
+  "example_zh": "谢谢你帮我改善情况。",
+  "example_en": "Thank you for helping me correct the situation.",
+  "no": "937",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268549 (CM) & #146013 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00937",
+  "section": "か行",
+  "section_index": 43,
+  "section_total": 1246,
+  "global_index": 43,
+  "global_total": 1246,
+  "global_counter": "か · 0043 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "じょうきょうをかいぜんするのをてつだってくれてありがとう。",
+  "display_word": "改善",
+  "voice_word": "かいぜん。",
+  "voice_example": "状況を改善するのを手伝ってくれてありがとう。"
+ },
+ {
+  "excel_row": 939,
+  "word": "階層",
+  "reading": "かいそう",
+  "pos": "名",
+  "meaning_zh": "阶层",
+  "meaning_en": "class; level; stratum; layer; hierarchy",
+  "example_ja": "裕福な階層",
+  "example_zh": "富裕阶层",
+  "example_en": "The wealthy class",
+  "no": "938",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0457"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 939,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-00938",
+  "section": "か行",
+  "section_index": 44,
+  "section_total": 1246,
+  "global_index": 44,
+  "global_total": 1246,
+  "global_counter": "か · 0044 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0457"
+  ],
+  "pdf_numbers": [
+   457
+  ],
+  "pdf_pages": [
+   49
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0457"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ゆうふくなかいそう",
+  "display_word": "階層",
+  "voice_word": "かいそう。",
+  "voice_example": "裕福な階層"
+ },
+ {
+  "excel_row": 940,
+  "word": "改造",
+  "reading": "かいぞう",
+  "pos": "名，サ変",
+  "meaning_zh": "改造；组织等的改变",
+  "meaning_en": "remodeling; remodelling; reconstruction; conversion; alteration; renovation; modification; reshuffling (e.g. a cabinet); reorganization; restructuring; modding",
+  "example_ja": "父は車庫を書斎に改造した。",
+  "example_zh": "父亲把车库改造成了书房。",
+  "example_en": "My father converted a garage into a study.",
+  "no": "939",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #319259 (CM) & #84456 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1201000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00939",
+  "section": "か行",
+  "section_index": 45,
+  "section_total": 1246,
+  "global_index": 45,
+  "global_total": 1246,
+  "global_counter": "か · 0045 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ちちはしゃこをしょさいにかいぞうした。",
+  "display_word": "改造",
+  "voice_word": "かいぞう。",
+  "voice_example": "父は車庫を書斎に改造した。"
+ },
+ {
+  "excel_row": 941,
+  "word": "解体",
+  "reading": "かいたい",
+  "pos": "名，サ変",
+  "meaning_zh": "瓦解、分解；组织解散",
+  "meaning_en": "demolition; taking down; dismantling; disassembly; taking apart; dissolution (of an organization, company, etc.); breaking up; dissection (of a body); dismemberment",
+  "example_ja": "あの古い建物が解体されるのを見てたんだ。",
+  "example_zh": "我看到那座旧建筑被拆除了。",
+  "example_en": "I watched them destroy the old building.",
+  "no": "940",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #304998 (CK) & #10662377 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00940",
+  "section": "か行",
+  "section_index": 46,
+  "section_total": 1246,
+  "global_index": 46,
+  "global_total": 1246,
+  "global_counter": "か · 0046 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "あのふるいたてものがかいたいされるのをみてたんだ。",
+  "display_word": "解体",
+  "voice_word": "かいたい。",
+  "voice_example": "あの古い建物が解体されるのを見てたんだ。"
+ },
+ {
+  "excel_row": 942,
+  "word": "開拓",
+  "reading": "かいたく",
+  "pos": "名，サ変",
+  "meaning_zh": "开发土地、资源等；开拓",
+  "meaning_en": "reclamation (e.g. of wasteland); cultivation; development; pioneering; opening up (e.g. of a new market); breaking new ground; trailblazing",
+  "example_ja": "土地を開拓する。",
+  "example_zh": "开发土地。",
+  "example_en": "Develop land.",
+  "no": "941",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1202830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0459"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 942,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-00941",
+  "section": "か行",
+  "section_index": 47,
+  "section_total": 1246,
+  "global_index": 47,
+  "global_total": 1246,
+  "global_counter": "か · 0047 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0459"
+  ],
+  "pdf_numbers": [
+   459
+  ],
+  "pdf_pages": [
+   49
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0459"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "とちをかいたくする。",
+  "display_word": "開拓",
+  "voice_word": "かいたく。",
+  "voice_example": "土地を開拓する。"
+ },
+ {
+  "excel_row": 943,
+  "word": "階段",
+  "reading": "かいだん",
+  "pos": "名",
+  "meaning_zh": "楼梯",
+  "meaning_en": "stairs; stairway; staircase",
+  "example_ja": "おじいちゃんが階段から落ちて大怪我をしたんだ。",
+  "example_zh": "爷爷从楼梯上摔下来，受了重伤。",
+  "example_en": "Grandpa fell down the stairs and was seriously injured.",
+  "no": "942",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1426472 (CK) & #227738 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00942",
+  "section": "か行",
+  "section_index": 48,
+  "section_total": 1246,
+  "global_index": 48,
+  "global_total": 1246,
+  "global_counter": "か · 0048 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "おじいちゃんがかいだんからおちてだいけがをしたんだ。",
+  "display_word": "階段",
+  "voice_word": "かいだん。",
+  "voice_example": "おじいちゃんが階段から落ちて大怪我をしたんだ。"
+ },
+ {
+  "excel_row": 944,
+  "word": "会談",
+  "reading": "かいだん",
+  "pos": "名，サ変",
+  "meaning_zh": "会谈",
+  "meaning_en": "talks (i.e. formal discussions); conference; meeting",
+  "example_ja": "首脳会談は世界中で同時に放送される予定だ。",
+  "example_zh": "首脑会谈预计将在全球范围内同时播出。",
+  "example_en": "The summit talks are to be broadcast simultaneously throughout the world.",
+  "no": "943",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #266178 (CM) & #148381 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00943",
+  "section": "か行",
+  "section_index": 49,
+  "section_total": 1246,
+  "global_index": 49,
+  "global_total": 1246,
+  "global_counter": "か · 0049 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "しゅのうかいだんはせかいちゅうでどうじにほうそうされるよていだ。",
+  "display_word": "会談",
+  "voice_word": "かいだん。",
+  "voice_example": "首脳会談は世界中で同時に放送される予定だ。"
+ },
+ {
+  "excel_row": 945,
+  "word": "改築",
+  "reading": "かいちく",
+  "pos": "名，サ変",
+  "meaning_zh": "改建、重建",
+  "meaning_en": "structural alteration (of a building); reconstruction; rebuilding; remodelling; remodeling",
+  "example_ja": "古い倉庫を改築して事務所にした。",
+  "example_zh": "旧仓库改建为办公室。",
+  "example_en": "The old warehouse was converted into an office.",
+  "no": "944",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1201020",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00944",
+  "section": "か行",
+  "section_index": 50,
+  "section_total": 1246,
+  "global_index": 50,
+  "global_total": 1246,
+  "global_counter": "か · 0050 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "ふるいそうこをかいちくしてじむしょにした。",
+  "display_word": "改築",
+  "voice_word": "かいちく。",
+  "voice_example": "古い倉庫を改築して事務所にした。"
+ },
+ {
+  "excel_row": 946,
+  "word": "懐中",
+  "reading": "かいちゅう",
+  "pos": "名",
+  "meaning_zh": "怀里、怀中；钱包",
+  "meaning_en": "one's pocket",
+  "example_ja": "この懐中電灯にはバッテリーが2つついてます。",
+  "example_zh": "这个手电筒配有两节电池。",
+  "example_en": "This flashlight takes two batteries.",
+  "no": "945",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10055092 (CK) & #12700859 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00945",
+  "section": "か行",
+  "section_index": 51,
+  "section_total": 1246,
+  "global_index": 51,
+  "global_total": 1246,
+  "global_counter": "か · 0051 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "このかいちゅうでんとうにはばってりーが2つついてます。",
+  "display_word": "懐中",
+  "voice_word": "かいちゅう。",
+  "voice_example": "この懐中電灯にはバッテリーが2つついてます。"
+ },
+ {
+  "excel_row": 947,
+  "word": "快調",
+  "reading": "かいちょう",
+  "pos": "名，形動",
+  "meaning_zh": "情况良好；状况；顺利",
+  "meaning_en": "good (condition); going well; fine; smooth",
+  "example_ja": "新しいエンジンは快調に動いている。",
+  "example_zh": "新发动机运转顺畅。",
+  "example_en": "The new engine is running smoothly.",
+  "no": "946",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-00946",
+  "section": "か行",
+  "section_index": 52,
+  "section_total": 1246,
+  "global_index": 52,
+  "global_total": 1246,
+  "global_counter": "か · 0052 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "あたらしいえんじんはかいちょうにうごいている。",
+  "display_word": "快調",
+  "voice_word": "かいちょう。",
+  "voice_example": "新しいエンジンは快調に動いている。"
+ },
+ {
+  "excel_row": 948,
+  "word": "開通",
+  "reading": "かいつう",
+  "pos": "名，サ変",
+  "meaning_zh": "开通",
+  "meaning_en": "opening (of a new road, railway, etc.); going into operation (e.g. telephone communication); beginning services; reopening (e.g. of a road to traffic); resumption of services",
+  "example_ja": "新しい道路が今日開通した。",
+  "example_zh": "新道路今天开通了。",
+  "example_en": "A new road opened today.",
+  "no": "947",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1202850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00947",
+  "section": "か行",
+  "section_index": 53,
+  "section_total": 1246,
+  "global_index": 53,
+  "global_total": 1246,
+  "global_counter": "か · 0053 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "あたらしいどうろがきょうかいつうした。",
+  "display_word": "開通",
+  "voice_word": "かいつう。",
+  "voice_example": "新しい道路が今日開通した。"
+ },
+ {
+  "excel_row": 949,
+  "word": "改定",
+  "reading": "かいてい",
+  "pos": "名，サ変",
+  "meaning_zh": "重新修订",
+  "meaning_en": "revision (of a rule, price, etc.); alteration; change",
+  "example_ja": "規則を改定して、全員に知らせた。",
+  "example_zh": "修订规则并通知所有人。",
+  "example_en": "We revised the rules and informed everyone.",
+  "no": "948",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1201040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00948",
+  "section": "か行",
+  "section_index": 54,
+  "section_total": 1246,
+  "global_index": 54,
+  "global_total": 1246,
+  "global_counter": "か · 0054 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "きそくをかいていして、ぜんいんにしらせた。",
+  "display_word": "改定",
+  "voice_word": "かいてい。",
+  "voice_example": "規則を改定して、全員に知らせた。"
+ },
+ {
+  "excel_row": 950,
+  "word": "外敵",
+  "reading": "がいてき",
+  "pos": "名",
+  "meaning_zh": "外敌",
+  "meaning_en": "foreign enemy; outside invader",
+  "example_ja": "国境を越える外敵は少ない。",
+  "example_zh": "越过边境的外敌很少。",
+  "example_en": "There are few enemies crossing the border.",
+  "no": "949",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1203960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00949",
+  "section": "か行",
+  "section_index": 55,
+  "section_total": 1246,
+  "global_index": 55,
+  "global_total": 1246,
+  "global_counter": "が · 0055 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こっきょうをこえるがいてきはすくない。",
+  "display_word": "外敵",
+  "voice_word": "がいてき。",
+  "voice_example": "国境を越える外敵は少ない。"
+ },
+ {
+  "excel_row": 951,
+  "word": "回転",
+  "reading": "かいてん",
+  "pos": "名，サ変",
+  "meaning_zh": "转；脑子转得（快等）；资金周转",
+  "meaning_en": "rotation; revolution; turn; spin; working (e.g. of one's mind); function; turnover (of goods, funds, etc.); circulation; flow (of customers)",
+  "example_ja": "上の部分は右回りで回転しています。",
+  "example_zh": "上半部分正在顺时针旋转。",
+  "example_en": "The top part is turning clockwise.",
+  "no": "950",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10503626 (AlanF_US) & #10503730 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00950",
+  "section": "か行",
+  "section_index": 56,
+  "section_total": 1246,
+  "global_index": 56,
+  "global_total": 1246,
+  "global_counter": "か · 0056 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "うえのぶぶんはみぎまわりでかいてんしています。",
+  "display_word": "回転",
+  "voice_word": "かいてん。",
+  "voice_example": "上の部分は右回りで回転しています。"
+ },
+ {
+  "excel_row": 952,
+  "word": "解答",
+  "reading": "かいとう",
+  "pos": "名，サ変",
+  "meaning_zh": "解答",
+  "meaning_en": "answer; solution",
+  "example_ja": "あなたの解答には私たちとしてはまったく不満だ。",
+  "example_zh": "我们对您的答案完全不满意。",
+  "example_en": "Your answer is anything but satisfactory to us.",
+  "no": "951",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #70782 (CM) & #233412 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00951",
+  "section": "か行",
+  "section_index": 57,
+  "section_total": 1246,
+  "global_index": 57,
+  "global_total": 1246,
+  "global_counter": "か · 0057 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "あなたのかいとうにはわたくしたちとしてはまったくふまんだ。",
+  "display_word": "解答",
+  "voice_word": "かいとう。",
+  "voice_example": "あなたの解答には私たちとしてはまったく不満だ。"
+ },
+ {
+  "excel_row": 953,
+  "word": "回答",
+  "reading": "かいとう",
+  "pos": "名，サ変",
+  "meaning_zh": "回答",
+  "meaning_en": "reply; answer",
+  "example_ja": "これらすべての質問に回答しなければなりません。",
+  "example_zh": "必须回答所有这些提问。",
+  "example_en": "You have to answer all of these questions.",
+  "no": "952",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #954754 (CK) & #4920745 (wat)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1199680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-00952",
+  "section": "か行",
+  "section_index": 58,
+  "section_total": 1246,
+  "global_index": 58,
+  "global_total": 1246,
+  "global_counter": "か · 0058 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "これらすべてのしつもんにかいとうしなければなりません。",
+  "display_word": "回答",
+  "voice_word": "かいとう。",
+  "voice_example": "これらすべての質問に回答しなければなりません。"
+ },
+ {
+  "excel_row": 954,
+  "word": "該当",
+  "reading": "がいとう",
+  "pos": "名，サ変",
+  "meaning_zh": "符合、适合、相当",
+  "meaning_en": "corresponding to; being applicable to; being relevant to; coming under; falling under; fulfilling (requirements); meeting (conditions); qualifying for",
+  "example_ja": "条件に該当する。",
+  "example_zh": "符合条件。",
+  "example_en": "Meet the criteria.",
+  "no": "953",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1204700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0462"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 954,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-00953",
+  "section": "か行",
+  "section_index": 59,
+  "section_total": 1246,
+  "global_index": 59,
+  "global_total": 1246,
+  "global_counter": "が · 0059 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0462"
+  ],
+  "pdf_numbers": [
+   462
+  ],
+  "pdf_pages": [
+   49
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0462"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "じょうけんにがいとうする。",
+  "display_word": "該当",
+  "voice_word": "がいとう。",
+  "voice_example": "条件に該当する。"
+ },
+ {
+  "excel_row": 955,
+  "word": "介入",
+  "reading": "かいにゅう",
+  "pos": "名，サ変",
+  "meaning_zh": "介入",
+  "meaning_en": "intervention",
+  "example_ja": "争いに介入する。",
+  "example_zh": "介入争端。",
+  "example_en": "Intervene in a dispute.",
+  "no": "954",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-0463"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 955,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   }
+  ],
+  "id": "N1X-00954",
+  "section": "か行",
+  "section_index": 60,
+  "section_total": 1246,
+  "global_index": 60,
+  "global_total": 1246,
+  "global_counter": "か · 0060 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-0463"
+  ],
+  "pdf_numbers": [
+   463
+  ],
+  "pdf_pages": [
+   49
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-0463"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "あらそいにかいにゅうする。",
+  "display_word": "介入",
+  "voice_word": "かいにゅう。",
+  "voice_example": "争いに介入する。"
+ }
+]

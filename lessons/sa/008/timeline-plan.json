@@ -1,0 +1,305 @@
+{
+ "duration": 186.73333333333332,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "塩",
+   "start": 0,
+   "duration": 8.133333333333333,
+   "word_first": 0.3,
+   "word_second": 1.9100000000000001,
+   "example_start": 3.6200000000000006,
+   "example_duration": 3.86025
+  },
+  {
+   "id": "word02",
+   "word": "潮",
+   "start": 8.133333333333333,
+   "duration": 7.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.9100000000000001,
+   "example_start": 3.6200000000000006,
+   "example_duration": 3.649375
+  },
+  {
+   "id": "word03",
+   "word": "塩辛い",
+   "start": 16.066666666666666,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.9514583333333333,
+   "example_start": 3.7029166666666664,
+   "example_duration": 2.625583333333333
+  },
+  {
+   "id": "word04",
+   "word": "萎れる",
+   "start": 23.066666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.493625,
+   "example_start": 2.7872500000000002,
+   "example_duration": 1.5012916666666667
+  },
+  {
+   "id": "word05",
+   "word": "鹿",
+   "start": 28.566666666666666,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.0772916666666668,
+   "example_start": 1.9545833333333333,
+   "example_duration": 3.3800833333333333
+  },
+  {
+   "id": "word06",
+   "word": "自我",
+   "start": 34.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0128333333333333,
+   "example_start": 1.8256666666666668,
+   "example_duration": 1.2194583333333333
+  },
+  {
+   "id": "word07",
+   "word": "司会",
+   "start": 40.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.25475,
+   "example_start": 2.3095,
+   "example_duration": 2.030708333333333
+  },
+  {
+   "id": "word08",
+   "word": "紫外線",
+   "start": 45.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5315416666666666,
+   "example_start": 2.8630833333333334,
+   "example_duration": 1.3746666666666667
+  },
+  {
+   "id": "word09",
+   "word": "四角",
+   "start": 51.06666666666666,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.4302916666666667,
+   "example_start": 2.6605833333333337,
+   "example_duration": 2.968375
+  },
+  {
+   "id": "word10",
+   "word": "視覚",
+   "start": 57.36666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4302916666666667,
+   "example_start": 2.6605833333333337,
+   "example_duration": 1.398875
+  },
+  {
+   "id": "word11",
+   "word": "資格",
+   "start": 62.86666666666666,
+   "duration": 7.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4302916666666667,
+   "example_start": 2.6605833333333337,
+   "example_duration": 4.51875
+  },
+  {
+   "id": "word12",
+   "word": "私学",
+   "start": 70.69999999999999,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3857083333333333,
+   "example_start": 2.571416666666667,
+   "example_duration": 2.9242916666666665
+  },
+  {
+   "id": "word13",
+   "word": "自覚",
+   "start": 76.86666666666666,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2435833333333333,
+   "example_start": 2.287166666666667,
+   "example_duration": 3.2039583333333335
+  },
+  {
+   "id": "word14",
+   "word": "仕掛ける",
+   "start": 83.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.379,
+   "example_start": 2.5580000000000003,
+   "example_duration": 1.250125
+  },
+  {
+   "id": "word15",
+   "word": "然し，併し",
+   "start": 88.53333333333333,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.330875,
+   "example_start": 2.46175,
+   "example_duration": 3.88175
+  },
+  {
+   "id": "word16",
+   "word": "仕方",
+   "start": 95.53333333333333,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.354625,
+   "example_start": 2.50925,
+   "example_duration": 3.200833333333333
+  },
+  {
+   "id": "word17",
+   "word": "しかも",
+   "start": 101.89999999999999,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.8621666666666665
+  },
+  {
+   "id": "word18",
+   "word": "叱る",
+   "start": 107.6,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.27475,
+   "example_start": 2.3495,
+   "example_duration": 3.504375
+  },
+  {
+   "id": "word19",
+   "word": "時間",
+   "start": 114.13333333333333,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.017875
+  },
+  {
+   "id": "word20",
+   "word": "式",
+   "start": 119.83333333333333,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.7532083333333333
+  },
+  {
+   "id": "word21",
+   "word": "四季",
+   "start": 126.26666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.369375
+  },
+  {
+   "id": "word22",
+   "word": "指揮",
+   "start": 131.76666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 1.060625
+  },
+  {
+   "id": "word23",
+   "word": "時期",
+   "start": 137.26666666666665,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.146125,
+   "example_start": 2.09225,
+   "example_duration": 3.350791666666667
+  },
+  {
+   "id": "word24",
+   "word": "時機",
+   "start": 143.36666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.146125,
+   "example_start": 2.09225,
+   "example_duration": 2.707
+  },
+  {
+   "id": "word25",
+   "word": "色彩",
+   "start": 148.86666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.373625,
+   "example_start": 2.5472500000000005,
+   "example_duration": 1.45425
+  },
+  {
+   "id": "word26",
+   "word": "敷地",
+   "start": 154.36666666666665,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3416666666666666,
+   "example_start": 2.4833333333333334,
+   "example_duration": 3.8238333333333334
+  },
+  {
+   "id": "word27",
+   "word": "式典",
+   "start": 161.33333333333331,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2510833333333333,
+   "example_start": 2.3021666666666665,
+   "example_duration": 3.473375
+  },
+  {
+   "id": "word28",
+   "word": "支給",
+   "start": 167.76666666666665,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.2744166666666668,
+   "example_start": 2.3488333333333333,
+   "example_duration": 3.798375
+  },
+  {
+   "id": "word29",
+   "word": "至急",
+   "start": 174.56666666666666,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2744166666666668,
+   "example_start": 2.3488333333333333,
+   "example_duration": 3.6395416666666667
+  },
+  {
+   "id": "word30",
+   "word": "自給",
+   "start": 181.23333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3944583333333334,
+   "example_start": 2.5889166666666665,
+   "example_duration": 1.5645416666666667
+  }
+ ]
+}

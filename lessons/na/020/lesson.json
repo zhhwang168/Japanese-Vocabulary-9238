@@ -1,0 +1,1625 @@
+[
+ {
+  "excel_row": 5359,
+  "word": "臨む",
+  "reading": "のぞむ",
+  "pos": "自五",
+  "meaning_zh": "面对、朝向；进发；面临、面对、遭遇",
+  "meaning_en": "to look out on; to overlook; to front onto; to face (a situation, crisis, etc.); to meet (e.g. death); to be confronted by; to deal with (an issue)",
+  "example_ja": "海に臨む町",
+  "example_zh": "面向大海的城镇",
+  "example_en": "A town facing the sea.",
+  "no": "5358",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2411"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5359,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05358",
+  "section": "な行",
+  "section_index": 571,
+  "section_total": 632,
+  "global_index": 571,
+  "global_total": 632,
+  "global_counter": "の · 0571 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2411"
+  ],
+  "pdf_numbers": [
+   2411
+  ],
+  "pdf_pages": [
+   230
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2411"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "うみにのぞむまち",
+  "display_word": "臨む",
+  "voice_word": "のぞむ。",
+  "voice_example": "海に臨む町"
+ },
+ {
+  "excel_row": 5360,
+  "word": "後",
+  "reading": "のち",
+  "pos": "名",
+  "meaning_zh": "……之后；将来",
+  "meaning_en": "later; afterwards; future; after one's death",
+  "example_ja": "雨のち晴れの予報です。",
+  "example_zh": "预报是先下雨，随后转晴。",
+  "example_en": "The forecast is for rain followed by sunshine.",
+  "no": "5359",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1269330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05359",
+  "section": "な行",
+  "section_index": 572,
+  "section_total": 632,
+  "global_index": 572,
+  "global_total": 632,
+  "global_counter": "の · 0572 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あめのちはれのよほうです。",
+  "display_word": "後",
+  "voice_word": "のち。",
+  "voice_example": "雨のち晴れの予報です。"
+ },
+ {
+  "excel_row": 5361,
+  "word": "後後",
+  "reading": "のちのち",
+  "pos": "名",
+  "meaning_zh": "今后",
+  "meaning_en": "future; distant future",
+  "example_ja": "後々のために、資料を整理した。",
+  "example_zh": "为了将来，整理了资料。",
+  "example_en": "I organized the documents for future use.",
+  "no": "5360",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2841372",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05360",
+  "section": "な行",
+  "section_index": 573,
+  "section_total": 632,
+  "global_index": 573,
+  "global_total": 632,
+  "global_counter": "の · 0573 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のちのちのために、しりょうをせいりした。",
+  "display_word": "後後",
+  "voice_word": "のちのち。",
+  "voice_example": "後々のために、資料を整理した。"
+ },
+ {
+  "excel_row": 5362,
+  "word": "乗っ取る",
+  "reading": "のっとる",
+  "pos": "他五",
+  "meaning_zh": "夺取、占领；劫持",
+  "meaning_en": "to take possession of (forcibly); to take over (a company, account, etc.); to capture (a castle, enemy position, etc.); to seize; to occupy; to usurp; to hijack (a plane, ship, etc.)",
+  "example_ja": "権力を乗っ取る。",
+  "example_zh": "夺取权力。",
+  "example_en": "To seize power.",
+  "no": "5361",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1354700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2412"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5362,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05361",
+  "section": "な行",
+  "section_index": 574,
+  "section_total": 632,
+  "global_index": 574,
+  "global_total": 632,
+  "global_counter": "の · 0574 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2412"
+  ],
+  "pdf_numbers": [
+   2412
+  ],
+  "pdf_pages": [
+   230
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2412"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "けんりょくをのっとる。",
+  "display_word": "乗っ取る",
+  "voice_word": "のっとる。",
+  "voice_example": "権力を乗っ取る。"
+ },
+ {
+  "excel_row": 5363,
+  "word": "則る",
+  "reading": "のっとる",
+  "pos": "自五",
+  "meaning_zh": "遵守、按照",
+  "meaning_en": "to follow (a rule, precedent, style, etc.); to conform to; to be in accordance with",
+  "example_ja": "彼は規則に則って行動する。",
+  "example_zh": "他按照规则行动。",
+  "example_en": "He acts in accordance with the rules.",
+  "no": "5362",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1404080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05362",
+  "section": "な行",
+  "section_index": 575,
+  "section_total": 632,
+  "global_index": 575,
+  "global_total": 632,
+  "global_counter": "の · 0575 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはきそくにのっとってこうどうする。",
+  "display_word": "則る",
+  "voice_word": "のっとる。",
+  "voice_example": "彼は規則に則って行動する。"
+ },
+ {
+  "excel_row": 5364,
+  "word": "のっぽ",
+  "reading": "のっぽ",
+  "pos": "名，形動",
+  "meaning_zh": "高个",
+  "meaning_en": "lanky person; beanpole; lamppost; tall and thin; lanky",
+  "example_ja": "トムの方が私よりのっぽさんね。",
+  "example_zh": "汤姆比我高个儿。",
+  "example_en": "Tom is taller than me.",
+  "no": "5363",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1520275 (CK) & #10309201 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2057980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05363",
+  "section": "な行",
+  "section_index": 576,
+  "section_total": 632,
+  "global_index": 576,
+  "global_total": 632,
+  "global_counter": "の · 0576 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむのほうがわたくしよりのっぽさんね。",
+  "display_word": "のっぽ",
+  "voice_word": "のっぽ。",
+  "voice_example": "トムの方が私よりのっぽさんね。"
+ },
+ {
+  "excel_row": 5365,
+  "word": "喉",
+  "reading": "のど",
+  "pos": "名",
+  "meaning_zh": "喉咙、咽喉；歌声",
+  "meaning_en": "throat; singing voice; gutter (inner margins of a book)",
+  "example_ja": "気持ちが高ぶっちゃって、何も喉を通らないよ。",
+  "example_zh": "情绪激动得什么都咽不下去。",
+  "example_en": "I'm too excited to eat anything.",
+  "no": "5364",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #321755 (CK) & #9015057 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05364",
+  "section": "な行",
+  "section_index": 577,
+  "section_total": 632,
+  "global_index": 577,
+  "global_total": 632,
+  "global_counter": "の · 0577 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きもちがたかぶっちゃって、なんものどをとおらないよ。",
+  "display_word": "喉",
+  "voice_word": "のど。",
+  "voice_example": "気持ちが高ぶっちゃって、何も喉を通らないよ。"
+ },
+ {
+  "excel_row": 5366,
+  "word": "のどやか",
+  "reading": "のどやか",
+  "pos": "形動",
+  "meaning_zh": "悠然的、悠静的、风和日丽的",
+  "meaning_en": "tranquil; calm; quiet; peaceful; serene",
+  "example_ja": "静かな庭で、彼はのどやかに過ごした。",
+  "example_zh": "在宁静的庭院里，他悠然地度过时光。",
+  "example_en": "He spent time tranquilly in a quiet garden.",
+  "no": "5365",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2741630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05365",
+  "section": "な行",
+  "section_index": 578,
+  "section_total": 632,
+  "global_index": 578,
+  "global_total": 632,
+  "global_counter": "の · 0578 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しずかなにわで、かれはのどやかにすごした。",
+  "display_word": "のどやか",
+  "voice_word": "のどやか。",
+  "voice_example": "静かな庭で、彼はのどやかに過ごした。"
+ },
+ {
+  "excel_row": 5367,
+  "word": "罵る",
+  "reading": "ののしる",
+  "pos": "他五",
+  "meaning_zh": "骂",
+  "meaning_en": "to abuse (verbally); to curse at; to shout abuse at; to speak ill of",
+  "example_ja": "汚い言葉で人を罵る。",
+  "example_zh": "用脏话骂人。",
+  "example_en": "To curse someone with dirty words.",
+  "no": "5366",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1471520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2414"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5367,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05366",
+  "section": "な行",
+  "section_index": 579,
+  "section_total": 632,
+  "global_index": 579,
+  "global_total": 632,
+  "global_counter": "の · 0579 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2414"
+  ],
+  "pdf_numbers": [
+   2414
+  ],
+  "pdf_pages": [
+   230
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2414"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きたないことばでひとをののしる。",
+  "display_word": "罵る",
+  "voice_word": "ののしる。",
+  "voice_example": "汚い言葉で人を罵る。"
+ },
+ {
+  "excel_row": 5368,
+  "word": "伸ばす",
+  "reading": "のばす",
+  "pos": "他五",
+  "meaning_zh": "伸展；伸直、使……平坦；稀释；打倒、打趴在地；扩展、发展",
+  "meaning_en": "to grow long (e.g. hair, nails); to lengthen; to extend; to stretch; to reach out; to hold out",
+  "example_ja": "教育は、潜在能力を伸ばすことを目的としています。",
+  "example_zh": "教育的目的是开发潜在能力。",
+  "example_en": "Education aims to develop potential abilities.",
+  "no": "5367",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #19115 (CK) & #11189209 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05367",
+  "section": "な行",
+  "section_index": 580,
+  "section_total": 632,
+  "global_index": 580,
+  "global_total": 632,
+  "global_counter": "の · 0580 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きょういくは、せんざいのうりょくをのばすことをもくてきとしています。",
+  "display_word": "伸ばす",
+  "voice_word": "のばす。",
+  "voice_example": "教育は、潜在能力を伸ばすことを目的としています。"
+ },
+ {
+  "excel_row": 5369,
+  "word": "延ばす",
+  "reading": "のばす",
+  "pos": "他五",
+  "meaning_zh": "延长日期、时间",
+  "meaning_en": "to grow long (e.g. hair, nails); to lengthen; to extend; to stretch; to reach out; to hold out",
+  "example_ja": "旅行を延ばしたことであなたを非難しない。",
+  "example_zh": "因为把旅行延期了，所以我不怪你。",
+  "example_en": "I don't blame you for putting off our trip.",
+  "no": "5368",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #325569 (CK) & #78149 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05368",
+  "section": "な行",
+  "section_index": 581,
+  "section_total": 632,
+  "global_index": 581,
+  "global_total": 632,
+  "global_counter": "の · 0581 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りょこうをのばしたことであなたをひなんしない。",
+  "display_word": "延ばす",
+  "voice_word": "のばす。",
+  "voice_example": "旅行を延ばしたことであなたを非難しない。"
+ },
+ {
+  "excel_row": 5370,
+  "word": "野放し",
+  "reading": "のばなし",
+  "pos": "名",
+  "meaning_zh": "（家畜）放养；放任、不加管束",
+  "meaning_en": "pasturing (e.g. cattle); letting (an animal) run loose; letting (someone) do as they please; leaving (something) to take its own course; letting (an issue) go unchecked; leaving uncontrolled",
+  "example_ja": "子供を野放しにすると危険だ。",
+  "example_zh": "放任孩子不管会很危险。",
+  "example_en": "It is dangerous to let children run loose.",
+  "no": "5369",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05369",
+  "section": "な行",
+  "section_index": 582,
+  "section_total": 632,
+  "global_index": 582,
+  "global_total": 632,
+  "global_counter": "の · 0582 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こどもをのばなしにするときけんだ。",
+  "display_word": "野放し",
+  "voice_word": "のばなし。",
+  "voice_example": "子供を野放しにすると危険だ。"
+ },
+ {
+  "excel_row": 5371,
+  "word": "野原",
+  "reading": "のはら",
+  "pos": "名",
+  "meaning_zh": "原野、野地",
+  "meaning_en": "field; plain; prairie; moor",
+  "example_ja": "１匹のキリギリスと多くのアリが野原に住んでいた。",
+  "example_zh": "一只蚱蜢和许多蚂蚁住在原野上。",
+  "example_en": "A grasshopper and many ants lived in a field.",
+  "no": "5370",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #73039 (CM) & #235660 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05370",
+  "section": "な行",
+  "section_index": 583,
+  "section_total": 632,
+  "global_index": 583,
+  "global_total": 632,
+  "global_counter": "の · 0583 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "１ひきのきりぎりすとおおくのありがのはらにすんでいた。",
+  "display_word": "野原",
+  "voice_word": "のはら。",
+  "voice_example": "１匹のキリギリスと多くのアリが野原に住んでいた。"
+ },
+ {
+  "excel_row": 5372,
+  "word": "伸び縮み",
+  "reading": "のびちぢみ",
+  "pos": "名，サ変",
+  "meaning_zh": "伸缩、弹性",
+  "meaning_en": "expansion and contraction; elasticity; flexibility",
+  "example_ja": "この布は伸び縮みしやすい。",
+  "example_zh": "这块布料容易伸缩。",
+  "example_en": "This fabric expands and contracts easily.",
+  "no": "5371",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1358890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05371",
+  "section": "な行",
+  "section_index": 584,
+  "section_total": 632,
+  "global_index": 584,
+  "global_total": 632,
+  "global_counter": "の · 0584 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このぬのはのびちぢみしやすい。",
+  "display_word": "伸び縮み",
+  "voice_word": "のびちぢみ。",
+  "voice_example": "この布は伸び縮みしやすい。"
+ },
+ {
+  "excel_row": 5373,
+  "word": "伸び悩む",
+  "reading": "のびなやむ",
+  "pos": "自五",
+  "meaning_zh": "停滞不前、行市呆滞",
+  "meaning_en": "to be sluggish; to make little progress; to show little growth; to fail to improve; to level off; to not grow as much as expected",
+  "example_ja": "株価は伸び悩んでおり、下落している。",
+  "example_zh": "股价停滞不前，正在下跌。",
+  "example_en": "Stock prices are sluggish and falling.",
+  "no": "5372",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1358920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05372",
+  "section": "な行",
+  "section_index": 585,
+  "section_total": 632,
+  "global_index": 585,
+  "global_total": 632,
+  "global_counter": "の · 0585 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぶかはのびなやんでおり、げらくしている。",
+  "display_word": "伸び悩む",
+  "voice_word": "のびなやむ。",
+  "voice_example": "株価は伸び悩んでおり、下落している。"
+ },
+ {
+  "excel_row": 5374,
+  "word": "伸び伸び",
+  "reading": "のびのび",
+  "pos": "副，サ変",
+  "meaning_zh": "舒展、轻松、愉快",
+  "meaning_en": "comfortably; peacefully; freely; with one's mind at ease; without restraint; calmly; without worries; in a relaxed manner; in a carefree manner; (growing) quickly",
+  "example_ja": "彼は伸び伸びと散歩を楽しんだ。",
+  "example_zh": "他轻松愉快地享受散步。",
+  "example_en": "He enjoyed a walk in a relaxed manner.",
+  "no": "5373",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1358910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05373",
+  "section": "な行",
+  "section_index": 586,
+  "section_total": 632,
+  "global_index": 586,
+  "global_total": 632,
+  "global_counter": "の · 0586 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはのびのびとさんぽをたのしんだ。",
+  "display_word": "伸び伸び",
+  "voice_word": "のびのび。",
+  "voice_example": "彼は伸び伸びと散歩を楽しんだ。"
+ },
+ {
+  "excel_row": 5375,
+  "word": "延び延び",
+  "reading": "のびのび",
+  "pos": "形動",
+  "meaning_zh": "延期",
+  "meaning_en": "being postponed; being repeatedly put off; being delayed",
+  "example_ja": "会議は延び延びになり、終了が遅れた。",
+  "example_zh": "会议一再延期，结束时间推迟了。",
+  "example_en": "The meeting was repeatedly postponed, delaying its end.",
+  "no": "5374",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1176360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05374",
+  "section": "な行",
+  "section_index": 587,
+  "section_total": 632,
+  "global_index": 587,
+  "global_total": 632,
+  "global_counter": "の · 0587 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいぎはのびのびになり、しゅうりょうがおくれた。",
+  "display_word": "延び延び",
+  "voice_word": "のびのび。",
+  "voice_example": "会議は延び延びになり、終了が遅れた。"
+ },
+ {
+  "excel_row": 5376,
+  "word": "伸びる",
+  "reading": "のびる",
+  "pos": "自上一",
+  "meaning_zh": "变长、（褶皱等）伸展；失去弹性；增长、发展；筋疲力尽",
+  "meaning_en": "to stretch; to extend; to lengthen; to grow (of hair, height, grass, etc.); to straighten out; to be flattened; to become smooth; to spread (of paint, cream, etc.)",
+  "example_ja": "価格が下がったので輸入車への需要が伸びている。",
+  "example_zh": "由于价格下降，对进口车的需求正在增长。",
+  "example_en": "Demand for imported cars is increasing due to lower prices.",
+  "no": "5375",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #24434 (CK) & #187297 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1358870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05375",
+  "section": "な行",
+  "section_index": 588,
+  "section_total": 632,
+  "global_index": 588,
+  "global_total": 632,
+  "global_counter": "の · 0588 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かかくがさがったのでゆにゅうしゃへのじゅようがのびている。",
+  "display_word": "伸びる",
+  "voice_word": "のびる。",
+  "voice_example": "価格が下がったので輸入車への需要が伸びている。"
+ },
+ {
+  "excel_row": 5377,
+  "word": "延びる",
+  "reading": "のびる",
+  "pos": "自上一",
+  "meaning_zh": "延长、延期；时间变长",
+  "meaning_en": "to stretch; to extend; to lengthen; to grow (of hair, height, grass, etc.); to straighten out; to be flattened; to become smooth; to spread (of paint, cream, etc.)",
+  "example_ja": "試合は来週まで延びた。",
+  "example_zh": "比赛延期到了下周。",
+  "example_en": "The game was postponed until next week.",
+  "no": "5376",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #651763 (CK) & #151011 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1358870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05376",
+  "section": "な行",
+  "section_index": 589,
+  "section_total": 632,
+  "global_index": 589,
+  "global_total": 632,
+  "global_counter": "の · 0589 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しあいはらいしゅうまでのびた。",
+  "display_word": "延びる",
+  "voice_word": "のびる。",
+  "voice_example": "試合は来週まで延びた。"
+ },
+ {
+  "excel_row": 5378,
+  "word": "延べ",
+  "reading": "のべ",
+  "pos": "名",
+  "meaning_zh": "总计",
+  "meaning_en": "total; aggregate; cumulative (counting repeated visits or occurrences)",
+  "example_ja": "延べ客数は今年も増加した。",
+  "example_zh": "累计顾客数今年也增加了。",
+  "example_en": "The cumulative number of customers has increased this year.",
+  "no": "5377",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1176380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05377",
+  "section": "な行",
+  "section_index": 590,
+  "section_total": 632,
+  "global_index": 590,
+  "global_total": 632,
+  "global_counter": "の · 0590 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のべきゃくすうはことしもぞうかした。",
+  "display_word": "延べ",
+  "voice_word": "のべ。",
+  "voice_example": "延べ客数は今年も増加した。"
+ },
+ {
+  "excel_row": 5379,
+  "word": "伸べる",
+  "reading": "のべる",
+  "pos": "他上一",
+  "meaning_zh": "伸出；延迟、延缓",
+  "meaning_en": "to lay out (a futon); to make (bed); to spread out; to stretch; to widen; to postpone; to extend",
+  "example_ja": "彼女は困っている人に手を伸べた。",
+  "example_zh": "她向有困难的人伸出了手。",
+  "example_en": "She reached out a hand to someone in trouble.",
+  "no": "5378",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1176390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "かのじょはこまっているひとにてをのべた。",
+  "id": "N1X-05378",
+  "section": "な行",
+  "section_index": 591,
+  "section_total": 632,
+  "global_index": 591,
+  "global_total": 632,
+  "global_counter": "の · 0591 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "伸べる",
+  "voice_word": "のべる。",
+  "voice_example": "彼女は困っている人に手を伸べた。"
+ },
+ {
+  "excel_row": 5380,
+  "word": "延べる",
+  "reading": "のべる",
+  "pos": "他上一",
+  "meaning_zh": "铺开",
+  "meaning_en": "to lay out (a futon); to make (bed); to spread out; to stretch; to widen; to postpone; to extend",
+  "example_ja": "床に布団を延べた。",
+  "example_zh": "在地板上铺好了被褥。",
+  "example_en": "I laid out the futon on the floor.",
+  "no": "5379",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1176390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "ゆかにふとんをのべた。",
+  "id": "N1X-05379",
+  "section": "な行",
+  "section_index": 592,
+  "section_total": 632,
+  "global_index": 592,
+  "global_total": 632,
+  "global_counter": "の · 0592 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "延べる",
+  "voice_word": "のべる。",
+  "voice_example": "床に布団を延べた。"
+ },
+ {
+  "excel_row": 5381,
+  "word": "述べる",
+  "reading": "のべる",
+  "pos": "他上一",
+  "meaning_zh": "叙述、阐述",
+  "meaning_en": "to state; to express; to say; to tell; to mention",
+  "example_ja": "私は彼の述べたことをそっくりそのまま返した。",
+  "example_zh": "我把他所说的话原封不动地重复了一遍。",
+  "example_en": "I repeated his exact statement.",
+  "no": "5380",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #260668 (CM) & #153875 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1340820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05380",
+  "section": "な行",
+  "section_index": 593,
+  "section_total": 632,
+  "global_index": 593,
+  "global_total": 632,
+  "global_counter": "の · 0593 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはかれののべたことをそっくりそのままかえした。",
+  "display_word": "述べる",
+  "voice_word": "のべる。",
+  "voice_example": "私は彼の述べたことをそっくりそのまま返した。"
+ },
+ {
+  "excel_row": 5382,
+  "word": "上せる",
+  "reading": "のぼせる",
+  "pos": "他上一",
+  "meaning_zh": "提出、提到",
+  "meaning_en": "to raise; to record; to bring up (a matter); to serve (food); to send some on out",
+  "example_ja": "その問題を話題に上せた。",
+  "example_zh": "把那个问题提了出来作为话题。",
+  "example_en": "I brought up that issue for discussion.",
+  "no": "5381",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1352420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "そのもんだいをわだいにのぼせた。",
+  "id": "N1X-05381",
+  "section": "な行",
+  "section_index": 594,
+  "section_total": 632,
+  "global_index": 594,
+  "global_total": 632,
+  "global_counter": "の · 0594 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "上せる",
+  "voice_word": "のぼせる。",
+  "voice_example": "その問題を話題に上せた。"
+ },
+ {
+  "excel_row": 5383,
+  "word": "逆上せる",
+  "reading": "のぼせる",
+  "pos": "自下一",
+  "meaning_zh": "头晕；上火；沉溺、热衷于；骄傲、飘飘然",
+  "meaning_en": "to feel dizzy; to have blood rush to one's head; to lose one's cool; to be obsessed; to be infatuated",
+  "example_ja": "彼は彼女に逆上せて、仕事が手につかない。",
+  "example_zh": "他迷恋上了她，连工作也无心做了。",
+  "example_en": "He is so infatuated with her that he cannot concentrate on his work.",
+  "no": "5382",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1227110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "かれはかのじょにのぼせて、しごとがてにつかない。",
+  "id": "N1X-05382",
+  "section": "な行",
+  "section_index": 595,
+  "section_total": 632,
+  "global_index": 595,
+  "global_total": 632,
+  "global_counter": "の · 0595 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "逆上せる",
+  "voice_word": "のぼせる。",
+  "voice_example": "彼は彼女に逆上せて、仕事が手につかない。"
+ },
+ {
+  "excel_row": 5384,
+  "word": "上り",
+  "reading": "のぼり",
+  "pos": "名",
+  "meaning_zh": "朝上移动、爬、登；上行（列车、巴士等）",
+  "meaning_en": "ascent; climbing; ascending (path); climb; up-train; train heading toward the starting point of its route; upbound (esp. toward Tokyo)",
+  "example_ja": "上りの電車は混雑している。",
+  "example_zh": "上行列车很拥挤。",
+  "example_en": "The upbound train is crowded.",
+  "no": "5383",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1352510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05383",
+  "section": "な行",
+  "section_index": 596,
+  "section_total": 632,
+  "global_index": 596,
+  "global_total": 632,
+  "global_counter": "の · 0596 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のぼりのでんしゃはこんざつしている。",
+  "display_word": "上り",
+  "voice_word": "のぼり。",
+  "voice_example": "上りの電車は混雑している。"
+ },
+ {
+  "excel_row": 5385,
+  "word": "上る",
+  "reading": "のぼる",
+  "pos": "自五",
+  "meaning_zh": "向上移动；溯流航行；就高位；从地方向首府移动；达到、高达；被提起",
+  "meaning_en": "to ascend; to go up; to climb; to ascend (as a natural process, e.g. the Sun); to rise; to go to (the capital)",
+  "example_ja": "その老婦人はやっとの事で階段を上った。",
+  "example_zh": "那位老妇人好不容易才爬上了楼梯。",
+  "example_en": "The old lady climbed the stairs with difficulty.",
+  "no": "5384",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #43328 (CK) & #206082 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1352570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05384",
+  "section": "な行",
+  "section_index": 597,
+  "section_total": 632,
+  "global_index": 597,
+  "global_total": 632,
+  "global_counter": "の · 0597 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのろうふじんはやっとのことでかいだんをのぼった。",
+  "display_word": "上る",
+  "voice_word": "のぼる。",
+  "voice_example": "その老婦人はやっとの事で階段を上った。"
+ },
+ {
+  "excel_row": 5386,
+  "word": "登る",
+  "reading": "のぼる",
+  "pos": "自五",
+  "meaning_zh": "登、爬、攀",
+  "meaning_en": "to ascend; to go up; to climb",
+  "example_ja": "前からずっと、富士山に登ってみたかったんだ。",
+  "example_zh": "我一直很想攀登富士山。",
+  "example_en": "I've always wanted to climb Mt. Fuji.",
+  "no": "5385",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #953872 (CK) & #10071067 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1352570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05385",
+  "section": "な行",
+  "section_index": 598,
+  "section_total": 632,
+  "global_index": 598,
+  "global_total": 632,
+  "global_counter": "の · 0598 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まえからずっと、ふじやまにのぼってみたかったんだ。",
+  "display_word": "登る",
+  "voice_word": "のぼる。",
+  "voice_example": "前からずっと、富士山に登ってみたかったんだ。"
+ },
+ {
+  "excel_row": 5387,
+  "word": "昇る",
+  "reading": "のぼる",
+  "pos": "自五",
+  "meaning_zh": "升腾、升起",
+  "meaning_en": "to ascend (as a natural process, e.g. the Sun); to rise; to be promoted",
+  "example_ja": "職人たちははしごを昇ったり降りたりしていた。",
+  "example_zh": "工匠们爬上爬下梯子。",
+  "example_en": "The workmen were climbing up and down the ladder.",
+  "no": "5386",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268598 (CM) & #145964 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1352570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05386",
+  "section": "な行",
+  "section_index": 599,
+  "section_total": 632,
+  "global_index": 599,
+  "global_total": 632,
+  "global_counter": "の · 0599 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しょくにんたちははしごをのぼったりおりたりしていた。",
+  "display_word": "昇る",
+  "voice_word": "のぼる。",
+  "voice_example": "職人たちははしごを昇ったり降りたりしていた。"
+ },
+ {
+  "excel_row": 5388,
+  "word": "呑まれる",
+  "reading": "のまれる",
+  "pos": "自下一",
+  "meaning_zh": "被拉入、被拽入；被压倒",
+  "meaning_en": "to be swallowed up (by); to be engulfed; to be overwhelmed (by); to be overawed",
+  "example_ja": "波に呑まれる恐ろしさだ。",
+  "example_zh": "被海浪吞没的可怕之处。",
+  "example_en": "The horror of being swallowed by waves.",
+  "no": "5387",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2516710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05387",
+  "section": "な行",
+  "section_index": 600,
+  "section_total": 632,
+  "global_index": 600,
+  "global_total": 632,
+  "global_counter": "の · 0600 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なみにのまれるおそろしさだ。",
+  "display_word": "呑まれる",
+  "voice_word": "のまれる。",
+  "voice_example": "波に呑まれる恐ろしさだ。"
+ }
+]

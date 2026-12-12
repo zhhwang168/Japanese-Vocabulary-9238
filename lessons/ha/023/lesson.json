@@ -1,0 +1,1598 @@
+[
+ {
+  "excel_row": 6081,
+  "word": "捻くる",
+  "reading": "ひねくる",
+  "pos": "他五",
+  "meaning_zh": "玩弄、摆弄；找借口辩解；玩味",
+  "meaning_en": "to twirl; to spin; to fiddle with; to change (e.g. wording)",
+  "example_ja": "彼は指でボールを捻くる遊びをした。",
+  "example_zh": "他用手指玩弄球体的游戏。",
+  "example_en": "He played with the ball by twirling it with his fingers.",
+  "no": "6080",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06080",
+  "section": "は行",
+  "section_index": 661,
+  "section_total": 1827,
+  "global_index": 661,
+  "global_total": 1827,
+  "global_counter": "ひ · 0661 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはゆびでぼーるをひねくるあそびをした。",
+  "display_word": "捻くる",
+  "voice_word": "ひねくる。",
+  "voice_example": "彼は指でボールを捻くる遊びをした。"
+ },
+ {
+  "excel_row": 6082,
+  "word": "捻くれる",
+  "reading": "ひねくれる",
+  "pos": "自下一",
+  "meaning_zh": "弯曲、扭歪乖僻、别扭",
+  "meaning_en": "to become twisted; to grow distorted; to be curved; to bend; to get sulky; to sulk; to grow bitter; to become embittered; to become perverse",
+  "example_ja": "彼の態度は最近捻くれるようになった。",
+  "example_zh": "他的态度最近变得别扭了。",
+  "example_en": "His attitude has recently become twisted.",
+  "no": "6081",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06081",
+  "section": "は行",
+  "section_index": 662,
+  "section_total": 1827,
+  "global_index": 662,
+  "global_total": 1827,
+  "global_counter": "ひ · 0662 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのたいどはさいきんひねくれるようになった。",
+  "display_word": "捻くれる",
+  "voice_word": "ひねくれる。",
+  "voice_example": "彼の態度は最近捻くれるようになった。"
+ },
+ {
+  "excel_row": 6083,
+  "word": "終日",
+  "reading": "ひねもす",
+  "pos": "名",
+  "meaning_zh": "终日",
+  "meaning_en": "for the whole day; all day",
+  "example_ja": "終日何もしないでぶらぶら遊んでいる。",
+  "example_zh": "整天无所事事地闲逛。",
+  "example_en": "I spent the whole day just hanging around doing nothing.",
+  "no": "6082",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2863123",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6083,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "ひねもすなにもしないでぶらぶらあそんでいる。",
+  "id": "N1X-06082",
+  "section": "は行",
+  "section_index": 663,
+  "section_total": 1827,
+  "global_index": 663,
+  "global_total": 1827,
+  "global_counter": "ひ · 0663 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [
+   "N1PDF-1424"
+  ],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "終日",
+  "voice_word": "ひねもす。",
+  "voice_example": "終日何もしないでぶらぶら遊んでいる。"
+ },
+ {
+  "excel_row": 6084,
+  "word": "捻る",
+  "reading": "ひねる",
+  "pos": "他五",
+  "meaning_zh": "扭转（身体等）；捻、拧、扭；费尽心机；（轻而易举）打败",
+  "meaning_en": "to twist; to wrench; to turn (a tap, switch, etc.); to twist (a body part); to bend; to sprain; to strangle (to death); to wring (an animal's neck)",
+  "example_ja": "彼は敵を捻るような力を持っている。",
+  "example_zh": "他拥有扭转敌人的力量。",
+  "example_en": "He possesses the power to turn the enemy.",
+  "no": "6083",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06083",
+  "section": "は行",
+  "section_index": 664,
+  "section_total": 1827,
+  "global_index": 664,
+  "global_total": 1827,
+  "global_counter": "ひ · 0664 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはてきをひねるようなちからをもっている。",
+  "display_word": "捻る",
+  "voice_word": "ひねる。",
+  "voice_example": "彼は敵を捻るような力を持っている。"
+ },
+ {
+  "excel_row": 6085,
+  "word": "檜",
+  "reading": "ひのき",
+  "pos": "名",
+  "meaning_zh": "日本扁柏",
+  "meaning_en": "hinoki cypress (Chamaecyparis obtusa); Japanese cypress",
+  "example_ja": "古びた家には檜の柱が立っていた。",
+  "example_zh": "那栋旧房子里立着桧木柱子。",
+  "example_en": "An old house had hinoki pillars standing in it.",
+  "no": "6084",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1568030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06084",
+  "section": "は行",
+  "section_index": 665,
+  "section_total": 1827,
+  "global_index": 665,
+  "global_total": 1827,
+  "global_counter": "ひ · 0665 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふるびたいえにはひのきのはしらがたっていた。",
+  "display_word": "檜",
+  "voice_word": "ひのき。",
+  "voice_example": "古びた家には檜の柱が立っていた。"
+ },
+ {
+  "excel_row": 6086,
+  "word": "日の出",
+  "reading": "ひので",
+  "pos": "名",
+  "meaning_zh": "日出；旭日喷薄（之势）",
+  "meaning_en": "sunrise",
+  "example_ja": "私達は日の出を見るために早く起きた。",
+  "example_zh": "我们早起是为了看日出。",
+  "example_en": "We got up early so that we could see the sunrise.",
+  "no": "6085",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #263180 (CK) & #151376 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1463790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06085",
+  "section": "は行",
+  "section_index": 666,
+  "section_total": 1827,
+  "global_index": 666,
+  "global_total": 1827,
+  "global_counter": "ひ · 0666 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちはひのでをみるためにはやくおきた。",
+  "display_word": "日の出",
+  "voice_word": "ひので。",
+  "voice_example": "私達は日の出を見るために早く起きた。"
+ },
+ {
+  "excel_row": 6087,
+  "word": "日の丸",
+  "reading": "ひのまる",
+  "pos": "名",
+  "meaning_zh": "红太阳形；（日本国旗）太阳旗",
+  "meaning_en": "red or gold circle representing the Sun; national flag of Japan; Japanese flag; Hinomaru; Japan; Japanese government",
+  "example_ja": "彼は日の丸を掲げて国を愛した。",
+  "example_zh": "他举着日之丸旗热爱祖国。",
+  "example_en": "He loved his country by raising the Hinomaru flag.",
+  "no": "6086",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1463780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06086",
+  "section": "は行",
+  "section_index": 667,
+  "section_total": 1827,
+  "global_index": 667,
+  "global_total": 1827,
+  "global_counter": "ひ · 0667 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはひのまるをかかげてくにをあいした。",
+  "display_word": "日の丸",
+  "voice_word": "ひのまる。",
+  "voice_example": "彼は日の丸を掲げて国を愛した。"
+ },
+ {
+  "excel_row": 6088,
+  "word": "被爆",
+  "reading": "ひばく",
+  "pos": "名，サ変",
+  "meaning_zh": "被炸、遭受轰炸；被原子弹轰炸、遭受放射能的灾害",
+  "meaning_en": "being bombed; being subjected to a nuclear bomb attack; being exposed to radiation from a nuclear bomb",
+  "example_ja": "被爆した街は静かに眠っている。",
+  "example_zh": "遭受过原子弹轰炸的城市安静地沉睡。",
+  "example_en": "The city that was bombed lies quietly asleep.",
+  "no": "6087",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1484540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06087",
+  "section": "は行",
+  "section_index": 668,
+  "section_total": 1827,
+  "global_index": 668,
+  "global_total": 1827,
+  "global_counter": "ひ · 0668 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひばくしたまちはしずかにねむっている。",
+  "display_word": "被爆",
+  "voice_word": "ひばく。",
+  "voice_example": "被爆した街は静かに眠っている。"
+ },
+ {
+  "excel_row": 6089,
+  "word": "火花",
+  "reading": "ひばな",
+  "pos": "名",
+  "meaning_zh": "火星；（电）火花",
+  "meaning_en": "spark",
+  "example_ja": "火花が散る。",
+  "example_zh": "火花四溅。",
+  "example_en": "Sparks flew everywhere.",
+  "no": "6088",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1193760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2610"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6089,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06088",
+  "section": "は行",
+  "section_index": 669,
+  "section_total": 1827,
+  "global_index": 669,
+  "global_total": 1827,
+  "global_counter": "ひ · 0669 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2610"
+  ],
+  "pdf_numbers": [
+   2610
+  ],
+  "pdf_pages": [
+   248
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2610"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひばながちる。",
+  "display_word": "火花",
+  "voice_word": "ひばな。",
+  "voice_example": "火花が散る。"
+ },
+ {
+  "excel_row": 6090,
+  "word": "雲雀",
+  "reading": "ひばり",
+  "pos": "名",
+  "meaning_zh": "云雀",
+  "meaning_en": "skylark (Alauda arvensis)",
+  "example_ja": "春の野原に雲雀が飛び交う。",
+  "example_zh": "春天的原野上云雀飞舞。",
+  "example_en": "Skylarks fly across the spring meadow.",
+  "no": "6089",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06089",
+  "section": "は行",
+  "section_index": 670,
+  "section_total": 1827,
+  "global_index": 670,
+  "global_total": 1827,
+  "global_counter": "ひ · 0670 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はるののはらにひばりがとびかう。",
+  "display_word": "雲雀",
+  "voice_word": "ひばり。",
+  "voice_example": "春の野原に雲雀が飛び交う。"
+ },
+ {
+  "excel_row": 6091,
+  "word": "批判",
+  "reading": "ひはん",
+  "pos": "名，サ変",
+  "meaning_zh": "评论；批评、批判",
+  "meaning_en": "criticism; judgement; judgment; comment",
+  "example_ja": "彼女は両親以外なら、誰の批判でも受け入れる。",
+  "example_zh": "除了父母，她接受任何人的批评。",
+  "example_en": "She accepts criticism from anyone but her parents.",
+  "no": "6090",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #317435 (CK) & #86277 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1483420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06090",
+  "section": "は行",
+  "section_index": 671,
+  "section_total": 1827,
+  "global_index": 671,
+  "global_total": 1827,
+  "global_counter": "ひ · 0671 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはりょうしんいがいなら、だれのひはんでもうけいれる。",
+  "display_word": "批判",
+  "voice_word": "ひはん。",
+  "voice_example": "彼女は両親以外なら、誰の批判でも受け入れる。"
+ },
+ {
+  "excel_row": 6092,
+  "word": "日日",
+  "reading": "ひび",
+  "pos": "名",
+  "meaning_zh": "每天",
+  "meaning_en": "daily; everyday; days (e.g. of one's youth); every day; day after day; day by day; from day to day",
+  "example_ja": "日日、彼は図書館で本を読む。",
+  "example_zh": "每天，他在图书馆读书。",
+  "example_en": "Every day, he reads books at the library.",
+  "no": "6091",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06091",
+  "section": "は行",
+  "section_index": 672,
+  "section_total": 1827,
+  "global_index": 672,
+  "global_total": 1827,
+  "global_counter": "ひ · 0672 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひび、かれはとしょかんでほんをよむ。",
+  "display_word": "日日",
+  "voice_word": "ひび。",
+  "voice_example": "日日、彼は図書館で本を読む。"
+ },
+ {
+  "excel_row": 6093,
+  "word": "皹",
+  "reading": "ひび",
+  "pos": "名",
+  "meaning_zh": "龟裂、皴裂",
+  "meaning_en": "chaps (in the skin); cracks",
+  "example_ja": "冬の手は冷気で皹が走る。",
+  "example_zh": "冬天的手因寒气而皲裂。",
+  "example_en": "Winter hands develop chaps from the cold.",
+  "no": "6092",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2856672",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06092",
+  "section": "は行",
+  "section_index": 673,
+  "section_total": 1827,
+  "global_index": 673,
+  "global_total": 1827,
+  "global_counter": "ひ · 0673 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふゆのてはれいきでひびがはしる。",
+  "display_word": "皹",
+  "voice_word": "ひび。",
+  "voice_example": "冬の手は冷気で皹が走る。"
+ },
+ {
+  "excel_row": 6094,
+  "word": "罅",
+  "reading": "ひび",
+  "pos": "名",
+  "meaning_zh": "裂纹、裂痕；（亲密关系）发生裂痕",
+  "meaning_en": "crack; fissure; rift (in a relationship); split",
+  "example_ja": "二人の間に罅が入り、別れた。",
+  "example_zh": "两人之间出现了裂痕，分开了。",
+  "example_en": "A rift appeared between the two, and they parted ways.",
+  "no": "6093",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1010590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06093",
+  "section": "は行",
+  "section_index": 674,
+  "section_total": 1827,
+  "global_index": 674,
+  "global_total": 1827,
+  "global_counter": "ひ · 0674 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふたりのあいだにひびがはいり、わかれた。",
+  "display_word": "罅",
+  "voice_word": "ひび。",
+  "voice_example": "二人の間に罅が入り、別れた。"
+ },
+ {
+  "excel_row": 6095,
+  "word": "響き",
+  "reading": "ひびき",
+  "pos": "名",
+  "meaning_zh": "回声、响声；影响；听到时的感觉",
+  "meaning_en": "echo; reverberation; sound (esp. the distinctive sound of an object or activity, e.g. rain, gun, gallop, drum); noise; quality of a sound (e.g. a fine phrase, clear voice, resonant bell)",
+  "example_ja": "彼の声に多少怒りの響きがあった。",
+  "example_zh": "他的声音里带着一丝怒意。",
+  "example_en": "There was a suggestion of anger in his voice.",
+  "no": "6094",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #286981 (Zifre) & #116687 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06094",
+  "section": "は行",
+  "section_index": 675,
+  "section_total": 1827,
+  "global_index": 675,
+  "global_total": 1827,
+  "global_counter": "ひ · 0675 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのこえにたしょういかりのひびきがあった。",
+  "display_word": "響き",
+  "voice_word": "ひびき。",
+  "voice_example": "彼の声に多少怒りの響きがあった。"
+ },
+ {
+  "excel_row": 6096,
+  "word": "響く",
+  "reading": "ひびく",
+  "pos": "自五",
+  "meaning_zh": "发出回音、有回响；震动；影响；扬名、闻名",
+  "meaning_en": "to resound; to be heard far away; to reverberate; to shake; to vibrate; to come (home); to remain (with someone)",
+  "example_ja": "睡眠不足が響いてきた。",
+  "example_zh": "睡眠不足开始影响我了。",
+  "example_en": "Lack of sleep began to tell on me.",
+  "no": "6095",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268934 (CK) & #143605 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1238610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06095",
+  "section": "は行",
+  "section_index": 676,
+  "section_total": 1827,
+  "global_index": 676,
+  "global_total": 1827,
+  "global_counter": "ひ · 0676 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すいみんふそくがひびいてきた。",
+  "display_word": "響く",
+  "voice_word": "ひびく。",
+  "voice_example": "睡眠不足が響いてきた。"
+ },
+ {
+  "excel_row": 6097,
+  "word": "批評",
+  "reading": "ひひょう",
+  "pos": "名，サ変",
+  "meaning_zh": "评价、评论",
+  "meaning_en": "criticism; critique; review; commentary",
+  "example_ja": "すねにきずもつ者は他人の批評などしないほうがよい。",
+  "example_zh": "腿上带伤的人最好别去批评别人。",
+  "example_en": "People who live in glass houses shouldn't throw stones.",
+  "no": "6096",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #51870 (Zifre) & #237015 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1483440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06096",
+  "section": "は行",
+  "section_index": 677,
+  "section_total": 1827,
+  "global_index": 677,
+  "global_total": 1827,
+  "global_counter": "ひ · 0677 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すねにきずもつものはたにんのひひょうなどしないほうがよい。",
+  "display_word": "批評",
+  "voice_word": "ひひょう。",
+  "voice_example": "すねにきずもつ者は他人の批評などしないほうがよい。"
+ },
+ {
+  "excel_row": 6098,
+  "word": "備品",
+  "reading": "びひん",
+  "pos": "名",
+  "meaning_zh": "设备、装置",
+  "meaning_en": "equipment; fixtures; furnishings; fittings; furniture; supplies",
+  "example_ja": "教室にはどんな備品が取り付けられたのですか。",
+  "example_zh": "教室里安装了哪些设备？",
+  "example_en": "What kind of equipment is installed in the classrooms?",
+  "no": "6097",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #954556 (CK) & #1625440 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1485730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06097",
+  "section": "は行",
+  "section_index": 678,
+  "section_total": 1827,
+  "global_index": 678,
+  "global_total": 1827,
+  "global_counter": "び · 0678 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きょうしつにはどんなびひんがとりつけられたのですか。",
+  "display_word": "備品",
+  "voice_word": "びひん。",
+  "voice_example": "教室にはどんな備品が取り付けられたのですか。"
+ },
+ {
+  "excel_row": 6099,
+  "word": "皮膚",
+  "reading": "ひふ",
+  "pos": "名",
+  "meaning_zh": "皮肤",
+  "meaning_en": "skin",
+  "example_ja": "紫外線は皮膚癌を引き起こすことがある。",
+  "example_zh": "紫外线有时会导致皮肤癌。",
+  "example_en": "Ultraviolet rays can cause skin cancer.",
+  "no": "6098",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #263366 (CK) & #151190 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1483920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06098",
+  "section": "は行",
+  "section_index": 679,
+  "section_total": 1827,
+  "global_index": 679,
+  "global_total": 1827,
+  "global_counter": "ひ · 0679 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しがいせんはひふがんをひきおこすことがある。",
+  "display_word": "皮膚",
+  "voice_word": "ひふ。",
+  "voice_example": "紫外線は皮膚癌を引き起こすことがある。"
+ },
+ {
+  "excel_row": 6100,
+  "word": "疲弊",
+  "reading": "ひへい",
+  "pos": "名，サ変",
+  "meaning_zh": "疲惫；（国力、经济等）疲惫、萧条",
+  "meaning_en": "exhaustion; fatigue; impoverishment; (financial) exhaustion; ruin",
+  "example_ja": "過労で彼は心身が疲弊した。",
+  "example_zh": "由于过度劳累，他的身心都疲惫不堪。",
+  "example_en": "Due to overwork, his body and mind were exhausted.",
+  "no": "6099",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1483770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06099",
+  "section": "は行",
+  "section_index": 680,
+  "section_total": 1827,
+  "global_index": 680,
+  "global_total": 1827,
+  "global_counter": "ひ · 0680 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かろうでかれはしんしんがひへいした。",
+  "display_word": "疲弊",
+  "voice_word": "ひへい。",
+  "voice_example": "過労で彼は心身が疲弊した。"
+ },
+ {
+  "excel_row": 6101,
+  "word": "備忘",
+  "reading": "びぼう",
+  "pos": "名",
+  "meaning_zh": "备忘",
+  "meaning_en": "reminder",
+  "example_ja": "会議の備忘録を丁寧に書いた。",
+  "example_zh": "我认真地写了会议备忘录。",
+  "example_en": "I carefully wrote a memo of the meeting as a reminder.",
+  "no": "6100",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1485750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06100",
+  "section": "は行",
+  "section_index": 681,
+  "section_total": 1827,
+  "global_index": 681,
+  "global_total": 1827,
+  "global_counter": "び · 0681 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいぎのびぼうろくをていねいにかいた。",
+  "display_word": "備忘",
+  "voice_word": "びぼう。",
+  "voice_example": "会議の備忘録を丁寧に書いた。"
+ },
+ {
+  "excel_row": 6102,
+  "word": "非凡",
+  "reading": "ひぼん",
+  "pos": "名，形動",
+  "meaning_zh": "非凡",
+  "meaning_en": "extraordinary; uncommon; remarkable; unusual; rare; prodigious",
+  "example_ja": "彼の才能は本当に非凡だ。",
+  "example_zh": "他的才能真是非凡。",
+  "example_en": "His talent is truly extraordinary.",
+  "no": "6101",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1485170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06101",
+  "section": "は行",
+  "section_index": 682,
+  "section_total": 1827,
+  "global_index": 682,
+  "global_total": 1827,
+  "global_counter": "ひ · 0682 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのさいのうはほんとうにひぼんだ。",
+  "display_word": "非凡",
+  "voice_word": "ひぼん。",
+  "voice_example": "彼の才能は本当に非凡だ。"
+ },
+ {
+  "excel_row": 6103,
+  "word": "暇",
+  "reading": "ひま",
+  "pos": "名，形動",
+  "meaning_zh": "时间；闲暇、闲工夫；休假；解雇；离婚",
+  "meaning_en": "spare time; free time; leisure; time (it takes to do something); time required; time off; leave; vacation; holiday",
+  "example_ja": "お前のサンドイッチを作ってる暇なんてないよ。",
+  "example_zh": "我可没工夫给你做三明治。",
+  "example_en": "I don't have time to make you a sandwich.",
+  "no": "6102",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2568655 (Hybrid) & #12003653 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1577280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06102",
+  "section": "は行",
+  "section_index": 683,
+  "section_total": 1827,
+  "global_index": 683,
+  "global_total": 1827,
+  "global_counter": "ひ · 0683 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おまえのさんどいっちをつくってるひまなんてないよ。",
+  "display_word": "暇",
+  "voice_word": "ひま。",
+  "voice_example": "お前のサンドイッチを作ってる暇なんてないよ。"
+ },
+ {
+  "excel_row": 6104,
+  "word": "向日葵",
+  "reading": "ひまわり",
+  "pos": "名",
+  "meaning_zh": "向日葵",
+  "meaning_en": "sunflower (Helianthus annuus)",
+  "example_ja": "庭に向日葵を植えた。",
+  "example_zh": "我在院子里种了向日葵。",
+  "example_en": "I planted sunflowers in the garden.",
+  "no": "6103",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1277290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06103",
+  "section": "は行",
+  "section_index": 684,
+  "section_total": 1827,
+  "global_index": 684,
+  "global_total": 1827,
+  "global_counter": "ひ · 0684 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にわにひまわりをうえた。",
+  "display_word": "向日葵",
+  "voice_word": "ひまわり。",
+  "voice_example": "庭に向日葵を植えた。"
+ },
+ {
+  "excel_row": 6105,
+  "word": "肥満",
+  "reading": "ひまん",
+  "pos": "名，サ変",
+  "meaning_zh": "肥胖",
+  "meaning_en": "corpulence; fatness; obesity",
+  "example_ja": "肥満を防ぐために運動する。",
+  "example_zh": "为了预防肥胖，我要运动。",
+  "example_en": "I exercise to prevent obesity.",
+  "no": "6104",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1484300",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06104",
+  "section": "は行",
+  "section_index": 685,
+  "section_total": 1827,
+  "global_index": 685,
+  "global_total": 1827,
+  "global_counter": "ひ · 0685 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひまんをふせぐためにうんどうする。",
+  "display_word": "肥満",
+  "voice_word": "ひまん。",
+  "voice_example": "肥満を防ぐために運動する。"
+ },
+ {
+  "excel_row": 6106,
+  "word": "秘密",
+  "reading": "ひみつ",
+  "pos": "名",
+  "meaning_zh": "秘密",
+  "meaning_en": "secret; secrecy; confidentiality; privacy; mystery; secret (e.g. to success)",
+  "example_ja": "私には秘密を打ち明けて相談できる人がいない。",
+  "example_zh": "我没有可以倾诉秘密并商量事情的人。",
+  "example_en": "I have no one I can confide in and turn to for advice.",
+  "no": "6105",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #249997 (Eldad) & #164511 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1484150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06105",
+  "section": "は行",
+  "section_index": 686,
+  "section_total": 1827,
+  "global_index": 686,
+  "global_total": 1827,
+  "global_counter": "ひ · 0686 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしにはひみつをうちあけてそうだんできるひとがいない。",
+  "display_word": "秘密",
+  "voice_word": "ひみつ。",
+  "voice_example": "私には秘密を打ち明けて相談できる人がいない。"
+ },
+ {
+  "excel_row": 6107,
+  "word": "微妙",
+  "reading": "びみょう",
+  "pos": "名，形動",
+  "meaning_zh": "微妙",
+  "meaning_en": "subtle; delicate; fine; difficult; complex; tricky; delicate (situation, position, etc.); close (e.g. decision); doubtful; questionable; dicey",
+  "example_ja": "どちらに転ぶか、微妙なところです。",
+  "example_zh": "情况如何发展还很难说。",
+  "example_en": "It's touch and go.",
+  "no": "6106",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #37976 (CM) & #200774 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1486170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06106",
+  "section": "は行",
+  "section_index": 687,
+  "section_total": 1827,
+  "global_index": 687,
+  "global_total": 1827,
+  "global_counter": "び · 0687 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "どちらにころぶか、びみょうなところです。",
+  "display_word": "微妙",
+  "voice_word": "びみょう。",
+  "voice_example": "どちらに転ぶか、微妙なところです。"
+ },
+ {
+  "excel_row": 6108,
+  "word": "姫",
+  "reading": "ひめ",
+  "pos": "名，接頭",
+  "meaning_zh": "女子的美称；贵族小姐、闺秀；表示小而可爱之意",
+  "meaning_en": "young lady of noble birth; princess (esp. in Western contexts, tales, etc.); girl; small; cute; lesser (in names of species)",
+  "example_ja": "昔々ある所に美しいお姫様が住んでいました。",
+  "example_zh": "从前有个美丽的公主住在那里。",
+  "example_en": "Once upon a time, there lived a beautiful princess.",
+  "no": "6107",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #272196 (CK) & #142374 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06107",
+  "section": "は行",
+  "section_index": 688,
+  "section_total": 1827,
+  "global_index": 688,
+  "global_total": 1827,
+  "global_counter": "ひ · 0688 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むかしむかしあるところにうつくしいおひめさまがすんでいました。",
+  "display_word": "姫",
+  "voice_word": "ひめ。",
+  "voice_example": "昔々ある所に美しいお姫様が住んでいました。"
+ },
+ {
+  "excel_row": 6109,
+  "word": "悲鳴",
+  "reading": "ひめい",
+  "pos": "名",
+  "meaning_zh": "悲鸣、惊叫；叫苦",
+  "meaning_en": "shriek; scream",
+  "example_ja": "残業が多くて悲鳴を上げる。",
+  "example_zh": "加班太多，让人叫苦连天。",
+  "example_en": "There are so many overtime hours that I'm screaming in frustration.",
+  "no": "6108",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1483350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2612"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6109,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06108",
+  "section": "は行",
+  "section_index": 689,
+  "section_total": 1827,
+  "global_index": 689,
+  "global_total": 1827,
+  "global_counter": "ひ · 0689 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2612"
+  ],
+  "pdf_numbers": [
+   2612
+  ],
+  "pdf_pages": [
+   248
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2612"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ざんぎょうがおおくてひめいをあげる。",
+  "display_word": "悲鳴",
+  "voice_word": "ひめい。",
+  "voice_example": "残業が多くて悲鳴を上げる。"
+ },
+ {
+  "excel_row": 6110,
+  "word": "秘める",
+  "reading": "ひめる",
+  "pos": "他下一",
+  "meaning_zh": "隐藏、隐秘；蕴藏、蕴含",
+  "meaning_en": "to hide; to keep to oneself",
+  "example_ja": "思い出を胸に秘める。",
+  "example_zh": "将回忆深藏心底。",
+  "example_en": "Keep memories hidden in one's heart.",
+  "no": "6109",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1483980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2613"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6110,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06109",
+  "section": "は行",
+  "section_index": 690,
+  "section_total": 1827,
+  "global_index": 690,
+  "global_total": 1827,
+  "global_counter": "ひ · 0690 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2613"
+  ],
+  "pdf_numbers": [
+   2613
+  ],
+  "pdf_pages": [
+   248
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2613"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おもいでをむねにひめる。",
+  "display_word": "秘める",
+  "voice_word": "ひめる。",
+  "voice_example": "思い出を胸に秘める。"
+ }
+]

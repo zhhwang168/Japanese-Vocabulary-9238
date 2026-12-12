@@ -1,0 +1,1670 @@
+[
+ {
+  "excel_row": 6591,
+  "word": "不用，不要",
+  "reading": "ふよう",
+  "pos": "名，形動",
+  "meaning_zh": "不用；没有",
+  "meaning_en": "disused; unused; useless; wasteful; of no use",
+  "example_ja": "不要なもの は捨てなさい。",
+  "example_zh": "不要的东西请扔掉。",
+  "example_en": "Please throw away things that are not needed.",
+  "no": "6590",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602905",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2703"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6591,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06590",
+  "section": "は行",
+  "section_index": 1171,
+  "section_total": 1827,
+  "global_index": 1171,
+  "global_total": 1827,
+  "global_counter": "ふ · 1171 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2703"
+  ],
+  "pdf_numbers": [
+   2703
+  ],
+  "pdf_pages": [
+   257
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2703"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふようなものはすてなさい。",
+  "display_word": "不用",
+  "voice_word": "ふよう。",
+  "voice_example": "不要なもの は捨てなさい。"
+ },
+ {
+  "excel_row": 6592,
+  "word": "舞踊",
+  "reading": "ぶよう",
+  "pos": "名",
+  "meaning_zh": "舞蹈",
+  "meaning_en": "dancing; dance",
+  "example_ja": "民族舞踊",
+  "example_zh": "民族舞蹈",
+  "example_en": "Folk dance",
+  "no": "6591",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1499220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2705"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6592,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06591",
+  "section": "は行",
+  "section_index": 1172,
+  "section_total": 1827,
+  "global_index": 1172,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1172 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2705"
+  ],
+  "pdf_numbers": [
+   2705
+  ],
+  "pdf_pages": [
+   257
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2705"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みんぞくぶよう",
+  "display_word": "舞踊",
+  "voice_word": "ぶよう。",
+  "voice_example": "民族舞踊"
+ },
+ {
+  "excel_row": 6593,
+  "word": "不養生",
+  "reading": "ふようじょう",
+  "pos": "名，形動",
+  "meaning_zh": "不注意健康",
+  "meaning_en": "neglect of health; intemperance",
+  "example_ja": "彼は不養生で病気を引き起こした。",
+  "example_zh": "他因不注意健康而得了病。",
+  "example_en": "He caused illness by neglecting his health.",
+  "no": "6592",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1495200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06592",
+  "section": "は行",
+  "section_index": 1173,
+  "section_total": 1827,
+  "global_index": 1173,
+  "global_total": 1827,
+  "global_counter": "ふ · 1173 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはふようじょうでびょうきをひきおこした。",
+  "display_word": "不養生",
+  "voice_word": "ふようじょう。",
+  "voice_example": "彼は不養生で病気を引き起こした。"
+ },
+ {
+  "excel_row": 6594,
+  "word": "不用心，無用心",
+  "reading": "ぶようじん",
+  "pos": "名，形動",
+  "meaning_zh": "不警惕、不安全",
+  "meaning_en": "unsafe; insecure; careless; dangerous; incautious; imprudent",
+  "example_ja": "不用心で事故に遭う可能性がある。",
+  "example_zh": "因不警惕可能遭遇事故。",
+  "example_en": "There is a risk of an accident due to carelessness.",
+  "no": "6593",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1583610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "ぶようじんでじこにあうかのうせいがある。",
+  "id": "N1X-06593",
+  "section": "は行",
+  "section_index": 1174,
+  "section_total": 1827,
+  "global_index": 1174,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1174 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "不用心",
+  "voice_word": "ぶようじん。",
+  "voice_example": "不用心で事故に遭う可能性がある。"
+ },
+ {
+  "excel_row": 6595,
+  "word": "ぶよぶよ",
+  "reading": "ぶよぶよ",
+  "pos": "副，形動，サ変",
+  "meaning_zh": "柔软、虚胖",
+  "meaning_en": "soft; flabby; spongy; mushy; soggy",
+  "example_ja": "彼の太ももはぶよぶよしていた。",
+  "example_zh": "他的大腿柔软虚胖。",
+  "example_en": "His thighs were soft and flabby.",
+  "no": "6594",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1011210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06594",
+  "section": "は行",
+  "section_index": 1175,
+  "section_total": 1827,
+  "global_index": 1175,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1175 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのふとももはぶよぶよしていた。",
+  "display_word": "ぶよぶよ",
+  "voice_word": "ぶよぶよ。",
+  "voice_example": "彼の太ももはぶよぶよしていた。"
+ },
+ {
+  "excel_row": 6596,
+  "word": "無頼",
+  "reading": "ぶらい",
+  "pos": "名，形動",
+  "meaning_zh": "无赖、恶棍；无业游民、流浪汉",
+  "meaning_en": "villainous; rascally; knavish; independent; self-reliant",
+  "example_ja": "彼は無頼な男として知られている。",
+  "example_zh": "他被称为恶棍。",
+  "example_en": "He is known as a villain.",
+  "no": "6595",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1673670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06595",
+  "section": "は行",
+  "section_index": 1176,
+  "section_total": 1827,
+  "global_index": 1176,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1176 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはぶらいなおとことしてしられている。",
+  "display_word": "無頼",
+  "voice_word": "ぶらい。",
+  "voice_example": "彼は無頼な男として知られている。"
+ },
+ {
+  "excel_row": 6597,
+  "word": "部落",
+  "reading": "ぶらく",
+  "pos": "名",
+  "meaning_zh": "部落、小村庄；受到歧视的部落（略称）",
+  "meaning_en": "hamlet; subunit of village; burakumin area",
+  "example_ja": "山奥には小さな部落がある。",
+  "example_zh": "深山中有小村庄。",
+  "example_en": "There is a small hamlet in the mountains.",
+  "no": "6596",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1499550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06596",
+  "section": "は行",
+  "section_index": 1177,
+  "section_total": 1827,
+  "global_index": 1177,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1177 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やまおくにはちいさなぶらくがある。",
+  "display_word": "部落",
+  "voice_word": "ぶらく。",
+  "voice_example": "山奥には小さな部落がある。"
+ },
+ {
+  "excel_row": 6598,
+  "word": "ぶら下がる",
+  "reading": "ぶらさがる",
+  "pos": "自五",
+  "meaning_zh": "悬、吊垂；眼看到手；抓住",
+  "meaning_en": "to hang down (from); to dangle; to swing; to be suspended; to be within one's reach; to dangle (before one's eyes); to be completely reliant on; to be entirely dependent on",
+  "example_ja": "「わたしは、ぶら下がるには、年をとりすぎています」と男の子はいいました。",
+  "example_zh": "“我年纪太大了，没法吊在树枝上荡秋千了。”男孩说道。",
+  "example_en": "\"I am too old to swing on branches,\" said the boy.",
+  "no": "6597",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #73778 (CM) & #236413 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1011240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06597",
+  "section": "は行",
+  "section_index": 1178,
+  "section_total": 1827,
+  "global_index": 1178,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1178 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "「わたしは、ぶらさがるには、としをとりすぎています」とおとこのこはいいました。",
+  "display_word": "ぶら下がる",
+  "voice_word": "ぶらさがる。",
+  "voice_example": "「わたしは、ぶら下がるには、年をとりすぎています」と男の子はいいました。"
+ },
+ {
+  "excel_row": 6599,
+  "word": "ぶら下げる",
+  "reading": "ぶらさげる",
+  "pos": "他下一",
+  "meaning_zh": "悬挂、提",
+  "meaning_en": "to hang; to suspend; to dangle; to swing; to carry",
+  "example_ja": "彼は絵画をぶら下げて展示した。",
+  "example_zh": "他悬挂画作进行展示。",
+  "example_en": "He hung the paintings for display.",
+  "no": "6598",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1011250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06598",
+  "section": "は行",
+  "section_index": 1179,
+  "section_total": 1827,
+  "global_index": 1179,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1179 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはかいがをぶらさげててんじした。",
+  "display_word": "ぶら下げる",
+  "voice_word": "ぶらさげる。",
+  "voice_example": "彼は絵画をぶら下げて展示した。"
+ },
+ {
+  "excel_row": 6600,
+  "word": "不埒",
+  "reading": "ふらち",
+  "pos": "名，形動",
+  "meaning_zh": "蛮不讲理、可恶",
+  "meaning_en": "lawless; outrageous; insolent; rude; inexcusable; unpardonable",
+  "example_ja": "その行為は不埒で許されない。",
+  "example_zh": "那行为蛮不讲理不可原谅。",
+  "example_en": "That act is outrageous and unacceptable.",
+  "no": "6599",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1495490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06599",
+  "section": "は行",
+  "section_index": 1180,
+  "section_total": 1827,
+  "global_index": 1180,
+  "global_total": 1827,
+  "global_counter": "ふ · 1180 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのこういはふらちでゆるされない。",
+  "display_word": "不埒",
+  "voice_word": "ふらち。",
+  "voice_example": "その行為は不埒で許されない。"
+ },
+ {
+  "excel_row": 6601,
+  "word": "ふらつく",
+  "reading": "ふらつく",
+  "pos": "自五",
+  "meaning_zh": "不稳、蹒跚；（心情）游移不定；溜达、闲逛",
+  "meaning_en": "to feel giddy; to totter; to stagger; to be unfixed (emotions, beliefs, etc.); to waver; to wander aimlessly; to loiter; to putter",
+  "example_ja": "酒を飲みすぎて足もとがふらついた。",
+  "example_zh": "喝醉了之后，脚下不稳。",
+  "example_en": "I drank too much and was unsteady on my feet.",
+  "no": "6600",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #266115 (CK) & #148444 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2009600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06600",
+  "section": "は行",
+  "section_index": 1181,
+  "section_total": 1827,
+  "global_index": 1181,
+  "global_total": 1827,
+  "global_counter": "ふ · 1181 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さけをのみすぎてあしもとがふらついた。",
+  "display_word": "ふらつく",
+  "voice_word": "ふらつく。",
+  "voice_example": "酒を飲みすぎて足もとがふらついた。"
+ },
+ {
+  "excel_row": 6602,
+  "word": "ぶらつく",
+  "reading": "ぶらつく",
+  "pos": "自五",
+  "meaning_zh": "摇晃、晃荡；信步而行、溜达",
+  "meaning_en": "to stroll about; to saunter; to wander; to ramble; to hang around; to linger; to dangle; to swing",
+  "example_ja": "高校生の中には本屋をぶらついて漫画を読むものも多い。",
+  "example_zh": "很多高中生会在书店里闲逛看书。",
+  "example_en": "Many high school students hang around at book stores reading comics.",
+  "no": "6601",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241270 (CK) & #173201 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1011220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06601",
+  "section": "は行",
+  "section_index": 1182,
+  "section_total": 1827,
+  "global_index": 1182,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1182 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こうこうせいのなかにはほんやをぶらついてまんがをよむものもおおい。",
+  "display_word": "ぶらつく",
+  "voice_word": "ぶらつく。",
+  "voice_example": "高校生の中には本屋をぶらついて漫画を読むものも多い。"
+ },
+ {
+  "excel_row": 6603,
+  "word": "ふらふら",
+  "reading": "ふらふら",
+  "pos": "副，形動，サ変",
+  "meaning_zh": "摇晃、晃荡；糊里糊涂；犹豫不定；累得东倒西歪的样子",
+  "meaning_en": "unsteadily (e.g. on one's feet); shakily; staggering; tottering; reeling; dizzily; giddily; wavering (in one's mind); unsteadily; indecisively; aimlessly; unconsciously; whimsically",
+  "example_ja": "酒に酔ってふらふらしている。",
+  "example_zh": "喝醉了摇摇晃晃的。",
+  "example_en": "I am swaying because I am drunk.",
+  "no": "6602",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1011060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2708"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6603,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06602",
+  "section": "は行",
+  "section_index": 1183,
+  "section_total": 1827,
+  "global_index": 1183,
+  "global_total": 1827,
+  "global_counter": "ふ · 1183 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2708"
+  ],
+  "pdf_numbers": [
+   2708
+  ],
+  "pdf_pages": [
+   258
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2708"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さけによってふらふらしている。",
+  "display_word": "ふらふら",
+  "voice_word": "ふらふら。",
+  "voice_example": "酒に酔ってふらふらしている。"
+ },
+ {
+  "excel_row": 6604,
+  "word": "ぶらぶら",
+  "reading": "ぶらぶら",
+  "pos": "副，サ変",
+  "meaning_zh": "晃荡、摇晃；溜达；赋闲、闲呆着",
+  "meaning_en": "dangling; swaying; swinging; (walking) leisurely; aimlessly; strolling; wandering; rambling; idly; lazily; leisurely",
+  "example_ja": "ブラブラして待っているような余裕はないんだ。",
+  "example_zh": "没有闲逛等待的余裕。",
+  "example_en": "I can't afford to wait around.",
+  "no": "6603",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1950673 (CK) & #2141990 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1011230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06603",
+  "section": "は行",
+  "section_index": 1184,
+  "section_total": 1827,
+  "global_index": 1184,
+  "global_total": 1827,
+  "global_counter": "ぶ · 1184 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぶらぶらしてまっているようなよゆうはないんだ。",
+  "display_word": "ぶらぶら",
+  "voice_word": "ぶらぶら。",
+  "voice_example": "ブラブラして待っているような余裕はないんだ。"
+ },
+ {
+  "excel_row": 6605,
+  "word": "ふらり（と）",
+  "reading": "ふらりと",
+  "pos": "副",
+  "meaning_zh": "突然；信步而行",
+  "meaning_en": "aimlessly; unexpectedly (showing up); slowly swaying; staggering; moving feebly",
+  "example_ja": "彼はふらりと商店街を歩いた。",
+  "example_zh": "他信步而行于商业街。",
+  "example_en": "He walked aimlessly through the shopping street.",
+  "no": "6604",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1011070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word/reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06604",
+  "section": "は行",
+  "section_index": 1185,
+  "section_total": 1827,
+  "global_index": 1185,
+  "global_total": 1827,
+  "global_counter": "ふ · 1185 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはふらりとしょうてんがいをあるいた。",
+  "display_word": "ふらり（と）",
+  "voice_word": "ふらりと。",
+  "voice_example": "彼はふらりと商店街を歩いた。"
+ },
+ {
+  "excel_row": 6606,
+  "word": "振り",
+  "reading": "ふり",
+  "pos": "名，接尾",
+  "meaning_zh": "样子、打扮；假装；陌生、不速（之客）；（舞蹈的）动作、姿势；抡（棒球的球棒、高尔夫球的球拍）的动作；（接尾）把、口",
+  "meaning_en": "swing; shake; sweep; wave; wag; appearance; behaviour; behavior; pretence; pretense; (false) show; pretending",
+  "example_ja": "犬は尻尾を振りながら、飼い主について行った。",
+  "example_zh": "狗摇着尾巴跟着主人走了。",
+  "example_en": "The dog followed its master, wagging its tail.",
+  "no": "6605",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #682879 (Chelsea) & #12412599 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06605",
+  "section": "は行",
+  "section_index": 1186,
+  "section_total": 1827,
+  "global_index": 1186,
+  "global_total": 1827,
+  "global_counter": "ふ · 1186 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いぬはしっぽをふりながら、かいぬしについていった。",
+  "display_word": "振り",
+  "voice_word": "ふり。",
+  "voice_example": "犬は尻尾を振りながら、飼い主について行った。"
+ },
+ {
+  "excel_row": 6607,
+  "word": "不利",
+  "reading": "ふり",
+  "pos": "名，形動",
+  "meaning_zh": "不利",
+  "meaning_en": "disadvantage; handicap; unfavorable position",
+  "example_ja": "学校の成績が悪いと仕事を探す時に不利だ。",
+  "example_zh": "学校成绩不好，找工作时会处于不利地位。",
+  "example_en": "A poor school record will count against you when you look for a job.",
+  "no": "6606",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21562 (CM) & #184434 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1495220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06606",
+  "section": "は行",
+  "section_index": 1187,
+  "section_total": 1827,
+  "global_index": 1187,
+  "global_total": 1827,
+  "global_counter": "ふ · 1187 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "がっこうのせいせきがわるいとしごとをさがすときにふりだ。",
+  "display_word": "不利",
+  "voice_word": "ふり。",
+  "voice_example": "学校の成績が悪いと仕事を探す時に不利だ。"
+ },
+ {
+  "excel_row": 6608,
+  "word": "振り当てる",
+  "reading": "ふりあてる",
+  "pos": "他下一",
+  "meaning_zh": "分配、分派",
+  "meaning_en": "to assign; to allot",
+  "example_ja": "先生は課題をクラスに振り当てた。",
+  "example_zh": "老师将作业分配给全班。",
+  "example_en": "The teacher assigned the assignment to the class.",
+  "no": "6607",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1851710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06607",
+  "section": "は行",
+  "section_index": 1188,
+  "section_total": 1827,
+  "global_index": 1188,
+  "global_total": 1827,
+  "global_counter": "ふ · 1188 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せんせいはかだいをくらすにふりあてた。",
+  "display_word": "振り当てる",
+  "voice_word": "ふりあてる。",
+  "voice_example": "先生は課題をクラスに振り当てた。"
+ },
+ {
+  "excel_row": 6609,
+  "word": "振り替え",
+  "reading": "ふりかえ",
+  "pos": "名",
+  "meaning_zh": "调换；邮政转帐（的略称）；转帐",
+  "meaning_en": "transfer; switching over; change; money transfer (usu. between accounts held by the same person)",
+  "example_ja": "振り替え休日",
+  "example_zh": "调休",
+  "example_en": "Compensatory leave",
+  "no": "6608",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2712"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6609,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06608",
+  "section": "は行",
+  "section_index": 1189,
+  "section_total": 1827,
+  "global_index": 1189,
+  "global_total": 1827,
+  "global_counter": "ふ · 1189 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2712"
+  ],
+  "pdf_numbers": [
+   2712
+  ],
+  "pdf_pages": [
+   258
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2712"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふりかえきゅうじつ",
+  "display_word": "振り替え",
+  "voice_word": "ふりかえ。",
+  "voice_example": "振り替え休日"
+ },
+ {
+  "excel_row": 6610,
+  "word": "振り替える",
+  "reading": "ふりかえる",
+  "pos": "他下一",
+  "meaning_zh": "调换；转帐",
+  "meaning_en": "to switch; to change; to move over; to transfer (money to a different account)",
+  "example_ja": "貯金の一部を別の口座に振り替えた。",
+  "example_zh": "把一部分存款转到了另一个账户。",
+  "example_en": "I transferred part of my savings to another account.",
+  "no": "6609",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06609",
+  "section": "は行",
+  "section_index": 1190,
+  "section_total": 1827,
+  "global_index": 1190,
+  "global_total": 1827,
+  "global_counter": "ふ · 1190 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ちょきんのいちぶをべつのこうざにふりかえた。",
+  "display_word": "振り替える",
+  "voice_word": "ふりかえる。",
+  "voice_example": "貯金の一部を別の口座に振り替えた。"
+ },
+ {
+  "excel_row": 6611,
+  "word": "振り返る",
+  "reading": "ふりかえる",
+  "pos": "他五",
+  "meaning_zh": "回头看、向后看；回顾",
+  "meaning_en": "to turn one's head; to look over one's shoulder; to turn around; to look back; to think back (on); to reminisce; to look back (on); to reflect (on)",
+  "example_ja": "歩きながら振り返る。",
+  "example_zh": "边走边回头看。",
+  "example_en": "Look back while walking.",
+  "no": "6610",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2713"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6611,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-06610",
+  "section": "は行",
+  "section_index": 1191,
+  "section_total": 1827,
+  "global_index": 1191,
+  "global_total": 1827,
+  "global_counter": "ふ · 1191 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2713"
+  ],
+  "pdf_numbers": [
+   2713
+  ],
+  "pdf_pages": [
+   258
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2713"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あるきながらふりかえる。",
+  "display_word": "振り返る",
+  "voice_word": "ふりかえる。",
+  "voice_example": "歩きながら振り返る。"
+ },
+ {
+  "excel_row": 6612,
+  "word": "振り仮名",
+  "reading": "ふりがな",
+  "pos": "名",
+  "meaning_zh": "注在汉字旁边表示该字读法的日文假名",
+  "meaning_en": "furigana; kana printed above or next to kanji to indicate pronunciation",
+  "example_ja": "漢字の読みは振り仮名で示す。",
+  "example_zh": "汉字的读音用注音假名表示。",
+  "example_en": "The reading of kanji is shown with furigana.",
+  "no": "6611",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06611",
+  "section": "は行",
+  "section_index": 1192,
+  "section_total": 1827,
+  "global_index": 1192,
+  "global_total": 1827,
+  "global_counter": "ふ · 1192 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かんじのよみはふりがなでしめす。",
+  "display_word": "振り仮名",
+  "voice_word": "ふりがな。",
+  "voice_example": "漢字の読みは振り仮名で示す。"
+ },
+ {
+  "excel_row": 6613,
+  "word": "振り切る",
+  "reading": "ふりきる",
+  "pos": "他五",
+  "meaning_zh": "甩开、挣脱；（使劲）挥、抡；断然拒绝",
+  "meaning_en": "to shake off; to shake free from; to swing completely (bat, club, etc.); to take a full swing; to break off from (pursuer); to pull away",
+  "example_ja": "彼は敵を振り切り、安全な場所へ逃げた。",
+  "example_zh": "他甩开了敌人，逃到了安全的地方。",
+  "example_en": "He shook off the enemy and escaped to a safe place.",
+  "no": "6612",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06612",
+  "section": "は行",
+  "section_index": 1193,
+  "section_total": 1827,
+  "global_index": 1193,
+  "global_total": 1827,
+  "global_counter": "ふ · 1193 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはてきをふりきり、あんぜんなばしょへにげた。",
+  "display_word": "振り切る",
+  "voice_word": "ふりきる。",
+  "voice_example": "彼は敵を振り切り、安全な場所へ逃げた。"
+ },
+ {
+  "excel_row": 6614,
+  "word": "振り込む",
+  "reading": "ふりこむ",
+  "pos": "他五",
+  "meaning_zh": "存款、转帐",
+  "meaning_en": "to make a payment via bank deposit transfer; to discard another player's winning tile",
+  "example_ja": "お金を相手の口座に振り込む。",
+  "example_zh": "将钱转入对方账户。",
+  "example_en": "Transfer money to the other party's account.",
+  "no": "6613",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2715"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 6614,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-06613",
+  "section": "は行",
+  "section_index": 1194,
+  "section_total": 1827,
+  "global_index": 1194,
+  "global_total": 1827,
+  "global_counter": "ふ · 1194 / 1827",
+  "pdf_entry_ids": [
+   "N1PDF-2715"
+  ],
+  "pdf_numbers": [
+   2715
+  ],
+  "pdf_pages": [
+   258
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2715"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おかねをあいてのこうざにふりこむ。",
+  "display_word": "振り込む",
+  "voice_word": "ふりこむ。",
+  "voice_example": "お金を相手の口座に振り込む。"
+ },
+ {
+  "excel_row": 6615,
+  "word": "降りしきる",
+  "reading": "ふりしきる",
+  "pos": "自五",
+  "meaning_zh": "（雨、雪）一个劲地下",
+  "meaning_en": "to fall continuously (of rain, snow, etc.); to fall hard; to fall heavily; to pour down",
+  "example_ja": "雨は降りしきり、道が水たまりになった。",
+  "example_zh": "雨一个劲地下，路上积满了水。",
+  "example_en": "Rain poured down continuously, filling the roads with puddles.",
+  "no": "6614",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1282750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06614",
+  "section": "は行",
+  "section_index": 1195,
+  "section_total": 1827,
+  "global_index": 1195,
+  "global_total": 1827,
+  "global_counter": "ふ · 1195 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あめはふりしきり、みちがみずたまりになった。",
+  "display_word": "降りしきる",
+  "voice_word": "ふりしきる。",
+  "voice_example": "雨は降りしきり、道が水たまりになった。"
+ },
+ {
+  "excel_row": 6616,
+  "word": "振袖",
+  "reading": "ふりそで",
+  "pos": "名",
+  "meaning_zh": "（年轻姑娘的）长袖和服",
+  "meaning_en": "long-sleeved kimono",
+  "example_ja": "彼女は美しい振袖を着て結婚式に出席した。",
+  "example_zh": "她穿着漂亮的长袖和服出席了婚礼。",
+  "example_en": "She wore a beautiful long-sleeved kimono to the wedding.",
+  "no": "6615",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1602980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06615",
+  "section": "は行",
+  "section_index": 1196,
+  "section_total": 1827,
+  "global_index": 1196,
+  "global_total": 1827,
+  "global_counter": "ふ · 1196 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはうつくしいふりそでをきてけっこんしきにしゅっせきした。",
+  "display_word": "振袖",
+  "voice_word": "ふりそで。",
+  "voice_example": "彼女は美しい振袖を着て結婚式に出席した。"
+ },
+ {
+  "excel_row": 6617,
+  "word": "振りまく",
+  "reading": "ふりまく",
+  "pos": "他五",
+  "meaning_zh": "撒、散布",
+  "meaning_en": "to scatter; to sprinkle; to spray; to strew; to lavish (money, charm, etc.)",
+  "example_ja": "彼は花を振りまき、庭を彩った。",
+  "example_zh": "他撒下花朵，为庭院增添了色彩。",
+  "example_en": "He scattered flowers and added color to the garden.",
+  "no": "6616",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06616",
+  "section": "は行",
+  "section_index": 1197,
+  "section_total": 1827,
+  "global_index": 1197,
+  "global_total": 1827,
+  "global_counter": "ふ · 1197 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれははなをふりまき、にわをいろどった。",
+  "display_word": "振りまく",
+  "voice_word": "ふりまく。",
+  "voice_example": "彼は花を振りまき、庭を彩った。"
+ },
+ {
+  "excel_row": 6618,
+  "word": "振り向く",
+  "reading": "ふりむく",
+  "pos": "自五",
+  "meaning_zh": "回头看；理睬、关心",
+  "meaning_en": "to turn one's face; to turn around; to look over one's shoulder",
+  "example_ja": "彼女は彼の声を聞いて振り向いた。",
+  "example_zh": "她听到他的声音后转过身来。",
+  "example_en": "She turned around when she heard his voice.",
+  "no": "6617",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #316423 (CK) & #87285 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06617",
+  "section": "は行",
+  "section_index": 1198,
+  "section_total": 1827,
+  "global_index": 1198,
+  "global_total": 1827,
+  "global_counter": "ふ · 1198 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはかれのこえをきいてふりむいた。",
+  "display_word": "振り向く",
+  "voice_word": "ふりむく。",
+  "voice_example": "彼女は彼の声を聞いて振り向いた。"
+ },
+ {
+  "excel_row": 6619,
+  "word": "振り向ける",
+  "reading": "ふりむける",
+  "pos": "他下一",
+  "meaning_zh": "转向后边；用在……上",
+  "meaning_en": "to turn (around); to appropriate; to set aside; to allocate; to assign (for another purpose or use)",
+  "example_ja": "利益の一部を設備投資に振り向けた。",
+  "example_zh": "把部分利润用于设备投资。",
+  "example_en": "We allocated part of the profits to investment in equipment.",
+  "no": "6618",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-06618",
+  "section": "は行",
+  "section_index": 1199,
+  "section_total": 1827,
+  "global_index": 1199,
+  "global_total": 1827,
+  "global_counter": "ふ · 1199 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りえきのいちぶをせつびとうしにふりむけた。",
+  "display_word": "振り向ける",
+  "voice_word": "ふりむける。",
+  "voice_example": "利益の一部を設備投資に振り向けた。"
+ },
+ {
+  "excel_row": 6620,
+  "word": "不慮",
+  "reading": "ふりょ",
+  "pos": "名",
+  "meaning_zh": "以外",
+  "meaning_en": "unforeseen; unexpected; sudden; accidental",
+  "example_ja": "彼は不慮の死を遂げた。",
+  "example_zh": "他死于意外。",
+  "example_en": "He died an unnatural death.",
+  "no": "6619",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #303253 (CK) & #100445 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1495280",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-06619",
+  "section": "は行",
+  "section_index": 1200,
+  "section_total": 1827,
+  "global_index": 1200,
+  "global_total": 1827,
+  "global_counter": "ふ · 1200 / 1827",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはふりょのしをとげた。",
+  "display_word": "不慮",
+  "voice_word": "ふりょ。",
+  "voice_example": "彼は不慮の死を遂げた。"
+ }
+]

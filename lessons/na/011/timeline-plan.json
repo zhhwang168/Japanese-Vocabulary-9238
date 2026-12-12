@@ -1,0 +1,305 @@
+{
+ "duration": 186.03333333333336,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "日中",
+   "start": 0,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4601666666666666,
+   "example_start": 2.7203333333333335,
+   "example_duration": 2.786625
+  },
+  {
+   "id": "word02",
+   "word": "日程",
+   "start": 6.166666666666667,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.4834166666666666,
+   "example_start": 2.7668333333333335,
+   "example_duration": 3.550708333333333
+  },
+  {
+   "id": "word03",
+   "word": "担う，荷う",
+   "start": 13.166666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1042916666666667,
+   "example_start": 2.008583333333333,
+   "example_duration": 1.2693333333333334
+  },
+  {
+   "id": "word04",
+   "word": "二の句",
+   "start": 18.666666666666668,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4373333333333334,
+   "example_start": 2.6746666666666665,
+   "example_duration": 2.876916666666667
+  },
+  {
+   "id": "word05",
+   "word": "鈍い",
+   "start": 24.900000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.262,
+   "example_start": 2.324,
+   "example_duration": 1.8310416666666667
+  },
+  {
+   "id": "word06",
+   "word": "荷札",
+   "start": 30.400000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2084583333333334,
+   "example_start": 2.2169166666666666,
+   "example_duration": 2.5509583333333334
+  },
+  {
+   "id": "word07",
+   "word": "鈍る",
+   "start": 35.900000000000006,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2375,
+   "example_start": 2.275,
+   "example_duration": 1.7284166666666667
+  },
+  {
+   "id": "word08",
+   "word": "日本",
+   "start": 41.400000000000006,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.471125,
+   "example_start": 2.74225,
+   "example_duration": 4.089875
+  },
+  {
+   "id": "word09",
+   "word": "二枚目",
+   "start": 48.900000000000006,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2576666666666667,
+   "example_start": 2.3153333333333332,
+   "example_duration": 2.898125
+  },
+  {
+   "id": "word10",
+   "word": "荷物",
+   "start": 54.76666666666667,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4584583333333334,
+   "example_start": 2.7169166666666666,
+   "example_duration": 3.3894583333333332
+  },
+  {
+   "id": "word11",
+   "word": "ニュアンス",
+   "start": 61.53333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4815833333333333,
+   "example_start": 2.7631666666666668,
+   "example_duration": 1.9967083333333333
+  },
+  {
+   "id": "word12",
+   "word": "にやにや",
+   "start": 67.03333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.454375,
+   "example_start": 2.70875,
+   "example_duration": 2.9117083333333333
+  },
+  {
+   "id": "word13",
+   "word": "入院",
+   "start": 73.33333333333333,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3125,
+   "example_start": 2.4250000000000003,
+   "example_duration": 3.0908333333333333
+  },
+  {
+   "id": "word14",
+   "word": "乳液",
+   "start": 79.5,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.4210833333333333,
+   "example_start": 2.6421666666666668,
+   "example_duration": 2.8858333333333333
+  },
+  {
+   "id": "word15",
+   "word": "入荷",
+   "start": 85.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2357916666666666,
+   "example_start": 2.2715833333333335,
+   "example_duration": 1.6954583333333333
+  },
+  {
+   "id": "word16",
+   "word": "入学",
+   "start": 91.2,
+   "duration": 8.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4125,
+   "example_start": 2.6250000000000004,
+   "example_duration": 5.185666666666667
+  },
+  {
+   "id": "word17",
+   "word": "入国",
+   "start": 99.66666666666667,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.446875,
+   "example_start": 2.69375,
+   "example_duration": 3.499458333333333
+  },
+  {
+   "id": "word18",
+   "word": "入札",
+   "start": 106.53333333333333,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.4023333333333334,
+   "example_start": 2.604666666666667,
+   "example_duration": 2.7145
+  },
+  {
+   "id": "word19",
+   "word": "入試",
+   "start": 112.53333333333333,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2213333333333334,
+   "example_start": 2.2426666666666666,
+   "example_duration": 4.32875
+  },
+  {
+   "id": "word20",
+   "word": "入社",
+   "start": 119.76666666666667,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.197875,
+   "example_start": 2.19575,
+   "example_duration": 3.259333333333333
+  },
+  {
+   "id": "word21",
+   "word": "入手",
+   "start": 125.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2582916666666666,
+   "example_start": 2.3165833333333334,
+   "example_duration": 2.208125
+  },
+  {
+   "id": "word22",
+   "word": "入賞",
+   "start": 131.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3305416666666667,
+   "example_start": 2.4610833333333333,
+   "example_duration": 1.277
+  },
+  {
+   "id": "word23",
+   "word": "入場",
+   "start": 136.9,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.369125,
+   "example_start": 2.53825,
+   "example_duration": 4.185708333333333
+  },
+  {
+   "id": "word24",
+   "word": "乳製品",
+   "start": 144.3,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.6311666666666667,
+   "example_start": 3.0623333333333336,
+   "example_duration": 2.4166666666666665
+  },
+  {
+   "id": "word25",
+   "word": "入籍",
+   "start": 150.43333333333334,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3665,
+   "example_start": 2.533,
+   "example_duration": 3.752
+  },
+  {
+   "id": "word26",
+   "word": "入選",
+   "start": 157.4,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3273333333333333,
+   "example_start": 2.4546666666666668,
+   "example_duration": 3.1984166666666667
+  },
+  {
+   "id": "word27",
+   "word": "入門",
+   "start": 163.73333333333335,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.3130416666666667,
+   "example_start": 2.426083333333333,
+   "example_duration": 2.717125
+  },
+  {
+   "id": "word28",
+   "word": "入浴",
+   "start": 169.53333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4635,
+   "example_start": 2.727,
+   "example_duration": 1.54875
+  },
+  {
+   "id": "word29",
+   "word": "入力",
+   "start": 175.03333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.430375,
+   "example_start": 2.66075,
+   "example_duration": 1.2720833333333332
+  },
+  {
+   "id": "word30",
+   "word": "尿",
+   "start": 180.53333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0675416666666666,
+   "example_start": 1.9350833333333335,
+   "example_duration": 1.9459166666666667
+  }
+ ]
+}

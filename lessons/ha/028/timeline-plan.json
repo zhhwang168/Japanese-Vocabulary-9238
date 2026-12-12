@@ -1,0 +1,305 @@
+{
+ "duration": 182.90000000000003,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "干割れる",
+   "start": 0,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2904583333333333,
+   "example_start": 2.380916666666667,
+   "example_duration": 2.808708333333333
+  },
+  {
+   "id": "word02",
+   "word": "品",
+   "start": 5.866666666666666,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.131875,
+   "example_start": 2.06375,
+   "example_duration": 3.7820833333333335
+  },
+  {
+   "id": "word03",
+   "word": "便",
+   "start": 12.366666666666667,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0745,
+   "example_start": 1.9489999999999998,
+   "example_duration": 4.632708333333333
+  },
+  {
+   "id": "word04",
+   "word": "品位",
+   "start": 19.6,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3633333333333333,
+   "example_start": 2.526666666666667,
+   "example_duration": 2.73725
+  },
+  {
+   "id": "word05",
+   "word": "品格",
+   "start": 25.533333333333335,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3651666666666666,
+   "example_start": 2.5303333333333335,
+   "example_duration": 2.7095833333333332
+  },
+  {
+   "id": "word06",
+   "word": "敏活",
+   "start": 31.433333333333337,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.3328333333333333,
+   "example_start": 2.465666666666667,
+   "example_duration": 3.068375
+  },
+  {
+   "id": "word07",
+   "word": "敏感",
+   "start": 37.63333333333334,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2421666666666666,
+   "example_start": 2.2843333333333335,
+   "example_duration": 3.1065416666666668
+  },
+  {
+   "id": "word08",
+   "word": "貧窮",
+   "start": 43.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4135,
+   "example_start": 2.6270000000000002,
+   "example_duration": 2.1299166666666665
+  },
+  {
+   "id": "word09",
+   "word": "貧血",
+   "start": 49.2,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.426125,
+   "example_start": 2.65225,
+   "example_duration": 1.5154583333333334
+  },
+  {
+   "id": "word10",
+   "word": "品行",
+   "start": 54.7,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4137916666666666,
+   "example_start": 2.6275833333333334,
+   "example_duration": 2.4269583333333333
+  },
+  {
+   "id": "word11",
+   "word": "貧困",
+   "start": 60.43333333333334,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.29775,
+   "example_start": 2.3955,
+   "example_duration": 4.433416666666667
+  },
+  {
+   "id": "word12",
+   "word": "品詞",
+   "start": 67.93333333333334,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.2923333333333333,
+   "example_start": 2.3846666666666665,
+   "example_duration": 2.6525833333333333
+  },
+  {
+   "id": "word13",
+   "word": "瀕死",
+   "start": 73.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2923333333333333,
+   "example_start": 2.3846666666666665,
+   "example_duration": 2.344333333333333
+  },
+  {
+   "id": "word14",
+   "word": "品質",
+   "start": 79.13333333333334,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1469583333333333,
+   "example_start": 2.093916666666667,
+   "example_duration": 4.563291666666666
+  },
+  {
+   "id": "word15",
+   "word": "貧弱",
+   "start": 86.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3906666666666667,
+   "example_start": 2.5813333333333337,
+   "example_duration": 2.150333333333333
+  },
+  {
+   "id": "word16",
+   "word": "品種",
+   "start": 91.96666666666667,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2866666666666666,
+   "example_start": 2.3733333333333335,
+   "example_duration": 2.5057916666666666
+  },
+  {
+   "id": "word17",
+   "word": "顰蹙",
+   "start": 97.5,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.3719999999999999,
+   "example_start": 2.544,
+   "example_duration": 3.5919166666666666
+  },
+  {
+   "id": "word18",
+   "word": "頻出",
+   "start": 104.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3532916666666666,
+   "example_start": 2.5065833333333334,
+   "example_duration": 1.6718333333333333
+  },
+  {
+   "id": "word19",
+   "word": "敏捷",
+   "start": 109.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.298625,
+   "example_start": 2.39725,
+   "example_duration": 1.7650833333333333
+  },
+  {
+   "id": "word20",
+   "word": "便乗",
+   "start": 115.3,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4672083333333332,
+   "example_start": 2.7344166666666667,
+   "example_duration": 3.229416666666667
+  },
+  {
+   "id": "word21",
+   "word": "瀕する",
+   "start": 121.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.290125,
+   "example_start": 2.38025,
+   "example_duration": 1.0545
+  },
+  {
+   "id": "word22",
+   "word": "便箋",
+   "start": 127.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.2825
+  },
+  {
+   "id": "word23",
+   "word": "びんた",
+   "start": 132.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.183625,
+   "example_start": 2.16725,
+   "example_duration": 1.6365416666666666
+  },
+  {
+   "id": "word24",
+   "word": "頻度",
+   "start": 138.43333333333334,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.213,
+   "example_start": 2.226,
+   "example_duration": 2.870625
+  },
+  {
+   "id": "word25",
+   "word": "頻発",
+   "start": 144.20000000000002,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4069166666666666,
+   "example_start": 2.6138333333333335,
+   "example_duration": 2.98275
+  },
+  {
+   "id": "word26",
+   "word": "頻繁",
+   "start": 150.4666666666667,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3155416666666666,
+   "example_start": 2.4310833333333335,
+   "example_duration": 3.4545
+  },
+  {
+   "id": "word27",
+   "word": "貧富",
+   "start": 157.03333333333336,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4264999999999999,
+   "example_start": 2.653,
+   "example_duration": 3.4501666666666666
+  },
+  {
+   "id": "word28",
+   "word": "貧乏",
+   "start": 163.80000000000004,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3414583333333334,
+   "example_start": 2.4829166666666667,
+   "example_duration": 3.894041666666667
+  },
+  {
+   "id": "word29",
+   "word": "品目",
+   "start": 170.83333333333337,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3854166666666667,
+   "example_start": 2.5708333333333333,
+   "example_duration": 3.139
+  },
+  {
+   "id": "word30",
+   "word": "ひんやり",
+   "start": 177.20000000000005,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.3036666666666668,
+   "example_start": 2.4073333333333333,
+   "example_duration": 2.6365833333333333
+  }
+ ]
+}

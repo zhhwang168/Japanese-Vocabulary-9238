@@ -1,0 +1,305 @@
+{
+ "duration": 184.6,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "生える",
+   "start": 0,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.199625,
+   "example_start": 2.19925,
+   "example_duration": 3.336875
+  },
+  {
+   "id": "word02",
+   "word": "羽織",
+   "start": 6.2,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0930416666666667,
+   "example_start": 1.9860833333333332,
+   "example_duration": 2.884625
+  },
+  {
+   "id": "word03",
+   "word": "羽織る",
+   "start": 11.733333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1785416666666666,
+   "example_start": 2.1570833333333335,
+   "example_duration": 2.6462916666666665
+  },
+  {
+   "id": "word04",
+   "word": "墓",
+   "start": 17.233333333333334,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2234583333333333,
+   "example_start": 2.246916666666667,
+   "example_duration": 3.431583333333333
+  },
+  {
+   "id": "word05",
+   "word": "馬鹿",
+   "start": 23.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0225,
+   "example_start": 1.8449999999999998,
+   "example_duration": 2.8918333333333335
+  },
+  {
+   "id": "word06",
+   "word": "破壊",
+   "start": 29.066666666666666,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.3362916666666667,
+   "example_start": 2.4725833333333336,
+   "example_duration": 4.151666666666666
+  },
+  {
+   "id": "word07",
+   "word": "葉書",
+   "start": 36.36666666666667,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3472083333333333,
+   "example_start": 2.4944166666666665,
+   "example_duration": 2.80925
+  },
+  {
+   "id": "word08",
+   "word": "破格",
+   "start": 42.333333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1607916666666667,
+   "example_start": 2.121583333333333,
+   "example_duration": 2.580416666666667
+  },
+  {
+   "id": "word09",
+   "word": "剥がす",
+   "start": 47.833333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.239125,
+   "example_start": 2.27825,
+   "example_duration": 2.2848333333333333
+  },
+  {
+   "id": "word10",
+   "word": "博士",
+   "start": 53.333333333333336,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.247625,
+   "example_start": 2.2952500000000002,
+   "example_duration": 3.716625
+  },
+  {
+   "id": "word11",
+   "word": "捗る",
+   "start": 60.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2434166666666666,
+   "example_start": 2.2868333333333335,
+   "example_duration": 1.1829166666666666
+  },
+  {
+   "id": "word12",
+   "word": "果敢ない",
+   "start": 65.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1939166666666667,
+   "example_start": 2.1878333333333333,
+   "example_duration": 1.3119166666666666
+  },
+  {
+   "id": "word13",
+   "word": "鋼",
+   "start": 71.0,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.267,
+   "example_start": 2.334,
+   "example_duration": 3.2716666666666665
+  },
+  {
+   "id": "word14",
+   "word": "捗捗しい",
+   "start": 77.26666666666667,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5730833333333334,
+   "example_start": 2.946166666666667,
+   "example_duration": 2.660833333333333
+  },
+  {
+   "id": "word15",
+   "word": "馬鹿馬鹿しい",
+   "start": 83.53333333333333,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.9644166666666667,
+   "example_start": 3.7288333333333337,
+   "example_duration": 2.898083333333333
+  },
+  {
+   "id": "word16",
+   "word": "袴",
+   "start": 90.83333333333333,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.2386666666666666,
+   "example_start": 2.2773333333333334,
+   "example_duration": 3.845458333333333
+  },
+  {
+   "id": "word17",
+   "word": "歯がゆい",
+   "start": 97.63333333333333,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3979166666666667,
+   "example_start": 2.5958333333333337,
+   "example_duration": 2.473333333333333
+  },
+  {
+   "id": "word18",
+   "word": "計らう",
+   "start": 103.36666666666666,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.24125,
+   "example_start": 2.2825,
+   "example_duration": 4.567041666666666
+  },
+  {
+   "id": "word19",
+   "word": "秤",
+   "start": 110.86666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2405,
+   "example_start": 2.281,
+   "example_duration": 2.16575
+  },
+  {
+   "id": "word20",
+   "word": "計り知れない",
+   "start": 116.36666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.59,
+   "example_start": 2.98,
+   "example_duration": 2.563458333333333
+  },
+  {
+   "id": "word21",
+   "word": "謀",
+   "start": 122.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4677499999999999,
+   "example_start": 2.7355,
+   "example_duration": 1.7717916666666667
+  },
+  {
+   "id": "word22",
+   "word": "計る",
+   "start": 128.06666666666666,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.24425,
+   "example_start": 2.2885,
+   "example_duration": 3.31175
+  },
+  {
+   "id": "word23",
+   "word": "図る",
+   "start": 134.33333333333334,
+   "duration": 8.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.24425,
+   "example_start": 2.2885,
+   "example_duration": 5.490666666666667
+  },
+  {
+   "id": "word24",
+   "word": "測る",
+   "start": 142.76666666666668,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.24425,
+   "example_start": 2.2885,
+   "example_duration": 4.274
+  },
+  {
+   "id": "word25",
+   "word": "量る",
+   "start": 150.0,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.24425,
+   "example_start": 2.2885,
+   "example_duration": 2.958125
+  },
+  {
+   "id": "word26",
+   "word": "諮る",
+   "start": 155.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.24425,
+   "example_start": 2.2885,
+   "example_duration": 2.141125
+  },
+  {
+   "id": "word27",
+   "word": "謀る",
+   "start": 161.4,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.24425,
+   "example_start": 2.2885,
+   "example_duration": 2.7436666666666665
+  },
+  {
+   "id": "word28",
+   "word": "破棄",
+   "start": 167.1,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 1.4595833333333332
+  },
+  {
+   "id": "word29",
+   "word": "萩",
+   "start": 172.6,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.1040833333333335
+  },
+  {
+   "id": "word30",
+   "word": "吐気",
+   "start": 178.4,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.1813333333333333
+  }
+ ]
+}

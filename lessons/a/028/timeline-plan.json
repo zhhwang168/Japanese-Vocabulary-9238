@@ -1,0 +1,305 @@
+{
+ "duration": 181.00000000000003,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "大方",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.294625,
+   "example_start": 2.38925,
+   "example_duration": 1.2379166666666668
+  },
+  {
+   "id": "word02",
+   "word": "大型",
+   "start": 5.5,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3796666666666666,
+   "example_start": 2.5593333333333335,
+   "example_duration": 2.6765833333333333
+  },
+  {
+   "id": "word03",
+   "word": "大きい",
+   "start": 11.4,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.503375,
+   "example_start": 2.80675,
+   "example_duration": 3.08275
+  },
+  {
+   "id": "word04",
+   "word": "大きな",
+   "start": 17.96666666666667,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3784583333333333,
+   "example_start": 2.5569166666666665,
+   "example_duration": 3.6317083333333335
+  },
+  {
+   "id": "word05",
+   "word": "大げさ",
+   "start": 24.833333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4120833333333334,
+   "example_start": 2.624166666666667,
+   "example_duration": 1.2661666666666667
+  },
+  {
+   "id": "word06",
+   "word": "大ざっぱ",
+   "start": 30.333333333333336,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4613333333333334,
+   "example_start": 2.7226666666666666,
+   "example_duration": 3.083125
+  },
+  {
+   "id": "word07",
+   "word": "大勢",
+   "start": 36.800000000000004,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4565,
+   "example_start": 2.713,
+   "example_duration": 3.8505833333333332
+  },
+  {
+   "id": "word08",
+   "word": "大まか",
+   "start": 44.03333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.497125,
+   "example_start": 2.7942500000000003,
+   "example_duration": 1.4811666666666667
+  },
+  {
+   "id": "word09",
+   "word": "大晦日",
+   "start": 49.53333333333334,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.8655833333333334,
+   "example_start": 3.531166666666667,
+   "example_duration": 3.0577083333333333
+  },
+  {
+   "id": "word10",
+   "word": "概ね",
+   "start": 56.800000000000004,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3758333333333332,
+   "example_start": 2.5516666666666667,
+   "example_duration": 1.8240833333333333
+  },
+  {
+   "id": "word11",
+   "word": "大家",
+   "start": 62.300000000000004,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.221,
+   "example_start": 2.242,
+   "example_duration": 3.4669166666666666
+  },
+  {
+   "id": "word12",
+   "word": "公",
+   "start": 68.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3442083333333332,
+   "example_start": 2.4884166666666667,
+   "example_duration": 0.926125
+  },
+  {
+   "id": "word13",
+   "word": "丘",
+   "start": 74.16666666666667,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.1584166666666667,
+   "example_start": 2.1168333333333336,
+   "example_duration": 4.118291666666667
+  },
+  {
+   "id": "word14",
+   "word": "可笑しい",
+   "start": 81.06666666666668,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3407916666666666,
+   "example_start": 2.4815833333333335,
+   "example_duration": 2.388125
+  },
+  {
+   "id": "word15",
+   "word": "侵す",
+   "start": 86.60000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 1.90175
+  },
+  {
+   "id": "word16",
+   "word": "犯す",
+   "start": 92.10000000000001,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 3.631666666666667
+  },
+  {
+   "id": "word17",
+   "word": "冒す",
+   "start": 98.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 1.0077916666666666
+  },
+  {
+   "id": "word18",
+   "word": "拝む",
+   "start": 104.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.164375,
+   "example_start": 2.12875,
+   "example_duration": 2.053625
+  },
+  {
+   "id": "word19",
+   "word": "補う",
+   "start": 109.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.221125,
+   "example_start": 2.24225,
+   "example_duration": 2.1907083333333333
+  },
+  {
+   "id": "word20",
+   "word": "起きる",
+   "start": 115.4,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.158375,
+   "example_start": 2.11675,
+   "example_duration": 2.860708333333333
+  },
+  {
+   "id": "word21",
+   "word": "奥",
+   "start": 121.03333333333335,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.8654166666666665
+  },
+  {
+   "id": "word22",
+   "word": "億",
+   "start": 126.60000000000001,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.8173333333333335
+  },
+  {
+   "id": "word23",
+   "word": "置く",
+   "start": 133.10000000000002,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.249416666666667
+  },
+  {
+   "id": "word24",
+   "word": "憶測",
+   "start": 139.03333333333336,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.317,
+   "example_start": 2.434,
+   "example_duration": 3.4691666666666667
+  },
+  {
+   "id": "word25",
+   "word": "奥の手",
+   "start": 145.60000000000002,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3469166666666668,
+   "example_start": 2.4938333333333333,
+   "example_duration": 2.6622916666666665
+  },
+  {
+   "id": "word26",
+   "word": "臆病",
+   "start": 151.43333333333337,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3195,
+   "example_start": 2.439,
+   "example_duration": 0.9039166666666667
+  },
+  {
+   "id": "word27",
+   "word": "臆面",
+   "start": 156.93333333333337,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2425,
+   "example_start": 2.285,
+   "example_duration": 2.7901666666666665
+  },
+  {
+   "id": "word28",
+   "word": "奥行き",
+   "start": 162.66666666666669,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3791666666666667,
+   "example_start": 2.5583333333333336,
+   "example_duration": 2.6609583333333333
+  },
+  {
+   "id": "word29",
+   "word": "送る",
+   "start": 168.5666666666667,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.2172916666666667
+  },
+  {
+   "id": "word30",
+   "word": "贈る",
+   "start": 174.4666666666667,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.8505
+  }
+ ]
+}

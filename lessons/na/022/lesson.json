@@ -1,0 +1,103 @@
+[
+ {
+  "excel_row": 5419,
+  "word": "飲んだくれ",
+  "reading": "のんだくれ",
+  "pos": "名",
+  "meaning_zh": "酒鬼、醉鬼",
+  "meaning_en": "drunkard; heavy drinker; boozer",
+  "example_ja": "彼は毎晩飲んだくれとして知られる。",
+  "example_zh": "他每晚都被当作酒鬼。",
+  "example_en": "He is known as a drunkard every night.",
+  "no": "5418",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05418",
+  "section": "な行",
+  "section_index": 631,
+  "section_total": 632,
+  "global_index": 631,
+  "global_total": 632,
+  "global_counter": "の · 0631 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはまいばんのんだくれとしてしられる。",
+  "display_word": "飲んだくれ",
+  "voice_word": "のんだくれ。",
+  "voice_example": "彼は毎晩飲んだくれとして知られる。"
+ },
+ {
+  "excel_row": 5420,
+  "word": "のんびり",
+  "reading": "のんびり",
+  "pos": "副，サ変",
+  "meaning_zh": "悠然自得、逍遥自在",
+  "meaning_en": "at leisure; in a relaxed manner; in a carefree manner; quietly; peacefully; to relax; to take it easy; to chill",
+  "example_ja": "しばらく座ってのんびりしていってください。",
+  "example_zh": "请坐一会儿，放松一下。",
+  "example_en": "Sit down and take it easy for a while.",
+  "no": "5419",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #32992 (CK) & #216098 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1010050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05419",
+  "section": "な行",
+  "section_index": 632,
+  "section_total": 632,
+  "global_index": 632,
+  "global_total": 632,
+  "global_counter": "の · 0632 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しばらくすわってのんびりしていってください。",
+  "display_word": "のんびり",
+  "voice_word": "のんびり。",
+  "voice_example": "しばらく座ってのんびりしていってください。"
+ }
+]

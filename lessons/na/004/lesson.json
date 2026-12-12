@@ -1,0 +1,1842 @@
+[
+ {
+  "excel_row": 4879,
+  "word": "名残惜しい",
+  "reading": "なごりおしい",
+  "pos": "形",
+  "meaning_zh": "惜别、依依不舍",
+  "meaning_en": "reluctant (to part)",
+  "example_ja": "名残惜しげに振り返りながら去っていく",
+  "example_zh": "依依不舍地回头离去",
+  "example_en": "Reluctantly looking back and leaving",
+  "no": "91",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1531540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2299"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4879,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04878",
+  "section": "な行",
+  "section_index": 91,
+  "section_total": 632,
+  "global_index": 91,
+  "global_total": 632,
+  "global_counter": "な · 0091 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2299"
+  ],
+  "pdf_numbers": [
+   2299
+  ],
+  "pdf_pages": [
+   222
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2299"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なごりおしげにふりかえりながらさっていく",
+  "display_word": "名残惜しい",
+  "voice_word": "なごりおしい。",
+  "voice_example": "名残惜しげに振り返りながら去っていく"
+ },
+ {
+  "excel_row": 4880,
+  "word": "情け",
+  "reading": "なさけ",
+  "pos": "名",
+  "meaning_zh": "人情、情义；慈悲、同情；雅趣、情趣；爱情",
+  "meaning_en": "pity; sympathy; compassion; mercy; affection; love",
+  "example_ja": "情けは人のためならず",
+  "example_zh": "施恩于人，不是为了别人",
+  "example_en": "Compassion is not for people",
+  "no": "92",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1356220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2300"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4880,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04879",
+  "section": "な行",
+  "section_index": 92,
+  "section_total": 632,
+  "global_index": 92,
+  "global_total": 632,
+  "global_counter": "な · 0092 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2300"
+  ],
+  "pdf_numbers": [
+   2300
+  ],
+  "pdf_pages": [
+   222
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2300"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なさけはひとのためならず",
+  "display_word": "情け",
+  "voice_word": "なさけ。",
+  "voice_example": "情けは人のためならず"
+ },
+ {
+  "excel_row": 4881,
+  "word": "情けない",
+  "reading": "なさけない",
+  "pos": "形",
+  "meaning_zh": "可怜、可叹、悲惨；无情、冷酷",
+  "meaning_en": "miserable; pitiable; shameful; deplorable; pathetic",
+  "example_ja": "情けない仕打ちを受ける",
+  "example_zh": "遭受无情的对待",
+  "example_en": "receive merciless treatment",
+  "no": "93",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1599480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2301"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4881,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04880",
+  "section": "な行",
+  "section_index": 93,
+  "section_total": 632,
+  "global_index": 93,
+  "global_total": 632,
+  "global_counter": "な · 0093 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2301"
+  ],
+  "pdf_numbers": [
+   2301
+  ],
+  "pdf_pages": [
+   222
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2301"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なさけないしうちをうける",
+  "display_word": "情けない",
+  "voice_word": "なさけない。",
+  "voice_example": "情けない仕打ちを受ける"
+ },
+ {
+  "excel_row": 4882,
+  "word": "情け深い",
+  "reading": "なさけぶかい",
+  "pos": "形",
+  "meaning_zh": "仁慈，善良，富有同情心",
+  "meaning_en": "tender-hearted; compassionate; charitable; good-hearted",
+  "example_ja": "情け深い神様",
+  "example_zh": "仁慈善良的神明",
+  "example_en": "merciful god",
+  "no": "94",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1599490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2302"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4882,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "pos/word",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04881",
+  "section": "な行",
+  "section_index": 94,
+  "section_total": 632,
+  "global_index": 94,
+  "global_total": 632,
+  "global_counter": "な · 0094 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2302"
+  ],
+  "pdf_numbers": [
+   2302
+  ],
+  "pdf_pages": [
+   222
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2302"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なさけぶかいかみさま",
+  "display_word": "情け深い",
+  "voice_word": "なさけぶかい。",
+  "voice_example": "情け深い神様"
+ },
+ {
+  "excel_row": 4883,
+  "word": "名指し",
+  "reading": "なざし",
+  "pos": "名",
+  "meaning_zh": "指名",
+  "meaning_en": "calling by name; designation; nomination",
+  "example_ja": "彼は名指しで賞を受賞した。",
+  "example_zh": "他指名获奖了。",
+  "example_en": "He was named as the award recipient.",
+  "no": "95",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1642740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04882",
+  "section": "な行",
+  "section_index": 95,
+  "section_total": 632,
+  "global_index": 95,
+  "global_total": 632,
+  "global_counter": "な · 0095 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはなざしでしょうをじゅしょうした。",
+  "display_word": "名指し",
+  "voice_word": "なざし。",
+  "voice_example": "彼は名指しで賞を受賞した。"
+ },
+ {
+  "excel_row": 4884,
+  "word": "為さる",
+  "reading": "なさる",
+  "pos": "他五",
+  "meaning_zh": "（する）的尊敬语；接动词连用形做敬语用",
+  "meaning_en": "to do",
+  "example_ja": "社長はご苦労なさるでしょう。",
+  "example_zh": "社长会很辛苦吧。",
+  "example_en": "The president will have a hard time.",
+  "no": "96",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1157090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04883",
+  "section": "な行",
+  "section_index": 96,
+  "section_total": 632,
+  "global_index": 96,
+  "global_total": 632,
+  "global_counter": "な · 0096 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しゃちょうはごくろうなさるでしょう。",
+  "display_word": "為さる",
+  "voice_word": "なさる。",
+  "voice_example": "社長はご苦労なさるでしょう。"
+ },
+ {
+  "excel_row": 4885,
+  "word": "無し",
+  "reading": "なし",
+  "pos": "名",
+  "meaning_zh": "无、没有",
+  "meaning_en": "without; unacceptable; not alright; unsatisfactory; nonexistent; not being (there)",
+  "example_ja": "彼無しで生きていくなんて私には考えられない。",
+  "example_zh": "没有他，我无法想象自己还能活下去。",
+  "example_en": "I can't conceive of living without him.",
+  "no": "97",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #317730 (CK) & #85981 (Blanka_Meduzo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1529560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04884",
+  "section": "な行",
+  "section_index": 97,
+  "section_total": 632,
+  "global_index": 97,
+  "global_total": 632,
+  "global_counter": "な · 0097 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれなしでいきていくなんてわたくしにはかんがえられない。",
+  "display_word": "無し",
+  "voice_word": "なし。",
+  "voice_example": "彼無しで生きていくなんて私には考えられない。"
+ },
+ {
+  "excel_row": 4886,
+  "word": "梨",
+  "reading": "なし",
+  "pos": "名",
+  "meaning_zh": "梨树；梨子",
+  "meaning_en": "nashi (esp. Pyrus pyrifolia); Japanese pear; Asian pear",
+  "example_ja": "この梨、すごく美味しいよ。",
+  "example_zh": "这个梨非常好吃。",
+  "example_en": "This pear is really delicious.",
+  "no": "98",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11363040 (ddnktr) & #12461973 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1549860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04885",
+  "section": "な行",
+  "section_index": 98,
+  "section_total": 632,
+  "global_index": 98,
+  "global_total": 632,
+  "global_counter": "な · 0098 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このなし、すごくおいしいよ。",
+  "display_word": "梨",
+  "voice_word": "なし。",
+  "voice_example": "この梨、すごく美味しいよ。"
+ },
+ {
+  "excel_row": 4887,
+  "word": "馴染む",
+  "reading": "なじむ",
+  "pos": "自五",
+  "meaning_zh": "适应、熟识；溶化、溶合",
+  "meaning_en": "to become familiar with; to get used to; to become accustomed to; to adapt oneself to; to become attached to; to become friendly with; to come to fit; to go (well) with; to suit; to match",
+  "example_ja": "新しい環境に馴染む",
+  "example_zh": "适应新的环境。",
+  "example_en": "adapt to a new environment",
+  "no": "99",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1459820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2303"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4887,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04886",
+  "section": "な行",
+  "section_index": 99,
+  "section_total": 632,
+  "global_index": 99,
+  "global_total": 632,
+  "global_counter": "な · 0099 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2303"
+  ],
+  "pdf_numbers": [
+   2303
+  ],
+  "pdf_pages": [
+   222
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2303"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あたらしいかんきょうになじむ",
+  "display_word": "馴染む",
+  "voice_word": "なじむ。",
+  "voice_example": "新しい環境に馴染む"
+ },
+ {
+  "excel_row": 4888,
+  "word": "詰る",
+  "reading": "なじる",
+  "pos": "他五",
+  "meaning_zh": "责问，责难，责备",
+  "meaning_en": "to rebuke; to scold; to tell off; to find fault; to harp on; to reprove; to question persistently (in order to criticize or find fault with someone)",
+  "example_ja": "部下の職務怠慢を詰る",
+  "example_zh": "责问下属的玩忽职守行为。",
+  "example_en": "punish his subordinates for dereliction of duty",
+  "no": "100",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1226560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2304"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4888,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "pos/word",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04887",
+  "section": "な行",
+  "section_index": 100,
+  "section_total": 632,
+  "global_index": 100,
+  "global_total": 632,
+  "global_counter": "な · 0100 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2304"
+  ],
+  "pdf_numbers": [
+   2304
+  ],
+  "pdf_pages": [
+   222
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2304"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぶかのしょくむたいまんをなじる",
+  "display_word": "詰る",
+  "voice_word": "なじる。",
+  "voice_example": "部下の職務怠慢を詰る"
+ },
+ {
+  "excel_row": 4889,
+  "word": "生す",
+  "reading": "なす",
+  "pos": "他五",
+  "meaning_zh": "生、产",
+  "meaning_en": "to bear a child; to give birth (to)",
+  "example_ja": "彼女は二人の子をなした。",
+  "example_zh": "她生了两个孩子。",
+  "example_en": "She bore two children.",
+  "no": "101",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2824590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "かのじょはふたりのこをなした。",
+  "id": "N1X-04888",
+  "section": "な行",
+  "section_index": 101,
+  "section_total": 632,
+  "global_index": 101,
+  "global_total": 632,
+  "global_counter": "な · 0101 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "生す",
+  "voice_word": "なす。",
+  "voice_example": "彼女は二人の子をなした。"
+ },
+ {
+  "excel_row": 4890,
+  "word": "成す，為す",
+  "reading": "なす",
+  "pos": "他五",
+  "meaning_zh": "做、为；完成、达到目标；变为；形成、构成",
+  "meaning_en": "to form; to make; to constitute; to build up (e.g. a fortune); to create; to establish; to accomplish; to achieve; to win (fame); to gain",
+  "example_ja": "彼のいうことはまったく意味を成さない。",
+  "example_zh": "他说的话完全没有任何意义。",
+  "example_en": "What he says makes no sense at all.",
+  "no": "102",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #282910 (CK) & #118421 (huizi99)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1157130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04889",
+  "section": "な行",
+  "section_index": 102,
+  "section_total": 632,
+  "global_index": 102,
+  "global_total": 632,
+  "global_counter": "な · 0102 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのいうことはまったくいみをなさない。",
+  "display_word": "成す",
+  "voice_word": "なす。",
+  "voice_example": "彼のいうことはまったく意味を成さない。"
+ },
+ {
+  "excel_row": 4891,
+  "word": "茄子",
+  "reading": "なす",
+  "pos": "名",
+  "meaning_zh": "茄子",
+  "meaning_en": "eggplant (Solanum melongena); aubergine",
+  "example_ja": "瓜のつるに茄子はならぬ。",
+  "example_zh": "瓜藤上长不出茄子。",
+  "example_en": "You don't get eggplants from a gourd vine.",
+  "no": "103",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #327384 (CM) & #76335 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1195240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04890",
+  "section": "な行",
+  "section_index": 103,
+  "section_total": 632,
+  "global_index": 103,
+  "global_total": 632,
+  "global_counter": "な · 0103 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "うりのつるになすはならぬ。",
+  "display_word": "茄子",
+  "voice_word": "なす。",
+  "voice_example": "瓜のつるに茄子はならぬ。"
+ },
+ {
+  "excel_row": 4892,
+  "word": "擦り付ける",
+  "reading": "なすりつける",
+  "pos": "他下一",
+  "meaning_zh": "涂上、抹上；推诿、转嫁",
+  "meaning_en": "to rub (on); to wipe; to daub; to smear; to lay (the blame on someone); to pin; to shift",
+  "example_ja": "彼は責任を他人に擦り付けた。",
+  "example_zh": "他把责任推卸给别人。",
+  "example_en": "He shifted the blame onto others.",
+  "no": "104",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1298890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "かれはせきにんをたにんになすりつけた。",
+  "id": "N1X-04891",
+  "section": "な行",
+  "section_index": 104,
+  "section_total": 632,
+  "global_index": 104,
+  "global_total": 632,
+  "global_counter": "な · 0104 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "擦り付ける",
+  "voice_word": "なすりつける。",
+  "voice_example": "彼は責任を他人に擦り付けた。"
+ },
+ {
+  "excel_row": 4893,
+  "word": "擦る",
+  "reading": "なする",
+  "pos": "他五",
+  "meaning_zh": "涂上、擦上；推诿、转嫁",
+  "meaning_en": "to rub in; to smear on; to spread on; to daub; to lay the blame on",
+  "example_ja": "壁に絵の具をなすった。",
+  "example_zh": "把颜料抹在了墙上。",
+  "example_en": "I smeared paint on the wall.",
+  "no": "105",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2086270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04892",
+  "section": "な行",
+  "section_index": 105,
+  "section_total": 632,
+  "global_index": 105,
+  "global_total": 632,
+  "global_counter": "な · 0105 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かべにえのぐをなすった。",
+  "display_word": "擦る",
+  "voice_word": "なする。",
+  "voice_example": "壁に絵の具をなすった。"
+ },
+ {
+  "excel_row": 4894,
+  "word": "何故",
+  "reading": "なぜ",
+  "pos": "副",
+  "meaning_zh": "为什么、何故",
+  "meaning_en": "why; how; for what reason",
+  "example_ja": "「何故？」「何故だか、分かりません」",
+  "example_zh": "\"为什么？\" \"我也不知道为什么。\"",
+  "example_en": "\"Why?\" \"I do not know why.\"",
+  "no": "106",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2592696 (WestofEden) & #2465480 (saturo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1577120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04893",
+  "section": "な行",
+  "section_index": 106,
+  "section_total": 632,
+  "global_index": 106,
+  "global_total": 632,
+  "global_counter": "な · 0106 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "「なぜ？」「なぜだか、わかりません」",
+  "display_word": "何故",
+  "voice_word": "なぜ。",
+  "voice_example": "「何故？」「何故だか、分かりません」"
+ },
+ {
+  "excel_row": 4895,
+  "word": "謎",
+  "reading": "なぞ",
+  "pos": "名",
+  "meaning_zh": "谜语；神秘的；谜一般的事物",
+  "meaning_en": "riddle; puzzle; enigma; mystery; enigmatic; mysterious",
+  "example_ja": "彼らがどうやって脱獄したのかは謎だ。",
+  "example_zh": "他们是如何越狱的，这还是个谜。",
+  "example_en": "It is a mystery how they escaped from prison.",
+  "no": "107",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #304946 (CM) & #98754 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1459690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04894",
+  "section": "な行",
+  "section_index": 107,
+  "section_total": 632,
+  "global_index": 107,
+  "global_total": 632,
+  "global_counter": "な · 0107 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれらがどうやってだつごくしたのかはなぞだ。",
+  "display_word": "謎",
+  "voice_word": "なぞ。",
+  "voice_example": "彼らがどうやって脱獄したのかは謎だ。"
+ },
+ {
+  "excel_row": 4896,
+  "word": "なぞる",
+  "reading": "なぞる",
+  "pos": "他五",
+  "meaning_zh": "描（字或画等）；套用",
+  "meaning_en": "to trace (drawing); to follow; to imitate; to copy; to reproduce",
+  "example_ja": "子供が線を描いて母をなぞる。",
+  "example_zh": "孩子画线模仿母亲。",
+  "example_en": "The child traces the mother's drawing.",
+  "no": "108",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1922890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04895",
+  "section": "な行",
+  "section_index": 108,
+  "section_total": 632,
+  "global_index": 108,
+  "global_total": 632,
+  "global_counter": "な · 0108 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こどもがせんをえがいてははをなぞる。",
+  "display_word": "なぞる",
+  "voice_word": "なぞる。",
+  "voice_example": "子供が線を描いて母をなぞる。"
+ },
+ {
+  "excel_row": 4897,
+  "word": "名高い",
+  "reading": "なだかい",
+  "pos": "形",
+  "meaning_zh": "闻名的",
+  "meaning_en": "famous; noted; renowned; celebrated; well-known",
+  "example_ja": "世界に名高い庭園",
+  "example_zh": "世界闻名的庭园",
+  "example_en": "world famous gardens",
+  "no": "109",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1531490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2305"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4897,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04896",
+  "section": "な行",
+  "section_index": 109,
+  "section_total": 632,
+  "global_index": 109,
+  "global_total": 632,
+  "global_counter": "な · 0109 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2305"
+  ],
+  "pdf_numbers": [
+   2305
+  ],
+  "pdf_pages": [
+   222
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2305"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せかいになだかいていえん",
+  "display_word": "名高い",
+  "voice_word": "なだかい。",
+  "voice_example": "世界に名高い庭園"
+ },
+ {
+  "excel_row": 4898,
+  "word": "菜種",
+  "reading": "なたね",
+  "pos": "名",
+  "meaning_zh": "油菜籽",
+  "meaning_en": "rapeseed; coleseed",
+  "example_ja": "畑に菜種を蒔いて育てた。",
+  "example_zh": "他在田里种了油菜籽并培育它。",
+  "example_en": "He planted rapeseed in the field and cultivated it.",
+  "no": "110",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1295860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04897",
+  "section": "な行",
+  "section_index": 110,
+  "section_total": 632,
+  "global_index": 110,
+  "global_total": 632,
+  "global_counter": "な · 0110 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はたけになたねをまいてそだてた。",
+  "display_word": "菜種",
+  "voice_word": "なたね。",
+  "voice_example": "畑に菜種を蒔いて育てた。"
+ },
+ {
+  "excel_row": 4899,
+  "word": "宥める",
+  "reading": "なだめる",
+  "pos": "他下一",
+  "meaning_zh": "劝、哄、安慰",
+  "meaning_en": "to soothe; to calm; to pacify",
+  "example_ja": "泣く子を宥める",
+  "example_zh": "哄劝哭泣的孩子",
+  "example_en": "soothe a crying child",
+  "no": "111",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1540250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2306"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4899,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04898",
+  "section": "な行",
+  "section_index": 111,
+  "section_total": 632,
+  "global_index": 111,
+  "global_total": 632,
+  "global_counter": "な · 0111 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2306"
+  ],
+  "pdf_numbers": [
+   2306
+  ],
+  "pdf_pages": [
+   222
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2306"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なくこをなだめる",
+  "display_word": "宥める",
+  "voice_word": "なだめる。",
+  "voice_example": "泣く子を宥める"
+ },
+ {
+  "excel_row": 4900,
+  "word": "なだらか",
+  "reading": "なだらか",
+  "pos": "形動",
+  "meaning_zh": "平缓；稳妥、顺利",
+  "meaning_en": "gently sloping; gentle; gradual; easy; smooth (process); gentle (e.g. tone of voice); slow (e.g. growth)",
+  "example_ja": "坂道はなだらかで歩きやすい。",
+  "example_zh": "坡道平缓，走起来很轻松。",
+  "example_en": "The slope is gently sloping, making it easy to walk on.",
+  "no": "112",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1632290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04899",
+  "section": "な行",
+  "section_index": 112,
+  "section_total": 632,
+  "global_index": 112,
+  "global_total": 632,
+  "global_counter": "な · 0112 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さかみちはなだらかであるきやすい。",
+  "display_word": "なだらか",
+  "voice_word": "なだらか。",
+  "voice_example": "坂道はなだらかで歩きやすい。"
+ },
+ {
+  "excel_row": 4901,
+  "word": "雪崩",
+  "reading": "なだれ",
+  "pos": "名",
+  "meaning_zh": "雪崩",
+  "meaning_en": "avalanche; snowslide; avalanche jōseki",
+  "example_ja": "雪崩が起きる",
+  "example_zh": "发生雪崩",
+  "example_en": "an avalanche occurs",
+  "no": "113",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2307"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4901,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04900",
+  "section": "な行",
+  "section_index": 113,
+  "section_total": 632,
+  "global_index": 113,
+  "global_total": 632,
+  "global_counter": "な · 0113 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2307"
+  ],
+  "pdf_numbers": [
+   2307
+  ],
+  "pdf_pages": [
+   222,
+   223
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2307"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なだれがおきる",
+  "display_word": "雪崩",
+  "voice_word": "なだれ。",
+  "voice_example": "雪崩が起きる"
+ },
+ {
+  "excel_row": 4902,
+  "word": "夏",
+  "reading": "なつ",
+  "pos": "名",
+  "meaning_zh": "夏天",
+  "meaning_en": "summer",
+  "example_ja": "来年の夏にオーストラリアに行く予定なんです。",
+  "example_zh": "我计划明年夏天去澳大利亚。",
+  "example_en": "I'm going to visit Australia next summer.",
+  "no": "114",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7159460 (CK) & #11720951 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1191320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04901",
+  "section": "な行",
+  "section_index": 114,
+  "section_total": 632,
+  "global_index": 114,
+  "global_total": 632,
+  "global_counter": "な · 0114 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "らいねんのなつにおーすとらりあにいくよていなんです。",
+  "display_word": "夏",
+  "voice_word": "なつ。",
+  "voice_example": "来年の夏にオーストラリアに行く予定なんです。"
+ },
+ {
+  "excel_row": 4903,
+  "word": "捺印",
+  "reading": "なついん",
+  "pos": "名，サ変",
+  "meaning_zh": "盖章",
+  "meaning_en": "affixing a seal (to); putting one's seal (on); stamping",
+  "example_ja": "契約書に捺印する",
+  "example_zh": "在合同上盖章",
+  "example_en": "affix a seal to the contract",
+  "no": "115",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1459700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2308"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4903,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04902",
+  "section": "な行",
+  "section_index": 115,
+  "section_total": 632,
+  "global_index": 115,
+  "global_total": 632,
+  "global_counter": "な · 0115 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2308"
+  ],
+  "pdf_numbers": [
+   2308
+  ],
+  "pdf_pages": [
+   223
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2308"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "けいやくしょになついんする",
+  "display_word": "捺印",
+  "voice_word": "なついん。",
+  "voice_example": "契約書に捺印する"
+ },
+ {
+  "excel_row": 4904,
+  "word": "懐かしい",
+  "reading": "なつかしい",
+  "pos": "形",
+  "meaning_zh": "（令人）怀念、眷恋、依恋",
+  "meaning_en": "dear (old); fondly remembered; beloved; missed; nostalgic",
+  "example_ja": "あとで懐かしく思ったりはしないだろう。",
+  "example_zh": "以后不会觉得怀念了。",
+  "example_en": "I probably will not feel nostalgic about it later.",
+  "no": "116",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2548822 (CK) & #2560401 (OrangeTart)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04903",
+  "section": "な行",
+  "section_index": 116,
+  "section_total": 632,
+  "global_index": 116,
+  "global_total": 632,
+  "global_counter": "な · 0116 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あとでなつかしくおもったりはしないだろう。",
+  "display_word": "懐かしい",
+  "voice_word": "なつかしい。",
+  "voice_example": "あとで懐かしく思ったりはしないだろう。"
+ },
+ {
+  "excel_row": 4905,
+  "word": "懐く",
+  "reading": "なつく",
+  "pos": "自五",
+  "meaning_zh": "亲近、驯服",
+  "meaning_en": "to become attached (to); to take (to); to become affectionate (with); to be tamed; to get close (e.g. to someone emotionally); to become intimate (with)",
+  "example_ja": "子供が先生に懐く",
+  "example_zh": "孩子亲近老师",
+  "example_en": "The child becomes attached to the teacher.",
+  "no": "117",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2309"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4905,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04904",
+  "section": "な行",
+  "section_index": 117,
+  "section_total": 632,
+  "global_index": 117,
+  "global_total": 632,
+  "global_counter": "な · 0117 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2309"
+  ],
+  "pdf_numbers": [
+   2309
+  ],
+  "pdf_pages": [
+   223
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2309"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こどもがせんせいになつく",
+  "display_word": "懐く",
+  "voice_word": "なつく。",
+  "voice_example": "子供が先生に懐く"
+ },
+ {
+  "excel_row": 4906,
+  "word": "名付ける",
+  "reading": "なづける",
+  "pos": "他下一",
+  "meaning_zh": "命名、起名",
+  "meaning_en": "to name; to call; to christen; to term",
+  "example_ja": "私達はその船をハーフムーンと名付けた。",
+  "example_zh": "我们把那艘船命名为半月号。",
+  "example_en": "We named the boat the Half Moon.",
+  "no": "118",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #248130 (CK) & #151771 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1531790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04905",
+  "section": "な行",
+  "section_index": 118,
+  "section_total": 632,
+  "global_index": 118,
+  "global_total": 632,
+  "global_counter": "な · 0118 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちはそのふねをはーふむーんとなづけた。",
+  "display_word": "名付ける",
+  "voice_word": "なづける。",
+  "voice_example": "私達はその船をハーフムーンと名付けた。"
+ },
+ {
+  "excel_row": 4907,
+  "word": "納豆",
+  "reading": "なっとう",
+  "pos": "名",
+  "meaning_zh": "经发酵后制成的大豆食品",
+  "meaning_en": "natto (fermented soybeans)",
+  "example_ja": "味噌、納豆などの発酵食品は健康にいい。",
+  "example_zh": "味噌、纳豆等发酵食品对健康有益。",
+  "example_en": "Fermented foods like miso and natto are good for your health.",
+  "no": "119",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #12249660 (pip) & #11045396 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04906",
+  "section": "な行",
+  "section_index": 119,
+  "section_total": 632,
+  "global_index": 119,
+  "global_total": 632,
+  "global_counter": "な · 0119 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みそ、なっとうなどのはっこうしょくひんはけんこうにいい。",
+  "display_word": "納豆",
+  "voice_word": "なっとう。",
+  "voice_example": "味噌、納豆などの発酵食品は健康にいい。"
+ },
+ {
+  "excel_row": 4908,
+  "word": "納得",
+  "reading": "なっとく",
+  "pos": "名，サ変",
+  "meaning_zh": "同意；理解",
+  "meaning_en": "consent; agreement; acceptance; understanding; satisfaction (e.g. with an explanation); being convinced",
+  "example_ja": "納得がいくまでじっくりと時間をかけてください。",
+  "example_zh": "请花点时间，直到你完全理解为止。",
+  "example_en": "Take all the time you need.",
+  "no": "120",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2882524 (CK) & #3477213 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04907",
+  "section": "な行",
+  "section_index": 120,
+  "section_total": 632,
+  "global_index": 120,
+  "global_total": 632,
+  "global_counter": "な · 0120 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なっとくがいくまでじっくりとじかんをかけてください。",
+  "display_word": "納得",
+  "voice_word": "なっとく。",
+  "voice_example": "納得がいくまでじっくりと時間をかけてください。"
+ }
+]

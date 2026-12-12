@@ -1,0 +1,305 @@
+{
+ "duration": 182.8,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "惨め",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2157083333333334,
+   "example_start": 2.2314166666666666,
+   "example_duration": 2.599458333333333
+  },
+  {
+   "id": "word02",
+   "word": "未熟",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3660833333333333,
+   "example_start": 2.532166666666667,
+   "example_duration": 1.3261666666666667
+  },
+  {
+   "id": "word03",
+   "word": "未詳",
+   "start": 11.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2840833333333332,
+   "example_start": 2.3681666666666668,
+   "example_duration": 2.156625
+  },
+  {
+   "id": "word04",
+   "word": "身知らず",
+   "start": 16.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3402083333333332,
+   "example_start": 2.4804166666666667,
+   "example_duration": 2.0294166666666666
+  },
+  {
+   "id": "word05",
+   "word": "見知る",
+   "start": 22.0,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.2372916666666667,
+   "example_start": 2.274583333333333,
+   "example_duration": 4.051416666666666
+  },
+  {
+   "id": "word06",
+   "word": "微塵",
+   "start": 29.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1879583333333332,
+   "example_start": 2.1759166666666667,
+   "example_duration": 1.2620416666666667
+  },
+  {
+   "id": "word07",
+   "word": "水",
+   "start": 34.5,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1002083333333332,
+   "example_start": 2.0004166666666667,
+   "example_duration": 3.8894583333333332
+  },
+  {
+   "id": "word08",
+   "word": "水揚げ",
+   "start": 41.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.346125,
+   "example_start": 2.49225,
+   "example_duration": 2.1246666666666667
+  },
+  {
+   "id": "word09",
+   "word": "未遂",
+   "start": 46.56666666666666,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.268875,
+   "example_start": 2.33775,
+   "example_duration": 2.542708333333333
+  },
+  {
+   "id": "word10",
+   "word": "水入らず",
+   "start": 52.099999999999994,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.5142916666666666,
+   "example_start": 2.8285833333333334,
+   "example_duration": 2.6337083333333333
+  },
+  {
+   "id": "word11",
+   "word": "水色",
+   "start": 58.23333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3130833333333334,
+   "example_start": 2.4261666666666666,
+   "example_duration": 2.4157083333333333
+  },
+  {
+   "id": "word12",
+   "word": "湖",
+   "start": 63.73333333333333,
+   "duration": 7.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.404,
+   "example_start": 2.608,
+   "example_duration": 4.57125
+  },
+  {
+   "id": "word13",
+   "word": "見据える",
+   "start": 71.56666666666666,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3628333333333333,
+   "example_start": 2.5256666666666665,
+   "example_duration": 2.4307083333333335
+  },
+  {
+   "id": "word14",
+   "word": "水掻き，蹼",
+   "start": 77.2,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4257083333333334,
+   "example_start": 2.6514166666666665,
+   "example_duration": 2.428375
+  },
+  {
+   "id": "word15",
+   "word": "見透かす",
+   "start": 82.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3688333333333333,
+   "example_start": 2.537666666666667,
+   "example_duration": 1.811625
+  },
+  {
+   "id": "word16",
+   "word": "自ら",
+   "start": 88.43333333333334,
+   "duration": 7.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3765,
+   "example_start": 2.5530000000000004,
+   "example_duration": 4.349875
+  },
+  {
+   "id": "word17",
+   "word": "水着",
+   "start": 96.0,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2130416666666666,
+   "example_start": 2.2260833333333334,
+   "example_duration": 4.153708333333333
+  },
+  {
+   "id": "word18",
+   "word": "水際",
+   "start": 103.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3472916666666666,
+   "example_start": 2.4945833333333334,
+   "example_duration": 2.286958333333333
+  },
+  {
+   "id": "word19",
+   "word": "水臭い",
+   "start": 108.53333333333333,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3784583333333333,
+   "example_start": 2.5569166666666665,
+   "example_duration": 2.7047916666666665
+  },
+  {
+   "id": "word20",
+   "word": "見過ごす",
+   "start": 114.46666666666667,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.454375,
+   "example_start": 2.70875,
+   "example_duration": 2.1559583333333334
+  },
+  {
+   "id": "word21",
+   "word": "水差し",
+   "start": 120.0,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3947916666666667,
+   "example_start": 2.5895833333333336,
+   "example_duration": 2.281875
+  },
+  {
+   "id": "word22",
+   "word": "水商売",
+   "start": 125.53333333333333,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.5623333333333334,
+   "example_start": 2.9246666666666665,
+   "example_duration": 2.3305416666666665
+  },
+  {
+   "id": "word23",
+   "word": "見ず知らず",
+   "start": 131.46666666666667,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5128333333333333,
+   "example_start": 2.8256666666666668,
+   "example_duration": 2.4891666666666667
+  },
+  {
+   "id": "word24",
+   "word": "水溜",
+   "start": 137.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4867083333333333,
+   "example_start": 2.773416666666667,
+   "example_duration": 1.379
+  },
+  {
+   "id": "word25",
+   "word": "水っぽい",
+   "start": 142.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.43375,
+   "example_start": 2.6675,
+   "example_duration": 1.708625
+  },
+  {
+   "id": "word26",
+   "word": "見捨てる",
+   "start": 148.43333333333334,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3114999999999999,
+   "example_start": 2.423,
+   "example_duration": 2.8040416666666665
+  },
+  {
+   "id": "word27",
+   "word": "水の泡",
+   "start": 154.33333333333334,
+   "duration": 8.8,
+   "word_first": 0.3,
+   "word_second": 1.6543333333333334,
+   "example_start": 3.1086666666666667,
+   "example_duration": 5.03225
+  },
+  {
+   "id": "word28",
+   "word": "水辺",
+   "start": 163.13333333333335,
+   "duration": 7.7,
+   "word_first": 0.3,
+   "word_second": 1.2302083333333333,
+   "example_start": 2.2604166666666665,
+   "example_duration": 4.757416666666667
+  },
+  {
+   "id": "word29",
+   "word": "みすぼらしい",
+   "start": 170.83333333333334,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6315416666666667,
+   "example_start": 3.0630833333333336,
+   "example_duration": 2.7529583333333334
+  },
+  {
+   "id": "word30",
+   "word": "水増し",
+   "start": 177.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3997916666666665,
+   "example_start": 2.5995833333333334,
+   "example_duration": 1.5635416666666666
+  }
+ ]
+}

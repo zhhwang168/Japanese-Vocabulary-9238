@@ -1,0 +1,305 @@
+{
+ "duration": 190.8,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "流れ",
+   "start": 0,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.2585416666666667,
+   "example_start": 2.317083333333333,
+   "example_duration": 3.7234166666666666
+  },
+  {
+   "id": "word02",
+   "word": "流れる",
+   "start": 6.7,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.2615416666666666,
+   "example_start": 2.3230833333333334,
+   "example_duration": 3.7234166666666666
+  },
+  {
+   "id": "word03",
+   "word": "就中",
+   "start": 13.4,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4247916666666667,
+   "example_start": 2.6495833333333336,
+   "example_duration": 3.823958333333333
+  },
+  {
+   "id": "word04",
+   "word": "泣き声",
+   "start": 20.533333333333335,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.55475,
+   "example_start": 2.9095,
+   "example_duration": 2.882416666666667
+  },
+  {
+   "id": "word05",
+   "word": "鳴き声",
+   "start": 27.0,
+   "duration": 7.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.55475,
+   "example_start": 2.9095,
+   "example_duration": 4.398083333333333
+  },
+  {
+   "id": "word06",
+   "word": "渚",
+   "start": 34.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2570833333333333,
+   "example_start": 2.3141666666666665,
+   "example_duration": 2.3863333333333334
+  },
+  {
+   "id": "word07",
+   "word": "泣き面",
+   "start": 40.46666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.3690416666666667,
+   "example_start": 2.5380833333333332,
+   "example_duration": 3.1026666666666665
+  },
+  {
+   "id": "word08",
+   "word": "泣きべそ",
+   "start": 46.766666666666666,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.540375,
+   "example_start": 2.8807500000000004,
+   "example_duration": 2.435875
+  },
+  {
+   "id": "word09",
+   "word": "泣き虫",
+   "start": 52.733333333333334,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.3775,
+   "example_start": 2.555,
+   "example_duration": 3.070666666666667
+  },
+  {
+   "id": "word10",
+   "word": "泣く",
+   "start": 59.03333333333333,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0663333333333334,
+   "example_start": 1.9326666666666665,
+   "example_duration": 3.365458333333333
+  },
+  {
+   "id": "word11",
+   "word": "鳴く",
+   "start": 65.0,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0663333333333334,
+   "example_start": 1.9326666666666665,
+   "example_duration": 3.036125
+  },
+  {
+   "id": "word12",
+   "word": "慰み",
+   "start": 70.63333333333334,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3169166666666667,
+   "example_start": 2.4338333333333337,
+   "example_duration": 2.967875
+  },
+  {
+   "id": "word13",
+   "word": "慰める",
+   "start": 76.7,
+   "duration": 8.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4785,
+   "example_start": 2.757,
+   "example_duration": 5.34575
+  },
+  {
+   "id": "word14",
+   "word": "無くす",
+   "start": 85.46666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.306125,
+   "example_start": 2.4122500000000002,
+   "example_duration": 3.226541666666667
+  },
+  {
+   "id": "word15",
+   "word": "亡くす",
+   "start": 91.76666666666667,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.306125,
+   "example_start": 2.4122500000000002,
+   "example_duration": 3.8765
+  },
+  {
+   "id": "word16",
+   "word": "無くなる",
+   "start": 98.73333333333333,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.245875,
+   "example_start": 2.29175,
+   "example_duration": 3.822041666666667
+  },
+  {
+   "id": "word17",
+   "word": "亡くなる",
+   "start": 105.5,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.245875,
+   "example_start": 2.29175,
+   "example_duration": 3.5137916666666666
+  },
+  {
+   "id": "word18",
+   "word": "殴る",
+   "start": 111.96666666666667,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2048333333333334,
+   "example_start": 2.2096666666666667,
+   "example_duration": 3.276291666666667
+  },
+  {
+   "id": "word19",
+   "word": "投げ掛ける",
+   "start": 118.13333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4500833333333334,
+   "example_start": 2.7001666666666666,
+   "example_duration": 1.910125
+  },
+  {
+   "id": "word20",
+   "word": "嘆かわしい",
+   "start": 123.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.650625,
+   "example_start": 3.10125,
+   "example_duration": 1.7270416666666666
+  },
+  {
+   "id": "word21",
+   "word": "嘆く",
+   "start": 129.13333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.268125,
+   "example_start": 2.33625,
+   "example_duration": 3.3116666666666665
+  },
+  {
+   "id": "word22",
+   "word": "投げ出す",
+   "start": 135.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4045416666666666,
+   "example_start": 2.6090833333333334,
+   "example_duration": 1.467125
+  },
+  {
+   "id": "word23",
+   "word": "なけなし",
+   "start": 140.93333333333334,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.4845,
+   "example_start": 2.769,
+   "example_duration": 3.9766666666666666
+  },
+  {
+   "id": "word24",
+   "word": "投げ遣り",
+   "start": 148.33333333333334,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3110833333333334,
+   "example_start": 2.422166666666667,
+   "example_duration": 2.83175
+  },
+  {
+   "id": "word25",
+   "word": "投げる",
+   "start": 154.26666666666668,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2119166666666668,
+   "example_start": 2.2238333333333333,
+   "example_duration": 3.561
+  },
+  {
+   "id": "word26",
+   "word": "仲人",
+   "start": 160.73333333333335,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.421875,
+   "example_start": 2.6437500000000003,
+   "example_duration": 4.040916666666667
+  },
+  {
+   "id": "word27",
+   "word": "和む",
+   "start": 168.10000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2289583333333334,
+   "example_start": 2.2579166666666666,
+   "example_duration": 2.152083333333333
+  },
+  {
+   "id": "word28",
+   "word": "和やか",
+   "start": 173.60000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3546666666666667,
+   "example_start": 2.5093333333333336,
+   "example_duration": 1.2437083333333334
+  },
+  {
+   "id": "word29",
+   "word": "余波",
+   "start": 179.10000000000002,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.2115416666666667,
+   "example_start": 2.2230833333333333,
+   "example_duration": 3.318875
+  },
+  {
+   "id": "word30",
+   "word": "名残",
+   "start": 185.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2115416666666667,
+   "example_start": 2.2230833333333333,
+   "example_duration": 1.9716666666666667
+  }
+ ]
+}

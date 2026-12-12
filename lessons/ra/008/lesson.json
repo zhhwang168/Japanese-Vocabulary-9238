@@ -1,0 +1,1684 @@
+[
+ {
+  "excel_row": 8923,
+  "word": "臨界",
+  "reading": "りんかい",
+  "pos": "名",
+  "meaning_zh": "临界",
+  "meaning_en": "boundary; (nuclear) criticality; critical (mass, pressure, temperature, state, point, etc.)",
+  "example_ja": "核反応が臨界に達した。",
+  "example_zh": "核反应达到了临界状态。",
+  "example_en": "The nuclear reaction reached criticality.",
+  "no": "8922",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08922",
+  "section": "ら行",
+  "section_index": 211,
+  "section_total": 399,
+  "global_index": 211,
+  "global_total": 399,
+  "global_counter": "り · 0211 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かくはんのうがりんかいにたっした。",
+  "display_word": "臨界",
+  "voice_word": "りんかい。",
+  "voice_example": "核反応が臨界に達した。"
+ },
+ {
+  "excel_row": 8924,
+  "word": "輪郭",
+  "reading": "りんかく",
+  "pos": "名",
+  "meaning_zh": "大概",
+  "meaning_en": "contour; outline; silhouette; summary; sketch; looks; features",
+  "example_ja": "輪郭がはっきりしてくる。",
+  "example_zh": "轮廓逐渐清晰起来。",
+  "example_en": "The outline becomes clear.",
+  "no": "8923",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3259"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8924,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08923",
+  "section": "ら行",
+  "section_index": 212,
+  "section_total": 399,
+  "global_index": 212,
+  "global_total": 399,
+  "global_counter": "り · 0212 / 399",
+  "pdf_entry_ids": [
+   "N1PDF-3259"
+  ],
+  "pdf_numbers": [
+   3259
+  ],
+  "pdf_pages": [
+   310
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3259"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りんかくがはっきりしてくる。",
+  "display_word": "輪郭",
+  "voice_word": "りんかく。",
+  "voice_example": "輪郭がはっきりしてくる。"
+ },
+ {
+  "excel_row": 8925,
+  "word": "臨機応変",
+  "reading": "りんきおうへん",
+  "pos": "名，形動",
+  "meaning_zh": "随机应变",
+  "meaning_en": "adapting oneself to the requirements of the moment; playing by ear; ad hoc approach",
+  "example_ja": "臨機応変にやろうよ。",
+  "example_zh": "让我们随机应变吧。",
+  "example_en": "Let's play it by ear.",
+  "no": "8924",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #32979 (CK) & #10040423 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555580",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08924",
+  "section": "ら行",
+  "section_index": 213,
+  "section_total": 399,
+  "global_index": 213,
+  "global_total": 399,
+  "global_counter": "り · 0213 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りんきおうへんにやろうよ。",
+  "display_word": "臨機応変",
+  "voice_word": "りんきおうへん。",
+  "voice_example": "臨機応変にやろうよ。"
+ },
+ {
+  "excel_row": 8926,
+  "word": "林業",
+  "reading": "りんぎょう",
+  "pos": "名",
+  "meaning_zh": "林业",
+  "meaning_en": "forestry",
+  "example_ja": "林業は重要な産業だ。",
+  "example_zh": "林业是重要的产业。",
+  "example_en": "Forestry is an important industry.",
+  "no": "8925",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08925",
+  "section": "ら行",
+  "section_index": 214,
+  "section_total": 399,
+  "global_index": 214,
+  "global_total": 399,
+  "global_counter": "り · 0214 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りんぎょうはじゅうようなさんぎょうだ。",
+  "display_word": "林業",
+  "voice_word": "りんぎょう。",
+  "voice_example": "林業は重要な産業だ。"
+ },
+ {
+  "excel_row": 8927,
+  "word": "林檎",
+  "reading": "りんご",
+  "pos": "名",
+  "meaning_zh": "苹果",
+  "meaning_en": "apple (fruit); apple tree (Malus pumila)",
+  "example_ja": "林檎は彼女によってナイフで半分に切られた。",
+  "example_zh": "苹果被她用刀切成了两半。",
+  "example_en": "The apple was cut in two by her with a knife.",
+  "no": "8926",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #325928 (CM) & #77790 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08926",
+  "section": "ら行",
+  "section_index": 215,
+  "section_total": 399,
+  "global_index": 215,
+  "global_total": 399,
+  "global_counter": "り · 0215 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りんごはかのじょによってないふではんぶんにきられた。",
+  "display_word": "林檎",
+  "voice_word": "りんご。",
+  "voice_example": "林檎は彼女によってナイフで半分に切られた。"
+ },
+ {
+  "excel_row": 8928,
+  "word": "隣国",
+  "reading": "りんこく",
+  "pos": "名",
+  "meaning_zh": "邻国、邻邦",
+  "meaning_en": "neighbouring country; neighboring country; adjacent country",
+  "example_ja": "一衣帯水の隣国",
+  "example_zh": "一衣带水的邻国",
+  "example_en": "Neighboring countries separated only by a narrow strip of water.",
+  "no": "8927",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1585210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3260"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8928,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "いちいたいすいのりんこく。",
+  "id": "N1X-08927",
+  "section": "ら行",
+  "section_index": 216,
+  "section_total": 399,
+  "global_index": 216,
+  "global_total": 399,
+  "global_counter": "り · 0216 / 399",
+  "pdf_entry_ids": [
+   "N1PDF-3260"
+  ],
+  "pdf_numbers": [
+   3260
+  ],
+  "pdf_pages": [
+   310
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3260"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "隣国",
+  "voice_word": "りんこく。",
+  "voice_example": "一衣帯水の隣国"
+ },
+ {
+  "excel_row": 8929,
+  "word": "臨時",
+  "reading": "りんじ",
+  "pos": "名",
+  "meaning_zh": "临时；暂时",
+  "meaning_en": "temporary; provisional; interim; special; extraordinary; extra",
+  "example_ja": "彼等は貿易問題について臨時の会合を開いた。",
+  "example_zh": "他们就贸易问题举行了临时会议。",
+  "example_en": "They held a special session on trade problems.",
+  "no": "8928",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #317719 (CM) & #85992 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08928",
+  "section": "ら行",
+  "section_index": 217,
+  "section_total": 399,
+  "global_index": 217,
+  "global_total": 399,
+  "global_counter": "り · 0217 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれらはぼうえきもんだいについてりんじのかいごうをひらいた。",
+  "display_word": "臨時",
+  "voice_word": "りんじ。",
+  "voice_example": "彼等は貿易問題について臨時の会合を開いた。"
+ },
+ {
+  "excel_row": 8930,
+  "word": "隣室",
+  "reading": "りんしつ",
+  "pos": "名",
+  "meaning_zh": "隔壁房间",
+  "meaning_en": "next or adjoining room",
+  "example_ja": "廊下を歩き、隣室へ入った。",
+  "example_zh": "他走过走廊，进入了隔壁房间。",
+  "example_en": "He walked down the corridor and entered the adjoining room.",
+  "no": "8929",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1758000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08929",
+  "section": "ら行",
+  "section_index": 218,
+  "section_total": 399,
+  "global_index": 218,
+  "global_total": 399,
+  "global_counter": "り · 0218 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ろうかをあるき、りんしつへはいった。",
+  "display_word": "隣室",
+  "voice_word": "りんしつ。",
+  "voice_example": "廊下を歩き、隣室へ入った。"
+ },
+ {
+  "excel_row": 8931,
+  "word": "臨終",
+  "reading": "りんじゅう",
+  "pos": "名",
+  "meaning_zh": "临终",
+  "meaning_en": "deathbed; dying hour; one's death",
+  "example_ja": "彼は静かに臨終を待っていた。",
+  "example_zh": "他静静地等待着临终时刻。",
+  "example_en": "He waited quietly for his deathbed.",
+  "no": "8930",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08930",
+  "section": "ら行",
+  "section_index": 219,
+  "section_total": 399,
+  "global_index": 219,
+  "global_total": 399,
+  "global_counter": "り · 0219 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはしずかにりんじゅうをまっていた。",
+  "display_word": "臨終",
+  "voice_word": "りんじゅう。",
+  "voice_example": "彼は静かに臨終を待っていた。"
+ },
+ {
+  "excel_row": 8932,
+  "word": "臨床",
+  "reading": "りんしょう",
+  "pos": "名",
+  "meaning_zh": "临床",
+  "meaning_en": "clinical (e.g. pathology, training, trial)",
+  "example_ja": "医師は臨床で多くの症例を見た。",
+  "example_zh": "医生在临床中看到了许多病例。",
+  "example_en": "The doctor saw many cases in clinical practice.",
+  "no": "8931",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08931",
+  "section": "ら行",
+  "section_index": 220,
+  "section_total": 399,
+  "global_index": 220,
+  "global_total": 399,
+  "global_counter": "り · 0220 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いしはりんしょうでおおくのしょうれいをみた。",
+  "display_word": "臨床",
+  "voice_word": "りんしょう。",
+  "voice_example": "医師は臨床で多くの症例を見た。"
+ },
+ {
+  "excel_row": 8933,
+  "word": "隣人",
+  "reading": "りんじん",
+  "pos": "名",
+  "meaning_zh": "邻居",
+  "meaning_en": "neighbour; neighbor; (people in the) neighbourhood; neighborhood",
+  "example_ja": "彼女は隣人のあらさがしばかりしている。",
+  "example_zh": "她总是挑剔邻居的毛病。",
+  "example_en": "She is always finding fault with her neighbors.",
+  "no": "8932",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #317466 (CM) & #86245 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08932",
+  "section": "ら行",
+  "section_index": 221,
+  "section_total": 399,
+  "global_index": 221,
+  "global_total": 399,
+  "global_counter": "り · 0221 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはりんじんのあらさがしばかりしている。",
+  "display_word": "隣人",
+  "voice_word": "りんじん。",
+  "voice_example": "彼女は隣人のあらさがしばかりしている。"
+ },
+ {
+  "excel_row": 8934,
+  "word": "臨席",
+  "reading": "りんせき",
+  "pos": "名，サ変",
+  "meaning_zh": "列席、出席、光临",
+  "meaning_en": "attendance; presence",
+  "example_ja": "先生は臨席して話を聞かせてくれた。",
+  "example_zh": "老师列席并让我们听了讲话。",
+  "example_en": "The teacher was present and let us listen to the speech.",
+  "no": "8933",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08933",
+  "section": "ら行",
+  "section_index": 222,
+  "section_total": 399,
+  "global_index": 222,
+  "global_total": 399,
+  "global_counter": "り · 0222 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せんせいはりんせきしてはなしをきかせてくれた。",
+  "display_word": "臨席",
+  "voice_word": "りんせき。",
+  "voice_example": "先生は臨席して話を聞かせてくれた。"
+ },
+ {
+  "excel_row": 8935,
+  "word": "隣接",
+  "reading": "りんせつ",
+  "pos": "名，サ変",
+  "meaning_zh": "临接",
+  "meaning_en": "adjacency; contiguity; being adjoined",
+  "example_ja": "ドイツはスイスと隣接してるの？",
+  "example_zh": "德国和瑞士是邻接的吗？",
+  "example_en": "Does Germany share a border with Switzerland?",
+  "no": "8934",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3419474 (Hybrid) & #8631643 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08934",
+  "section": "ら行",
+  "section_index": 223,
+  "section_total": 399,
+  "global_index": 223,
+  "global_total": 399,
+  "global_counter": "り · 0223 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "どいつはすいすとりんせつしてるの？",
+  "display_word": "隣接",
+  "voice_word": "りんせつ。",
+  "voice_example": "ドイツはスイスと隣接してるの？"
+ },
+ {
+  "excel_row": 8936,
+  "word": "輪タク",
+  "reading": "りんタク",
+  "pos": "名",
+  "meaning_zh": "拖斗三轮车",
+  "meaning_en": "trishaw; pedicab",
+  "example_ja": "観光客は輪タクで街を巡った。",
+  "example_zh": "游客乘坐拖斗三轮车游览了街道。",
+  "example_en": "Tourists toured the streets in trishaws.",
+  "no": "8935",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1916320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08935",
+  "section": "ら行",
+  "section_index": 224,
+  "section_total": 399,
+  "global_index": 224,
+  "global_total": 399,
+  "global_counter": "り · 0224 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かんこうきゃくはりんたくでまちをめぐった。",
+  "display_word": "輪タク",
+  "voice_word": "りんタク。",
+  "voice_example": "観光客は輪タクで街を巡った。"
+ },
+ {
+  "excel_row": 8937,
+  "word": "輪廻",
+  "reading": "りんね",
+  "pos": "名，サ変",
+  "meaning_zh": "轮回",
+  "meaning_en": "samsara (cycle of death and rebirth); being reborn; reincarnation",
+  "example_ja": "輪廻の理を深く考える必要がある。",
+  "example_zh": "需要深入思考轮回的道理。",
+  "example_en": "It is necessary to think deeply about the law of reincarnation.",
+  "no": "8936",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08936",
+  "section": "ら行",
+  "section_index": 225,
+  "section_total": 399,
+  "global_index": 225,
+  "global_total": 399,
+  "global_counter": "り · 0225 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りんねのりをふかくかんがえるひつようがある。",
+  "display_word": "輪廻",
+  "voice_word": "りんね。",
+  "voice_example": "輪廻の理を深く考える必要がある。"
+ },
+ {
+  "excel_row": 8938,
+  "word": "倫理",
+  "reading": "りんり",
+  "pos": "名",
+  "meaning_zh": "伦理、道德",
+  "meaning_en": "ethics; morals",
+  "example_ja": "倫理に背く。",
+  "example_zh": "违背伦理。",
+  "example_en": "To go against ethics.",
+  "no": "8937",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3261"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8938,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08937",
+  "section": "ら行",
+  "section_index": 226,
+  "section_total": 399,
+  "global_index": 226,
+  "global_total": 399,
+  "global_counter": "り · 0226 / 399",
+  "pdf_entry_ids": [
+   "N1PDF-3261"
+  ],
+  "pdf_numbers": [
+   3261
+  ],
+  "pdf_pages": [
+   310
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3261"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りんりにそむく。",
+  "display_word": "倫理",
+  "voice_word": "りんり。",
+  "voice_example": "倫理に背く。"
+ },
+ {
+  "excel_row": 8939,
+  "word": "林立",
+  "reading": "りんりつ",
+  "pos": "名，サ変",
+  "meaning_zh": "林立",
+  "meaning_en": "standing close together; bristling (with)",
+  "example_ja": "高層ビルが林立する街を見た。",
+  "example_zh": "我看到了高楼林立的城市。",
+  "example_en": "I saw a city where skyscrapers stood close together.",
+  "no": "8938",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08938",
+  "section": "ら行",
+  "section_index": 227,
+  "section_total": 399,
+  "global_index": 227,
+  "global_total": 399,
+  "global_counter": "り · 0227 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こうそうびるがりんりつするまちをみた。",
+  "display_word": "林立",
+  "voice_word": "りんりつ。",
+  "voice_example": "高層ビルが林立する街を見た。"
+ },
+ {
+  "excel_row": 8940,
+  "word": "凛冽",
+  "reading": "りんれつ",
+  "pos": "形動",
+  "meaning_zh": "凛冽",
+  "meaning_en": "biting (cold); severe; intense; piercing",
+  "example_ja": "凛冽な風が頬を刺すような寒さだ。",
+  "example_zh": "凛冽的寒风刺着脸颊，如此寒冷。",
+  "example_en": "The biting cold wind stings the cheeks.",
+  "no": "8939",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1606360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08939",
+  "section": "ら行",
+  "section_index": 228,
+  "section_total": 399,
+  "global_index": 228,
+  "global_total": 399,
+  "global_counter": "り · 0228 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りんれつなかぜがほおをさすようなさむさだ。",
+  "display_word": "凛冽",
+  "voice_word": "りんれつ。",
+  "voice_example": "凛冽な風が頬を刺すような寒さだ。"
+ },
+ {
+  "excel_row": 8941,
+  "word": "類",
+  "reading": "るい",
+  "pos": "名",
+  "meaning_zh": "种类；类型；分类",
+  "meaning_en": "kind; sort; type; class; genus; order; family; similar example; parallel; the like",
+  "example_ja": "霊長類には、サルや人間が含まれる。",
+  "example_zh": "灵长类包括猴和人类。",
+  "example_en": "Primates include monkeys and humans.",
+  "no": "8940",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1556040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3262"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-08940",
+  "section": "ら行",
+  "section_index": 229,
+  "section_total": 399,
+  "global_index": 229,
+  "global_total": 399,
+  "global_counter": "る · 0229 / 399",
+  "pdf_entry_ids": [
+   "N1PDF-3262"
+  ],
+  "pdf_numbers": [
+   3262
+  ],
+  "pdf_pages": [
+   310
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3262"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "れいちょうるいには、さるやにんげんがふくまれる。",
+  "display_word": "類",
+  "voice_word": "るい。",
+  "voice_example": "霊長類には、サルや人間が含まれる。"
+ },
+ {
+  "excel_row": 8942,
+  "word": "累加",
+  "reading": "るいか",
+  "pos": "名，サ変",
+  "meaning_zh": "累加、累积",
+  "meaning_en": "acceleration; progressive increase",
+  "example_ja": "累加値を出す。",
+  "example_zh": "计算累加值。",
+  "example_en": "Calculate the cumulative value.",
+  "no": "8941",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3264"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8942,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08941",
+  "section": "ら行",
+  "section_index": 230,
+  "section_total": 399,
+  "global_index": 230,
+  "global_total": 399,
+  "global_counter": "る · 0230 / 399",
+  "pdf_entry_ids": [
+   "N1PDF-3264"
+  ],
+  "pdf_numbers": [
+   3264
+  ],
+  "pdf_pages": [
+   310
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3264"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "るいかちをだす。",
+  "display_word": "累加",
+  "voice_word": "るいか。",
+  "voice_example": "累加値を出す。"
+ },
+ {
+  "excel_row": 8943,
+  "word": "類義語",
+  "reading": "るいぎご",
+  "pos": "名",
+  "meaning_zh": "近义词",
+  "meaning_en": "similar words; words of similar meaning; synonym",
+  "example_ja": "「類義語」という意味の言葉は他にありますか？",
+  "example_zh": "还有其他表示“近义词”意思的词吗？",
+  "example_en": "Is there another word for synonym?",
+  "no": "8942",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #901515 (Spamster) & #2494059 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1556060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08942",
+  "section": "ら行",
+  "section_index": 231,
+  "section_total": 399,
+  "global_index": 231,
+  "global_total": 399,
+  "global_counter": "る · 0231 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "「るいぎご」といういみのことばはたにありますか？",
+  "display_word": "類義語",
+  "voice_word": "るいぎご。",
+  "voice_example": "「類義語」という意味の言葉は他にありますか？"
+ },
+ {
+  "excel_row": 8944,
+  "word": "累計",
+  "reading": "るいけい",
+  "pos": "名，サ変",
+  "meaning_zh": "累计",
+  "meaning_en": "cumulative total; accumulated total; total up to now",
+  "example_ja": "この店の売上は累計で百万円を超えた。",
+  "example_zh": "这家店的销售额累计已超过一百万日元。",
+  "example_en": "The store's sales have cumulatively exceeded one million yen.",
+  "no": "8943",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1555970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08943",
+  "section": "ら行",
+  "section_index": 232,
+  "section_total": 399,
+  "global_index": 232,
+  "global_total": 399,
+  "global_counter": "る · 0232 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このみせのうりあげはるいけいでひゃくまんえんをこえた。",
+  "display_word": "累計",
+  "voice_word": "るいけい。",
+  "voice_example": "この店の売上は累計で百万円を超えた。"
+ },
+ {
+  "excel_row": 8945,
+  "word": "類型",
+  "reading": "るいけい",
+  "pos": "名",
+  "meaning_zh": "类型；概念化、公式化",
+  "meaning_en": "type; pattern; shape; genre; breed; similar type; similar pattern",
+  "example_ja": "異なる類型の作品",
+  "example_zh": "不同类型的作品",
+  "example_en": "Works of different types",
+  "no": "8944",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1606370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3265"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8945,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-08944",
+  "section": "ら行",
+  "section_index": 233,
+  "section_total": 399,
+  "global_index": 233,
+  "global_total": 399,
+  "global_counter": "る · 0233 / 399",
+  "pdf_entry_ids": [
+   "N1PDF-3265"
+  ],
+  "pdf_numbers": [
+   3265
+  ],
+  "pdf_pages": [
+   310
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3265"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ことなるるいけいのさくひん",
+  "display_word": "類型",
+  "voice_word": "るいけい。",
+  "voice_example": "異なる類型の作品"
+ },
+ {
+  "excel_row": 8946,
+  "word": "類似",
+  "reading": "るいじ",
+  "pos": "名，サ変",
+  "meaning_zh": "类似",
+  "meaning_en": "resemblance; similarity; likeness; analogy",
+  "example_ja": "フランス語にも類似のことわざがありますか？",
+  "example_zh": "法语里也有类似的说法吗？",
+  "example_en": "Do you have a similar proverb in French?",
+  "no": "8945",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2451287 (CK) & #3474787 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1556100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08945",
+  "section": "ら行",
+  "section_index": 234,
+  "section_total": 399,
+  "global_index": 234,
+  "global_total": 399,
+  "global_counter": "る · 0234 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふらんすごにもるいじのことわざがありますか？",
+  "display_word": "類似",
+  "voice_word": "るいじ。",
+  "voice_example": "フランス語にも類似のことわざがありますか？"
+ },
+ {
+  "excel_row": 8947,
+  "word": "類推",
+  "reading": "るいすい",
+  "pos": "名，サ変",
+  "meaning_zh": "类比、类推",
+  "meaning_en": "analogy; analogical reasoning; analogical inference",
+  "example_ja": "過去のデータから類推する。",
+  "example_zh": "根据过去的数据进行类推。",
+  "example_en": "Infer from past data.",
+  "no": "8946",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1556120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-3267"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 8947,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-08946",
+  "section": "ら行",
+  "section_index": 235,
+  "section_total": 399,
+  "global_index": 235,
+  "global_total": 399,
+  "global_counter": "る · 0235 / 399",
+  "pdf_entry_ids": [
+   "N1PDF-3267"
+  ],
+  "pdf_numbers": [
+   3267
+  ],
+  "pdf_pages": [
+   310
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-3267"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かこのでーたからるいすいする。",
+  "display_word": "類推",
+  "voice_word": "るいすい。",
+  "voice_example": "過去のデータから類推する。"
+ },
+ {
+  "excel_row": 8948,
+  "word": "累積",
+  "reading": "るいせき",
+  "pos": "名，サ変",
+  "meaning_zh": "累积",
+  "meaning_en": "accumulation; cumulative; accumulated",
+  "example_ja": "彼は過去の失敗を累積して教訓にした。",
+  "example_zh": "他将过去的失败累积为教训。",
+  "example_en": "He accumulated past failures as lessons.",
+  "no": "8947",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1556030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08947",
+  "section": "ら行",
+  "section_index": 236,
+  "section_total": 399,
+  "global_index": 236,
+  "global_total": 399,
+  "global_counter": "る · 0236 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはかこのしっぱいをるいせきしてきょうくんにした。",
+  "display_word": "累積",
+  "voice_word": "るいせき。",
+  "voice_example": "彼は過去の失敗を累積して教訓にした。"
+ },
+ {
+  "excel_row": 8949,
+  "word": "類別",
+  "reading": "るいべつ",
+  "pos": "名，サ変",
+  "meaning_zh": "分类",
+  "meaning_en": "classification",
+  "example_ja": "商品は価格で類別して棚に並べた。",
+  "example_zh": "商品按价格分类摆放在货架上。",
+  "example_en": "Products were classified by price and arranged on shelves.",
+  "no": "8948",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1556140",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08948",
+  "section": "ら行",
+  "section_index": 237,
+  "section_total": 399,
+  "global_index": 237,
+  "global_total": 399,
+  "global_counter": "る · 0237 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しょうひんはかかくでるいべつしてたなにならべた。",
+  "display_word": "類別",
+  "voice_word": "るいべつ。",
+  "voice_example": "商品は価格で類別して棚に並べた。"
+ },
+ {
+  "excel_row": 8950,
+  "word": "累々",
+  "reading": "るいるい",
+  "pos": "形動",
+  "meaning_zh": "累累、层叠交织",
+  "meaning_en": "in heaps",
+  "example_ja": "山頂には雪が累々積もっていた。",
+  "example_zh": "山顶积雪层层叠叠。",
+  "example_en": "Snow accumulated in heaps on the mountain peak.",
+  "no": "8949",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1606380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08949",
+  "section": "ら行",
+  "section_index": 238,
+  "section_total": 399,
+  "global_index": 238,
+  "global_total": 399,
+  "global_counter": "る · 0238 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さんちょうにはゆきがるいるいつもっていた。",
+  "display_word": "累々",
+  "voice_word": "るいるい。",
+  "voice_example": "山頂には雪が累々積もっていた。"
+ },
+ {
+  "excel_row": 8951,
+  "word": "類例",
+  "reading": "るいれい",
+  "pos": "名",
+  "meaning_zh": "相似的例子",
+  "meaning_en": "similar instance; similar case; parallel case; analogy",
+  "example_ja": "この事件は過去の類例が見つかった。",
+  "example_zh": "发现了与此事件相似的先例。",
+  "example_en": "A similar case was found in the past.",
+  "no": "8950",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1739180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08950",
+  "section": "ら行",
+  "section_index": 239,
+  "section_total": 399,
+  "global_index": 239,
+  "global_total": 399,
+  "global_counter": "る · 0239 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このじけんはかこのるいれいがみつかった。",
+  "display_word": "類例",
+  "voice_word": "るいれい。",
+  "voice_example": "この事件は過去の類例が見つかった。"
+ },
+ {
+  "excel_row": 8952,
+  "word": "流罪",
+  "reading": "るざい",
+  "pos": "名",
+  "meaning_zh": "发配、流放",
+  "meaning_en": "banishment; exile",
+  "example_ja": "彼は流罪となり、遠い島へ送られた。",
+  "example_zh": "他被判流放，送往遥远的岛屿。",
+  "example_en": "He was sentenced to exile and sent to a distant island.",
+  "no": "8951",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1835190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-08951",
+  "section": "ら行",
+  "section_index": 240,
+  "section_total": 399,
+  "global_index": 240,
+  "global_total": 399,
+  "global_counter": "る · 0240 / 399",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはるざいとなり、とおいしまへおくられた。",
+  "display_word": "流罪",
+  "voice_word": "るざい。",
+  "voice_example": "彼は流罪となり、遠い島へ送られた。"
+ }
+]

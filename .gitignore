@@ -1,0 +1,9 @@
+**/assets/voice/
+**/assets/vendor/
+node_modules/
+renders/
+*.mp4
+*.wav
+*.zip
+~$*
+__pycache__/

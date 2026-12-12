@@ -1,0 +1,305 @@
+{
+ "duration": 187.86666666666662,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "夕べ",
+   "start": 0,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2414166666666666,
+   "example_start": 2.2828333333333335,
+   "example_duration": 3.689416666666667
+  },
+  {
+   "id": "word02",
+   "word": "昨夜",
+   "start": 6.633333333333334,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2414166666666666,
+   "example_start": 2.2828333333333335,
+   "example_duration": 2.806958333333333
+  },
+  {
+   "id": "word03",
+   "word": "雄弁",
+   "start": 12.4,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2879583333333333,
+   "example_start": 2.375916666666667,
+   "example_duration": 2.98725
+  },
+  {
+   "id": "word04",
+   "word": "有望",
+   "start": 18.433333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4217916666666666,
+   "example_start": 2.6435833333333334,
+   "example_duration": 1.8180416666666666
+  },
+  {
+   "id": "word05",
+   "word": "遊牧",
+   "start": 23.933333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3367499999999999,
+   "example_start": 2.4735,
+   "example_duration": 1.312375
+  },
+  {
+   "id": "word06",
+   "word": "有名",
+   "start": 29.433333333333334,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3195,
+   "example_start": 2.439,
+   "example_duration": 3.6575
+  },
+  {
+   "id": "word07",
+   "word": "夕焼け",
+   "start": 36.2,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3655833333333334,
+   "example_start": 2.531166666666667,
+   "example_duration": 1.3762916666666667
+  },
+  {
+   "id": "word08",
+   "word": "夕闇",
+   "start": 41.7,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3526666666666667,
+   "example_start": 2.505333333333333,
+   "example_duration": 1.2954583333333334
+  },
+  {
+   "id": "word09",
+   "word": "悠々",
+   "start": 47.2,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.3113333333333332,
+   "example_start": 2.4226666666666667,
+   "example_duration": 3.125375
+  },
+  {
+   "id": "word10",
+   "word": "猶予",
+   "start": 53.400000000000006,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2654166666666666,
+   "example_start": 2.3308333333333335,
+   "example_duration": 1.753375
+  },
+  {
+   "id": "word11",
+   "word": "悠揚",
+   "start": 58.900000000000006,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2985,
+   "example_start": 2.3970000000000002,
+   "example_duration": 3.7752083333333335
+  },
+  {
+   "id": "word12",
+   "word": "遊覧",
+   "start": 65.73333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.21875,
+   "example_start": 2.2375,
+   "example_duration": 3.180875
+  },
+  {
+   "id": "word13",
+   "word": "有利",
+   "start": 71.83333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1635833333333334,
+   "example_start": 2.1271666666666667,
+   "example_duration": 3.5384583333333333
+  },
+  {
+   "id": "word14",
+   "word": "憂慮",
+   "start": 78.16666666666666,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.2550416666666666,
+   "example_start": 2.3100833333333335,
+   "example_duration": 3.7107083333333333
+  },
+  {
+   "id": "word15",
+   "word": "優良",
+   "start": 84.86666666666666,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4468333333333334,
+   "example_start": 2.6936666666666667,
+   "example_duration": 3.5654166666666667
+  },
+  {
+   "id": "word16",
+   "word": "有力",
+   "start": 91.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3769583333333333,
+   "example_start": 2.553916666666667,
+   "example_duration": 1.2767083333333333
+  },
+  {
+   "id": "word17",
+   "word": "幽霊",
+   "start": 97.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.365625,
+   "example_start": 2.5312500000000004,
+   "example_duration": 1.0132083333333333
+  },
+  {
+   "id": "word18",
+   "word": "優劣",
+   "start": 102.8,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4757916666666666,
+   "example_start": 2.7515833333333335,
+   "example_duration": 3.101916666666667
+  },
+  {
+   "id": "word19",
+   "word": "融和",
+   "start": 109.33333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.176625,
+   "example_start": 2.15325,
+   "example_duration": 3.2875833333333335
+  },
+  {
+   "id": "word20",
+   "word": "誘惑",
+   "start": 115.43333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2375416666666668,
+   "example_start": 2.2750833333333333,
+   "example_duration": 1.2643333333333333
+  },
+  {
+   "id": "word21",
+   "word": "故",
+   "start": 120.93333333333332,
+   "duration": 10.633333333333333,
+   "word_first": 0.3,
+   "word_second": 1.150625,
+   "example_start": 2.10125,
+   "example_duration": 7.878
+  },
+  {
+   "id": "word22",
+   "word": "所以",
+   "start": 131.56666666666666,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.1675416666666667,
+   "example_start": 2.135083333333333,
+   "example_duration": 2.8081666666666667
+  },
+  {
+   "id": "word23",
+   "word": "床",
+   "start": 137.16666666666666,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0868333333333333,
+   "example_start": 1.973666666666667,
+   "example_duration": 3.2354166666666666
+  },
+  {
+   "id": "word24",
+   "word": "愉快",
+   "start": 143.03333333333333,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2770416666666666,
+   "example_start": 2.3540833333333335,
+   "example_duration": 3.9232916666666666
+  },
+  {
+   "id": "word25",
+   "word": "床板",
+   "start": 149.96666666666667,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.389125,
+   "example_start": 2.57825,
+   "example_duration": 3.431958333333333
+  },
+  {
+   "id": "word26",
+   "word": "浴衣",
+   "start": 156.63333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.2096666666666667,
+   "example_start": 2.219333333333333,
+   "example_duration": 3.2140833333333334
+  },
+  {
+   "id": "word27",
+   "word": "歪む",
+   "start": 162.73333333333332,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.3990833333333332,
+   "example_start": 2.5981666666666667,
+   "example_duration": 2.9422916666666667
+  },
+  {
+   "id": "word28",
+   "word": "歪める",
+   "start": 168.9333333333333,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.3990416666666667,
+   "example_start": 2.5980833333333337,
+   "example_duration": 3.934
+  },
+  {
+   "id": "word29",
+   "word": "縁",
+   "start": 176.1333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2065416666666666,
+   "example_start": 2.2130833333333335,
+   "example_duration": 2.559833333333333
+  },
+  {
+   "id": "word30",
+   "word": "雪",
+   "start": 181.6333333333333,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2094583333333333,
+   "example_start": 2.218916666666667,
+   "example_duration": 3.346625
+  }
+ ]
+}

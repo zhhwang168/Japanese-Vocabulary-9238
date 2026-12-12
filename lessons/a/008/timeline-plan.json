@@ -1,0 +1,305 @@
+{
+ "duration": 186.1666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "値",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2359166666666666,
+   "example_start": 2.2718333333333334,
+   "example_duration": 1.0271666666666666
+  },
+  {
+   "id": "word02",
+   "word": "与える",
+   "start": 5.5,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.257,
+   "example_start": 2.314,
+   "example_duration": 3.93475
+  },
+  {
+   "id": "word03",
+   "word": "あたかも",
+   "start": 12.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2346666666666666,
+   "example_start": 2.2693333333333334,
+   "example_duration": 1.7304583333333334
+  },
+  {
+   "id": "word04",
+   "word": "暖かい，温かい",
+   "start": 17.9,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.431625,
+   "example_start": 2.66325,
+   "example_duration": 3.709208333333333
+  },
+  {
+   "id": "word05",
+   "word": "暖まる，温まる",
+   "start": 24.93333333333333,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.4490416666666666,
+   "example_start": 2.6980833333333334,
+   "example_duration": 3.2398333333333333
+  },
+  {
+   "id": "word06",
+   "word": "暖める，温める",
+   "start": 31.53333333333333,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.3882083333333333,
+   "example_start": 2.576416666666667,
+   "example_duration": 3.5472083333333333
+  },
+  {
+   "id": "word07",
+   "word": "渾名，綽名",
+   "start": 38.33333333333333,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2161666666666666,
+   "example_start": 2.2323333333333335,
+   "example_duration": 2.6889166666666666
+  },
+  {
+   "id": "word08",
+   "word": "頭",
+   "start": 43.93333333333333,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.130791666666667
+  },
+  {
+   "id": "word09",
+   "word": "頭金",
+   "start": 50.766666666666666,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.484125,
+   "example_start": 2.76825,
+   "example_duration": 2.504958333333333
+  },
+  {
+   "id": "word10",
+   "word": "新しい",
+   "start": 56.7,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.403625,
+   "example_start": 2.60725,
+   "example_duration": 3.3720833333333333
+  },
+  {
+   "id": "word11",
+   "word": "辺り",
+   "start": 63.333333333333336,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0787083333333334,
+   "example_start": 1.9574166666666666,
+   "example_duration": 3.30925
+  },
+  {
+   "id": "word12",
+   "word": "当たり前",
+   "start": 69.26666666666667,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2534166666666666,
+   "example_start": 2.3068333333333335,
+   "example_duration": 2.9969166666666665
+  },
+  {
+   "id": "word13",
+   "word": "当たる",
+   "start": 75.23333333333333,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.27975
+  },
+  {
+   "id": "word14",
+   "word": "あちこち",
+   "start": 82.2,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.28825,
+   "example_start": 2.3765,
+   "example_duration": 3.0865
+  },
+  {
+   "id": "word15",
+   "word": "あちら",
+   "start": 88.33333333333334,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.111791666666667
+  },
+  {
+   "id": "word16",
+   "word": "熱い",
+   "start": 95.13333333333334,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1860416666666667,
+   "example_start": 2.172083333333333,
+   "example_duration": 4.640375
+  },
+  {
+   "id": "word17",
+   "word": "暑い",
+   "start": 102.60000000000001,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.1860416666666667,
+   "example_start": 2.172083333333333,
+   "example_duration": 3.8542083333333332
+  },
+  {
+   "id": "word18",
+   "word": "厚い",
+   "start": 109.30000000000001,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1860416666666667,
+   "example_start": 2.172083333333333,
+   "example_duration": 3.1005416666666665
+  },
+  {
+   "id": "word19",
+   "word": "篤い",
+   "start": 115.23333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1860416666666667,
+   "example_start": 2.172083333333333,
+   "example_duration": 1.5161666666666667
+  },
+  {
+   "id": "word20",
+   "word": "悪化",
+   "start": 120.73333333333335,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 2.8184583333333335
+  },
+  {
+   "id": "word21",
+   "word": "扱う",
+   "start": 126.86666666666669,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2279166666666665,
+   "example_start": 2.2558333333333334,
+   "example_duration": 3.1107916666666666
+  },
+  {
+   "id": "word22",
+   "word": "厚かましい",
+   "start": 132.90000000000003,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.5419166666666666,
+   "example_start": 2.8838333333333335,
+   "example_duration": 2.45325
+  },
+  {
+   "id": "word23",
+   "word": "呆気ない",
+   "start": 138.90000000000003,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3920833333333333,
+   "example_start": 2.584166666666667,
+   "example_duration": 1.959125
+  },
+  {
+   "id": "word24",
+   "word": "あっさり",
+   "start": 144.40000000000003,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3036666666666668,
+   "example_start": 2.4073333333333333,
+   "example_duration": 2.346875
+  },
+  {
+   "id": "word25",
+   "word": "圧縮",
+   "start": 149.90000000000003,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2375,
+   "example_start": 2.275,
+   "example_duration": 2.9262916666666667
+  },
+  {
+   "id": "word26",
+   "word": "斡旋",
+   "start": 155.7666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1723333333333332,
+   "example_start": 2.1446666666666667,
+   "example_duration": 2.611458333333333
+  },
+  {
+   "id": "word27",
+   "word": "あっという間に",
+   "start": 161.2666666666667,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.504,
+   "example_start": 2.8080000000000003,
+   "example_duration": 2.505333333333333
+  },
+  {
+   "id": "word28",
+   "word": "圧倒",
+   "start": 167.23333333333338,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3725833333333333,
+   "example_start": 2.545166666666667,
+   "example_duration": 2.0673333333333335
+  },
+  {
+   "id": "word29",
+   "word": "圧迫",
+   "start": 172.73333333333338,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.318875,
+   "example_start": 2.43775,
+   "example_duration": 3.269625
+  },
+  {
+   "id": "word30",
+   "word": "集まる",
+   "start": 179.10000000000005,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3399583333333334,
+   "example_start": 2.4799166666666665,
+   "example_duration": 3.9034583333333335
+  }
+ ]
+}

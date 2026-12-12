@@ -1,0 +1,1768 @@
+[
+ {
+  "excel_row": 7308,
+  "word": "真心",
+  "reading": "まごころ",
+  "pos": "名",
+  "meaning_zh": "真心、诚意",
+  "meaning_en": "sincerity; true heart; devotion",
+  "example_ja": "真心のこもった贈り物",
+  "example_zh": "饱含真心的礼物",
+  "example_en": "A gift filled with sincere feelings.",
+  "no": "7307",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1363970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2874"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7308,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07307",
+  "section": "ま行",
+  "section_index": 61,
+  "section_total": 903,
+  "global_index": 61,
+  "global_total": 903,
+  "global_counter": "ま · 0061 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2874"
+  ],
+  "pdf_numbers": [
+   2874
+  ],
+  "pdf_pages": [
+   273
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2874"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まごころのこもったおくりもの",
+  "display_word": "真心",
+  "voice_word": "まごころ。",
+  "voice_example": "真心のこもった贈り物"
+ },
+ {
+  "excel_row": 7309,
+  "word": "まごつく",
+  "reading": "まごつく",
+  "pos": "自五",
+  "meaning_zh": "张皇失措；徘徊",
+  "meaning_en": "to be confused; to be flustered; to be at a loss; to loiter; to hang around; to wander around; to prowl; to roam",
+  "example_ja": "言いたいことが言えなくてまごつく。",
+  "example_zh": "想说的话却说不出来，感到不知所措。",
+  "example_en": "I can't say what I want to say and feel at a loss.",
+  "no": "7308",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2875"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7309,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07308",
+  "section": "ま行",
+  "section_index": 62,
+  "section_total": 903,
+  "global_index": 62,
+  "global_total": 903,
+  "global_counter": "ま · 0062 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2875"
+  ],
+  "pdf_numbers": [
+   2875
+  ],
+  "pdf_pages": [
+   273
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2875"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いいたいことがいえなくてまごつく。",
+  "display_word": "まごつく",
+  "voice_word": "まごつく。",
+  "voice_example": "言いたいことが言えなくてまごつく。"
+ },
+ {
+  "excel_row": 7310,
+  "word": "誠，真",
+  "reading": "まこと",
+  "pos": "名",
+  "meaning_zh": "真实、事实；真心、诚意；竭诚",
+  "meaning_en": "truth; reality; fact; sincerity; honesty; faithfulness; good faith",
+  "example_ja": "ご理解いただき、誠にありがとうございます。",
+  "example_zh": "感谢您的理解，衷心感谢。",
+  "example_en": "Thank you for understanding.",
+  "no": "7309",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2643710 (CK) & #11977674 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1580555",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07309",
+  "section": "ま行",
+  "section_index": 63,
+  "section_total": 903,
+  "global_index": 63,
+  "global_total": 903,
+  "global_counter": "ま · 0063 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ごりかいいただき、まことにありがとうございます。",
+  "display_word": "誠",
+  "voice_word": "まこと。",
+  "voice_example": "ご理解いただき、誠にありがとうございます。"
+ },
+ {
+  "excel_row": 7311,
+  "word": "誠に，真に",
+  "reading": "まことに",
+  "pos": "副",
+  "meaning_zh": "的确、实在",
+  "meaning_en": "really; truly; very; extremely; exceedingly; sincerely",
+  "example_ja": "ご理解いただき、誠にありがとうございます。",
+  "example_zh": "非常感谢您的理解。",
+  "example_en": "Thank you very much for your understanding.",
+  "no": "7310",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2643710 (CK) & #11977674 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1381160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07310",
+  "section": "ま行",
+  "section_index": 64,
+  "section_total": 903,
+  "global_index": 64,
+  "global_total": 903,
+  "global_counter": "ま · 0064 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ごりかいいただき、まことにありがとうございます。",
+  "display_word": "誠に",
+  "voice_word": "まことに。",
+  "voice_example": "ご理解いただき、誠にありがとうございます。"
+ },
+ {
+  "excel_row": 7312,
+  "word": "まごまご",
+  "reading": "まごまご",
+  "pos": "副，サ変",
+  "meaning_zh": "打转转、惊慌失措",
+  "meaning_en": "confused; flustered; at a loss",
+  "example_ja": "彼は答えをまごまごとした。",
+  "example_zh": "他回答时犹豫不决。",
+  "example_en": "He hesitated when answering.",
+  "no": "7311",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07311",
+  "section": "ま行",
+  "section_index": 65,
+  "section_total": 903,
+  "global_index": 65,
+  "global_total": 903,
+  "global_counter": "ま · 0065 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはこたえをまごまごとした。",
+  "display_word": "まごまご",
+  "voice_word": "まごまご。",
+  "voice_example": "彼は答えをまごまごとした。"
+ },
+ {
+  "excel_row": 7313,
+  "word": "まさか",
+  "reading": "まさか",
+  "pos": "名，副",
+  "meaning_zh": "万一、一旦；以备万一；决（不……）、万万（想不到……）；难以置信",
+  "meaning_en": "by no means; never!; well, I never!; you don't say!; no way!; certainly (not); surely (not); hardly (expected); something unexpected; emergency",
+  "example_ja": "まさかあそこで彼女に会うとは思わなかったよ。",
+  "example_zh": "我万万没想到会在那里遇到她。",
+  "example_en": "I never thought I'd see her there.",
+  "no": "7312",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1451933 (CK) & #10811024 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1363540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07312",
+  "section": "ま行",
+  "section_index": 66,
+  "section_total": 903,
+  "global_index": 66,
+  "global_total": 903,
+  "global_counter": "ま · 0066 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まさかあそこでかのじょにあうとはおもわなかったよ。",
+  "display_word": "まさか",
+  "voice_word": "まさか。",
+  "voice_example": "まさかあそこで彼女に会うとは思わなかったよ。"
+ },
+ {
+  "excel_row": 7314,
+  "word": "正しく",
+  "reading": "まさしく",
+  "pos": "副",
+  "meaning_zh": "确实",
+  "meaning_en": "certainly; surely; undoubtedly; evidently; really; truly; just; precisely; exactly",
+  "example_ja": "まさしくその通りです。",
+  "example_zh": "确实就是这样。",
+  "example_en": "That is exactly right.",
+  "no": "7313",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1376620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2876"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7314,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07313",
+  "section": "ま行",
+  "section_index": 67,
+  "section_total": 903,
+  "global_index": 67,
+  "global_total": 903,
+  "global_counter": "ま · 0067 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2876"
+  ],
+  "pdf_numbers": [
+   2876
+  ],
+  "pdf_pages": [
+   273
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2876"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まさしくそのとおりです。",
+  "display_word": "正しく",
+  "voice_word": "まさしく。",
+  "voice_example": "まさしくその通りです。"
+ },
+ {
+  "excel_row": 7315,
+  "word": "摩擦",
+  "reading": "まさつ",
+  "pos": "名，サ変",
+  "meaning_zh": "摩擦；不和睦、闹矛盾",
+  "meaning_en": "friction; rubbing; chafing; discord; strife; conflict",
+  "example_ja": "日米間の摩擦は緩和の方向に向かっています。",
+  "example_zh": "日美之间的摩擦正朝着缓和的方向发展。",
+  "example_en": "Frictions between Japan and the U.S. are easing up for a change.",
+  "no": "7314",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #281158 (CK) & #122844 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1523830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07314",
+  "section": "ま行",
+  "section_index": 68,
+  "section_total": 903,
+  "global_index": 68,
+  "global_total": 903,
+  "global_counter": "ま · 0068 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にちべいかんのまさつはかんわのほうこうにむかっています。",
+  "display_word": "摩擦",
+  "voice_word": "まさつ。",
+  "voice_example": "日米間の摩擦は緩和の方向に向かっています。"
+ },
+ {
+  "excel_row": 7316,
+  "word": "正に",
+  "reading": "まさに",
+  "pos": "副",
+  "meaning_zh": "的确；马上、即将",
+  "meaning_en": "exactly; just; precisely; really; truly; surely; certainly; without doubt; right (when); just (as); just (about to); on the point of; on the verge of; on the brink of",
+  "example_ja": "俺が欲しいのは正にそれだよ。",
+  "example_zh": "我想要的正是那个。",
+  "example_en": "That's exactly what I want.",
+  "no": "7315",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #42708 (CK) & #9728855 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1376640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07315",
+  "section": "ま行",
+  "section_index": 69,
+  "section_total": 903,
+  "global_index": 69,
+  "global_total": 903,
+  "global_counter": "ま · 0069 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おれがほしいのはまさにそれだよ。",
+  "display_word": "正に",
+  "voice_word": "まさに。",
+  "voice_example": "俺が欲しいのは正にそれだよ。"
+ },
+ {
+  "excel_row": 7317,
+  "word": "まざまざ",
+  "reading": "まざまざ",
+  "pos": "副",
+  "meaning_zh": "历历在目",
+  "meaning_en": "vividly; clearly; distinctly; acutely",
+  "example_ja": "その光景はまざまざと記憶に残る。",
+  "example_zh": "那景象历历在目。",
+  "example_en": "That scene remains vividly in memory.",
+  "no": "7316",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1012130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07316",
+  "section": "ま行",
+  "section_index": 70,
+  "section_total": 903,
+  "global_index": 70,
+  "global_total": 903,
+  "global_counter": "ま · 0070 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのこうけいはまざまざときおくにのこる。",
+  "display_word": "まざまざ",
+  "voice_word": "まざまざ。",
+  "voice_example": "その光景はまざまざと記憶に残る。"
+ },
+ {
+  "excel_row": 7318,
+  "word": "増さる",
+  "reading": "まさる",
+  "pos": "自五",
+  "meaning_zh": "增加",
+  "meaning_en": "to increase; to grow",
+  "example_ja": "人口は年々増さる傾向にある。",
+  "example_zh": "人口逐年增加。",
+  "example_en": "The population tends to increase year by year.",
+  "no": "7317",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2438260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07317",
+  "section": "ま行",
+  "section_index": 71,
+  "section_total": 903,
+  "global_index": 71,
+  "global_total": 903,
+  "global_counter": "ま · 0071 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じんこうはねんねんまさるけいこうにある。",
+  "display_word": "増さる",
+  "voice_word": "まさる。",
+  "voice_example": "人口は年々増さる傾向にある。"
+ },
+ {
+  "excel_row": 7319,
+  "word": "勝る,優る",
+  "reading": "まさる",
+  "pos": "自五",
+  "meaning_zh": "优越、胜过",
+  "meaning_en": "to excel; to surpass; to exceed; to have an edge; to be superior; to outrival; to outweigh; to preponderate",
+  "example_ja": "いかに粗末であろうとも我が家に勝る所はない。",
+  "example_zh": "无论多么简陋，我家也是无可比拟的。",
+  "example_en": "Be it ever so humble, there's no place like home.",
+  "no": "7318",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #36695 (CK) & #229274 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1603910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2877"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   }
+  ],
+  "id": "N1X-07318",
+  "section": "ま行",
+  "section_index": 72,
+  "section_total": 903,
+  "global_index": 72,
+  "global_total": 903,
+  "global_counter": "ま · 0072 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2877"
+  ],
+  "pdf_numbers": [
+   2877
+  ],
+  "pdf_pages": [
+   273
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2877"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いかにそまつであろうともわがやにまさるところはない。",
+  "display_word": "勝る",
+  "voice_word": "まさる。",
+  "voice_example": "いかに粗末であろうとも我が家に勝る所はない。"
+ },
+ {
+  "excel_row": 7320,
+  "word": "交ざる，混ざる，雑ざる",
+  "reading": "まざる",
+  "pos": "自五",
+  "meaning_zh": "掺杂，混杂",
+  "meaning_en": "to be mixed; to be blended with; to associate with; to mingle with; to join",
+  "example_ja": "油と水は混ざらないんだ。",
+  "example_zh": "油和水是混不在一起的。",
+  "example_en": "Oil and water don't mix.",
+  "no": "7319",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #387576 (Mouseneb) & #79454 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1603920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07319",
+  "section": "ま行",
+  "section_index": 73,
+  "section_total": 903,
+  "global_index": 73,
+  "global_total": 903,
+  "global_counter": "ま · 0073 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あぶらとみずはまざらないんだ。",
+  "display_word": "交ざる",
+  "voice_word": "まざる。",
+  "voice_example": "油と水は混ざらないんだ。"
+ },
+ {
+  "excel_row": 7321,
+  "word": "増し",
+  "reading": "まし",
+  "pos": "名，形動",
+  "meaning_zh": "增加、增多；胜过、强于",
+  "meaning_en": "better; preferable; less objectionable; least-worst; more; increase; extra; growth",
+  "example_ja": "もう少し増しな仕事を探したら？",
+  "example_zh": "要不要找一份稍微好一点的工作？",
+  "example_en": "Why not look for a slightly better job?",
+  "no": "7320",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1611600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2878"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7321,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07320",
+  "section": "ま行",
+  "section_index": 74,
+  "section_total": 903,
+  "global_index": 74,
+  "global_total": 903,
+  "global_counter": "ま · 0074 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2878"
+  ],
+  "pdf_numbers": [
+   2878
+  ],
+  "pdf_pages": [
+   273
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2878"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もうすこしましなしごとをさがしたら？",
+  "display_word": "増し",
+  "voice_word": "まし。",
+  "voice_example": "もう少し増しな仕事を探したら？"
+ },
+ {
+  "excel_row": 7322,
+  "word": "交える",
+  "reading": "まじえる",
+  "pos": "他下一",
+  "meaning_zh": "夹杂；交叉；交换、交",
+  "meaning_en": "to mix; to combine; to include; to exchange (words, fire, etc.); to cross (e.g. swords); to join together",
+  "example_ja": "冗談を交えて言う。",
+  "example_zh": "说话时夹杂着玩笑。",
+  "example_en": "Speak with a touch of humor.",
+  "no": "7321",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1271660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2880"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7322,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07321",
+  "section": "ま行",
+  "section_index": 75,
+  "section_total": 903,
+  "global_index": 75,
+  "global_total": 903,
+  "global_counter": "ま · 0075 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2880"
+  ],
+  "pdf_numbers": [
+   2880
+  ],
+  "pdf_pages": [
+   273
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2880"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じょうだんをまじえてゆう。",
+  "display_word": "交える",
+  "voice_word": "まじえる。",
+  "voice_example": "冗談を交えて言う。"
+ },
+ {
+  "excel_row": 7323,
+  "word": "況して",
+  "reading": "まして",
+  "pos": "副",
+  "meaning_zh": "何况、况且",
+  "meaning_en": "still more; to say nothing of; not to mention; still less",
+  "example_ja": "彼が失敗したなら、況して他人は許されない。",
+  "example_zh": "如果他失败了，何况别人更不被原谅。",
+  "example_en": "If he fails, still less can others be forgiven.",
+  "no": "7322",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1237470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07322",
+  "section": "ま行",
+  "section_index": 76,
+  "section_total": 903,
+  "global_index": 76,
+  "global_total": 903,
+  "global_counter": "ま · 0076 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれがしっぱいしたなら、ましてたにんはゆるされない。",
+  "display_word": "況して",
+  "voice_word": "まして。",
+  "voice_example": "彼が失敗したなら、況して他人は許されない。"
+ },
+ {
+  "excel_row": 7324,
+  "word": "呪い",
+  "reading": "まじない",
+  "pos": "名",
+  "meaning_zh": "符咒、咒语",
+  "meaning_en": "charm; incantation; spell; curse",
+  "example_ja": "彼女は幸運のおまじないを唱えた。",
+  "example_zh": "她念了祈求好运的咒语。",
+  "example_en": "She recited a charm for good luck.",
+  "no": "7323",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1330105",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-07323",
+  "section": "ま行",
+  "section_index": 77,
+  "section_total": 903,
+  "global_index": 77,
+  "global_total": 903,
+  "global_counter": "ま · 0077 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはこううんのおまじないをとなえた。",
+  "display_word": "呪い",
+  "voice_word": "まじない。",
+  "voice_example": "彼女は幸運のおまじないを唱えた。"
+ },
+ {
+  "excel_row": 7325,
+  "word": "まじまじ",
+  "reading": "まじまじ",
+  "pos": "副",
+  "meaning_zh": "目不转睛地、盯着",
+  "meaning_en": "staringly; fixedly; unblinkingly",
+  "example_ja": "何をまじまじと見てるの？",
+  "example_zh": "你在盯着看什么呢？",
+  "example_en": "What're you staring at?",
+  "no": "7324",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3636451 (CK) & #9289006 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2261260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07324",
+  "section": "ま行",
+  "section_index": 78,
+  "section_total": 903,
+  "global_index": 78,
+  "global_total": 903,
+  "global_counter": "ま · 0078 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なんをまじまじとみてるの？",
+  "display_word": "まじまじ",
+  "voice_word": "まじまじ。",
+  "voice_example": "何をまじまじと見てるの？"
+ },
+ {
+  "excel_row": 7326,
+  "word": "真面目",
+  "reading": "まじめ",
+  "pos": "名，形動",
+  "meaning_zh": "认真、严肃；诚实、正派",
+  "meaning_en": "serious; earnest; sober; grave; honest; sincere",
+  "example_ja": "もっともっと真面目に勉強しなくては駄目だ。",
+  "example_zh": "必须更加认真地学习才行。",
+  "example_en": "You must study much harder.",
+  "no": "7325",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #16357 (CK) & #3553306 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1364360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07325",
+  "section": "ま行",
+  "section_index": 79,
+  "section_total": 903,
+  "global_index": 79,
+  "global_total": 903,
+  "global_counter": "ま · 0079 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もっともっとまじめにべんきょうしなくてはだめだ。",
+  "display_word": "真面目",
+  "voice_word": "まじめ。",
+  "voice_example": "もっともっと真面目に勉強しなくては駄目だ。"
+ },
+ {
+  "excel_row": 7327,
+  "word": "魔術",
+  "reading": "まじゅつ",
+  "pos": "名",
+  "meaning_zh": "魔术，妖术；魔术、戏法",
+  "meaning_en": "magic; sorcery; witchcraft; magic tricks (with large-scale props)",
+  "example_ja": "子供たちは簡単な魔術を楽しんでいる。",
+  "example_zh": "孩子们正在享受简单的魔术。",
+  "example_en": "The children are enjoying simple magic tricks.",
+  "no": "7326",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1524130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07326",
+  "section": "ま行",
+  "section_index": 80,
+  "section_total": 903,
+  "global_index": 80,
+  "global_total": 903,
+  "global_counter": "ま · 0080 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こどもたちはかんたんなまじゅつをたのしんでいる。",
+  "display_word": "魔術",
+  "voice_word": "まじゅつ。",
+  "voice_example": "子供たちは簡単な魔術を楽しんでいる。"
+ },
+ {
+  "excel_row": 7328,
+  "word": "魔女",
+  "reading": "まじょ",
+  "pos": "名",
+  "meaning_zh": "魔术师；魔女",
+  "meaning_en": "witch",
+  "example_ja": "魔女狩りが始まってしまった。",
+  "example_zh": "猎巫行动开始了。",
+  "example_en": "The witch hunt has begun.",
+  "no": "7327",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #941696 (U2FS) & #942807 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1524150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07327",
+  "section": "ま行",
+  "section_index": 81,
+  "section_total": 903,
+  "global_index": 81,
+  "global_total": 903,
+  "global_counter": "ま · 0081 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まじょかりがはじまってしまった。",
+  "display_word": "魔女",
+  "voice_word": "まじょ。",
+  "voice_example": "魔女狩りが始まってしまった。"
+ },
+ {
+  "excel_row": 7329,
+  "word": "交じる，混じる，雑じる",
+  "reading": "まじる",
+  "pos": "自五",
+  "meaning_zh": "混、夹杂",
+  "meaning_en": "to be mixed; to be blended with; to be combined; to associate with; to mingle with; to interest; to join",
+  "example_ja": "彼はそうそうたる学者に混じって落ち着かなかった。",
+  "example_zh": "他混迹于那些著名的学者之中，感到不自在。",
+  "example_en": "He felt ill at ease among prominent scholars.",
+  "no": "7328",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #290408 (CK) & #113266 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1603930",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07328",
+  "section": "ま行",
+  "section_index": 82,
+  "section_total": 903,
+  "global_index": 82,
+  "global_total": 903,
+  "global_counter": "ま · 0082 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはそうそうたるがくしゃにまじっておちつかなかった。",
+  "display_word": "交じる",
+  "voice_word": "まじる。",
+  "voice_example": "彼はそうそうたる学者に混じって落ち着かなかった。"
+ },
+ {
+  "excel_row": 7330,
+  "word": "交わる",
+  "reading": "まじわる",
+  "pos": "自五",
+  "meaning_zh": "交叉；交际",
+  "meaning_en": "to cross; to intersect; to join; to meet; to associate with; to mingle with; to consort with; to have a sexual relationship; to copulate",
+  "example_ja": "二本の線が交わる。",
+  "example_zh": "两条线交叉。",
+  "example_en": "Two lines intersect.",
+  "no": "7329",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1271700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2882"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7330,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-07329",
+  "section": "ま行",
+  "section_index": 83,
+  "section_total": 903,
+  "global_index": 83,
+  "global_total": 903,
+  "global_counter": "ま · 0083 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2882"
+  ],
+  "pdf_numbers": [
+   2882
+  ],
+  "pdf_pages": [
+   273
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2882"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にぽんのせんがまじわる。",
+  "display_word": "交わる",
+  "voice_word": "まじわる。",
+  "voice_example": "二本の線が交わる。"
+ },
+ {
+  "excel_row": 7331,
+  "word": "増す，益す",
+  "reading": "ます",
+  "pos": "自他五",
+  "meaning_zh": "增加、增多；加剧、更甚；增加",
+  "meaning_en": "to increase; to grow",
+  "example_ja": "親密度は年月とともに増していった。",
+  "example_zh": "亲密度随着时间的推移而增加。",
+  "example_en": "Their intimacy grew with the years.",
+  "no": "7330",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #305232 (CM) & #10832515 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1403120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07330",
+  "section": "ま行",
+  "section_index": 84,
+  "section_total": 903,
+  "global_index": 84,
+  "global_total": 903,
+  "global_counter": "ま · 0084 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しんみつどはとしつきとともにましていった。",
+  "display_word": "増す",
+  "voice_word": "ます。",
+  "voice_example": "親密度は年月とともに増していった。"
+ },
+ {
+  "excel_row": 7332,
+  "word": "先ず",
+  "reading": "まず",
+  "pos": "副",
+  "meaning_zh": "最初；总之、姑且；大概",
+  "meaning_en": "first (of all); firstly; to begin with; before anything else; probably; most likely; almost certainly; virtually; more or less (satisfactory); on the whole; reasonably",
+  "example_ja": "先ず香港に行って、それからシンガポールに行きます。",
+  "example_zh": "首先去香港，然后再去新加坡。",
+  "example_en": "We'll go to Hong Kong first, and then we'll go to Singapore.",
+  "no": "7331",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #272655 (CK) & #141915 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1387240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07331",
+  "section": "ま行",
+  "section_index": 85,
+  "section_total": 903,
+  "global_index": 85,
+  "global_total": 903,
+  "global_counter": "ま · 0085 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まずほんこんにいって、それからしんがぽーるにいきます。",
+  "display_word": "先ず",
+  "voice_word": "まず。",
+  "voice_example": "先ず香港に行って、それからシンガポールに行きます。"
+ },
+ {
+  "excel_row": 7333,
+  "word": "麻酔",
+  "reading": "ますい",
+  "pos": "名",
+  "meaning_zh": "麻醉",
+  "meaning_en": "anaesthesia; anesthesia",
+  "example_ja": "麻酔を掛ける。",
+  "example_zh": "进行麻醉。",
+  "example_en": "To administer anesthesia.",
+  "no": "7332",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1603940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2883"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 7333,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-07332",
+  "section": "ま行",
+  "section_index": 86,
+  "section_total": 903,
+  "global_index": 86,
+  "global_total": 903,
+  "global_counter": "ま · 0086 / 903",
+  "pdf_entry_ids": [
+   "N1PDF-2883"
+  ],
+  "pdf_numbers": [
+   2883
+  ],
+  "pdf_pages": [
+   273,
+   274
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2883"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ますいをかける。",
+  "display_word": "麻酔",
+  "voice_word": "ますい。",
+  "voice_example": "麻酔を掛ける。"
+ },
+ {
+  "excel_row": 7334,
+  "word": "不味い",
+  "reading": "まずい",
+  "pos": "形",
+  "meaning_zh": "难吃的；笨拙；难看的、丑；不妙、不适合",
+  "meaning_en": "bad(-tasting); unpalatable; unsavoury; unsavory; awful; terrible; unpleasant; poor; unskillful; unskilful; bungling; clumsy; ugly; unattractive; homely; plain",
+  "example_ja": "アイスは美味しくも不味くもなく、ただ甘かった。",
+  "example_zh": "冰淇淋既不美味也不难吃，只是很甜。",
+  "example_en": "The ice cream was neither good nor bad. It was just sweet.",
+  "no": "7333",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11014555 (CK) & #11014007 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1495000",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07333",
+  "section": "ま行",
+  "section_index": 87,
+  "section_total": 903,
+  "global_index": 87,
+  "global_total": 903,
+  "global_counter": "ま · 0087 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あいすはおいしくもまずくもなく、ただあまかった。",
+  "display_word": "不味い",
+  "voice_word": "まずい。",
+  "voice_example": "アイスは美味しくも不味くもなく、ただ甘かった。"
+ },
+ {
+  "excel_row": 7335,
+  "word": "貧しい",
+  "reading": "まずしい",
+  "pos": "形",
+  "meaning_zh": "贫穷；贫乏",
+  "meaning_en": "poor; needy; lacking (quantity and quality-wise); scanty; skimpy; slight; inadequate",
+  "example_ja": "貧しい人が必ずしも不幸であるとは限らない。",
+  "example_zh": "贫穷的人并不一定就不幸。",
+  "example_en": "The poor are not always unhappy.",
+  "no": "7334",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #318526 (CK) & #85187 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1490740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07334",
+  "section": "ま行",
+  "section_index": 88,
+  "section_total": 903,
+  "global_index": 88,
+  "global_total": 903,
+  "global_counter": "ま · 0088 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まずしいひとがかならずしもふこうであるとはかぎらない。",
+  "display_word": "貧しい",
+  "voice_word": "まずしい。",
+  "voice_example": "貧しい人が必ずしも不幸であるとは限らない。"
+ },
+ {
+  "excel_row": 7336,
+  "word": "益益",
+  "reading": "ますます",
+  "pos": "副",
+  "meaning_zh": "越发、更加",
+  "meaning_en": "increasingly; more and more; decreasingly; less and less",
+  "example_ja": "暑さは益々厳しくなってきた。",
+  "example_zh": "天气越来越热了。",
+  "example_en": "The heat has become increasingly intense.",
+  "no": "7335",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1603950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-07335",
+  "section": "ま行",
+  "section_index": 89,
+  "section_total": 903,
+  "global_index": 89,
+  "global_total": 903,
+  "global_counter": "ま · 0089 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あつさはますますきびしくなってきた。",
+  "display_word": "益益",
+  "voice_word": "ますます。",
+  "voice_example": "暑さは益々厳しくなってきた。"
+ },
+ {
+  "excel_row": 7337,
+  "word": "先ず先ず",
+  "reading": "まずまず",
+  "pos": "副",
+  "meaning_zh": "好歹、总算、还过得去；总之",
+  "meaning_en": "tolerable; passable; adequate; so-so",
+  "example_ja": "この仕事はまずまずできた。",
+  "example_zh": "这项工作做得还过得去。",
+  "example_en": "This job turned out passable.",
+  "no": "7336",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1387260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-07336",
+  "section": "ま行",
+  "section_index": 90,
+  "section_total": 903,
+  "global_index": 90,
+  "global_total": 903,
+  "global_counter": "ま · 0090 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このしごとはまずまずできた。",
+  "display_word": "先ず先ず",
+  "voice_word": "まずまず。",
+  "voice_example": "この仕事はまずまずできた。"
+ }
+]

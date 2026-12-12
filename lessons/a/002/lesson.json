@@ -1,0 +1,500 @@
+[
+ {
+  "excel_row": 7,
+  "word": "愛煙家",
+  "reading": "あいえんか",
+  "pos": "名",
+  "meaning_zh": "喜欢吸烟的人",
+  "meaning_en": "Smoker; tobacco enthusiast",
+  "example_ja": "彼は毎朝、タバコを吸う愛煙家だ。",
+  "example_zh": "他每天早上吸烟，是个烟民。",
+  "example_en": "He is a smoker who smokes cigarettes every morning.",
+  "no": 6,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1150550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "meaning_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "meaning_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00006",
+  "display_word": "愛煙家",
+  "voice_word": "あいえんか。",
+  "voice_example": "彼は毎朝、タバコを吸う愛煙家だ。",
+  "example_reading": "かれはまいあさ、たばこをすうあいえんかだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0006 / 0894",
+  "global_index": 6,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 8,
+  "word": "哀歌",
+  "reading": "あいか",
+  "pos": "名",
+  "meaning_zh": "哀歌；悲歌",
+  "meaning_en": "Lament; elegy; dirge; mournful song",
+  "example_ja": "戦争で亡くなった人への哀歌が歌われた。",
+  "example_zh": "为战争中死去的人唱了挽歌。",
+  "example_en": "A lament was sung for those who had died in the war.",
+  "no": 7,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1150170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "meaning_en/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "meaning_en/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00007",
+  "display_word": "哀歌",
+  "voice_word": "あいか。",
+  "voice_example": "戦争で亡くなった人への哀歌が歌われた。",
+  "example_reading": "せんそうでなくなったひとへのあいかがうたわれた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0007 / 0894",
+  "global_index": 7,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 9,
+  "word": "合鍵",
+  "reading": "あいかぎ",
+  "pos": "名",
+  "meaning_zh": "配制的钥匙",
+  "meaning_en": "Duplicate key; spare key",
+  "example_ja": "３６０号室の合い鍵を貸していただきませんか。",
+  "example_zh": "可以借给我一把360号房间的备用钥匙吗？",
+  "example_en": "May I borrow a duplicate key for Room 360?",
+  "no": 8,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1586030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #72734 (CM) & #235357 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "meaning_en/example_zh",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "meaning_en/example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00008",
+  "display_word": "合鍵",
+  "voice_word": "あいかぎ。",
+  "voice_example": "３６０号室の合い鍵を貸していただきませんか。",
+  "example_reading": "３６０ごうしつのあいかぎをかしていただきませんか。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0008 / 0894",
+  "global_index": 8,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 10,
+  "word": "相方",
+  "reading": "あいかた",
+  "pos": "名",
+  "meaning_zh": "对方；顾客、客户；对象、对手",
+  "meaning_en": "Partner; companion; comedy partner",
+  "example_ja": "漫才の相方は、いつも面白いことを言う。",
+  "example_zh": "漫才搭档总会说些有趣的话。",
+  "example_en": "The other member of the comedy duo always says something funny.",
+  "no": 9,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1997540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "meaning_en/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "meaning_en/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00009",
+  "display_word": "相方",
+  "voice_word": "あいかた。",
+  "voice_example": "漫才の相方は、いつも面白いことを言う。",
+  "example_reading": "まんざいのあいかたは、いつもおもしろいことをゆう。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0009 / 0894",
+  "global_index": 9,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 11,
+  "word": "相変わらず",
+  "reading": "あいかわらず",
+  "pos": "副",
+  "meaning_zh": "照旧、仍旧",
+  "meaning_en": "as usual; as always; as before; as ever; still",
+  "example_ja": "相変わらず、彼は遅刻する癖がある。",
+  "example_zh": "照旧，他有迟到的习惯。",
+  "example_en": "As usual, he has the habit of being late.",
+  "no": 10,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1401310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00010",
+  "display_word": "相変わらず",
+  "voice_word": "あいかわらず。",
+  "voice_example": "相変わらず、彼は遅刻する癖がある。",
+  "example_reading": "あいかわらず、かれはちこくするくせがある。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0010 / 0894",
+  "global_index": 10,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 12,
+  "word": "哀願",
+  "reading": "あいがん",
+  "pos": "名，サ変",
+  "meaning_zh": "哀求、恳求",
+  "meaning_en": "supplication; appeal; entreaty; petition",
+  "example_ja": "彼は涙を流して許しを哀願した。",
+  "example_zh": "他流泪恳求原谅。",
+  "example_en": "He begged for forgiveness with tears streaming down his face.",
+  "no": 11,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1150210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00011",
+  "display_word": "哀願",
+  "voice_word": "あいがん。",
+  "voice_example": "彼は涙を流して許しを哀願した。",
+  "example_reading": "かれはなみだをながしてゆるしをあいがんした。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0011 / 0894",
+  "global_index": 11,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 13,
+  "word": "愛玩",
+  "reading": "あいがん",
+  "pos": "名，サ変",
+  "meaning_zh": "玩赏、欣赏；宠物、玩赏品",
+  "meaning_en": "caring for (esp. a pet or a small object); cherishing; being fond of; prizing; treasuring",
+  "example_ja": "彼は小鳥を愛玩している。",
+  "example_zh": "他宠爱着一只小鸟。",
+  "example_en": "He cherishes a small bird as a pet.",
+  "no": 12,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1150570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00012",
+  "display_word": "愛玩",
+  "voice_word": "あいがん。",
+  "voice_example": "彼は小鳥を愛玩している。",
+  "example_reading": "かれはことりをあいがんしている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0012 / 0894",
+  "global_index": 12,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 14,
+  "word": "愛嬌",
+  "reading": "あいきょう",
+  "pos": "名",
+  "meaning_zh": "和蔼、可爱、动人之处",
+  "meaning_en": "charm; attractiveness; amiability; winsomeness; courtesy; ingratiating behaviour; entertainment; amusement; fun",
+  "example_ja": "愛嬌がある。",
+  "example_zh": "可爱，亲切。",
+  "example_en": "To have charm and amiability.",
+  "no": 13,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1150620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "reading",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00013",
+  "display_word": "愛嬌",
+  "voice_word": "あいきょう。",
+  "voice_example": "愛嬌がある。",
+  "example_reading": "あいきょうがある。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0013 / 0894",
+  "global_index": 13,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0002",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 15,
+  "word": "愛犬",
+  "reading": "あいけん",
+  "pos": "名",
+  "meaning_zh": "爱犬",
+  "meaning_en": "pet dog; beloved dog; love of dogs; fondness for dogs",
+  "example_ja": "毎朝、愛犬と公園を散歩している。",
+  "example_zh": "我每天早上都带着爱犬在公园散步。",
+  "example_en": "I walk my dog in the park every morning.",
+  "no": 14,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1150640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00014",
+  "display_word": "愛犬",
+  "voice_word": "あいけん。",
+  "voice_example": "毎朝、愛犬と公園を散歩している。",
+  "example_reading": "まいあさ、あいけんとこうえんをさんぽしている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0014 / 0894",
+  "global_index": 14,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 16,
+  "word": "愛顧",
+  "reading": "あいこ",
+  "pos": "名，サ変",
+  "meaning_zh": "爱顾、惠顾",
+  "meaning_en": "patronage; favour; favor; custom",
+  "example_ja": "愛顧を受ける。",
+  "example_zh": "受到关照。",
+  "example_en": "To receive patronage.",
+  "no": 15,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1150660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00015",
+  "display_word": "愛顧",
+  "voice_word": "あいこ。",
+  "voice_example": "愛顧を受ける。",
+  "example_reading": "あいこをうける。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0015 / 0894",
+  "global_index": 15,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0003",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ }
+]

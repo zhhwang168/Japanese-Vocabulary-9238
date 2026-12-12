@@ -1,0 +1,1828 @@
+[
+ {
+  "excel_row": 3342,
+  "word": "捜索",
+  "reading": "そうさく",
+  "pos": "名，サ変",
+  "meaning_zh": "搜索、搜查",
+  "meaning_en": "search (esp. for someone or something missing); manhunt; legally authorized search of a person, building, etc.",
+  "example_ja": "警察が家宅捜索に乗り出す。",
+  "example_zh": "警察开始实施住宅搜查。",
+  "example_en": "The police launch a raid on a residence.",
+  "no": "3341",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1399690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1745"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3342,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03341",
+  "section": "さ行",
+  "section_index": 1201,
+  "section_total": 1299,
+  "global_index": 1201,
+  "global_total": 1299,
+  "global_counter": "そ · 1201 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1745"
+  ],
+  "pdf_numbers": [
+   1745
+  ],
+  "pdf_pages": [
+   169
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1745"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "けいさつがかたくそうさくにのりだす。",
+  "display_word": "捜索",
+  "voice_word": "そうさく。",
+  "voice_example": "警察が家宅捜索に乗り出す。"
+ },
+ {
+  "excel_row": 3343,
+  "word": "掃除",
+  "reading": "そうじ",
+  "pos": "名，サ変",
+  "meaning_zh": "扫除、清扫、打扫",
+  "meaning_en": "cleaning; sweeping; dusting; scrubbing",
+  "example_ja": "カーペットの掃除に使えるものを探してるんだ。",
+  "example_zh": "我在找能用来打扫地毯的东西。",
+  "example_en": "I'm looking for something to clean the carpet with.",
+  "no": "3342",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #53026 (CK) & #9199439 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1399790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03342",
+  "section": "さ行",
+  "section_index": 1202,
+  "section_total": 1299,
+  "global_index": 1202,
+  "global_total": 1299,
+  "global_counter": "そ · 1202 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かーぺっとのそうじにつかえるものをさがしてるんだ。",
+  "display_word": "掃除",
+  "voice_word": "そうじ。",
+  "voice_example": "カーペットの掃除に使えるものを探してるんだ。"
+ },
+ {
+  "excel_row": 3344,
+  "word": "葬式",
+  "reading": "そうしき",
+  "pos": "名",
+  "meaning_zh": "葬仪",
+  "meaning_en": "funeral",
+  "example_ja": "その婦人の葬式は地元の教会で行われた。",
+  "example_zh": "那位女士的葬礼在当地教堂举行。",
+  "example_en": "The lady's funeral was held at the local church.",
+  "no": "3343",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #44270 (CM) & #207020 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1402160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03343",
+  "section": "さ行",
+  "section_index": 1203,
+  "section_total": 1299,
+  "global_index": 1203,
+  "global_total": 1299,
+  "global_counter": "そ · 1203 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのふじんのそうしきはじもとのきょうかいでおこなわれた。",
+  "display_word": "葬式",
+  "voice_word": "そうしき。",
+  "voice_example": "その婦人の葬式は地元の教会で行われた。"
+ },
+ {
+  "excel_row": 3345,
+  "word": "喪失",
+  "reading": "そうしつ",
+  "pos": "名，サ変",
+  "meaning_zh": "丧失",
+  "meaning_en": "loss; forfeit",
+  "example_ja": "記憶喪失",
+  "example_zh": "记忆丧失",
+  "example_en": "Memory loss.",
+  "no": "3344",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1399290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1747"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3345,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03344",
+  "section": "さ行",
+  "section_index": 1204,
+  "section_total": 1299,
+  "global_index": 1204,
+  "global_total": 1299,
+  "global_counter": "そ · 1204 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1747"
+  ],
+  "pdf_numbers": [
+   1747
+  ],
+  "pdf_pages": [
+   169
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1747"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きおくそうしつ",
+  "display_word": "喪失",
+  "voice_word": "そうしつ。",
+  "voice_example": "記憶喪失"
+ },
+ {
+  "excel_row": 3346,
+  "word": "装飾",
+  "reading": "そうしょく",
+  "pos": "名，サ変",
+  "meaning_zh": "装饰",
+  "meaning_en": "ornament; decoration",
+  "example_ja": "すてきな室内装飾になりましたよ。",
+  "example_zh": "室内装饰变得非常漂亮了。",
+  "example_en": "You've done a wonderful job on the interior decoration.",
+  "no": "3345",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #65736 (CK) & #9773597 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1402340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03345",
+  "section": "さ行",
+  "section_index": 1205,
+  "section_total": 1299,
+  "global_index": 1205,
+  "global_total": 1299,
+  "global_counter": "そ · 1205 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すてきなしつないそうしょくになりましたよ。",
+  "display_word": "装飾",
+  "voice_word": "そうしょく。",
+  "voice_example": "すてきな室内装飾になりましたよ。"
+ },
+ {
+  "excel_row": 3347,
+  "word": "騒然",
+  "reading": "そうぜん",
+  "pos": "形動",
+  "meaning_zh": "骚然、吵吵闹闹；不稳定、不安定",
+  "meaning_en": "noisy; confused; uproarious",
+  "example_ja": "会場は騒然としていた。",
+  "example_zh": "会场骚然一片。",
+  "example_en": "The venue was in an uproar.",
+  "no": "3346",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1403070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03346",
+  "section": "さ行",
+  "section_index": 1206,
+  "section_total": 1299,
+  "global_index": 1206,
+  "global_total": 1299,
+  "global_counter": "そ · 1206 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいじょうはそうぜんとしていた。",
+  "display_word": "騒然",
+  "voice_word": "そうぜん。",
+  "voice_example": "会場は騒然としていた。"
+ },
+ {
+  "excel_row": 3348,
+  "word": "早々",
+  "reading": "そうそう",
+  "pos": "名，副",
+  "meaning_zh": "匆忙；刚……就",
+  "meaning_en": "as soon as ...; just after ...; immediately after ...; hurriedly; in haste; quickly; promptly; early",
+  "example_ja": "妹は来年早々に結婚します。",
+  "example_zh": "妹妹明年就会匆匆结婚。",
+  "example_en": "My sister will get married early next year.",
+  "no": "3347",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1409653 (CK) & #81364 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1596420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03347",
+  "section": "さ行",
+  "section_index": 1207,
+  "section_total": 1299,
+  "global_index": 1207,
+  "global_total": 1299,
+  "global_counter": "そ · 1207 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いもうとはらいねんそうそうにけっこんします。",
+  "display_word": "早々",
+  "voice_word": "そうそう。",
+  "voice_example": "妹は来年早々に結婚します。"
+ },
+ {
+  "excel_row": 3349,
+  "word": "創造",
+  "reading": "そうぞう",
+  "pos": "名，サ変",
+  "meaning_zh": "创造",
+  "meaning_en": "creation; Creation (by God)",
+  "example_ja": "昔はもっと創造性豊かだったんだけどね。",
+  "example_zh": "以前我的创造力更丰富呢。",
+  "example_en": "I used to be more creative.",
+  "no": "3348",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10762814 (CK) & #10762819 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1398560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03348",
+  "section": "さ行",
+  "section_index": 1208,
+  "section_total": 1299,
+  "global_index": 1208,
+  "global_total": 1299,
+  "global_counter": "そ · 1208 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むかしはもっとそうぞうせいゆたかだったんだけどね。",
+  "display_word": "創造",
+  "voice_word": "そうぞう。",
+  "voice_example": "昔はもっと創造性豊かだったんだけどね。"
+ },
+ {
+  "excel_row": 3350,
+  "word": "想像",
+  "reading": "そうぞう",
+  "pos": "名，サ変",
+  "meaning_zh": "想象",
+  "meaning_en": "imagination; supposition; guess",
+  "example_ja": "こんなことになるなんて、想像だにしなかった。",
+  "example_zh": "这种事发生，我完全想都没想过。",
+  "example_en": "I never imagined this would happen.",
+  "no": "3349",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5848376 (CK) & #10541586 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1399610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03349",
+  "section": "さ行",
+  "section_index": 1209,
+  "section_total": 1299,
+  "global_index": 1209,
+  "global_total": 1299,
+  "global_counter": "そ · 1209 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こんなことになるなんて、そうぞうだにしなかった。",
+  "display_word": "想像",
+  "voice_word": "そうぞう。",
+  "voice_example": "こんなことになるなんて、想像だにしなかった。"
+ },
+ {
+  "excel_row": 3351,
+  "word": "相続",
+  "reading": "そうぞく",
+  "pos": "名，サ変",
+  "meaning_zh": "继承",
+  "meaning_en": "succession; inheritance",
+  "example_ja": "私の６０歳のおばあちゃんは莫大な財産を相続した。",
+  "example_zh": "我六十岁的奶奶继承了巨额财产。",
+  "example_en": "My sixty-year-old grandmother inherited an enormous fortune.",
+  "no": "3350",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #250191 (CK) & #164318 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1401090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03350",
+  "section": "さ行",
+  "section_index": 1210,
+  "section_total": 1299,
+  "global_index": 1210,
+  "global_total": 1299,
+  "global_counter": "そ · 1210 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしの６０さいのおばあちゃんはばくだいなざいさんをそうぞくした。",
+  "display_word": "相続",
+  "voice_word": "そうぞく。",
+  "voice_example": "私の６０歳のおばあちゃんは莫大な財産を相続した。"
+ },
+ {
+  "excel_row": 3352,
+  "word": "早退",
+  "reading": "そうたい",
+  "pos": "名，サ変",
+  "meaning_zh": "早退",
+  "meaning_en": "leaving early",
+  "example_ja": "会社を早退する。",
+  "example_zh": "公司早退。",
+  "example_en": "To leave work early.",
+  "no": "3351",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1400310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1754"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3352,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03351",
+  "section": "さ行",
+  "section_index": 1211,
+  "section_total": 1299,
+  "global_index": 1211,
+  "global_total": 1299,
+  "global_counter": "そ · 1211 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1754"
+  ],
+  "pdf_numbers": [
+   1754
+  ],
+  "pdf_pages": [
+   169,
+   170
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1754"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいしゃをそうたいする。",
+  "display_word": "早退",
+  "voice_word": "そうたい。",
+  "voice_example": "会社を早退する。"
+ },
+ {
+  "excel_row": 3353,
+  "word": "相談",
+  "reading": "そうだん",
+  "pos": "名，サ変",
+  "meaning_zh": "协商、商量",
+  "meaning_en": "consultation; discussion; discussing; asking (someone) for advice",
+  "example_ja": "私には秘密を打ち明けて相談できる人がいない。",
+  "example_zh": "我没有可以倾诉秘密、商量事情的人。",
+  "example_en": "I have no one to confide in.",
+  "no": "3352",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #249997 (Eldad) & #164511 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1401210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03352",
+  "section": "さ行",
+  "section_index": 1212,
+  "section_total": 1299,
+  "global_index": 1212,
+  "global_total": 1299,
+  "global_counter": "そ · 1212 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしにはひみつをうちあけてそうだんできるひとがいない。",
+  "display_word": "相談",
+  "voice_word": "そうだん。",
+  "voice_example": "私には秘密を打ち明けて相談できる人がいない。"
+ },
+ {
+  "excel_row": 3354,
+  "word": "装置",
+  "reading": "そうち",
+  "pos": "名，サ変",
+  "meaning_zh": "设备、装备",
+  "meaning_en": "equipment; device; installation; apparatus",
+  "example_ja": "昨日その装置でちょっとした問題があった。",
+  "example_zh": "昨天那个设备出点小问题。",
+  "example_en": "We had a little trouble with the equipment yesterday.",
+  "no": "3353",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #954467 (CK) & #1568239 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1402360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03353",
+  "section": "さ行",
+  "section_index": 1213,
+  "section_total": 1299,
+  "global_index": 1213,
+  "global_total": 1299,
+  "global_counter": "そ · 1213 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きのうそのそうちでちょっとしたもんだいがあった。",
+  "display_word": "装置",
+  "voice_word": "そうち。",
+  "voice_example": "昨日その装置でちょっとした問題があった。"
+ },
+ {
+  "excel_row": 3355,
+  "word": "相当",
+  "reading": "そうとう",
+  "pos": "名，サ変，形動，副",
+  "meaning_zh": "相配；相当于；相当程度",
+  "meaning_en": "corresponding to (in meaning, function, etc.); being equivalent to; appropriate; suitable; befitting; proportionate; to be proportionate to; to be in keeping with; to be deserving of",
+  "example_ja": "そんなことを言うとは、きみも相当図々しいね。",
+  "example_zh": "没想到你会说出这种话，你也太厚颜无耻了吧。",
+  "example_en": "You've got a nerve to say such a thing!",
+  "no": "3354",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #41600 (CK) & #204358 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1401240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03354",
+  "section": "さ行",
+  "section_index": 1214,
+  "section_total": 1299,
+  "global_index": 1214,
+  "global_total": 1299,
+  "global_counter": "そ · 1214 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そんなことをゆうとは、きみもそうとうずうずうしいね。",
+  "display_word": "相当",
+  "voice_word": "そうとう。",
+  "voice_example": "そんなことを言うとは、きみも相当図々しいね。"
+ },
+ {
+  "excel_row": 3356,
+  "word": "騒動",
+  "reading": "そうどう",
+  "pos": "名",
+  "meaning_zh": "骚动、暴乱、风潮；争吵、闹事",
+  "meaning_en": "riot; rebellion; turmoil; strife; (media) uproar; brouhaha; (public) outcry; scandal; controversy; feud; tussle; quarrel; dispute",
+  "example_ja": "騒動が起きる。",
+  "example_zh": "发生骚动。",
+  "example_en": "A disturbance occurs.",
+  "no": "3355",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1403080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1758"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3356,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03355",
+  "section": "さ行",
+  "section_index": 1215,
+  "section_total": 1299,
+  "global_index": 1215,
+  "global_total": 1299,
+  "global_counter": "そ · 1215 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1758"
+  ],
+  "pdf_numbers": [
+   1758
+  ],
+  "pdf_pages": [
+   170
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1758"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そうどうがおきる。",
+  "display_word": "騒動",
+  "voice_word": "そうどう。",
+  "voice_example": "騒動が起きる。"
+ },
+ {
+  "excel_row": 3357,
+  "word": "遭難",
+  "reading": "そうなん",
+  "pos": "名，サ変",
+  "meaning_zh": "遇难、遇险",
+  "meaning_en": "(meeting with) disaster; (having an) accident; mishap; shipwreck; distress",
+  "example_ja": "船長は無線通信士に遭難信号を打つように命令した。",
+  "example_zh": "船长命令无线电操作员发出遇险信号。",
+  "example_en": "The ship's captain ordered the radio operator to send a distress signal.",
+  "no": "3356",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #273514 (CK) & #141058 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1402900",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03356",
+  "section": "さ行",
+  "section_index": 1216,
+  "section_total": 1299,
+  "global_index": 1216,
+  "global_total": 1299,
+  "global_counter": "そ · 1216 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せんちょうはむせんつうしんしにそうなんしんごうをうつようにめいれいした。",
+  "display_word": "遭難",
+  "voice_word": "そうなん。",
+  "voice_example": "船長は無線通信士に遭難信号を打つように命令した。"
+ },
+ {
+  "excel_row": 3358,
+  "word": "雑煮",
+  "reading": "ぞうに",
+  "pos": "名",
+  "meaning_zh": "（日本过新年时吃的）年糕汤",
+  "meaning_en": "soup containing rice cakes and vegetables (New Year's dish)",
+  "example_ja": "正月には、家族で雑煮を食べる。",
+  "example_zh": "过年时，全家一起吃杂煮。",
+  "example_en": "On New Year's, the family eats zoni together.",
+  "no": "3357",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1299420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03357",
+  "section": "さ行",
+  "section_index": 1217,
+  "section_total": 1299,
+  "global_index": 1217,
+  "global_total": 1299,
+  "global_counter": "ぞ · 1217 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しょうがつには、かぞくでぞうにをたべる。",
+  "display_word": "雑煮",
+  "voice_word": "ぞうに。",
+  "voice_example": "正月には、家族で雑煮を食べる。"
+ },
+ {
+  "excel_row": 3359,
+  "word": "相場",
+  "reading": "そうば",
+  "pos": "名",
+  "meaning_zh": "市价、时机；投机；一般的看法",
+  "meaning_en": "market price; speculation (e.g. on stocks); reputation (according to conventional wisdom); estimation; esteem",
+  "example_ja": "相場が上向きになる。",
+  "example_zh": "行情看涨。",
+  "example_en": "The market is trending upward.",
+  "no": "3358",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1401070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1759"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3359,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03358",
+  "section": "さ行",
+  "section_index": 1218,
+  "section_total": 1299,
+  "global_index": 1218,
+  "global_total": 1299,
+  "global_counter": "そ · 1218 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1759"
+  ],
+  "pdf_numbers": [
+   1759
+  ],
+  "pdf_pages": [
+   170
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1759"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そうばがうわむきになる。",
+  "display_word": "相場",
+  "voice_word": "そうば。",
+  "voice_example": "相場が上向きになる。"
+ },
+ {
+  "excel_row": 3360,
+  "word": "装備",
+  "reading": "そうび",
+  "pos": "名，サ変",
+  "meaning_zh": "装备",
+  "meaning_en": "equipment",
+  "example_ja": "何の装備も無しに、山登りに行く。",
+  "example_zh": "毫无装备就去登山。",
+  "example_en": "To go mountain climbing without any equipment.",
+  "no": "3359",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1402400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1760"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3360,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03359",
+  "section": "さ行",
+  "section_index": 1219,
+  "section_total": 1299,
+  "global_index": 1219,
+  "global_total": 1299,
+  "global_counter": "そ · 1219 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1760"
+  ],
+  "pdf_numbers": [
+   1760
+  ],
+  "pdf_pages": [
+   170
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1760"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なんのそうびもなしに、やまのぼりにいく。",
+  "display_word": "装備",
+  "voice_word": "そうび。",
+  "voice_example": "何の装備も無しに、山登りに行く。"
+ },
+ {
+  "excel_row": 3361,
+  "word": "送別",
+  "reading": "そうべつ",
+  "pos": "名，サ変",
+  "meaning_zh": "送别",
+  "meaning_en": "farewell; send-off",
+  "example_ja": "退職する重役に敬意を表して送別会が開かれた。",
+  "example_zh": "为了向即将退休的高层表示敬意，举行了送别会。",
+  "example_en": "A farewell party was held for the executive who was retiring.",
+  "no": "3360",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1222530 (CK) & #137868 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1402850",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03360",
+  "section": "さ行",
+  "section_index": 1220,
+  "section_total": 1299,
+  "global_index": 1220,
+  "global_total": 1299,
+  "global_counter": "そ · 1220 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たいしょくするじゅうやくにけいいをあらわしてそうべつかいがひらかれた。",
+  "display_word": "送別",
+  "voice_word": "そうべつ。",
+  "voice_example": "退職する重役に敬意を表して送別会が開かれた。"
+ },
+ {
+  "excel_row": 3362,
+  "word": "総理大臣",
+  "reading": "そうりだいじん",
+  "pos": "名",
+  "meaning_zh": "首相、总理",
+  "meaning_en": "prime minister (as the head of a cabinet government); premier",
+  "example_ja": "彼は総理大臣として責任を果たす。",
+  "example_zh": "他作为首相履行职责。",
+  "example_en": "He fulfills his responsibilities as the prime minister.",
+  "no": "3361",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1401820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03361",
+  "section": "さ行",
+  "section_index": 1221,
+  "section_total": 1299,
+  "global_index": 1221,
+  "global_total": 1299,
+  "global_counter": "そ · 1221 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはそうりだいじんとしてせきにんをはたす。",
+  "display_word": "総理大臣",
+  "voice_word": "そうりだいじん。",
+  "voice_example": "彼は総理大臣として責任を果たす。"
+ },
+ {
+  "excel_row": 3363,
+  "word": "創立",
+  "reading": "そうりつ",
+  "pos": "名，サ変",
+  "meaning_zh": "创立、筹立",
+  "meaning_en": "establishment; founding; organization; organisation",
+  "example_ja": "創立記念日",
+  "example_zh": "创立纪念日",
+  "example_en": "Founding anniversary.",
+  "no": "3362",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1398640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1762"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3363,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03362",
+  "section": "さ行",
+  "section_index": 1222,
+  "section_total": 1299,
+  "global_index": 1222,
+  "global_total": 1299,
+  "global_counter": "そ · 1222 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1762"
+  ],
+  "pdf_numbers": [
+   1762
+  ],
+  "pdf_pages": [
+   170
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1762"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そうりつきねんひ",
+  "display_word": "創立",
+  "voice_word": "そうりつ。",
+  "voice_example": "創立記念日"
+ },
+ {
+  "excel_row": 3364,
+  "word": "僧侶",
+  "reading": "そうりょ",
+  "pos": "名",
+  "meaning_zh": "僧侣",
+  "meaning_en": "priest; monk; bonze",
+  "example_ja": "寺院で修行する僧侶が多い。",
+  "example_zh": "在寺庙修行的僧侣很多。",
+  "example_en": "There are many monks who practice at the temple.",
+  "no": "3363",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1398240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1763"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   }
+  ],
+  "id": "N1X-03363",
+  "section": "さ行",
+  "section_index": 1223,
+  "section_total": 1299,
+  "global_index": 1223,
+  "global_total": 1299,
+  "global_counter": "そ · 1223 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1763"
+  ],
+  "pdf_numbers": [
+   1763
+  ],
+  "pdf_pages": [
+   170
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1763"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じいんでしゅぎょうするそうりょがおおい。",
+  "display_word": "僧侶",
+  "voice_word": "そうりょ。",
+  "voice_example": "寺院で修行する僧侶が多い。"
+ },
+ {
+  "excel_row": 3365,
+  "word": "添える",
+  "reading": "そえる",
+  "pos": "他下一",
+  "meaning_zh": "添加、补充；附加、附上",
+  "meaning_en": "to garnish; to accompany (as a card does a gift); to add to as support; to prop up; to accompany (as an aid, guide, translator, etc.)",
+  "example_ja": "履歴書に写真を添えて送る。",
+  "example_zh": "把照片附在履历书上寄出。",
+  "example_en": "Send the resume with a photo attached.",
+  "no": "3364",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1596490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1764"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3365,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03364",
+  "section": "さ行",
+  "section_index": 1224,
+  "section_total": 1299,
+  "global_index": 1224,
+  "global_total": 1299,
+  "global_counter": "そ · 1224 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1764"
+  ],
+  "pdf_numbers": [
+   1764
+  ],
+  "pdf_pages": [
+   170
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1764"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りれきしょにしゃしんをそえておくる。",
+  "display_word": "添える",
+  "voice_word": "そえる。",
+  "voice_example": "履歴書に写真を添えて送る。"
+ },
+ {
+  "excel_row": 3366,
+  "word": "疎遠",
+  "reading": "そえん",
+  "pos": "名，形動",
+  "meaning_zh": "疏远",
+  "meaning_en": "estrangement; alienation; neglecting to stay in contact",
+  "example_ja": "引っ越してから、友人とは疎遠になった。",
+  "example_zh": "搬家以后，与朋友渐渐疏远了。",
+  "example_en": "After moving away, I grew distant from my friend.",
+  "no": "3365",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1396680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-03365",
+  "section": "さ行",
+  "section_index": 1225,
+  "section_total": 1299,
+  "global_index": 1225,
+  "global_total": 1299,
+  "global_counter": "そ · 1225 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ひっこしてから、ゆうじんとはそえんになった。",
+  "display_word": "疎遠",
+  "voice_word": "そえん。",
+  "voice_example": "引っ越してから、友人とは疎遠になった。"
+ },
+ {
+  "excel_row": 3367,
+  "word": "疎外",
+  "reading": "そがい",
+  "pos": "名，サ変",
+  "meaning_zh": "疏远、冷淡；排挤；异化",
+  "meaning_en": "alienation; estrangement; leaving (someone) out; casting out; cutting off; avoiding; giving the cold shoulder",
+  "example_ja": "彼は職場で疎外されていると感じた。",
+  "example_zh": "他觉得自己在工作单位受到排斥。",
+  "example_en": "He felt excluded at work.",
+  "no": "3366",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1396710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-03366",
+  "section": "さ行",
+  "section_index": 1226,
+  "section_total": 1299,
+  "global_index": 1226,
+  "global_total": 1299,
+  "global_counter": "そ · 1226 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはしょくばでそがいされているとかんじた。",
+  "display_word": "疎外",
+  "voice_word": "そがい。",
+  "voice_example": "彼は職場で疎外されていると感じた。"
+ },
+ {
+  "excel_row": 3368,
+  "word": "俗",
+  "reading": "ぞく",
+  "pos": "名，形動",
+  "meaning_zh": "普通、通俗；庸俗、低级；（佛）在家人、俗人",
+  "meaning_en": "layman (esp. as opposed to a Buddhist monk); laity; man of the world; the world; local manners; modern customs; common; popular",
+  "example_ja": "彼は俗な名声に興味がない。",
+  "example_zh": "他对世俗的名声不感兴趣。",
+  "example_en": "He has no interest in worldly fame.",
+  "no": "3367",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1405100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-03367",
+  "section": "さ行",
+  "section_index": 1227,
+  "section_total": 1299,
+  "global_index": 1227,
+  "global_total": 1299,
+  "global_counter": "ぞ · 1227 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはぞくなめいせいにきょうみがない。",
+  "display_word": "俗",
+  "voice_word": "ぞく。",
+  "voice_example": "彼は俗な名声に興味がない。"
+ },
+ {
+  "excel_row": 3369,
+  "word": "即座",
+  "reading": "そくざ",
+  "pos": "名",
+  "meaning_zh": "立即、马上",
+  "meaning_en": "immediate; right there on the spot; impromptu; instant; instantaneous",
+  "example_ja": "あなたは即座にそれをやるべきです。",
+  "example_zh": "你应该立即做那件事。",
+  "example_en": "You should do that immediately.",
+  "no": "3368",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9958299 (CK) & #9958338 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1404180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03368",
+  "section": "さ行",
+  "section_index": 1228,
+  "section_total": 1299,
+  "global_index": 1228,
+  "global_total": 1299,
+  "global_counter": "そ · 1228 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あなたはそくざにそれをやるべきです。",
+  "display_word": "即座",
+  "voice_word": "そくざ。",
+  "voice_example": "あなたは即座にそれをやるべきです。"
+ },
+ {
+  "excel_row": 3370,
+  "word": "続出",
+  "reading": "ぞくしゅつ",
+  "pos": "名，サ変",
+  "meaning_zh": "连续发生、不断发生",
+  "meaning_en": "appearing one after another; cropping up one after another; occurring in succession",
+  "example_ja": "事故が次々と続出して心配だ。",
+  "example_zh": "事故接连发生，令人担忧。",
+  "example_en": "Accidents are occurring one after another, which is worrying.",
+  "no": "3369",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1405820",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03369",
+  "section": "さ行",
+  "section_index": 1229,
+  "section_total": 1299,
+  "global_index": 1229,
+  "global_total": 1299,
+  "global_counter": "ぞ · 1229 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じこがつぎつぎとぞくしゅつしてしんぱいだ。",
+  "display_word": "続出",
+  "voice_word": "ぞくしゅつ。",
+  "voice_example": "事故が次々と続出して心配だ。"
+ },
+ {
+  "excel_row": 3371,
+  "word": "促進",
+  "reading": "そくしん",
+  "pos": "名，サ変",
+  "meaning_zh": "促进、助长",
+  "meaning_en": "promotion; acceleration; encouragement; facilitation; spurring on",
+  "example_ja": "友好関係を促進する。",
+  "example_zh": "促进友好关系。",
+  "example_en": "Promote friendly relations.",
+  "no": "3370",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1403780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1767"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3371,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03370",
+  "section": "さ行",
+  "section_index": 1230,
+  "section_total": 1299,
+  "global_index": 1230,
+  "global_total": 1299,
+  "global_counter": "そ · 1230 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1767"
+  ],
+  "pdf_numbers": [
+   1767
+  ],
+  "pdf_pages": [
+   170
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1767"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ゆうこうかんけいをそくしんする。",
+  "display_word": "促進",
+  "voice_word": "そくしん。",
+  "voice_example": "友好関係を促進する。"
+ }
+]

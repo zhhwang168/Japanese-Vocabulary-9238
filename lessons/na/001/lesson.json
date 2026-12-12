@@ -1,0 +1,1705 @@
+[
+ {
+  "excel_row": 4789,
+  "word": "名",
+  "reading": "な",
+  "pos": "名",
+  "meaning_zh": "名称、名字；名声、声誉；名义、名目",
+  "meaning_en": "name; reputation; fame; nominal title; pretext",
+  "example_ja": "僕は歴史に名を残すよりも今を幸せに生きたい。",
+  "example_zh": "与其在历史上留名，我更想现在幸福地生活。",
+  "example_en": "I'd rather live happily in the present than go down in history.",
+  "no": "1",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2665302 (WestofEden) & #2665231 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1531330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04788",
+  "section": "な行",
+  "section_index": 1,
+  "section_total": 632,
+  "global_index": 1,
+  "global_total": 632,
+  "global_counter": "な · 0001 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぼくはれきしになをのこすよりもいまをしあわせにいきたい。",
+  "display_word": "名",
+  "voice_word": "な。",
+  "voice_example": "僕は歴史に名を残すよりも今を幸せに生きたい。"
+ },
+ {
+  "excel_row": 4790,
+  "word": "無い，亡い",
+  "reading": "ない",
+  "pos": "形",
+  "meaning_zh": "无、没有；死去",
+  "meaning_en": "not existing; absent; not having; dead",
+  "example_ja": "祖父は、私が生まれて間もなく亡くなりました。",
+  "example_zh": "祖父在我出生不久后就去世了。",
+  "example_en": "My grandfather died shortly after I was born.",
+  "no": "2",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9634527 (CK) & #12700860 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1529520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04789",
+  "section": "な行",
+  "section_index": 2,
+  "section_total": 632,
+  "global_index": 2,
+  "global_total": 632,
+  "global_counter": "な · 0002 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そふは、わたくしがうまれてまもなくなくなりました。",
+  "display_word": "無い",
+  "voice_word": "ない。",
+  "voice_example": "祖父は、私が生まれて間もなく亡くなりました。"
+ },
+ {
+  "excel_row": 4791,
+  "word": "ない",
+  "reading": "ない",
+  "pos": "補助動詞",
+  "meaning_zh": "不、没有",
+  "meaning_en": "not (negative auxiliary)",
+  "example_ja": "もう今となってはそういう問題じゃないんだよ。",
+  "example_zh": "如今这已不是那种问题了。",
+  "example_en": "It no longer matters.",
+  "no": "3",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1112369 (Scott) & #8513383 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2257550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "pos/meaning_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04790",
+  "section": "な行",
+  "section_index": 3,
+  "section_total": 632,
+  "global_index": 3,
+  "global_total": 632,
+  "global_counter": "な · 0003 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もういまとなってはそういうもんだいじゃないんだよ。",
+  "display_word": "ない",
+  "voice_word": "ない。",
+  "voice_example": "もう今となってはそういう問題じゃないんだよ。"
+ },
+ {
+  "excel_row": 4792,
+  "word": "内因",
+  "reading": "ないいん",
+  "pos": "名",
+  "meaning_zh": "内因",
+  "meaning_en": "internal cause; intrinsic motivation",
+  "example_ja": "事故の原因は内因だった。",
+  "example_zh": "事故的原因是内因。",
+  "example_en": "The cause of the accident was internal.",
+  "no": "4",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1457760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04791",
+  "section": "な行",
+  "section_index": 4,
+  "section_total": 632,
+  "global_index": 4,
+  "global_total": 632,
+  "global_counter": "な · 0004 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じこのげんいんはないいんだった。",
+  "display_word": "内因",
+  "voice_word": "ないいん。",
+  "voice_example": "事故の原因は内因だった。"
+ },
+ {
+  "excel_row": 4793,
+  "word": "内科",
+  "reading": "ないか",
+  "pos": "名",
+  "meaning_zh": "内科",
+  "meaning_en": "internal medicine; department of internal medicine",
+  "example_ja": "彼は内科の医師である。",
+  "example_zh": "他是内科医生。",
+  "example_en": "He is an internist.",
+  "no": "5",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1457830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04792",
+  "section": "な行",
+  "section_index": 5,
+  "section_total": 632,
+  "global_index": 5,
+  "global_total": 632,
+  "global_counter": "な · 0005 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはないかのいしである。",
+  "display_word": "内科",
+  "voice_word": "ないか。",
+  "voice_example": "彼は内科の医師である。"
+ },
+ {
+  "excel_row": 4794,
+  "word": "内外",
+  "reading": "ないがい",
+  "pos": "名",
+  "meaning_zh": "内外、国内外；左右、前后",
+  "meaning_en": "inside and outside; interior and exterior; inside and outside the country; home and abroad; domestic and foreign; around; about; approximately",
+  "example_ja": "内外を問わず歓迎する。",
+  "example_zh": "无论国内外都欢迎。",
+  "example_en": "We welcome everyone, both inside and outside.",
+  "no": "6",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1582470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04793",
+  "section": "な行",
+  "section_index": 6,
+  "section_total": 632,
+  "global_index": 6,
+  "global_total": 632,
+  "global_counter": "な · 0006 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ないがいをとわずかんげいする。",
+  "display_word": "内外",
+  "voice_word": "ないがい。",
+  "voice_example": "内外を問わず歓迎する。"
+ },
+ {
+  "excel_row": 4795,
+  "word": "内閣",
+  "reading": "ないかく",
+  "pos": "名",
+  "meaning_zh": "内阁",
+  "meaning_en": "cabinet (of a government); ministry",
+  "example_ja": "新内閣についてどう思いますか。",
+  "example_zh": "您对新内阁有什么看法？",
+  "example_en": "What do you think of the new Cabinet?",
+  "no": "7",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #269345 (CK) & #145218 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1457910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04794",
+  "section": "な行",
+  "section_index": 7,
+  "section_total": 632,
+  "global_index": 7,
+  "global_total": 632,
+  "global_counter": "な · 0007 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しんないかくについてどうおもいますか。",
+  "display_word": "内閣",
+  "voice_word": "ないかく。",
+  "voice_example": "新内閣についてどう思いますか。"
+ },
+ {
+  "excel_row": 4796,
+  "word": "蔑ろ",
+  "reading": "ないがしろ",
+  "pos": "形動",
+  "meaning_zh": "轻视、忽视",
+  "meaning_en": "(a) slight; disrespect; making light (of); neglect",
+  "example_ja": "お年寄りを蔑ろにしてはいけません。",
+  "example_zh": "不可以轻视老人。",
+  "example_en": "You must not look down on old people.",
+  "no": "8",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #71255 (CM) & #10982597 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1510270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04795",
+  "section": "な行",
+  "section_index": 8,
+  "section_total": 632,
+  "global_index": 8,
+  "global_total": 632,
+  "global_counter": "な · 0008 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おとしよりをないがしろにしてはいけません。",
+  "display_word": "蔑ろ",
+  "voice_word": "ないがしろ。",
+  "voice_example": "お年寄りを蔑ろにしてはいけません。"
+ },
+ {
+  "excel_row": 4797,
+  "word": "内勤",
+  "reading": "ないきん",
+  "pos": "名，サ変",
+  "meaning_zh": "内勤、在办公室工作",
+  "meaning_en": "office work; desk work; indoor work",
+  "example_ja": "彼は内勤で働く。",
+  "example_zh": "他在办公室工作。",
+  "example_en": "He works in an office.",
+  "no": "9",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04796",
+  "section": "な行",
+  "section_index": 9,
+  "section_total": 632,
+  "global_index": 9,
+  "global_total": 632,
+  "global_counter": "な · 0009 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはないきんではたらく。",
+  "display_word": "内勤",
+  "voice_word": "ないきん。",
+  "voice_example": "彼は内勤で働く。"
+ },
+ {
+  "excel_row": 4798,
+  "word": "内向",
+  "reading": "ないこう",
+  "pos": "名",
+  "meaning_zh": "内向",
+  "meaning_en": "introversion",
+  "example_ja": "トムはとても内向的な子供です。",
+  "example_zh": "汤姆是一个非常内向的孩子。",
+  "example_en": "Tom is a very introverted kid.",
+  "no": "10",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7544028 (CK) & #8634729 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04797",
+  "section": "な行",
+  "section_index": 10,
+  "section_total": 632,
+  "global_index": 10,
+  "global_total": 632,
+  "global_counter": "な · 0010 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむはとてもないこうてきなこどもです。",
+  "display_word": "内向",
+  "voice_word": "ないこう。",
+  "voice_example": "トムはとても内向的な子供です。"
+ },
+ {
+  "excel_row": 4799,
+  "word": "内在",
+  "reading": "ないざい",
+  "pos": "名，サ変",
+  "meaning_zh": "内在",
+  "meaning_en": "to be inherent (in); to reside (in); to be immanent (in); to be intrinsic; immanence",
+  "example_ja": "その計画には問題が内在している。",
+  "example_zh": "那个计划本身存在问题。",
+  "example_en": "There are inherent problems in that plan.",
+  "no": "11",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04798",
+  "section": "な行",
+  "section_index": 11,
+  "section_total": 632,
+  "global_index": 11,
+  "global_total": 632,
+  "global_counter": "な · 0011 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのけいかくにはもんだいがないざいしている。",
+  "display_word": "内在",
+  "voice_word": "ないざい。",
+  "voice_example": "その計画には問題が内在している。"
+ },
+ {
+  "excel_row": 4800,
+  "word": "乃至",
+  "reading": "ないし",
+  "pos": "接続",
+  "meaning_zh": "由……到……．至；或．或者",
+  "meaning_en": "from ... to; between ... and; or",
+  "example_ja": "電話ないしメールで知らせる",
+  "example_zh": "通过电话或邮件通知。",
+  "example_en": "notify by phone or email",
+  "no": "12",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2281"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4800,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "word/pos",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04799",
+  "section": "な行",
+  "section_index": 12,
+  "section_total": 632,
+  "global_index": 12,
+  "global_total": 632,
+  "global_counter": "な · 0012 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2281"
+  ],
+  "pdf_numbers": [
+   2281
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2281"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "でんわないしめーるでしらせる",
+  "display_word": "乃至",
+  "voice_word": "ないし。",
+  "voice_example": "電話ないしメールで知らせる"
+ },
+ {
+  "excel_row": 4801,
+  "word": "内緒",
+  "reading": "ないしょ",
+  "pos": "名",
+  "meaning_zh": "秘密；生计、生活",
+  "meaning_en": "secrecy; confidentiality; privacy; secret; one's circumstances (esp. fiscal)",
+  "example_ja": "親には内緒にしておく",
+  "example_zh": "对父母保密",
+  "example_en": "keep it a secret from your parents",
+  "no": "13",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2282"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4801,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04800",
+  "section": "な行",
+  "section_index": 13,
+  "section_total": 632,
+  "global_index": 13,
+  "global_total": 632,
+  "global_counter": "な · 0013 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2282"
+  ],
+  "pdf_numbers": [
+   2282
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2282"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おやにはないしょにしておく",
+  "display_word": "内緒",
+  "voice_word": "ないしょ。",
+  "voice_example": "親には内緒にしておく"
+ },
+ {
+  "excel_row": 4802,
+  "word": "内職",
+  "reading": "ないしょく",
+  "pos": "名，サ変",
+  "meaning_zh": "副业、家庭手工业；上课或开会时偷偷做其他事情",
+  "meaning_en": "side job (outside of one's main employment); side gig; side hustle; homeworking; simple job carried out at home; home industry",
+  "example_ja": "彼は授業中に内職をして、別の科目の宿題を片付けた。",
+  "example_zh": "他在上课时偷偷做完了另一门课的作业。",
+  "example_en": "He did homework for another subject during class.",
+  "no": "14",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2283"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4802,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04801",
+  "section": "な行",
+  "section_index": 14,
+  "section_total": 632,
+  "global_index": 14,
+  "global_total": 632,
+  "global_counter": "な · 0014 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2283"
+  ],
+  "pdf_numbers": [
+   2283
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2283"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはじゅぎょうちゅうにないしょくをして、べつのかもくのしゅくだいをかたづけた。",
+  "display_word": "内職",
+  "voice_word": "ないしょく。",
+  "voice_example": "彼は授業中に内職をして、別の科目の宿題を片付けた。"
+ },
+ {
+  "excel_row": 4803,
+  "word": "内心",
+  "reading": "ないしん",
+  "pos": "名",
+  "meaning_zh": "内心",
+  "meaning_en": "inner thoughts; real intention; inmost heart; one's mind; at heart; deep down; on the inside; inner center (centre)",
+  "example_ja": "内心穏やかでない",
+  "example_zh": "内心不安宁",
+  "example_en": "not calm inside",
+  "no": "15",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2284"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4803,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04802",
+  "section": "な行",
+  "section_index": 15,
+  "section_total": 632,
+  "global_index": 15,
+  "global_total": 632,
+  "global_counter": "な · 0015 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2284"
+  ],
+  "pdf_numbers": [
+   2284
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2284"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ないしんおだやかでない",
+  "display_word": "内心",
+  "voice_word": "ないしん。",
+  "voice_example": "内心穏やかでない"
+ },
+ {
+  "excel_row": 4804,
+  "word": "内装",
+  "reading": "ないそう",
+  "pos": "名",
+  "meaning_zh": "内部装饰",
+  "meaning_en": "interior design; interior; upholstery",
+  "example_ja": "この車の内装は非常に豪華でした。",
+  "example_zh": "这辆车的内饰非常豪华。",
+  "example_en": "The interior of this car was very luxurious.",
+  "no": "16",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04803",
+  "section": "な行",
+  "section_index": 16,
+  "section_total": 632,
+  "global_index": 16,
+  "global_total": 632,
+  "global_counter": "な · 0016 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このくるまのないそうはひじょうにごうかでした。",
+  "display_word": "内装",
+  "voice_word": "ないそう。",
+  "voice_example": "この車の内装は非常に豪華でした。"
+ },
+ {
+  "excel_row": 4805,
+  "word": "内臓",
+  "reading": "ないぞう",
+  "pos": "名",
+  "meaning_zh": "内脏",
+  "meaning_en": "internal organs; viscera",
+  "example_ja": "私たちは内臓器官を調べるためにカエルを解剖した。",
+  "example_zh": "我们解剖青蛙以检查内脏器官。",
+  "example_en": "We dissected a frog to examine its internal organs.",
+  "no": "17",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #249127 (CK) & #165378 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04804",
+  "section": "な行",
+  "section_index": 17,
+  "section_total": 632,
+  "global_index": 17,
+  "global_total": 632,
+  "global_counter": "な · 0017 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちはないぞうきかんをしらべるためにかえるをかいぼうした。",
+  "display_word": "内臓",
+  "voice_word": "ないぞう。",
+  "voice_example": "私たちは内臓器官を調べるためにカエルを解剖した。"
+ },
+ {
+  "excel_row": 4806,
+  "word": "内蔵",
+  "reading": "ないぞう",
+  "pos": "名，サ変",
+  "meaning_zh": "内部装有、蕴藏",
+  "meaning_en": "internal (e.g. mechanism, feature); built-in; equipped (with)",
+  "example_ja": "新しいスマホにはカメラが内蔵されている。",
+  "example_zh": "新手机内置了摄像头。",
+  "example_en": "The new smartphone has a built-in camera.",
+  "no": "18",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04805",
+  "section": "な行",
+  "section_index": 18,
+  "section_total": 632,
+  "global_index": 18,
+  "global_total": 632,
+  "global_counter": "な · 0018 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あたらしいすまほにはかめらがないぞうされている。",
+  "display_word": "内蔵",
+  "voice_word": "ないぞう。",
+  "voice_example": "新しいスマホにはカメラが内蔵されている。"
+ },
+ {
+  "excel_row": 4807,
+  "word": "内地",
+  "reading": "ないち",
+  "pos": "名",
+  "meaning_zh": "国内；内陆；指本州",
+  "meaning_en": "within the borders of a country; domestic soil; inland; interior; Japan proper (as opposed to its overseas colonies); homeland; home",
+  "example_ja": "内地の田舎では静かな生活を送る。",
+  "example_zh": "在国内的乡下过着宁静的生活。",
+  "example_en": "I live a quiet life in the countryside of Japan proper.",
+  "no": "19",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04806",
+  "section": "な行",
+  "section_index": 19,
+  "section_total": 632,
+  "global_index": 19,
+  "global_total": 632,
+  "global_counter": "な · 0019 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ないちのいなかではしずかなせいかつをおくる。",
+  "display_word": "内地",
+  "voice_word": "ないち。",
+  "voice_example": "内地の田舎では静かな生活を送る。"
+ },
+ {
+  "excel_row": 4808,
+  "word": "内定",
+  "reading": "ないてい",
+  "pos": "名，サ変",
+  "meaning_zh": "内定",
+  "meaning_en": "tentative decision; unofficial offer (esp. job offer); informal offer",
+  "example_ja": "就職活動で内定をもらった喜びだ。",
+  "example_zh": "收到工作录用通知的喜悦。",
+  "example_en": "The joy of receiving a job offer after job hunting.",
+  "no": "20",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1458920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04807",
+  "section": "な行",
+  "section_index": 20,
+  "section_total": 632,
+  "global_index": 20,
+  "global_total": 632,
+  "global_counter": "な · 0020 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しゅうしょくかつどうでないていをもらったよろこびだ。",
+  "display_word": "内定",
+  "voice_word": "ないてい。",
+  "voice_example": "就職活動で内定をもらった喜びだ。"
+ },
+ {
+  "excel_row": 4809,
+  "word": "ナイター",
+  "reading": "ナイター",
+  "pos": "名",
+  "meaning_zh": "夜场比赛",
+  "meaning_en": "game under lights (e.g. baseball); night game",
+  "example_ja": "野球のナイターが行われる",
+  "example_zh": "举行棒球夜场比赛",
+  "example_en": "A baseball night game is held",
+  "no": "21",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1089740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4809,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "word/pos",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04808",
+  "section": "な行",
+  "section_index": 21,
+  "section_total": 632,
+  "global_index": 21,
+  "global_total": 632,
+  "global_counter": "ナ · 0021 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やきゅうのないたーがおこなわれる",
+  "display_word": "ナイター",
+  "voice_word": "ナイター。",
+  "voice_example": "野球のナイターが行われる"
+ },
+ {
+  "excel_row": 4810,
+  "word": "内部",
+  "reading": "ないぶ",
+  "pos": "名",
+  "meaning_zh": "内部；内部（人）",
+  "meaning_en": "interior; inside; internal",
+  "example_ja": "炭鉱の内部に多くの労働者が閉じ込められた。",
+  "example_zh": "许多工人被困在煤矿内部。",
+  "example_en": "Many workers were trapped in the coal mine.",
+  "no": "22",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #681477 (Source_VOA) & #880347 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1459030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04809",
+  "section": "な行",
+  "section_index": 22,
+  "section_total": 632,
+  "global_index": 22,
+  "global_total": 632,
+  "global_counter": "な · 0022 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たんこうのないぶにおおくのろうどうしゃがとじこめられた。",
+  "display_word": "内部",
+  "voice_word": "ないぶ。",
+  "voice_example": "炭鉱の内部に多くの労働者が閉じ込められた。"
+ },
+ {
+  "excel_row": 4811,
+  "word": "内分泌",
+  "reading": "ないぶんぴつ",
+  "pos": "名",
+  "meaning_zh": "内分泌",
+  "meaning_en": "endocrine; incretion; internal secretion",
+  "example_ja": "内分泌系は体のバランスを保つ。",
+  "example_zh": "内分泌系统维持身体平衡。",
+  "example_en": "The endocrine system maintains the body's balance.",
+  "no": "23",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1582560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04810",
+  "section": "な行",
+  "section_index": 23,
+  "section_total": 632,
+  "global_index": 23,
+  "global_total": 632,
+  "global_counter": "な · 0023 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ないぶんぴつけいはからだのばらんすをたもつ。",
+  "display_word": "内分泌",
+  "voice_word": "ないぶんぴつ。",
+  "voice_example": "内分泌系は体のバランスを保つ。"
+ },
+ {
+  "excel_row": 4812,
+  "word": "内乱",
+  "reading": "ないらん",
+  "pos": "名",
+  "meaning_zh": "内乱，内战",
+  "meaning_en": "civil war; insurrection; rebellion; domestic conflict",
+  "example_ja": "内乱が治まる",
+  "example_zh": "内乱平息",
+  "example_en": "civil war subsides",
+  "no": "24",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1459460",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2286"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4812,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "word/pos",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04811",
+  "section": "な行",
+  "section_index": 24,
+  "section_total": 632,
+  "global_index": 24,
+  "global_total": 632,
+  "global_counter": "な · 0024 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2286"
+  ],
+  "pdf_numbers": [
+   2286
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2286"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ないらんがおさまる",
+  "display_word": "内乱",
+  "voice_word": "ないらん。",
+  "voice_example": "内乱が治まる"
+ },
+ {
+  "excel_row": 4813,
+  "word": "内面",
+  "reading": "ないめん",
+  "pos": "名",
+  "meaning_zh": "里面、内部；精神及心理方面",
+  "meaning_en": "inside; interior; (within) one's mind; one's soul; one's heart",
+  "example_ja": "彼の内面はいつも穏やかだった。",
+  "example_zh": "他的内心一直很平静。",
+  "example_en": "His inner self was always calm.",
+  "no": "25",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1459290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04812",
+  "section": "な行",
+  "section_index": 25,
+  "section_total": 632,
+  "global_index": 25,
+  "global_total": 632,
+  "global_counter": "な · 0025 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれのないめんはいつもおだやかだった。",
+  "display_word": "内面",
+  "voice_word": "ないめん。",
+  "voice_example": "彼の内面はいつも穏やかだった。"
+ },
+ {
+  "excel_row": 4814,
+  "word": "内容",
+  "reading": "ないよう",
+  "pos": "名",
+  "meaning_zh": "内容",
+  "meaning_en": "contents; content; substance; matter; detail; import",
+  "example_ja": "弁護士と相談してから、決定内容をご連絡します。",
+  "example_zh": "和律师商量之后，我会把决定内容通知您。",
+  "example_en": "I'll let you know my decision after I've consulted my lawyer.",
+  "no": "26",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9042017 (CK) & #10676139 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1459400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04813",
+  "section": "な行",
+  "section_index": 26,
+  "section_total": 632,
+  "global_index": 26,
+  "global_total": 632,
+  "global_counter": "な · 0026 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "べんごしとそうだんしてから、けっていないようをごれんらくします。",
+  "display_word": "内容",
+  "voice_word": "ないよう。",
+  "voice_example": "弁護士と相談してから、決定内容をご連絡します。"
+ },
+ {
+  "excel_row": 4815,
+  "word": "内陸",
+  "reading": "ないりく",
+  "pos": "名",
+  "meaning_zh": "内陆、大陆",
+  "meaning_en": "inland",
+  "example_ja": "内陸地方",
+  "example_zh": "内陆地区",
+  "example_en": "inland region",
+  "no": "27",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1459500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2287"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4815,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04814",
+  "section": "な行",
+  "section_index": 27,
+  "section_total": 632,
+  "global_index": 27,
+  "global_total": 632,
+  "global_counter": "な · 0027 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2287"
+  ],
+  "pdf_numbers": [
+   2287
+  ],
+  "pdf_pages": [
+   221
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2287"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ないりくちほう",
+  "display_word": "内陸",
+  "voice_word": "ないりく。",
+  "voice_example": "内陸地方"
+ },
+ {
+  "excel_row": 4816,
+  "word": "綯う",
+  "reading": "なう",
+  "pos": "他五",
+  "meaning_zh": "搓、捻",
+  "meaning_en": "to twine (fibers to make rope); to twist",
+  "example_ja": "細い草を綯って紐を作った。",
+  "example_zh": "把细草搓成绳子。",
+  "example_en": "Twined thin grass to make a rope.",
+  "no": "28",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2132290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04815",
+  "section": "な行",
+  "section_index": 28,
+  "section_total": 632,
+  "global_index": 28,
+  "global_total": 632,
+  "global_counter": "な · 0028 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ほそいくさをなってひもをつくった。",
+  "display_word": "綯う",
+  "voice_word": "なう。",
+  "voice_example": "細い草を綯って紐を作った。"
+ },
+ {
+  "excel_row": 4817,
+  "word": "苗",
+  "reading": "なえ",
+  "pos": "名",
+  "meaning_zh": "苗、秧苗",
+  "meaning_en": "seedling; young plant; rice seedling",
+  "example_ja": "苗とは若い植物体のことです。",
+  "example_zh": "苗是指年轻的植物体。",
+  "example_en": "Seedlings are young plants.",
+  "no": "29",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4328917 (AlanF_US) & #11310560 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1490470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04816",
+  "section": "な行",
+  "section_index": 29,
+  "section_total": 632,
+  "global_index": 29,
+  "global_total": 632,
+  "global_counter": "な · 0029 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なえとはわかいしょくぶつたいのことです。",
+  "display_word": "苗",
+  "voice_word": "なえ。",
+  "voice_example": "苗とは若い植物体のことです。"
+ },
+ {
+  "excel_row": 4818,
+  "word": "萎える",
+  "reading": "なえる",
+  "pos": "自下一",
+  "meaning_zh": "没精神、萎靡、没劲儿；枯萎、蔫",
+  "meaning_en": "to lose strength; to become weak; to disappear (of energy, drive, etc.); to wither; to droop; to wilt; to feel demotivated; to lose interest; to become disappointed",
+  "example_ja": "失敗が続き、やる気が萎えてしまった。",
+  "example_zh": "接连失败，使我失去了干劲。",
+  "example_en": "Repeated failures left me feeling demotivated.",
+  "no": "30",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1158670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04817",
+  "section": "な行",
+  "section_index": 30,
+  "section_total": 632,
+  "global_index": 30,
+  "global_total": 632,
+  "global_counter": "な · 0030 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しっぱいがつづき、やるきがなえてしまった。",
+  "display_word": "萎える",
+  "voice_word": "なえる。",
+  "voice_example": "失敗が続き、やる気が萎えてしまった。"
+ }
+]

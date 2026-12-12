@@ -1,0 +1,1636 @@
+[
+ {
+  "excel_row": 5389,
+  "word": "蚤",
+  "reading": "のみ",
+  "pos": "名",
+  "meaning_zh": "跳蚤",
+  "meaning_en": "flea",
+  "example_ja": "彼は服から蚤を払い落とした。",
+  "example_zh": "他从衣服上拍掉了跳蚤。",
+  "example_en": "He brushed the fleas off his clothes.",
+  "no": "5388",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05388",
+  "section": "な行",
+  "section_index": 601,
+  "section_total": 632,
+  "global_index": 601,
+  "global_total": 632,
+  "global_counter": "の · 0601 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはふくからのみをはらいおとした。",
+  "display_word": "蚤",
+  "voice_word": "のみ。",
+  "voice_example": "彼は服から蚤を払い落とした。"
+ },
+ {
+  "excel_row": 5390,
+  "word": "飲み込む，呑み込む",
+  "reading": "のみこむ",
+  "pos": "他五",
+  "meaning_zh": "吞下；理解、领会",
+  "meaning_en": "to swallow; to gulp down; to understand; to grasp; to take in; to catch on; to learn; to engulf; to swallow up",
+  "example_ja": "唾を飲み込む。",
+  "example_zh": "咽唾沫。",
+  "example_en": "Swallow one's saliva.",
+  "no": "5389",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2415"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5390,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05389",
+  "section": "な行",
+  "section_index": 602,
+  "section_total": 632,
+  "global_index": 602,
+  "global_total": 632,
+  "global_counter": "の · 0602 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2415"
+  ],
+  "pdf_numbers": [
+   2415
+  ],
+  "pdf_pages": [
+   230
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2415"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "つばをのみこむ。",
+  "display_word": "飲み込む",
+  "voice_word": "のみこむ。",
+  "voice_example": "唾を飲み込む。"
+ },
+ {
+  "excel_row": 5391,
+  "word": "飲み干す",
+  "reading": "のみほす",
+  "pos": "他五",
+  "meaning_zh": "喝光、喝干",
+  "meaning_en": "to drink up; to drink to the last drop; to drink (a glass) dry; to drain (one's glass); to empty; to down (a drink)",
+  "example_ja": "ワインをひと瓶飲み干しやがった。",
+  "example_zh": "他一口气喝光了一瓶葡萄酒。",
+  "example_en": "He drank a bottle of wine.",
+  "no": "5390",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #293398 (CK) & #11608477 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05390",
+  "section": "な行",
+  "section_index": 603,
+  "section_total": 632,
+  "global_index": 603,
+  "global_total": 632,
+  "global_counter": "の · 0603 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わいんをひとびんのみほしやがった。",
+  "display_word": "飲み干す",
+  "voice_word": "のみほす。",
+  "voice_example": "ワインをひと瓶飲み干しやがった。"
+ },
+ {
+  "excel_row": 5392,
+  "word": "飲み水",
+  "reading": "のみみず",
+  "pos": "名",
+  "meaning_zh": "饮用水",
+  "meaning_en": "drinking water; potable water",
+  "example_ja": "山登りの飲み水は冷たくて美味しい。",
+  "example_zh": "登山用的饮用水又凉又美味。",
+  "example_en": "The drinking water for hiking is cold and delicious.",
+  "no": "5391",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05391",
+  "section": "な行",
+  "section_index": 604,
+  "section_total": 632,
+  "global_index": 604,
+  "global_total": 632,
+  "global_counter": "の · 0604 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やまのぼりののみみずはつめたくておいしい。",
+  "display_word": "飲み水",
+  "voice_word": "のみみず。",
+  "voice_example": "山登りの飲み水は冷たくて美味しい。"
+ },
+ {
+  "excel_row": 5393,
+  "word": "飲み物",
+  "reading": "のみもの",
+  "pos": "名",
+  "meaning_zh": "（水、酒、茶等）饮料",
+  "meaning_en": "drink; beverage",
+  "example_ja": "「飲み物は無料ですか」「ご婦人に限ってです」",
+  "example_zh": "\"饮料免费吗？\" \"仅限女士。\"",
+  "example_en": "\"Are the drinks free?\" \"Only for ladies.\"",
+  "no": "5392",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #73763 (Zifre) & #236398 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600430",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05392",
+  "section": "な行",
+  "section_index": 605,
+  "section_total": 632,
+  "global_index": 605,
+  "global_total": 632,
+  "global_counter": "の · 0605 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "「のみものはむりょうですか」「ごふじんにかぎってです」",
+  "display_word": "飲み物",
+  "voice_word": "のみもの。",
+  "voice_example": "「飲み物は無料ですか」「ご婦人に限ってです」"
+ },
+ {
+  "excel_row": 5394,
+  "word": "飲む，呑む",
+  "reading": "のむ",
+  "pos": "他五",
+  "meaning_zh": "喝、喝酒；抽、吸；接受；压倒、胜过；隐匿、隐藏",
+  "meaning_en": "to drink; to swallow; to take (medicine); to smoke (tobacco); to swallow up; to engulf",
+  "example_ja": "フィンランド人はコーヒーをたくさん飲みます。",
+  "example_zh": "芬兰人喝很多咖啡。",
+  "example_en": "Finns drink a lot of coffee.",
+  "no": "5393",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10451168 (sundown) & #10455245 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1169870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05393",
+  "section": "な行",
+  "section_index": 606,
+  "section_total": 632,
+  "global_index": 606,
+  "global_total": 632,
+  "global_counter": "の · 0606 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふぃんらんどにんはこーひーをたくさんのみます。",
+  "display_word": "飲む",
+  "voice_word": "のむ。",
+  "voice_example": "フィンランド人はコーヒーをたくさん飲みます。"
+ },
+ {
+  "excel_row": 5395,
+  "word": "のめり込む",
+  "reading": "のめりこむ",
+  "pos": "自五",
+  "meaning_zh": "（身体）向前倒；陷入",
+  "meaning_en": "to be completely absorbed in; to fall for (something)",
+  "example_ja": "彼は何か始めるとそれにのめり込む性質です。",
+  "example_zh": "他一旦开始做某事，就会深陷其中（无法自拔）。",
+  "example_en": "When he begins to do anything, he devotes himself to it.",
+  "no": "5394",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #294227 (CM) & #1773367 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1010010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05394",
+  "section": "な行",
+  "section_index": 607,
+  "section_total": 632,
+  "global_index": 607,
+  "global_total": 632,
+  "global_counter": "の · 0607 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはなんかはじめるとそれにのめりこむせいしつです。",
+  "display_word": "のめり込む",
+  "voice_word": "のめりこむ。",
+  "voice_example": "彼は何か始めるとそれにのめり込む性質です。"
+ },
+ {
+  "excel_row": 5396,
+  "word": "野良",
+  "reading": "のら",
+  "pos": "名",
+  "meaning_zh": "田野；农田；「野良猫・野良犬」指流浪猫狗",
+  "meaning_en": "field; farm; stray (dog, cat, etc.); stranger (in an online multiplayer game); random player; playing with strangers",
+  "example_ja": "野良仕事を終えて、家に帰った。",
+  "example_zh": "干完田里的活后，回了家。",
+  "example_en": "I went home after finishing work in the fields.",
+  "no": "5395",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05395",
+  "section": "な行",
+  "section_index": 608,
+  "section_total": 632,
+  "global_index": 608,
+  "global_total": 632,
+  "global_counter": "の · 0608 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のらしごとをおえて、いえにかえった。",
+  "display_word": "野良",
+  "voice_word": "のら。",
+  "voice_example": "野良仕事を終えて、家に帰った。"
+ },
+ {
+  "excel_row": 5397,
+  "word": "野良犬",
+  "reading": "のらいぬ",
+  "pos": "名",
+  "meaning_zh": "野狗",
+  "meaning_en": "stray dog",
+  "example_ja": "公園の隅に野良犬が座っていた。",
+  "example_zh": "公园角落里坐着一只野狗。",
+  "example_en": "A stray dog was sitting in the corner of the park.",
+  "no": "5396",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05396",
+  "section": "な行",
+  "section_index": 609,
+  "section_total": 632,
+  "global_index": 609,
+  "global_total": 632,
+  "global_counter": "の · 0609 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こうえんのすみにのらいぬがすわっていた。",
+  "display_word": "野良犬",
+  "voice_word": "のらいぬ。",
+  "voice_example": "公園の隅に野良犬が座っていた。"
+ },
+ {
+  "excel_row": 5398,
+  "word": "海苔",
+  "reading": "のり",
+  "pos": "名",
+  "meaning_zh": "紫菜",
+  "meaning_en": "nori; laver; edible seaweed, usu. Porphyra yezoensis or P. tenera, usu. dried and pressed into sheets",
+  "example_ja": "海苔を食べたことがありますか？",
+  "example_zh": "你吃过海苔吗？",
+  "example_en": "Have you ever eaten seaweed?",
+  "no": "5397",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11736180 (ddnktr) & #12144406 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1201620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05397",
+  "section": "な行",
+  "section_index": 610,
+  "section_total": 632,
+  "global_index": 610,
+  "global_total": 632,
+  "global_counter": "の · 0610 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のりをたべたことがありますか？",
+  "display_word": "海苔",
+  "voice_word": "のり。",
+  "voice_example": "海苔を食べたことがありますか？"
+ },
+ {
+  "excel_row": 5399,
+  "word": "糊",
+  "reading": "のり",
+  "pos": "名",
+  "meaning_zh": "浆糊、胶水",
+  "meaning_en": "paste; glue; clothing starch",
+  "example_ja": "絵画を糊で貼り付けるのは難しい。",
+  "example_zh": "用浆糊粘贴画作很困难。",
+  "example_en": "It is difficult to paste paintings with glue.",
+  "no": "5398",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1267400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05398",
+  "section": "な行",
+  "section_index": 611,
+  "section_total": 632,
+  "global_index": 611,
+  "global_total": 632,
+  "global_counter": "の · 0611 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいがをのりではりつけるのはむずかしい。",
+  "display_word": "糊",
+  "voice_word": "のり。",
+  "voice_example": "絵画を糊で貼り付けるのは難しい。"
+ },
+ {
+  "excel_row": 5400,
+  "word": "乗り換える",
+  "reading": "のりかえる",
+  "pos": "自下一",
+  "meaning_zh": "换乘；改变（主张、方针、所属等）",
+  "meaning_en": "to transfer (trains); to change (bus, train); to change (to another ideology, party, company, etc.); to switch (to a different system, method, etc.); to move on to (e.g. a new love interest)",
+  "example_ja": "私は２回もバスを乗り換えなくてはならない。",
+  "example_zh": "我必须换乘两次公交车。",
+  "example_en": "I have to change buses two times.",
+  "no": "5399",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #252523 (CK) & #161992 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05399",
+  "section": "な行",
+  "section_index": 612,
+  "section_total": 632,
+  "global_index": 612,
+  "global_total": 632,
+  "global_counter": "の · 0612 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしは２かいもばすをのりかえなくてはならない。",
+  "display_word": "乗り換える",
+  "voice_word": "のりかえる。",
+  "voice_example": "私は２回もバスを乗り換えなくてはならない。"
+ },
+ {
+  "excel_row": 5401,
+  "word": "乗り掛かる",
+  "reading": "のりかかる",
+  "pos": "自五",
+  "meaning_zh": "正要赶上；开始",
+  "meaning_en": "to be about to get on (a train, bus, etc.); to be about to board; to start (doing); to begin; to set about; to get on top of; to lean over",
+  "example_ja": "電車に乗り掛かったところで、友人に呼び止められた。",
+  "example_zh": "正要上电车时，被朋友叫住了。",
+  "example_en": "A friend called out to me just as I was about to board the train.",
+  "no": "5400",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1354830",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05400",
+  "section": "な行",
+  "section_index": 613,
+  "section_total": 632,
+  "global_index": 613,
+  "global_total": 632,
+  "global_counter": "の · 0613 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "でんしゃにのりかかったところで、ゆうじんによびとめられた。",
+  "display_word": "乗り掛かる",
+  "voice_word": "のりかかる。",
+  "voice_example": "電車に乗り掛かったところで、友人に呼び止められた。"
+ },
+ {
+  "excel_row": 5402,
+  "word": "乗り気",
+  "reading": "のりき",
+  "pos": "名",
+  "meaning_zh": "感兴趣、起劲",
+  "meaning_en": "interest; eagerness; enthusiasm",
+  "example_ja": "トムは、メアリーほどそれについて乗り気ではないようだ。",
+  "example_zh": "汤姆似乎不像玛丽那样对那件事感兴趣。",
+  "example_en": "Tom doesn't seem to be as passionate about that as Mary seems to be.",
+  "no": "5401",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6663998 (CK) & #7298762 (Mari_Taguchi)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1354860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05401",
+  "section": "な行",
+  "section_index": 614,
+  "section_total": 632,
+  "global_index": 614,
+  "global_total": 632,
+  "global_counter": "の · 0614 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむは、めありーほどそれについてのりきではないようだ。",
+  "display_word": "乗り気",
+  "voice_word": "のりき。",
+  "voice_example": "トムは、メアリーほどそれについて乗り気ではないようだ。"
+ },
+ {
+  "excel_row": 5403,
+  "word": "のりくむ",
+  "reading": "のりくむ",
+  "pos": "自五",
+  "meaning_zh": "（船员等）上船任职；乘船",
+  "meaning_en": "to join a ship as a crew member; to go aboard",
+  "example_ja": "新しい船にのりくむ船員が港に集まった。",
+  "example_zh": "即将上新船任职的船员们聚集在港口。",
+  "example_en": "The crew members joining the new ship gathered at the port.",
+  "no": "5402",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1354980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_zh/meaning_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05402",
+  "section": "な行",
+  "section_index": 615,
+  "section_total": 632,
+  "global_index": 615,
+  "global_total": 632,
+  "global_counter": "の · 0615 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あたらしいふねにのりくむせんいんがみなとにあつまった。",
+  "display_word": "のりくむ",
+  "voice_word": "のりくむ。",
+  "voice_example": "新しい船にのりくむ船員が港に集まった。"
+ },
+ {
+  "excel_row": 5404,
+  "word": "のりこえる",
+  "reading": "のりこえる",
+  "pos": "自下一",
+  "meaning_zh": "越过、跨过；超过；克服",
+  "meaning_en": "to climb over; to get over; to cross (a mountain); to overcome (a difficulty, obstacle, etc.); to surmount; to get through (an illness, crisis, etc.); to get over (e.g. one's pain)",
+  "example_ja": "暗い所が怖いっていうのを乗り越える必要がありますね。",
+  "example_zh": "我们需要克服对黑暗的恐惧。",
+  "example_en": "You must conquer your fear of the dark.",
+  "no": "5403",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #16323 (CK) & #9661956 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1354770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05403",
+  "section": "な行",
+  "section_index": 616,
+  "section_total": 632,
+  "global_index": 616,
+  "global_total": 632,
+  "global_counter": "の · 0616 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くらいところがこわいっていうのをのりこえるひつようがありますね。",
+  "display_word": "のりこえる",
+  "voice_word": "のりこえる。",
+  "voice_example": "暗い所が怖いっていうのを乗り越える必要がありますね。"
+ },
+ {
+  "excel_row": 5405,
+  "word": "乗り越す",
+  "reading": "のりこす",
+  "pos": "他五",
+  "meaning_zh": "坐过站、乘过头",
+  "meaning_en": "to ride past (one's stop); to overshoot; to climb over; to get over",
+  "example_ja": "居眠りをして、降りる駅を乗り越してしまった。",
+  "example_zh": "打了个盹，结果坐过了该下车的站。",
+  "example_en": "I dozed off and rode past my stop.",
+  "no": "5404",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1354790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05404",
+  "section": "な行",
+  "section_index": 617,
+  "section_total": 632,
+  "global_index": 617,
+  "global_total": 632,
+  "global_counter": "の · 0617 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いねむりをして、おりるえきをのりこしてしまった。",
+  "display_word": "乗り越す",
+  "voice_word": "のりこす。",
+  "voice_example": "居眠りをして、降りる駅を乗り越してしまった。"
+ },
+ {
+  "excel_row": 5406,
+  "word": "乗り込む",
+  "reading": "のりこむ",
+  "pos": "自五",
+  "meaning_zh": "乘坐；开进、到达",
+  "meaning_en": "to board (a train, plane, etc.); to get into (a car); to get on (a bus); to go on board; to get aboard; to march into; to enter; to arrive (at, in)",
+  "example_ja": "彼は散弾銃を手にして乗り込んで来た。",
+  "example_zh": "他手持散弹枪冲了进来。",
+  "example_en": "He got in with a shotgun in his hands.",
+  "no": "5405",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1179016 (CK) & #1179636 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1354910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05405",
+  "section": "な行",
+  "section_index": 618,
+  "section_total": 632,
+  "global_index": 618,
+  "global_total": 632,
+  "global_counter": "の · 0618 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはさんだんじゅうをてにしてのりこんできた。",
+  "display_word": "乗り込む",
+  "voice_word": "のりこむ。",
+  "voice_example": "彼は散弾銃を手にして乗り込んで来た。"
+ },
+ {
+  "excel_row": 5407,
+  "word": "乗り出す",
+  "reading": "のりだす",
+  "pos": "自他五",
+  "meaning_zh": "乘车外出；参与；身体向前探出",
+  "meaning_en": "to set out; to set sail; to embark on (a new venture); to set out (to achieve something); to begin to ride",
+  "example_ja": "海に乗り出す。",
+  "example_zh": "出海。",
+  "example_en": "Set out to sea.",
+  "no": "5406",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1354940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2416"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5407,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05406",
+  "section": "な行",
+  "section_index": 619,
+  "section_total": 632,
+  "global_index": 619,
+  "global_total": 632,
+  "global_counter": "の · 0619 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2416"
+  ],
+  "pdf_numbers": [
+   2416
+  ],
+  "pdf_pages": [
+   230
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2416"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "うみにのりだす。",
+  "display_word": "乗り出す",
+  "voice_word": "のりだす。",
+  "voice_example": "海に乗り出す。"
+ },
+ {
+  "excel_row": 5408,
+  "word": "乗り場",
+  "reading": "のりば",
+  "pos": "名",
+  "meaning_zh": "乘（车、船）的地点",
+  "meaning_en": "place for boarding vehicles; bus stop; bus terminal; railway platform; taxi stand; jetty; wharf",
+  "example_ja": "すみません、タクシー乗り場はどこですか？",
+  "example_zh": "请问，出租车停靠点在哪里？",
+  "example_en": "Excuse me, where is the taxi stand?",
+  "no": "5407",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3071865 (CK) & #3071318 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05407",
+  "section": "な行",
+  "section_index": 620,
+  "section_total": 632,
+  "global_index": 620,
+  "global_total": 632,
+  "global_counter": "の · 0620 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すみません、たくしーのりばはどこですか？",
+  "display_word": "乗り場",
+  "voice_word": "のりば。",
+  "voice_example": "すみません、タクシー乗り場はどこですか？"
+ },
+ {
+  "excel_row": 5409,
+  "word": "乗物",
+  "reading": "のりもの",
+  "pos": "名",
+  "meaning_zh": "交通工具",
+  "meaning_en": "vehicle; conveyance; (means of) transport; ride (at a fair, amusement park, etc.); attraction",
+  "example_ja": "乗り物酔いの薬をください。",
+  "example_zh": "请给我一些晕车药。",
+  "example_en": "Please give me some airsickness medicine.",
+  "no": "5408",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #268392 (CK) & #146170 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05408",
+  "section": "な行",
+  "section_index": 621,
+  "section_total": 632,
+  "global_index": 621,
+  "global_total": 632,
+  "global_counter": "の · 0621 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のりものよいのくすりをください。",
+  "display_word": "乗物",
+  "voice_word": "のりもの。",
+  "voice_example": "乗り物酔いの薬をください。"
+ },
+ {
+  "excel_row": 5410,
+  "word": "乗る",
+  "reading": "のる",
+  "pos": "自五",
+  "meaning_zh": "乘、坐、骑；登上；和着、附和；乘势、乘机；上当、受骗；附着、上膘",
+  "meaning_en": "to get on (train, plane, bus, ship, etc.); to get in; to board; to take; to embark; to get on (e.g. a footstool); to step on; to jump on; to sit on; to mount; to reach; to go over; to pass",
+  "example_ja": "子どもたちは、メリーゴーランドに乗ってるよ。",
+  "example_zh": "孩子们正在乘坐旋转木马。",
+  "example_en": "The children are riding the merry-go-round.",
+  "no": "5409",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10016424 (AlanF_US) & #10617605 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1355120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05409",
+  "section": "な行",
+  "section_index": 622,
+  "section_total": 632,
+  "global_index": 622,
+  "global_total": 632,
+  "global_counter": "の · 0622 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こどもたちは、めりーごーらんどにのってるよ。",
+  "display_word": "乗る",
+  "voice_word": "のる。",
+  "voice_example": "子どもたちは、メリーゴーランドに乗ってるよ。"
+ },
+ {
+  "excel_row": 5411,
+  "word": "載る",
+  "reading": "のる",
+  "pos": "自五",
+  "meaning_zh": "放在上面；刊载、登载",
+  "meaning_en": "to be placed on; to be set on; to be piled on; to be loaded on; to appear (in print); to be mentioned; to be recorded; to be reported; to be given",
+  "example_ja": "名前はすべてアルファベット順で載っています。",
+  "example_zh": "所有名字都按字母顺序刊登在上面。",
+  "example_en": "All the names are listed in alphabetical order.",
+  "no": "5410",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #322934 (CK) & #80781 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2649690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05410",
+  "section": "な行",
+  "section_index": 623,
+  "section_total": 632,
+  "global_index": 623,
+  "global_total": 632,
+  "global_counter": "の · 0623 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なまえはすべてあるふぁべっとじゅんでのっています。",
+  "display_word": "載る",
+  "voice_word": "のる。",
+  "voice_example": "名前はすべてアルファベット順で載っています。"
+ },
+ {
+  "excel_row": 5412,
+  "word": "暖簾",
+  "reading": "のれん",
+  "pos": "名",
+  "meaning_zh": "写有商号名称、挂在商店门上的窄布帘；商家的信用",
+  "meaning_en": "(short) curtain hung at shop entrance; split curtain used to divide spaces in a house; reputation (of a store); good name; credit; goodwill",
+  "example_ja": "古い暖簾が店の歴史を語る。",
+  "example_zh": "旧时的门帘讲述着店铺的历史。",
+  "example_en": "The old curtain tells the history of the shop.",
+  "no": "5411",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1419890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05411",
+  "section": "な行",
+  "section_index": 624,
+  "section_total": 632,
+  "global_index": 624,
+  "global_total": 632,
+  "global_counter": "の · 0624 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふるいのれんがみせのれきしをかたる。",
+  "display_word": "暖簾",
+  "voice_word": "のれん。",
+  "voice_example": "古い暖簾が店の歴史を語る。"
+ },
+ {
+  "excel_row": 5413,
+  "word": "鈍い",
+  "reading": "のろい",
+  "pos": "形",
+  "meaning_zh": "迟缓的；（头脑）迟钝的",
+  "meaning_en": "thickheaded; obtuse; stupid; slow; sluggish; inert; lethargic; indulgent (esp. to the opposite sex); doting",
+  "example_ja": "彼は歩くのがのろい。",
+  "example_zh": "他走路很慢。",
+  "example_en": "He walks slowly.",
+  "no": "5412",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2838553",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05412",
+  "section": "な行",
+  "section_index": 625,
+  "section_total": 632,
+  "global_index": 625,
+  "global_total": 632,
+  "global_counter": "の · 0625 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはあるくのがのろい。",
+  "display_word": "鈍い",
+  "voice_word": "のろい。",
+  "voice_example": "彼は歩くのがのろい。"
+ },
+ {
+  "excel_row": 5414,
+  "word": "呪う，詛う",
+  "reading": "のろう",
+  "pos": "他五",
+  "meaning_zh": "诅咒、咒骂",
+  "meaning_en": "to curse; to put a curse on; to detest intensely",
+  "example_ja": "悪霊に呪われ、不幸になった。",
+  "example_zh": "被恶灵诅咒，变得不幸。",
+  "example_en": "Cursed by an evil spirit, he became unfortunate.",
+  "no": "5413",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1330120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05413",
+  "section": "な行",
+  "section_index": 626,
+  "section_total": 632,
+  "global_index": 626,
+  "global_total": 632,
+  "global_counter": "の · 0626 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あくりょうにのろわれ、ふこうになった。",
+  "display_word": "呪う",
+  "voice_word": "のろう。",
+  "voice_example": "悪霊に呪われ、不幸になった。"
+ },
+ {
+  "excel_row": 5415,
+  "word": "惚気る",
+  "reading": "のろける",
+  "pos": "自下一",
+  "meaning_zh": "津津乐道自己的风流韵事",
+  "meaning_en": "to go on about (one's love affairs); to speak proudly of (one's spouse, girlfriend, etc.); to speak fondly of",
+  "example_ja": "彼は愛する妻を惚気る。",
+  "example_zh": "他津津乐道自己的爱妻。",
+  "example_en": "He speaks fondly of his beloved wife.",
+  "no": "5414",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1288530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05414",
+  "section": "な行",
+  "section_index": 627,
+  "section_total": 632,
+  "global_index": 627,
+  "global_total": 632,
+  "global_counter": "の · 0627 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはあいするつまをのろける。",
+  "display_word": "惚気る",
+  "voice_word": "のろける。",
+  "voice_example": "彼は愛する妻を惚気る。"
+ },
+ {
+  "excel_row": 5416,
+  "word": "のろのろ",
+  "reading": "のろのろ",
+  "pos": "副，サ変",
+  "meaning_zh": "缓慢、迟缓",
+  "meaning_en": "slowly; sluggishly",
+  "example_ja": "ノロノロ運転しやがって。",
+  "example_zh": "你开得太慢了。",
+  "example_en": "You're driving too slowly.",
+  "no": "5415",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6266994 (CK) & #11808917 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1010040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05415",
+  "section": "な行",
+  "section_index": 628,
+  "section_total": 632,
+  "global_index": 628,
+  "global_total": 632,
+  "global_counter": "の · 0628 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のろのろうんてんしやがって。",
+  "display_word": "のろのろ",
+  "voice_word": "のろのろ。",
+  "voice_example": "ノロノロ運転しやがって。"
+ },
+ {
+  "excel_row": 5417,
+  "word": "呪わしい",
+  "reading": "のろわしい",
+  "pos": "形",
+  "meaning_zh": "可憎的、倒霉的",
+  "meaning_en": "hateful; accursed",
+  "example_ja": "その行為は呪わしいと見なされた。",
+  "example_zh": "那行为被视为可憎的。",
+  "example_en": "That act was regarded as hateful.",
+  "no": "5416",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2086180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05416",
+  "section": "な行",
+  "section_index": 629,
+  "section_total": 632,
+  "global_index": 629,
+  "global_total": 632,
+  "global_counter": "の · 0629 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのこういはのろわしいとみなされた。",
+  "display_word": "呪わしい",
+  "voice_word": "のろわしい。",
+  "voice_example": "その行為は呪わしいと見なされた。"
+ },
+ {
+  "excel_row": 5418,
+  "word": "呑気",
+  "reading": "のんき",
+  "pos": "名，形動",
+  "meaning_zh": "悠闲的",
+  "meaning_en": "easy; easygoing; carefree; happy-go-lucky; optimistic; leisurely; careless; thoughtless",
+  "example_ja": "トムは呑気でマイペースな性格だ。",
+  "example_zh": "汤姆是个悠闲自在、我行我素的人。",
+  "example_en": "Tom tends to do things at his own pace.",
+  "no": "5417",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9990213 (tsp_2) & #2955229 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05417",
+  "section": "な行",
+  "section_index": 630,
+  "section_total": 632,
+  "global_index": 630,
+  "global_total": 632,
+  "global_counter": "の · 0630 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむはのんきでまいぺーすなせいかくだ。",
+  "display_word": "呑気",
+  "voice_word": "のんき。",
+  "voice_example": "トムは呑気でマイペースな性格だ。"
+ }
+]

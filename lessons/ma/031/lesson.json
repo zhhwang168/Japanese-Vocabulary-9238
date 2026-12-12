@@ -1,0 +1,143 @@
+[
+ {
+  "excel_row": 8148,
+  "word": "問答",
+  "reading": "もんどう",
+  "pos": "名，サ変",
+  "meaning_zh": "回答",
+  "meaning_en": "questions and answers; dialogue",
+  "example_ja": "先生との問答を楽しんだ。",
+  "example_zh": "我和老师进行了问答。",
+  "example_en": "I enjoyed the dialogue with the teacher.",
+  "no": "8147",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08147",
+  "section": "ま行",
+  "section_index": 901,
+  "section_total": 903,
+  "global_index": 901,
+  "global_total": 903,
+  "global_counter": "も · 0901 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せんせいとのもんどうをたのしんだ。",
+  "display_word": "問答",
+  "voice_word": "もんどう。",
+  "voice_example": "先生との問答を楽しんだ。"
+ },
+ {
+  "excel_row": 8149,
+  "word": "門番",
+  "reading": "もんばん",
+  "pos": "名",
+  "meaning_zh": "看门的人、门卫",
+  "meaning_en": "gatekeeper; door guard; doorman; concierge; janitor",
+  "example_ja": "門番が来客を厳しく見張っていた。",
+  "example_zh": "门卫严厉地监视着来访者。",
+  "example_en": "The gatekeeper watched the visitors strictly.",
+  "no": "8148",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1536260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08148",
+  "section": "ま行",
+  "section_index": 902,
+  "section_total": 903,
+  "global_index": 902,
+  "global_total": 903,
+  "global_counter": "も · 0902 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もんばんがらいきゃくをきびしくみはっていた。",
+  "display_word": "門番",
+  "voice_word": "もんばん。",
+  "voice_example": "門番が来客を厳しく見張っていた。"
+ },
+ {
+  "excel_row": 8150,
+  "word": "悶々",
+  "reading": "もんもん",
+  "pos": "形動",
+  "meaning_zh": "苦闷、愁闷",
+  "meaning_en": "anguished; distressed; worried; discontented; horny",
+  "example_ja": "彼は悶々として一日を過ごした。",
+  "example_zh": "他闷闷不乐地度过了一天。",
+  "example_en": "He spent the day in a state of distress.",
+  "no": "8149",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1605350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-08149",
+  "section": "ま行",
+  "section_index": 903,
+  "section_total": 903,
+  "global_index": 903,
+  "global_total": 903,
+  "global_counter": "も · 0903 / 903",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはもんもんとしていちにちをすごした。",
+  "display_word": "悶々",
+  "voice_word": "もんもん。",
+  "voice_example": "彼は悶々として一日を過ごした。"
+ }
+]

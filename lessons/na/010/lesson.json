@@ -1,0 +1,1702 @@
+[
+ {
+  "excel_row": 5059,
+  "word": "濁る",
+  "reading": "にごる",
+  "pos": "自五",
+  "meaning_zh": "混浊；污浊、混乱；（声音）不清晰；发浊音",
+  "meaning_en": "to become muddy; to become cloudy; to become turbid; to become impure (of a liquid or gas); to become dull (of a sound, color, etc.); to become indistinct; to become fuzzy; to become hoarse",
+  "example_ja": "湖の水は濁っている。",
+  "example_zh": "湖水变得浑浊了。",
+  "example_en": "The water in the lake is murky.",
+  "no": "41",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7869561 (AlanF_US) & #11598315 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1415960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05058",
+  "section": "な行",
+  "section_index": 271,
+  "section_total": 632,
+  "global_index": 271,
+  "global_total": 632,
+  "global_counter": "に · 0271 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "みずうみのみずはにごっている。",
+  "display_word": "濁る",
+  "voice_word": "にごる。",
+  "voice_example": "湖の水は濁っている。"
+ },
+ {
+  "excel_row": 5060,
+  "word": "西",
+  "reading": "にし",
+  "pos": "名",
+  "meaning_zh": "西风；（佛）西天、净土；西欧各国",
+  "meaning_en": "west",
+  "example_ja": "アイルランドは西ヨーロッパに位置します。",
+  "example_zh": "爱尔兰位于西欧。",
+  "example_en": "Ireland is in western Europe.",
+  "no": "42",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10085397 (CK) & #10050441 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1380840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05059",
+  "section": "な行",
+  "section_index": 272,
+  "section_total": 632,
+  "global_index": 272,
+  "global_total": 632,
+  "global_counter": "に · 0272 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あいるらんどはにしよーろっぱにいちします。",
+  "display_word": "西",
+  "voice_word": "にし。",
+  "voice_example": "アイルランドは西ヨーロッパに位置します。"
+ },
+ {
+  "excel_row": 5061,
+  "word": "西日",
+  "reading": "にしび",
+  "pos": "名",
+  "meaning_zh": "夕阳",
+  "meaning_en": "westering sun; setting sun; afternoon sun",
+  "example_ja": "部屋に西日が射しこむ",
+  "example_zh": "夕阳照进房间。",
+  "example_en": "The afternoon sun shines into the room.",
+  "no": "43",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1381010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2346"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5061,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "word/pos/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05060",
+  "section": "な行",
+  "section_index": 273,
+  "section_total": 632,
+  "global_index": 273,
+  "global_total": 632,
+  "global_counter": "に · 0273 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2346"
+  ],
+  "pdf_numbers": [
+   2346
+  ],
+  "pdf_pages": [
+   225
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2346"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "へやににしびがさしこむ",
+  "display_word": "西日",
+  "voice_word": "にしび。",
+  "voice_example": "部屋に西日が射しこむ"
+ },
+ {
+  "excel_row": 5062,
+  "word": "虹",
+  "reading": "にじ",
+  "pos": "名",
+  "meaning_zh": "彩虹",
+  "meaning_en": "second; secondary; quadratic (function, equation, etc.); second-order",
+  "example_ja": "雨が止んだとたんにきれいな虹が出た。",
+  "example_zh": "雨刚停，就出现了美丽的彩虹。",
+  "example_en": "As soon as it stopped raining a beautiful rainbow appeared.",
+  "no": "44",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #388845 (CK) & #189683 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1461870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05061",
+  "section": "な行",
+  "section_index": 274,
+  "section_total": 632,
+  "global_index": 274,
+  "global_total": 632,
+  "global_counter": "に · 0274 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あめがやんだとたんにきれいなにじがでた。",
+  "display_word": "虹",
+  "voice_word": "にじ。",
+  "voice_example": "雨が止んだとたんにきれいな虹が出た。"
+ },
+ {
+  "excel_row": 5063,
+  "word": "二次",
+  "reading": "にじ",
+  "pos": "名",
+  "meaning_zh": "（第）二次；其次、次要",
+  "meaning_en": "second; secondary; quadratic (function, equation, etc.); second-order",
+  "example_ja": "二次の方程式を解くのは難しい。",
+  "example_zh": "解二次方程很难。",
+  "example_en": "Solving a quadratic equation is difficult.",
+  "no": "45",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1461870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05062",
+  "section": "な行",
+  "section_index": 275,
+  "section_total": 632,
+  "global_index": 275,
+  "global_total": 632,
+  "global_counter": "に · 0275 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にじのほうていしきをとくのはむずかしい。",
+  "display_word": "二次",
+  "voice_word": "にじ。",
+  "voice_example": "二次の方程式を解くのは難しい。"
+ },
+ {
+  "excel_row": 5064,
+  "word": "二次会",
+  "reading": "にじかい",
+  "pos": "名",
+  "meaning_zh": "宴会完了后再次（在别的地方）举行的宴会",
+  "meaning_en": "after-party; second party (of the night); second meeting",
+  "example_ja": "二次会は居酒屋で開かれた。",
+  "example_zh": "派对在居酒屋举行。",
+  "example_en": "The after-party was held at an izakaya.",
+  "no": "46",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1461880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05063",
+  "section": "な行",
+  "section_index": 276,
+  "section_total": 632,
+  "global_index": 276,
+  "global_total": 632,
+  "global_counter": "に · 0276 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にじかいはいざかやでひらかれた。",
+  "display_word": "二次会",
+  "voice_word": "にじかい。",
+  "voice_example": "二次会は居酒屋で開かれた。"
+ },
+ {
+  "excel_row": 5065,
+  "word": "錦",
+  "reading": "にしき",
+  "pos": "名",
+  "meaning_zh": "锦缎",
+  "meaning_en": "brocade; fine dress; fine clothes",
+  "example_ja": "美しい錦の着物を着た。",
+  "example_zh": "他穿着美丽的锦缎和服。",
+  "example_en": "He wore a beautiful brocade kimono.",
+  "no": "47",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1241340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05064",
+  "section": "な行",
+  "section_index": 277,
+  "section_total": 632,
+  "global_index": 277,
+  "global_total": 632,
+  "global_counter": "に · 0277 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "うつくしいにしきのきものをきた。",
+  "display_word": "錦",
+  "voice_word": "にしき。",
+  "voice_example": "美しい錦の着物を着た。"
+ },
+ {
+  "excel_row": 5066,
+  "word": "滲む",
+  "reading": "にじむ",
+  "pos": "自五",
+  "meaning_zh": "洇；渗出；反映出",
+  "meaning_en": "to run (of liquid); to spread; to bleed; to blot; to blur; to be blurred; to ooze; to well up (of tears, etc.)",
+  "example_ja": "目に涙が滲んでいる",
+  "example_zh": "眼里噙着泪水",
+  "example_en": "I have tears in my eyes",
+  "no": "48",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1568800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2347"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5066,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05065",
+  "section": "な行",
+  "section_index": 278,
+  "section_total": 632,
+  "global_index": 278,
+  "global_total": 632,
+  "global_counter": "に · 0278 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2347"
+  ],
+  "pdf_numbers": [
+   2347
+  ],
+  "pdf_pages": [
+   225
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2347"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "めになみだがにじんでいる",
+  "display_word": "滲む",
+  "voice_word": "にじむ。",
+  "voice_example": "目に涙が滲んでいる"
+ },
+ {
+  "excel_row": 5067,
+  "word": "二重",
+  "reading": "にじゅう",
+  "pos": "名",
+  "meaning_zh": "双层；重复",
+  "meaning_en": "double; two-fold; two layers; duplex; diplo-; dipl-",
+  "example_ja": "二重人格",
+  "example_zh": "双重人格",
+  "example_en": "Dual personality",
+  "no": "49",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1462080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2348"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5067,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05066",
+  "section": "な行",
+  "section_index": 279,
+  "section_total": 632,
+  "global_index": 279,
+  "global_total": 632,
+  "global_counter": "に · 0279 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2348"
+  ],
+  "pdf_numbers": [
+   2348
+  ],
+  "pdf_pages": [
+   225
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2348"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にじゅうじんかく",
+  "display_word": "二重",
+  "voice_word": "にじゅう。",
+  "voice_example": "二重人格"
+ },
+ {
+  "excel_row": 5068,
+  "word": "にじる",
+  "reading": "にじる",
+  "pos": "自他五",
+  "meaning_zh": "膝行；（用脚踩住）碾；践踏",
+  "meaning_en": "to shuffle one's feet; to trample underfoot",
+  "example_ja": "靴の底で火種をにじって消した。",
+  "example_zh": "用鞋底碾灭了火星。",
+  "example_en": "I crushed the embers under my shoe to put them out.",
+  "no": "50",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2115610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05067",
+  "section": "な行",
+  "section_index": 280,
+  "section_total": 632,
+  "global_index": 280,
+  "global_total": 632,
+  "global_counter": "に · 0280 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くつのそこでひだねをにじってけした。",
+  "display_word": "にじる",
+  "voice_word": "にじる。",
+  "voice_example": "靴の底で火種をにじって消した。"
+ },
+ {
+  "excel_row": 5069,
+  "word": "偽，贋",
+  "reading": "にせ",
+  "pos": "名",
+  "meaning_zh": "假冒、赝品",
+  "meaning_en": "imitation; fake; phony; counterfeit; forged; bogus; sham; pseudo-",
+  "example_ja": "偽の品物は見分けが難しい。",
+  "example_zh": "假冒的商品很难分辨。",
+  "example_en": "It is difficult to distinguish fake goods.",
+  "no": "51",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1224340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05068",
+  "section": "な行",
+  "section_index": 281,
+  "section_total": 632,
+  "global_index": 281,
+  "global_total": 632,
+  "global_counter": "に · 0281 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にせのしなものはみわけがむずかしい。",
+  "display_word": "偽",
+  "voice_word": "にせ。",
+  "voice_example": "偽の品物は見分けが難しい。"
+ },
+ {
+  "excel_row": 5070,
+  "word": "二世",
+  "reading": "にせい",
+  "pos": "名",
+  "meaning_zh": "二世；继承人、第二代、儿子；（只生在移民低；拥有该国公民权的）第二代",
+  "meaning_en": "nisei; second-generation Japanese (or Korean, etc.); person of Japanese parentage with non-Japanese citizenship; the second (e.g. Edward II); son",
+  "example_ja": "二世は親の国を知らない。",
+  "example_zh": "第二代人不知道父母的祖国。",
+  "example_en": "The second generation does not know their parents' country.",
+  "no": "52",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1462550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05069",
+  "section": "な行",
+  "section_index": 282,
+  "section_total": 632,
+  "global_index": 282,
+  "global_total": 632,
+  "global_counter": "に · 0282 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にせいはおやのくにをしらない。",
+  "display_word": "二世",
+  "voice_word": "にせい。",
+  "voice_example": "二世は親の国を知らない。"
+ },
+ {
+  "excel_row": 5071,
+  "word": "偽物，贋物",
+  "reading": "にせもの",
+  "pos": "名",
+  "meaning_zh": "冒牌货",
+  "meaning_en": "spurious article; forgery; counterfeit; imitation; sham",
+  "example_ja": "このダイヤモンドって、本物なのかな？偽物なのかな？",
+  "example_zh": "这枚钻石是真的还是假的？是冒牌货吗？",
+  "example_en": "Is this diamond real or fake?",
+  "no": "53",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4600438 (Hybrid) & #11995710 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1577800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05070",
+  "section": "な行",
+  "section_index": 283,
+  "section_total": 632,
+  "global_index": 283,
+  "global_total": 632,
+  "global_counter": "に · 0283 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このだいやもんどって、ほんものなのかな？にせものなのかな？",
+  "display_word": "偽物",
+  "voice_word": "にせもの。",
+  "voice_example": "このダイヤモンドって、本物なのかな？偽物なのかな？"
+ },
+ {
+  "excel_row": 5072,
+  "word": "偽者，贋者",
+  "reading": "にせもの",
+  "pos": "名",
+  "meaning_zh": "冒充的人",
+  "meaning_en": "impostor; imposter; pretender; liar",
+  "example_ja": "彼は偽者だと気づいた。",
+  "example_zh": "他意识到对方是冒充的人。",
+  "example_en": "He realized that the person was an impostor.",
+  "no": "54",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1224480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05071",
+  "section": "な行",
+  "section_index": 284,
+  "section_total": 632,
+  "global_index": 284,
+  "global_total": 632,
+  "global_counter": "に · 0284 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはにせものだときづいた。",
+  "display_word": "偽者",
+  "voice_word": "にせもの。",
+  "voice_example": "彼は偽者だと気づいた。"
+ },
+ {
+  "excel_row": 5073,
+  "word": "似せる",
+  "reading": "にせる",
+  "pos": "他下一",
+  "meaning_zh": "模仿、伪造",
+  "meaning_en": "to copy; to imitate; to counterfeit; to forge",
+  "example_ja": "絵を似せるのは難しい。",
+  "example_zh": "模仿画画很难。",
+  "example_en": "It is difficult to copy a painting.",
+  "no": "55",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1314560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05072",
+  "section": "な行",
+  "section_index": 285,
+  "section_total": 632,
+  "global_index": 285,
+  "global_total": 632,
+  "global_counter": "に · 0285 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "えをにせるのはむずかしい。",
+  "display_word": "似せる",
+  "voice_word": "にせる。",
+  "voice_example": "絵を似せるのは難しい。"
+ },
+ {
+  "excel_row": 5074,
+  "word": "煮炊き",
+  "reading": "にたき",
+  "pos": "名，サ変",
+  "meaning_zh": "做饭",
+  "meaning_en": "cooking",
+  "example_ja": "朝早くから煮炊きをする。",
+  "example_zh": "从早上开始做饭。",
+  "example_en": "Cooking starts early in the morning.",
+  "no": "56",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1643180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05073",
+  "section": "な行",
+  "section_index": 286,
+  "section_total": 632,
+  "global_index": 286,
+  "global_total": 632,
+  "global_counter": "に · 0286 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あさはやくからにたきをする。",
+  "display_word": "煮炊き",
+  "voice_word": "にたき。",
+  "voice_example": "朝早くから煮炊きをする。"
+ },
+ {
+  "excel_row": 5075,
+  "word": "似たり寄ったり",
+  "reading": "にたりよったり",
+  "pos": "名",
+  "meaning_zh": "半斤八两，大同小异",
+  "meaning_en": "much the same",
+  "example_ja": "どちらにしても似たり寄ったりだ",
+  "example_zh": "不管怎样，都半斤八两",
+  "example_en": "Either way, it's more or less the same",
+  "no": "57",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1314570",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2349"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5075,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   },
+   {
+    "field": "pos/reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05074",
+  "section": "な行",
+  "section_index": 287,
+  "section_total": 632,
+  "global_index": 287,
+  "global_total": 632,
+  "global_counter": "に · 0287 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2349"
+  ],
+  "pdf_numbers": [
+   2349
+  ],
+  "pdf_pages": [
+   225
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2349"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "どちらにしてもにたりよったりだ",
+  "display_word": "似たり寄ったり",
+  "voice_word": "にたりよったり。",
+  "voice_example": "どちらにしても似たり寄ったりだ"
+ },
+ {
+  "excel_row": 5076,
+  "word": "日時",
+  "reading": "にちじ",
+  "pos": "名",
+  "meaning_zh": "日期和时刻；日数和时间",
+  "meaning_en": "date and time (of a meeting, departure, etc.); days and hours",
+  "example_ja": "日時を指定して連絡する。",
+  "example_zh": "指定日期和时间进行联系。",
+  "example_en": "Contact with a specified date and time.",
+  "no": "58",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1464110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05075",
+  "section": "な行",
+  "section_index": 288,
+  "section_total": 632,
+  "global_index": 288,
+  "global_total": 632,
+  "global_counter": "に · 0288 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にちじをしていしてれんらくする。",
+  "display_word": "日時",
+  "voice_word": "にちじ。",
+  "voice_example": "日時を指定して連絡する。"
+ },
+ {
+  "excel_row": 5077,
+  "word": "日常",
+  "reading": "にちじょう",
+  "pos": "名",
+  "meaning_zh": "日常、平常",
+  "meaning_en": "everyday; daily; ordinary; usual; routine; regular",
+  "example_ja": "私はアメリカの日常生活について学びたい。",
+  "example_zh": "我想学习关于美国日常生活的内容。",
+  "example_en": "I want to learn about American daily life.",
+  "no": "59",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #253003 (CK) & #161513 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1464180",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05076",
+  "section": "な行",
+  "section_index": 289,
+  "section_total": 632,
+  "global_index": 289,
+  "global_total": 632,
+  "global_counter": "に · 0289 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはあめりかのにちじょうせいかつについてまなびたい。",
+  "display_word": "日常",
+  "voice_word": "にちじょう。",
+  "voice_example": "私はアメリカの日常生活について学びたい。"
+ },
+ {
+  "excel_row": 5078,
+  "word": "日没",
+  "reading": "にちぼつ",
+  "pos": "名",
+  "meaning_zh": "日落",
+  "meaning_en": "sunset",
+  "example_ja": "日没までにもう十マイル歩かなければならない。",
+  "example_zh": "日落前我们还得再走十英里。",
+  "example_en": "We have another ten miles to walk before sunset.",
+  "no": "60",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #281161 (CK) & #122841 (Blanka_Meduzo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1464450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05077",
+  "section": "な行",
+  "section_index": 290,
+  "section_total": 632,
+  "global_index": 290,
+  "global_total": 632,
+  "global_counter": "に · 0290 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にちぼつまでにもうじゅうまいるあるかなければならない。",
+  "display_word": "日没",
+  "voice_word": "にちぼつ。",
+  "voice_example": "日没までにもう十マイル歩かなければならない。"
+ },
+ {
+  "excel_row": 5079,
+  "word": "日夜",
+  "reading": "にちや",
+  "pos": "名，副",
+  "meaning_zh": "每天、昼夜",
+  "meaning_en": "day and night; around the clock; always; constantly",
+  "example_ja": "日夜復旧作業に努める",
+  "example_zh": "日夜致力于恢复工作。",
+  "example_en": "Strive for recovery work day and night",
+  "no": "61",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1464870",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2350"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5079,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05078",
+  "section": "な行",
+  "section_index": 291,
+  "section_total": 632,
+  "global_index": 291,
+  "global_total": 632,
+  "global_counter": "に · 0291 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2350"
+  ],
+  "pdf_numbers": [
+   2350
+  ],
+  "pdf_pages": [
+   225,
+   226
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2350"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にちやふっきゅうさぎょうにつとめる",
+  "display_word": "日夜",
+  "voice_word": "にちや。",
+  "voice_example": "日夜復旧作業に努める"
+ },
+ {
+  "excel_row": 5080,
+  "word": "日用",
+  "reading": "にちよう",
+  "pos": "名",
+  "meaning_zh": "日用",
+  "meaning_en": "daily use",
+  "example_ja": "あのスーパーに行けば、たいていの日用品は間に合います。",
+  "example_zh": "去那家超市的话，大部分日常用品都能买到。",
+  "example_en": "If you go to that supermarket, you can buy most things you use in your daily life.",
+  "no": "62",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #68682 (CM) & #231315 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1730200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05079",
+  "section": "な行",
+  "section_index": 292,
+  "section_total": 632,
+  "global_index": 292,
+  "global_total": 632,
+  "global_counter": "に · 0292 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あのすーぱーにいけば、たいていのにちようひんはまにあいます。",
+  "display_word": "日用",
+  "voice_word": "にちよう。",
+  "voice_example": "あのスーパーに行けば、たいていの日用品は間に合います。"
+ },
+ {
+  "excel_row": 5081,
+  "word": "似つかわしい",
+  "reading": "につかわしい",
+  "pos": "形",
+  "meaning_zh": "合适、相称",
+  "meaning_en": "suitable; appropriate; becoming; fitting",
+  "example_ja": "その制服は、彼の年齢に似つかわしい。",
+  "example_zh": "那套制服很适合他的年龄。",
+  "example_en": "That uniform suits his age.",
+  "no": "63",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1599880",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05080",
+  "section": "な行",
+  "section_index": 293,
+  "section_total": 632,
+  "global_index": 293,
+  "global_total": 632,
+  "global_counter": "に · 0293 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのせいふくは、かれのねんれいににつかわしい。",
+  "display_word": "似つかわしい",
+  "voice_word": "につかわしい。",
+  "voice_example": "その制服は、彼の年齢に似つかわしい。"
+ },
+ {
+  "excel_row": 5082,
+  "word": "日記",
+  "reading": "にっき",
+  "pos": "名",
+  "meaning_zh": "日记；日记本",
+  "meaning_en": "diary; journal",
+  "example_ja": "毎日日記をつけるのは難しいことだと分かった。",
+  "example_zh": "我意识到每天写日记是件难事。",
+  "example_en": "I found it difficult to keep a diary every day.",
+  "no": "64",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #322393 (CK) & #81322 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1463930",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05081",
+  "section": "な行",
+  "section_index": 294,
+  "section_total": 632,
+  "global_index": 294,
+  "global_total": 632,
+  "global_counter": "に · 0294 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "まいにちにっきをつけるのはむずかしいことだとわかった。",
+  "display_word": "日記",
+  "voice_word": "にっき。",
+  "voice_example": "毎日日記をつけるのは難しいことだと分かった。"
+ },
+ {
+  "excel_row": 5083,
+  "word": "日給",
+  "reading": "にっきゅう",
+  "pos": "名",
+  "meaning_zh": "日薪",
+  "meaning_en": "daily wages",
+  "example_ja": "彼女は月給ではなく日給をもらっている。",
+  "example_zh": "她拿的是日薪，而不是月薪。",
+  "example_en": "She doesn't get paid by the month, but by the day.",
+  "no": "65",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #313445 (CM) & #90269 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1611070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05082",
+  "section": "な行",
+  "section_index": 295,
+  "section_total": 632,
+  "global_index": 295,
+  "global_total": 632,
+  "global_counter": "に · 0295 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはげっきゅうではなくにっきゅうをもらっている。",
+  "display_word": "日給",
+  "voice_word": "にっきゅう。",
+  "voice_example": "彼女は月給ではなく日給をもらっている。"
+ },
+ {
+  "excel_row": 5084,
+  "word": "荷作り",
+  "reading": "にづくり",
+  "pos": "名，サ変",
+  "meaning_zh": "包装（货物）、包捆（行李）",
+  "meaning_en": "packing; baling; crating",
+  "example_ja": "荷造りを急ぐ",
+  "example_zh": "赶紧打包行李。",
+  "example_en": "rush to pack",
+  "no": "66",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1195270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2351"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5084,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05083",
+  "section": "な行",
+  "section_index": 296,
+  "section_total": 632,
+  "global_index": 296,
+  "global_total": 632,
+  "global_counter": "に · 0296 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2351"
+  ],
+  "pdf_numbers": [
+   2351
+  ],
+  "pdf_pages": [
+   226
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2351"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にづくりをいそぐ",
+  "display_word": "荷作り",
+  "voice_word": "にづくり。",
+  "voice_example": "荷造りを急ぐ"
+ },
+ {
+  "excel_row": 5085,
+  "word": "日光",
+  "reading": "にっこう",
+  "pos": "名",
+  "meaning_zh": "日光",
+  "meaning_en": "sunlight; sunshine; sunbeams; Nikkō (city in Tochigi)",
+  "example_ja": "直射日光・高温多湿を避けて保存してください。",
+  "example_zh": "请存放在阴凉干燥处，避免阳光直射和高温高湿。",
+  "example_en": "Please store in a cool and dry place, out of direct sunlight.",
+  "no": "67",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4642883 (corbinjurgens) & #2694243 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1464030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05084",
+  "section": "な行",
+  "section_index": 297,
+  "section_total": 632,
+  "global_index": 297,
+  "global_total": 632,
+  "global_counter": "に · 0297 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ちょくしゃにっこう・こうおんたしつをさけてほぞんしてください。",
+  "display_word": "日光",
+  "voice_word": "にっこう。",
+  "voice_example": "直射日光・高温多湿を避けて保存してください。"
+ },
+ {
+  "excel_row": 5086,
+  "word": "日射病",
+  "reading": "にっしゃびょう",
+  "pos": "名",
+  "meaning_zh": "日射病；烈日暴晒引起的中暑",
+  "meaning_en": "heatstroke; sunstroke",
+  "example_ja": "炎天下で長時間働き、日射病になった。",
+  "example_zh": "在烈日下工作了很长时间，结果中了暑。",
+  "example_en": "I got sunstroke after working for a long time in the blazing sun.",
+  "no": "68",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1464130",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05085",
+  "section": "な行",
+  "section_index": 298,
+  "section_total": 632,
+  "global_index": 298,
+  "global_total": 632,
+  "global_counter": "に · 0298 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "えんてんかでちょうじかんはたらき、にっしゃびょうになった。",
+  "display_word": "日射病",
+  "voice_word": "にっしゃびょう。",
+  "voice_example": "炎天下で長時間働き、日射病になった。"
+ },
+ {
+  "excel_row": 5087,
+  "word": "日章旗",
+  "reading": "にっしょうき",
+  "pos": "名",
+  "meaning_zh": "（日本国旗）太阳旗",
+  "meaning_en": "national flag of Japan",
+  "example_ja": "彼は日章旗を掲げて敬礼した。",
+  "example_zh": "他举起日本国旗行了礼。",
+  "example_en": "He raised the national flag of Japan and saluted.",
+  "no": "69",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1643170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05086",
+  "section": "な行",
+  "section_index": 299,
+  "section_total": 632,
+  "global_index": 299,
+  "global_total": 632,
+  "global_counter": "に · 0299 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはにっしょうきをかかげてけいれいした。",
+  "display_word": "日章旗",
+  "voice_word": "にっしょうき。",
+  "voice_example": "彼は日章旗を掲げて敬礼した。"
+ },
+ {
+  "excel_row": 5088,
+  "word": "日数",
+  "reading": "にっすう",
+  "pos": "名",
+  "meaning_zh": "日数",
+  "meaning_en": "number of days",
+  "example_ja": "出荷日まで日数があまりない",
+  "example_zh": "距离出货日期所剩时间不多了。",
+  "example_en": "There are not many days until the shipping date",
+  "no": "70",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1582700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2352"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5088,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05087",
+  "section": "な行",
+  "section_index": 300,
+  "section_total": 632,
+  "global_index": 300,
+  "global_total": 632,
+  "global_counter": "に · 0300 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2352"
+  ],
+  "pdf_numbers": [
+   2352
+  ],
+  "pdf_pages": [
+   226
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2352"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "しゅっかひまでにっすうがあまりない",
+  "display_word": "日数",
+  "voice_word": "にっすう。",
+  "voice_example": "出荷日まで日数があまりない"
+ }
+]

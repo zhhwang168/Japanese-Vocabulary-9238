@@ -1,0 +1,305 @@
+{
+ "duration": 185.73333333333332,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "着実",
+   "start": 0,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.44825,
+   "example_start": 2.6965,
+   "example_duration": 3.567
+  },
+  {
+   "id": "word02",
+   "word": "着手",
+   "start": 6.933333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2839583333333333,
+   "example_start": 2.367916666666667,
+   "example_duration": 1.5058333333333334
+  },
+  {
+   "id": "word03",
+   "word": "着席",
+   "start": 12.433333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3874583333333332,
+   "example_start": 2.5749166666666667,
+   "example_duration": 1.7440416666666667
+  },
+  {
+   "id": "word04",
+   "word": "着想",
+   "start": 17.933333333333334,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.451625,
+   "example_start": 2.70325,
+   "example_duration": 3.5162916666666666
+  },
+  {
+   "id": "word05",
+   "word": "茶碗",
+   "start": 24.833333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3122916666666666,
+   "example_start": 2.4245833333333335,
+   "example_duration": 2.187708333333333
+  },
+  {
+   "id": "word06",
+   "word": "注意",
+   "start": 30.333333333333336,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2890833333333334,
+   "example_start": 2.3781666666666665,
+   "example_duration": 3.3506666666666667
+  },
+  {
+   "id": "word07",
+   "word": "中央",
+   "start": 36.733333333333334,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4778333333333333,
+   "example_start": 2.755666666666667,
+   "example_duration": 3.4505
+  },
+  {
+   "id": "word08",
+   "word": "中学校",
+   "start": 43.6,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5138333333333334,
+   "example_start": 2.827666666666667,
+   "example_duration": 2.2811666666666666
+  },
+  {
+   "id": "word09",
+   "word": "中間",
+   "start": 49.36666666666667,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2098333333333333,
+   "example_start": 2.219666666666667,
+   "example_duration": 3.1407083333333334
+  },
+  {
+   "id": "word10",
+   "word": "中継",
+   "start": 55.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4377916666666666,
+   "example_start": 2.6755833333333334,
+   "example_duration": 1.5161666666666667
+  },
+  {
+   "id": "word11",
+   "word": "中堅",
+   "start": 60.9,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3472083333333333,
+   "example_start": 2.4944166666666665,
+   "example_duration": 3.4120416666666666
+  },
+  {
+   "id": "word12",
+   "word": "忠告",
+   "start": 67.46666666666667,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2225,
+   "example_start": 2.245,
+   "example_duration": 3.6377916666666668
+  },
+  {
+   "id": "word13",
+   "word": "仲裁",
+   "start": 74.0,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2804583333333333,
+   "example_start": 2.3609166666666668,
+   "example_duration": 3.7264583333333334
+  },
+  {
+   "id": "word14",
+   "word": "中止",
+   "start": 80.76666666666667,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.278875,
+   "example_start": 2.3577500000000002,
+   "example_duration": 4.344375
+  },
+  {
+   "id": "word15",
+   "word": "忠実",
+   "start": 88.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2539166666666666,
+   "example_start": 2.3078333333333334,
+   "example_duration": 1.2079583333333332
+  },
+  {
+   "id": "word16",
+   "word": "注射",
+   "start": 93.63333333333333,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.2062916666666668,
+   "example_start": 2.2125833333333333,
+   "example_duration": 3.029125
+  },
+  {
+   "id": "word17",
+   "word": "駐車",
+   "start": 99.53333333333333,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2062916666666668,
+   "example_start": 2.2125833333333333,
+   "example_duration": 3.4907083333333335
+  },
+  {
+   "id": "word18",
+   "word": "中旬",
+   "start": 105.89999999999999,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.3474583333333334,
+   "example_start": 2.494916666666667,
+   "example_duration": 2.923791666666667
+  },
+  {
+   "id": "word19",
+   "word": "抽象",
+   "start": 111.99999999999999,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.36175,
+   "example_start": 2.5235,
+   "example_duration": 3.3542083333333332
+  },
+  {
+   "id": "word20",
+   "word": "中心",
+   "start": 118.53333333333332,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.3390416666666667,
+   "example_start": 2.4780833333333336,
+   "example_duration": 3.645625
+  },
+  {
+   "id": "word21",
+   "word": "中枢",
+   "start": 125.33333333333331,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2864583333333333,
+   "example_start": 2.372916666666667,
+   "example_duration": 2.196
+  },
+  {
+   "id": "word22",
+   "word": "抽選",
+   "start": 130.83333333333331,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.241375,
+   "example_start": 2.28275,
+   "example_duration": 1.8017083333333332
+  },
+  {
+   "id": "word23",
+   "word": "中断",
+   "start": 136.33333333333331,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2647916666666668,
+   "example_start": 2.3295833333333333,
+   "example_duration": 2.0479166666666666
+  },
+  {
+   "id": "word24",
+   "word": "躊躇",
+   "start": 141.83333333333331,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1533333333333333,
+   "example_start": 2.106666666666667,
+   "example_duration": 3.778958333333333
+  },
+  {
+   "id": "word25",
+   "word": "中途",
+   "start": 148.39999999999998,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1635416666666667,
+   "example_start": 2.127083333333333,
+   "example_duration": 3.5617916666666667
+  },
+  {
+   "id": "word26",
+   "word": "中毒",
+   "start": 154.76666666666665,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.25975,
+   "example_start": 2.3195,
+   "example_duration": 4.39225
+  },
+  {
+   "id": "word27",
+   "word": "注目",
+   "start": 162.13333333333333,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.444875,
+   "example_start": 2.68975,
+   "example_duration": 2.817875
+  },
+  {
+   "id": "word28",
+   "word": "注文",
+   "start": 168.29999999999998,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2080416666666667,
+   "example_start": 2.216083333333333,
+   "example_duration": 3.548375
+  },
+  {
+   "id": "word29",
+   "word": "中立",
+   "start": 174.73333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.525625,
+   "example_start": 2.85125,
+   "example_duration": 1.3049583333333334
+  },
+  {
+   "id": "word30",
+   "word": "中流",
+   "start": 180.23333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4199166666666667,
+   "example_start": 2.6398333333333333,
+   "example_duration": 2.0485
+  }
+ ]
+}

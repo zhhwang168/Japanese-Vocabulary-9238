@@ -1,0 +1,305 @@
+{
+ "duration": 178.83333333333334,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "破る",
+   "start": 0,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2663333333333333,
+   "example_start": 2.332666666666667,
+   "example_duration": 3.5780833333333333
+  },
+  {
+   "id": "word02",
+   "word": "破れる",
+   "start": 6.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3062083333333334,
+   "example_start": 2.4124166666666667,
+   "example_duration": 2.0860833333333333
+  },
+  {
+   "id": "word03",
+   "word": "敗れる",
+   "start": 12.066666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3062083333333334,
+   "example_start": 2.4124166666666667,
+   "example_duration": 2.1466666666666665
+  },
+  {
+   "id": "word04",
+   "word": "夜分",
+   "start": 17.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0842083333333332,
+   "example_start": 1.9684166666666667,
+   "example_duration": 1.9451666666666667
+  },
+  {
+   "id": "word05",
+   "word": "野暮",
+   "start": 23.066666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.121375,
+   "example_start": 2.04275,
+   "example_duration": 1.4628333333333334
+  },
+  {
+   "id": "word06",
+   "word": "野望",
+   "start": 28.566666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.197125,
+   "example_start": 2.19425,
+   "example_duration": 1.4266666666666667
+  },
+  {
+   "id": "word07",
+   "word": "野暮ったい",
+   "start": 34.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.443125,
+   "example_start": 2.68625,
+   "example_duration": 1.7317083333333334
+  },
+  {
+   "id": "word08",
+   "word": "山",
+   "start": 39.56666666666666,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.06725,
+   "example_start": 1.9344999999999999,
+   "example_duration": 3.5145833333333334
+  },
+  {
+   "id": "word09",
+   "word": "病",
+   "start": 45.666666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.198625,
+   "example_start": 2.19725,
+   "example_duration": 2.5069583333333334
+  },
+  {
+   "id": "word10",
+   "word": "山崩れ",
+   "start": 51.166666666666664,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.49475,
+   "example_start": 2.7895,
+   "example_duration": 2.4687083333333333
+  },
+  {
+   "id": "word11",
+   "word": "山師",
+   "start": 57.099999999999994,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.1472083333333334,
+   "example_start": 2.0944166666666666,
+   "example_duration": 3.4478333333333335
+  },
+  {
+   "id": "word12",
+   "word": "疚しい",
+   "start": 63.3,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.396375,
+   "example_start": 2.59275,
+   "example_duration": 3.018291666666667
+  },
+  {
+   "id": "word13",
+   "word": "大和",
+   "start": 69.56666666666666,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2953333333333332,
+   "example_start": 2.3906666666666667,
+   "example_duration": 3.3814583333333332
+  },
+  {
+   "id": "word14",
+   "word": "山の手",
+   "start": 76.0,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4173333333333333,
+   "example_start": 2.6346666666666665,
+   "example_duration": 3.0261666666666667
+  },
+  {
+   "id": "word15",
+   "word": "山登り",
+   "start": 82.33333333333333,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4979583333333333,
+   "example_start": 2.795916666666667,
+   "example_duration": 2.36375
+  },
+  {
+   "id": "word16",
+   "word": "山道",
+   "start": 88.16666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.4020833333333333,
+   "example_start": 2.6041666666666665,
+   "example_duration": 2.9414166666666666
+  },
+  {
+   "id": "word17",
+   "word": "闇",
+   "start": 94.36666666666666,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.1134583333333332,
+   "example_start": 2.0269166666666667,
+   "example_duration": 4.20975
+  },
+  {
+   "id": "word18",
+   "word": "闇市",
+   "start": 101.26666666666667,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.437,
+   "example_start": 2.674,
+   "example_duration": 3.0894583333333334
+  },
+  {
+   "id": "word19",
+   "word": "闇相場",
+   "start": 107.7,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.481125,
+   "example_start": 2.7622500000000003,
+   "example_duration": 3.269875
+  },
+  {
+   "id": "word20",
+   "word": "病みつく",
+   "start": 114.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1569583333333333,
+   "example_start": 2.113916666666667,
+   "example_duration": 2.2096666666666667
+  },
+  {
+   "id": "word21",
+   "word": "闇夜",
+   "start": 119.9,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2232083333333332,
+   "example_start": 2.2464166666666667,
+   "example_duration": 2.7125
+  },
+  {
+   "id": "word22",
+   "word": "止む",
+   "start": 125.53333333333335,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.1057916666666667,
+   "example_start": 2.0115833333333333,
+   "example_duration": 3.7336666666666667
+  },
+  {
+   "id": "word23",
+   "word": "病む",
+   "start": 131.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1057916666666667,
+   "example_start": 2.0115833333333333,
+   "example_duration": 1.0012916666666667
+  },
+  {
+   "id": "word24",
+   "word": "已む無く",
+   "start": 137.43333333333334,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.406,
+   "example_start": 2.612,
+   "example_duration": 2.6529166666666666
+  },
+  {
+   "id": "word25",
+   "word": "止める",
+   "start": 143.36666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2754166666666666,
+   "example_start": 2.3508333333333336,
+   "example_duration": 1.6643333333333334
+  },
+  {
+   "id": "word26",
+   "word": "辞める",
+   "start": 148.86666666666667,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.2754166666666666,
+   "example_start": 2.3508333333333336,
+   "example_duration": 4.166083333333333
+  },
+  {
+   "id": "word27",
+   "word": "寡，鰥",
+   "start": 156.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.24825,
+   "example_start": 2.2965,
+   "example_duration": 2.11175
+  },
+  {
+   "id": "word28",
+   "word": "稍",
+   "start": 161.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.07675,
+   "example_start": 1.9535,
+   "example_duration": 2.835916666666667
+  },
+  {
+   "id": "word29",
+   "word": "ややこしい",
+   "start": 167.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4741666666666666,
+   "example_start": 2.7483333333333335,
+   "example_duration": 1.4245
+  },
+  {
+   "id": "word30",
+   "word": "ややもすると",
+   "start": 172.56666666666666,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.6385833333333333,
+   "example_start": 3.0771666666666664,
+   "example_duration": 2.529125
+  }
+ ]
+}

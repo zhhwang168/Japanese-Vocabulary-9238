@@ -1,0 +1,305 @@
+{
+ "duration": 187.4666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "座席",
+   "start": 0,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2442083333333334,
+   "example_start": 2.2884166666666665,
+   "example_duration": 3.625
+  },
+  {
+   "id": "word02",
+   "word": "挫折",
+   "start": 6.566666666666666,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3840833333333333,
+   "example_start": 2.568166666666667,
+   "example_duration": 2.65775
+  },
+  {
+   "id": "word03",
+   "word": "誘う",
+   "start": 12.466666666666667,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3234583333333334,
+   "example_start": 2.446916666666667,
+   "example_duration": 3.45475
+  },
+  {
+   "id": "word04",
+   "word": "沙汰",
+   "start": 19.03333333333333,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.44275
+  },
+  {
+   "id": "word05",
+   "word": "定まる",
+   "start": 26.166666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5733333333333335,
+   "example_start": 2.9466666666666668,
+   "example_duration": 1.3377916666666667
+  },
+  {
+   "id": "word06",
+   "word": "定める",
+   "start": 31.666666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2515833333333333,
+   "example_start": 2.303166666666667,
+   "example_duration": 1.4759166666666668
+  },
+  {
+   "id": "word07",
+   "word": "幸",
+   "start": 37.166666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2090833333333333,
+   "example_start": 2.218166666666667,
+   "example_duration": 2.5624166666666666
+  },
+  {
+   "id": "word08",
+   "word": "撮影",
+   "start": 42.666666666666664,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5386666666666666,
+   "example_start": 2.8773333333333335,
+   "example_duration": 2.4873333333333334
+  },
+  {
+   "id": "word09",
+   "word": "作家",
+   "start": 48.699999999999996,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.231875,
+   "example_start": 2.26375,
+   "example_duration": 3.7917083333333332
+  },
+  {
+   "id": "word10",
+   "word": "錯覚",
+   "start": 55.43333333333333,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.2347083333333333,
+   "example_start": 2.269416666666667,
+   "example_duration": 3.9694166666666666
+  },
+  {
+   "id": "word11",
+   "word": "雑誌",
+   "start": 62.33333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.1814166666666666,
+   "example_start": 2.1628333333333334,
+   "example_duration": 3.2712916666666665
+  },
+  {
+   "id": "word12",
+   "word": "察する",
+   "start": 68.43333333333332,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2562916666666666,
+   "example_start": 2.3125833333333334,
+   "example_duration": 3.6359166666666667
+  },
+  {
+   "id": "word13",
+   "word": "早速",
+   "start": 75.03333333333332,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.37975,
+   "example_start": 2.5595000000000003,
+   "example_duration": 2.6617083333333333
+  },
+  {
+   "id": "word14",
+   "word": "殺到",
+   "start": 80.93333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5209583333333334,
+   "example_start": 2.8419166666666666,
+   "example_duration": 1.5519166666666666
+  },
+  {
+   "id": "word15",
+   "word": "雑踏",
+   "start": 86.43333333333332,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.380625,
+   "example_start": 2.56125,
+   "example_duration": 3.8825
+  },
+  {
+   "id": "word16",
+   "word": "さっぱり",
+   "start": 93.53333333333332,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.315375,
+   "example_start": 2.43075,
+   "example_duration": 3.3152916666666665
+  },
+  {
+   "id": "word17",
+   "word": "里",
+   "start": 99.93333333333332,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1069166666666665,
+   "example_start": 2.0138333333333334,
+   "example_duration": 3.7616666666666667
+  },
+  {
+   "id": "word18",
+   "word": "聡い",
+   "start": 106.36666666666666,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.236125,
+   "example_start": 2.27225,
+   "example_duration": 3.715291666666667
+  },
+  {
+   "id": "word19",
+   "word": "砂糖",
+   "start": 113.03333333333333,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.2479583333333333,
+   "example_start": 2.295916666666667,
+   "example_duration": 3.7307083333333333
+  },
+  {
+   "id": "word20",
+   "word": "悟る",
+   "start": 119.73333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1967083333333333,
+   "example_start": 2.193416666666667,
+   "example_duration": 1.9072916666666666
+  },
+  {
+   "id": "word21",
+   "word": "宛ら",
+   "start": 125.23333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3715833333333334,
+   "example_start": 2.5431666666666666,
+   "example_duration": 2.1340833333333333
+  },
+  {
+   "id": "word22",
+   "word": "裁く",
+   "start": 130.73333333333335,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2984166666666666,
+   "example_start": 2.3968333333333334,
+   "example_duration": 3.8957916666666668
+  },
+  {
+   "id": "word23",
+   "word": "砂漠",
+   "start": 137.70000000000002,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2984166666666666,
+   "example_start": 2.3968333333333334,
+   "example_duration": 3.865458333333333
+  },
+  {
+   "id": "word24",
+   "word": "捌ける",
+   "start": 144.63333333333335,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4035833333333334,
+   "example_start": 2.6071666666666666,
+   "example_duration": 3.569625
+  },
+  {
+   "id": "word25",
+   "word": "寂しい",
+   "start": 151.4666666666667,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.396875,
+   "example_start": 2.5937500000000004,
+   "example_duration": 3.193583333333333
+  },
+  {
+   "id": "word26",
+   "word": "座標",
+   "start": 157.93333333333337,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1965,
+   "example_start": 2.193,
+   "example_duration": 2.202166666666667
+  },
+  {
+   "id": "word27",
+   "word": "錆びる",
+   "start": 163.43333333333337,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.2129166666666666,
+   "example_start": 2.2258333333333336,
+   "example_duration": 3.013708333333333
+  },
+  {
+   "id": "word28",
+   "word": "差別",
+   "start": 169.33333333333337,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2878749999999999,
+   "example_start": 2.37575,
+   "example_duration": 2.8850416666666665
+  },
+  {
+   "id": "word29",
+   "word": "作法",
+   "start": 175.2666666666667,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.213125,
+   "example_start": 2.22625,
+   "example_duration": 3.1910416666666666
+  },
+  {
+   "id": "word30",
+   "word": "様",
+   "start": 181.3666666666667,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.076625,
+   "example_start": 1.9532500000000002,
+   "example_duration": 3.4795416666666665
+  }
+ ]
+}

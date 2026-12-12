@@ -1,0 +1,305 @@
+{
+ "duration": 180.23333333333332,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "満了",
+   "start": 0,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3435833333333334,
+   "example_start": 2.4871666666666665,
+   "example_duration": 2.60075
+  },
+  {
+   "id": "word02",
+   "word": "実",
+   "start": 5.766666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9742083333333333,
+   "example_start": 1.7484166666666665,
+   "example_duration": 2.9035
+  },
+  {
+   "id": "word03",
+   "word": "身",
+   "start": 11.266666666666666,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 0.9742083333333333,
+   "example_start": 1.7484166666666665,
+   "example_duration": 3.4678333333333335
+  },
+  {
+   "id": "word04",
+   "word": "見合い",
+   "start": 17.133333333333333,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2614583333333333,
+   "example_start": 2.3229166666666665,
+   "example_duration": 2.782125
+  },
+  {
+   "id": "word05",
+   "word": "見合う",
+   "start": 22.9,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.338375,
+   "example_start": 2.4767500000000005,
+   "example_duration": 2.7893333333333334
+  },
+  {
+   "id": "word06",
+   "word": "見上げる",
+   "start": 28.833333333333332,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2946666666666666,
+   "example_start": 2.3893333333333335,
+   "example_duration": 2.967875
+  },
+  {
+   "id": "word07",
+   "word": "見合わせる",
+   "start": 34.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.429125,
+   "example_start": 2.6582500000000002,
+   "example_duration": 1.907625
+  },
+  {
+   "id": "word08",
+   "word": "見入る，魅入る",
+   "start": 40.36666666666667,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2820416666666667,
+   "example_start": 2.3640833333333338,
+   "example_duration": 2.821625
+  },
+  {
+   "id": "word09",
+   "word": "見受ける",
+   "start": 46.233333333333334,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.408,
+   "example_start": 2.616,
+   "example_duration": 2.9277083333333334
+  },
+  {
+   "id": "word10",
+   "word": "身動き",
+   "start": 52.43333333333334,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.4351666666666667,
+   "example_start": 2.6703333333333332,
+   "example_duration": 2.5529166666666665
+  },
+  {
+   "id": "word11",
+   "word": "見失う",
+   "start": 58.333333333333336,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.5397916666666667,
+   "example_start": 2.879583333333333,
+   "example_duration": 3.947375
+  },
+  {
+   "id": "word12",
+   "word": "身内",
+   "start": 65.83333333333334,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2900416666666668,
+   "example_start": 2.3800833333333338,
+   "example_duration": 2.4944166666666665
+  },
+  {
+   "id": "word13",
+   "word": "見栄",
+   "start": 71.36666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1310833333333332,
+   "example_start": 2.0621666666666667,
+   "example_duration": 2.511791666666667
+  },
+  {
+   "id": "word14",
+   "word": "見得",
+   "start": 76.86666666666667,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1310833333333332,
+   "example_start": 2.0621666666666667,
+   "example_duration": 3.304333333333333
+  },
+  {
+   "id": "word15",
+   "word": "見え隠れ",
+   "start": 82.9,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.4599583333333332,
+   "example_start": 2.7199166666666668,
+   "example_duration": 2.7085833333333333
+  },
+  {
+   "id": "word16",
+   "word": "見栄っ張り",
+   "start": 89.0,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3174166666666667,
+   "example_start": 2.434833333333333,
+   "example_duration": 2.645958333333333
+  },
+  {
+   "id": "word17",
+   "word": "見え見え",
+   "start": 94.73333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4329166666666666,
+   "example_start": 2.6658333333333335,
+   "example_duration": 2.1534166666666668
+  },
+  {
+   "id": "word18",
+   "word": "見える",
+   "start": 100.23333333333333,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.17775,
+   "example_start": 2.1555,
+   "example_duration": 3.7517916666666666
+  },
+  {
+   "id": "word19",
+   "word": "見送る",
+   "start": 106.8,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4905,
+   "example_start": 2.781,
+   "example_duration": 3.9082916666666665
+  },
+  {
+   "id": "word20",
+   "word": "見落とす",
+   "start": 114.16666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4252916666666666,
+   "example_start": 2.6505833333333335,
+   "example_duration": 1.5065416666666667
+  },
+  {
+   "id": "word21",
+   "word": "見劣り",
+   "start": 119.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.287125,
+   "example_start": 2.3742500000000004,
+   "example_duration": 2.135083333333333
+  },
+  {
+   "id": "word22",
+   "word": "見下ろす",
+   "start": 125.16666666666666,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4204166666666667,
+   "example_start": 2.6408333333333336,
+   "example_duration": 3.157208333333333
+  },
+  {
+   "id": "word23",
+   "word": "未開",
+   "start": 131.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.18925,
+   "example_start": 2.1785,
+   "example_duration": 1.0363333333333333
+  },
+  {
+   "id": "word24",
+   "word": "見限る",
+   "start": 137.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.296,
+   "example_start": 2.392,
+   "example_duration": 2.3525
+  },
+  {
+   "id": "word25",
+   "word": "味覚",
+   "start": 142.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1777083333333334,
+   "example_start": 2.1554166666666665,
+   "example_duration": 1.7651666666666668
+  },
+  {
+   "id": "word26",
+   "word": "磨く，研く",
+   "start": 148.13333333333333,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.308125,
+   "example_start": 2.4162500000000002,
+   "example_duration": 3.8760416666666666
+  },
+  {
+   "id": "word27",
+   "word": "見掛け",
+   "start": 155.1,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2569583333333334,
+   "example_start": 2.3139166666666666,
+   "example_duration": 3.4619166666666668
+  },
+  {
+   "id": "word28",
+   "word": "見かける",
+   "start": 161.53333333333333,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.39825,
+   "example_start": 2.5965000000000003,
+   "example_duration": 2.9284166666666667
+  },
+  {
+   "id": "word29",
+   "word": "見方",
+   "start": 167.73333333333332,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2697083333333332,
+   "example_start": 2.3394166666666667,
+   "example_duration": 2.727625
+  },
+  {
+   "id": "word30",
+   "word": "味方",
+   "start": 173.46666666666664,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2697083333333332,
+   "example_start": 2.3394166666666667,
+   "example_duration": 3.7659583333333333
+  }
+ ]
+}

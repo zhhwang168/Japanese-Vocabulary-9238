@@ -1,0 +1,1410 @@
+[
+ {
+  "excel_row": 227,
+  "word": "油，脂",
+  "reading": "あぶら",
+  "pos": "名",
+  "meaning_zh": "油",
+  "meaning_en": "oil",
+  "example_ja": "彼はたくさんの小麦粉と油を買い込んだ。",
+  "example_zh": "他买了很多面粉和油。",
+  "example_en": "He bought flour and oil in quantity.",
+  "no": 226,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1538590",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #381385 (blay_paul) & #112062 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00226",
+  "display_word": "油",
+  "voice_word": "あぶら。",
+  "voice_example": "彼はたくさんの小麦粉と油を買い込んだ。",
+  "example_reading": "かれはたくさんのこむぎこなとあぶらをかいこんだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0226 / 0894",
+  "global_index": 226,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 228,
+  "word": "脂，膏",
+  "reading": "あぶら",
+  "pos": "名",
+  "meaning_zh": "脂肪",
+  "meaning_en": "fat; tallow; lard; grease",
+  "example_ja": "冷めたスープの表面に脂が浮いていた。",
+  "example_zh": "凉了的汤表面浮着一层油脂。",
+  "example_en": "A layer of fat floated on the surface of the cooled soup.",
+  "no": 227,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1311750",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00227",
+  "display_word": "脂",
+  "voice_word": "あぶら。",
+  "voice_example": "冷めたスープの表面に脂が浮いていた。",
+  "example_reading": "さめたすーぷのひょうめんにあぶらがういていた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0227 / 0894",
+  "global_index": 227,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 229,
+  "word": "焙る，炙る",
+  "reading": "あぶる",
+  "pos": "他五",
+  "meaning_zh": "取暖、烘干；烤",
+  "meaning_en": "to warm (e.g. one's hands over a fire); to dry; to toast; to grill; to broil; to roast; to scorch",
+  "example_ja": "手を火で焙って暖かくなった。",
+  "example_zh": "用手烤火取暖了。",
+  "example_en": "He warmed his hands by holding them over the fire.",
+  "no": 228,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1568910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00228",
+  "display_word": "焙る",
+  "voice_word": "あぶる。",
+  "voice_example": "手を火で焙って暖かくなった。",
+  "example_reading": "てをひであぶってあたたかくなった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0228 / 0894",
+  "global_index": 228,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 230,
+  "word": "溢れる",
+  "reading": "あふれる",
+  "pos": "自下一",
+  "meaning_zh": "溢出；挤满；充满；洋溢",
+  "meaning_en": "To overflow; to brim over; to be filled with",
+  "example_ja": "コップから水が溢れた。",
+  "example_zh": "水从杯子里溢了出来。",
+  "example_en": "Water overflowed from the glass.",
+  "no": 229,
+  "sources": [
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en/reading/meaning_zh/meaning_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00229",
+  "display_word": "溢れる",
+  "voice_word": "あふれる。",
+  "voice_example": "コップから水が溢れた。",
+  "example_reading": "こっぷからみずがあふれた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0229 / 0894",
+  "global_index": 229,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 231,
+  "word": "あべこべ",
+  "reading": "あべこべ",
+  "pos": "形動",
+  "meaning_zh": "相反、颠倒",
+  "meaning_en": "contrary; opposite; inverse; reverse; back-to-front",
+  "example_ja": "彼の説明は事実とあべこべだ。",
+  "example_zh": "他的说明与事实完全相反。",
+  "example_en": "His explanation is the opposite of the facts.",
+  "no": 230,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1000470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00230",
+  "display_word": "あべこべ",
+  "voice_word": "あべこべ。",
+  "voice_example": "彼の説明は事実とあべこべだ。",
+  "example_reading": "かれのせつめいはじじつとあべこべだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0230 / 0894",
+  "global_index": 230,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 232,
+  "word": "阿呆",
+  "reading": "あほう",
+  "pos": "名，形動",
+  "meaning_zh": "蠢；傻子",
+  "meaning_en": "fool; idiot; simpleton",
+  "example_ja": "彼は阿呆のように振る舞った。",
+  "example_zh": "他表现得像个傻子。",
+  "example_en": "He acted like an idiot.",
+  "no": 231,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1586600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00231",
+  "display_word": "阿呆",
+  "voice_word": "あほう。",
+  "voice_example": "彼は阿呆のように振る舞った。",
+  "example_reading": "かれはあほうのようにふるまった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0231 / 0894",
+  "global_index": 231,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 233,
+  "word": "甘い",
+  "reading": "あまい",
+  "pos": "形",
+  "meaning_zh": "甜；淡、咸味不足；指声音甜；不严格、宽松；考虑简单、浅薄、天真；男女关系好；松弛；钝",
+  "meaning_en": "sweet-tasting; sweet; sugary; sugared; fragrant (smelling); sweet (music); lightly salted; light in salt; not spicy",
+  "example_ja": "マンゴーは甘く、香りがよく、おいしいです。",
+  "example_zh": "芒果很甜，香气扑鼻，很好吃。",
+  "example_en": "Mangos are sweet, they smell good, and they're delicious.",
+  "no": 232,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1213400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10576683 (CK) & #8868862 (mochico)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00232",
+  "display_word": "甘い",
+  "voice_word": "あまい。",
+  "voice_example": "マンゴーは甘く、香りがよく、おいしいです。",
+  "example_reading": "まんごーはあまく、かおりがよく、おいしいです。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0232 / 0894",
+  "global_index": 232,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 234,
+  "word": "甘える",
+  "reading": "あまえる",
+  "pos": "自下一",
+  "meaning_zh": "撒娇；承蒙",
+  "meaning_en": "to behave like a spoiled child; to fawn on; to take advantage of; to presume upon (e.g. another's benevolence); to depend on",
+  "example_ja": "母親に甘えて、 わがままを言う。",
+  "example_zh": "在妈妈面前撒娇任性。",
+  "example_en": "To act spoiled with one's mother and make selfish demands.",
+  "no": 233,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1213440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00233",
+  "display_word": "甘える",
+  "voice_word": "あまえる。",
+  "voice_example": "母親に甘えて、 わがままを言う。",
+  "example_reading": "ははおやにあまえて、わがままをゆう。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0233 / 0894",
+  "global_index": 233,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0079",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 235,
+  "word": "雨具",
+  "reading": "あまぐ",
+  "pos": "名",
+  "meaning_zh": "雨具",
+  "meaning_en": "rain gear",
+  "example_ja": "雨具を購入する。",
+  "example_zh": "购买雨具。",
+  "example_en": "I bought rain gear.",
+  "no": 234,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1171940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00234",
+  "display_word": "雨具",
+  "voice_word": "あまぐ。",
+  "voice_example": "雨具を購入する。",
+  "example_reading": "あまぐをこうにゅうする。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0234 / 0894",
+  "global_index": 234,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0080",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 236,
+  "word": "余す",
+  "reading": "あます",
+  "pos": "他五",
+  "meaning_zh": "剩下；剩",
+  "meaning_en": "to save; to leave over; to spare",
+  "example_ja": "材料を余すことなく使い切った。",
+  "example_zh": "他把材料全部用完，没有剩余。",
+  "example_en": "He used up all the materials without any leftovers.",
+  "no": 235,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1543860",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00235",
+  "display_word": "余す",
+  "voice_word": "あます。",
+  "voice_example": "材料を余すことなく使い切った。",
+  "example_reading": "ざいりょうをあますことなくつかいきった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0235 / 0894",
+  "global_index": 235,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 237,
+  "word": "遍く",
+  "reading": "あまねく",
+  "pos": "副",
+  "meaning_zh": "到处、普遍",
+  "meaning_en": "widely; extensively; far and wide; everywhere; all around; generally; universally",
+  "example_ja": "春の花は山に遍く咲いている。",
+  "example_zh": "春天的花在山间到处盛开。",
+  "example_en": "Spring flowers are blooming everywhere in the mountains.",
+  "no": 236,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1497100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00236",
+  "display_word": "遍く",
+  "voice_word": "あまねく。",
+  "voice_example": "春の花は山に遍く咲いている。",
+  "example_reading": "はるのはなはやまにあまねくさいている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0236 / 0894",
+  "global_index": 236,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 238,
+  "word": "余り",
+  "reading": "あまり",
+  "pos": "名，副，接尾",
+  "meaning_zh": "剩余；过分；太、很；不怎么；余、多",
+  "meaning_en": "remainder; remnant; rest; balance; surplus; remains (of a meal); leftovers; (not) very; (not) much; too much; excessively; overly",
+  "example_ja": "余りにも疲れていて、仕事を続けることができなかった。",
+  "example_zh": "我累坏了，无法继续工作。",
+  "example_en": "I was too tired to go on working.",
+  "no": 237,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1584930",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #261412 (CK) & #1172755 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00237",
+  "display_word": "余り",
+  "voice_word": "あまり。",
+  "voice_example": "余りにも疲れていて、仕事を続けることができなかった。",
+  "example_reading": "あまりにもつかれていて、しごとをつづけることができなかった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0237 / 0894",
+  "global_index": 237,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 239,
+  "word": "余りに",
+  "reading": "あまりに",
+  "pos": "副",
+  "meaning_zh": "非常、太、很",
+  "meaning_en": "too (much); overly; excessively",
+  "example_ja": "彼はあまりに疲れて眠ってしまった。",
+  "example_zh": "他太累了，不知不觉睡着了。",
+  "example_en": "He was so tired that he fell asleep.",
+  "no": 238,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1543890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00238",
+  "display_word": "余りに",
+  "voice_word": "あまりに。",
+  "voice_example": "彼はあまりに疲れて眠ってしまった。",
+  "example_reading": "かれはあまりにつかれてねむってしまった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0238 / 0894",
+  "global_index": 238,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 240,
+  "word": "余る",
+  "reading": "あまる",
+  "pos": "自五",
+  "meaning_zh": "剩、余；胜过",
+  "meaning_en": "to remain; to be left over; to be in excess; to be too many; to exceed (a limit, one's capacity, etc.); to be beyond",
+  "example_ja": "人手が余る。",
+  "example_zh": "人手过剩。",
+  "example_en": "To have more staff than needed.",
+  "no": 239,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1543910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00239",
+  "display_word": "余る",
+  "voice_word": "あまる。",
+  "voice_example": "人手が余る。",
+  "example_reading": "ひとでがあまる。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0239 / 0894",
+  "global_index": 239,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0082",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 241,
+  "word": "網",
+  "reading": "あみ",
+  "pos": "名",
+  "meaning_zh": "网；罗网",
+  "meaning_en": "net; netting; web",
+  "example_ja": "販売網",
+  "example_zh": "销售网。",
+  "example_en": "Sales network",
+  "no": 240,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1534380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00240",
+  "display_word": "網",
+  "voice_word": "あみ。",
+  "voice_example": "販売網",
+  "example_reading": "はんばいもう",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0240 / 0894",
+  "global_index": 240,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-3043",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 242,
+  "word": "編む",
+  "reading": "あむ",
+  "pos": "他五",
+  "meaning_zh": "编织；编纂",
+  "meaning_en": "to knit; to plait; to braid; to compile (anthology, dictionary, etc.); to edit",
+  "example_ja": "母は私に新しいセーターを編んでくれている。",
+  "example_zh": "妈妈正在给我织一件新毛衣。",
+  "example_en": "My mother is knitting me a new sweater.",
+  "no": 241,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1511950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #433396 (kazuya00) & #2142099 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00241",
+  "display_word": "編む",
+  "voice_word": "あむ。",
+  "voice_example": "母は私に新しいセーターを編んでくれている。",
+  "example_reading": "はははわたくしにあたらしいせーたーをあんでくれている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0241 / 0894",
+  "global_index": 241,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 243,
+  "word": "雨",
+  "reading": "あめ",
+  "pos": "名",
+  "meaning_zh": "雨、雨点般",
+  "meaning_en": "rain; rainy day; rainy weather; the November suit (in hanafuda)",
+  "example_ja": "雨は降っていますが、どの道私たちは行きます。",
+  "example_zh": "虽然在下雨，但我们无论如何都要出发。",
+  "example_en": "It's raining, but we'll go anyway.",
+  "no": 242,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1171900",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2452017 (sharptoothed) & #2570506 (OrangeTart)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00242",
+  "display_word": "雨",
+  "voice_word": "あめ。",
+  "voice_example": "雨は降っていますが、どの道私たちは行きます。",
+  "example_reading": "あめはふっていますが、どのみちわたくしたちはいきます。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0242 / 0894",
+  "global_index": 242,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 244,
+  "word": "飴",
+  "reading": "あめ",
+  "pos": "名",
+  "meaning_zh": "饴糖",
+  "meaning_en": "(hard) candy; toffee; rice-sugar; sugar made from the starch of rice, potatoes, etc.",
+  "example_ja": "飴を食べ過ぎないように。",
+  "example_zh": "不要吃太多的糖果。",
+  "example_en": "Don't eat too much candy.",
+  "no": 243,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9472125 (DJ_Saidez) & #9472477 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00243",
+  "display_word": "飴",
+  "voice_word": "あめ。",
+  "voice_example": "飴を食べ過ぎないように。",
+  "example_reading": "あめをたべすぎないように。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0243 / 0894",
+  "global_index": 243,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 245,
+  "word": "綾，文",
+  "reading": "あや",
+  "pos": "名",
+  "meaning_zh": "花纹、斜纹；条理、理由；修辞",
+  "meaning_en": "figure; design; twill weave; pattern of diagonal stripes; style (of writing); figure (of speech)",
+  "example_ja": "この布には美しい綾がある。",
+  "example_zh": "这块布上有漂亮的纹样。",
+  "example_en": "This fabric has a beautiful woven pattern.",
+  "no": 244,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2034990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00244",
+  "display_word": "綾",
+  "voice_word": "あや。",
+  "voice_example": "この布には美しい綾がある。",
+  "example_reading": "このぬのにはうつくしいあやがある。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0244 / 0894",
+  "global_index": 244,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 246,
+  "word": "怪しい",
+  "reading": "あやしい",
+  "pos": "形",
+  "meaning_zh": "奇怪的；可疑的、难以置信的；靠不住的、不确定的；要变坏的",
+  "meaning_en": "suspicious; dubious; questionable; dodgy; shady; fishy; doubtful; unsure; uncertain; unlikely; implausible; untrustworthy; unreliable; clumsy; awkward; shaky; poor",
+  "example_ja": "彼が一人で宿題をやったかどうか怪しいものだ。",
+  "example_zh": "他是否独自完成了作业，这很可疑。",
+  "example_en": "It is doubtful whether he did his homework by himself.",
+  "no": 245,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1586700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #283275 (CM) & #1979920 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00245",
+  "display_word": "怪しい",
+  "voice_word": "あやしい。",
+  "voice_example": "彼が一人で宿題をやったかどうか怪しいものだ。",
+  "example_reading": "かれがひとりでしゅくだいをやったかどうかあやしいものだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0245 / 0894",
+  "global_index": 245,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 247,
+  "word": "怪しむ",
+  "reading": "あやしむ",
+  "pos": "他五",
+  "meaning_zh": "怀疑、觉得奇怪",
+  "meaning_en": "to suspect",
+  "example_ja": "私は彼の行動を怪しんだ。",
+  "example_zh": "我对他的行为感到怀疑。",
+  "example_en": "I was suspicious of his behavior.",
+  "no": 246,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1200200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00246",
+  "display_word": "怪しむ",
+  "voice_word": "あやしむ。",
+  "voice_example": "私は彼の行動を怪しんだ。",
+  "example_reading": "わたくしはかれのこうどうをあやしんだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0246 / 0894",
+  "global_index": 246,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 248,
+  "word": "操る",
+  "reading": "あやつる",
+  "pos": "他五",
+  "meaning_zh": "耍（木偶）；熟练的掌握、运用；驾驭、操纵",
+  "meaning_en": "to operate (e.g. a machine); to handle; to manage; to control; to maneuver; to steer; to have a good command of (a language); to play proficiently (of a musical instrument)",
+  "example_ja": "3ヶ国語を自由に操る。",
+  "example_zh": "自如地运用三国语言。",
+  "example_en": "To speak three languages fluently.",
+  "no": 247,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1400010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00247",
+  "display_word": "操る",
+  "voice_word": "あやつる。",
+  "voice_example": "3ヶ国語を自由に操る。",
+  "example_reading": "3かこくごをじゆうにあやつる。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0247 / 0894",
+  "global_index": 247,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0083",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 249,
+  "word": "あやふや",
+  "reading": "あやふや",
+  "pos": "形動",
+  "meaning_zh": "含糊；靠不住",
+  "meaning_en": "uncertain; indefinite; vague; ambiguous; equivocal; dubious; doubtful; non-committal",
+  "example_ja": "記憶があやふやだ。",
+  "example_zh": "记忆模糊不清。",
+  "example_en": "My memory is vague.",
+  "no": 248,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1000510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00248",
+  "display_word": "あやふや",
+  "voice_word": "あやふや。",
+  "voice_example": "記憶があやふやだ。",
+  "example_reading": "きおくがあやふやだ。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0248 / 0894",
+  "global_index": 248,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0086",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 250,
+  "word": "過ち",
+  "reading": "あやまち",
+  "pos": "名",
+  "meaning_zh": "失败、错；过失",
+  "meaning_en": "fault; error; indiscretion; faux pas",
+  "example_ja": "同じ過ちは二度と犯すな。",
+  "example_zh": "不要再犯同样的错误。",
+  "example_en": "Do not make the same mistake twice.",
+  "no": 249,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1196010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00249",
+  "display_word": "過ち",
+  "voice_word": "あやまち。",
+  "voice_example": "同じ過ちは二度と犯すな。",
+  "example_reading": "おなじあやまちはにどとおかすな。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0249 / 0894",
+  "global_index": 249,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0087",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 251,
+  "word": "誤る",
+  "reading": "あやまる",
+  "pos": "他五",
+  "meaning_zh": "错、弄错；耽误、贻误",
+  "meaning_en": "to make a mistake (in); to commit an error; to do incorrectly; to err; to be wrong; to be incorrect; to be false; to be mistaken; to mislead; to misguide; to lead astray",
+  "example_ja": "判断を誤る。",
+  "example_zh": "判断失误。",
+  "example_en": "Misjudge.",
+  "no": 250,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1271300",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00250",
+  "display_word": "誤る",
+  "voice_word": "あやまる。",
+  "voice_example": "判断を誤る。",
+  "example_reading": "はんだんをあやまる。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0250 / 0894",
+  "global_index": 250,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0088",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 252,
+  "word": "謝る",
+  "reading": "あやまる",
+  "pos": "他五",
+  "meaning_zh": "认错",
+  "meaning_en": "to apologize (apologise)",
+  "example_ja": "どうしてそんなことで謝らなければいけないの？",
+  "example_zh": "为什么因为这种事就要道歉呢？",
+  "example_en": "Why does that require an apology?",
+  "no": 251,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1323010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #38751 (CM) & #201542 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00251",
+  "display_word": "謝る",
+  "voice_word": "あやまる。",
+  "voice_example": "どうしてそんなことで謝らなければいけないの？",
+  "example_reading": "どうしてそんなことであやまらなければいけないの？",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0251 / 0894",
+  "global_index": 251,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 253,
+  "word": "歩み寄る",
+  "reading": "あゆみよる",
+  "pos": "自五",
+  "meaning_zh": "接近、靠近；妥协、让步",
+  "meaning_en": "to compromise; to meet halfway; to step up to; to walk up to; to approach",
+  "example_ja": "両者は歩み寄り、合意した。",
+  "example_zh": "双方妥协并达成了协议。",
+  "example_en": "Both parties compromised and reached an agreement.",
+  "no": 252,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1514340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00252",
+  "display_word": "歩み寄る",
+  "voice_word": "あゆみよる。",
+  "voice_example": "両者は歩み寄り、合意した。",
+  "example_reading": "りょうしゃはあゆみより、ごういした。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0252 / 0894",
+  "global_index": 252,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 254,
+  "word": "歩む",
+  "reading": "あゆむ",
+  "pos": "自五",
+  "meaning_zh": "步行；前进、进展",
+  "meaning_en": "to walk; to go on foot; to tread (a figurative path); to follow; to lead (a life); to experience; to advance towards (e.g. a solution)",
+  "example_ja": "いばらの 道を歩んできた。",
+  "example_zh": "一路走来历经艰辛。",
+  "example_en": "I have walked the path of thorns.",
+  "no": 253,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1514360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00253",
+  "display_word": "歩む",
+  "voice_word": "あゆむ。",
+  "voice_example": "いばらの 道を歩んできた。",
+  "example_reading": "いばらのみちをあゆんできた。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0253 / 0894",
+  "global_index": 253,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0090",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 255,
+  "word": "荒い",
+  "reading": "あらい",
+  "pos": "形",
+  "meaning_zh": "粗暴；剧烈；胡来",
+  "meaning_en": "rough; wild; violent; rude; coarse; harsh; fierce; heavy (e.g. breathing); immoderate; extravagant; reckless",
+  "example_ja": "僕のボスは人使いが荒いんだ。",
+  "example_zh": "我的老板待人粗暴。",
+  "example_en": "My boss is a slave driver.",
+  "no": 254,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1281450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #321462 (CM) & #82253 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00254",
+  "display_word": "荒い",
+  "voice_word": "あらい。",
+  "voice_example": "僕のボスは人使いが荒いんだ。",
+  "example_reading": "ぼくのぼすはひとづかいがあらいんだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0254 / 0894",
+  "global_index": 254,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 256,
+  "word": "粗い",
+  "reading": "あらい",
+  "pos": "形",
+  "meaning_zh": "粗、大；粗糙 1",
+  "meaning_en": "coarse; rough",
+  "example_ja": "この布地は少し粗い。",
+  "example_zh": "这块布料有点粗糙。",
+  "example_en": "This fabric is a bit rough.",
+  "no": 255,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1396910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00255",
+  "display_word": "粗い",
+  "voice_word": "あらい。",
+  "voice_example": "この布地は少し粗い。",
+  "example_reading": "このぬのじはすこしあらい。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0255 / 0894",
+  "global_index": 255,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ }
+]

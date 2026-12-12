@@ -1,0 +1,1761 @@
+[
+ {
+  "excel_row": 4491,
+  "word": "遠回り",
+  "reading": "とおまわり",
+  "pos": "名，形動",
+  "meaning_zh": "绕道；麻烦",
+  "meaning_en": "detour; roundabout way",
+  "example_ja": "遠回りして帰る。",
+  "example_zh": "绕道回家。",
+  "example_en": "To take a detour to return home.",
+  "no": "4490",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1177930",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2205"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4491,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04490",
+  "section": "た行",
+  "section_index": 1051,
+  "section_total": 1348,
+  "global_index": 1051,
+  "global_total": 1348,
+  "global_counter": "と · 1051 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2205"
+  ],
+  "pdf_numbers": [
+   2205
+  ],
+  "pdf_pages": [
+   212
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2205"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とおまわりしてかえる。",
+  "display_word": "遠回り",
+  "voice_word": "とおまわり。",
+  "voice_example": "遠回りして帰る。"
+ },
+ {
+  "excel_row": 4492,
+  "word": "通り",
+  "reading": "とおり",
+  "pos": "名",
+  "meaning_zh": "街道；通行；水、空气的流通；（声音的）响亮；评价、声誉；理解、领会；同样的状态",
+  "meaning_en": "street; road; avenue; thoroughfare; traffic; coming and going; flow (of water, air, etc.); passage; running",
+  "example_ja": "彼はどうしても自分の思い通りにしようとする。",
+  "example_zh": "无论如何，他都想按自己的意愿行事。",
+  "example_en": "He will have his own way.",
+  "no": "4491",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #47410 (CM) & #237085 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1432920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04491",
+  "section": "た行",
+  "section_index": 1052,
+  "section_total": 1348,
+  "global_index": 1052,
+  "global_total": 1348,
+  "global_counter": "と · 1052 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはどうしてもじぶんのおもいとおりにしようとする。",
+  "display_word": "通り",
+  "voice_word": "とおり。",
+  "voice_example": "彼はどうしても自分の思い通りにしようとする。"
+ },
+ {
+  "excel_row": 4493,
+  "word": "通る",
+  "reading": "とおる",
+  "pos": "自五",
+  "meaning_zh": "通过、穿过；通过（考核、审查）；穿过；闻名",
+  "meaning_en": "to go by; to go past; to go along; to travel along; to pass through; to use (a road); to take (a route); to go via; to go by way of; to run (between; of a rail service, bus route, etc.)",
+  "example_ja": "気持ちが高ぶっちゃって、何も喉を通らないよ。",
+  "example_zh": "心情激动得什么也咽不下去。",
+  "example_en": "I'm too excited to eat anything.",
+  "no": "4492",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #321755 (CK) & #9015057 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1433030",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04492",
+  "section": "た行",
+  "section_index": 1053,
+  "section_total": 1348,
+  "global_index": 1053,
+  "global_total": 1348,
+  "global_counter": "と · 1053 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きもちがたかぶっちゃって、なんものどをとおらないよ。",
+  "display_word": "通る",
+  "voice_word": "とおる。",
+  "voice_example": "気持ちが高ぶっちゃって、何も喉を通らないよ。"
+ },
+ {
+  "excel_row": 4494,
+  "word": "科",
+  "reading": "とが",
+  "pos": "名",
+  "meaning_zh": "过错、罪过",
+  "meaning_en": "error; mistake; fault; sin; wrongdoing; offense",
+  "example_ja": "彼には何の科もない。",
+  "example_zh": "他没有任何过错。",
+  "example_en": "He is guilty of no wrongdoing.",
+  "no": "4493",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2611400",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04493",
+  "section": "た行",
+  "section_index": 1054,
+  "section_total": 1348,
+  "global_index": 1054,
+  "global_total": 1348,
+  "global_counter": "と · 1054 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれにはなんのとがもない。",
+  "display_word": "科",
+  "voice_word": "とが。",
+  "voice_example": "彼には何の科もない。"
+ },
+ {
+  "excel_row": 4495,
+  "word": "都会",
+  "reading": "とかい",
+  "pos": "名",
+  "meaning_zh": "都市",
+  "meaning_en": "city",
+  "example_ja": "大都会に住んでいる人は運動不足になりがちだ。",
+  "example_zh": "住在都市的人容易缺乏运动。",
+  "example_en": "People living in a big city tend to lack exercise.",
+  "no": "4494",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #275853 (CM) & #137383 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1444970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04494",
+  "section": "た行",
+  "section_index": 1055,
+  "section_total": 1348,
+  "global_index": 1055,
+  "global_total": 1348,
+  "global_counter": "と · 1055 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "だいとかいにすんでいるひとはうんどうふそくになりがちだ。",
+  "display_word": "都会",
+  "voice_word": "とかい。",
+  "voice_example": "大都会に住んでいる人は運動不足になりがちだ。"
+ },
+ {
+  "excel_row": 4496,
+  "word": "度外視",
+  "reading": "どがいし",
+  "pos": "名，サ変",
+  "meaning_zh": "置之度外",
+  "meaning_en": "disregarding; taking no account of; ignoring; overlooking",
+  "example_ja": "採算を度外視して品質を追求した。",
+  "example_zh": "不计成本地追求品质。",
+  "example_en": "We pursued quality regardless of profitability.",
+  "no": "4495",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1616690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04495",
+  "section": "た行",
+  "section_index": 1056,
+  "section_total": 1348,
+  "global_index": 1056,
+  "global_total": 1348,
+  "global_counter": "ど · 1056 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいさんをどがいししてひんしつをついきゅうした。",
+  "display_word": "度外視",
+  "voice_word": "どがいし。",
+  "voice_example": "採算を度外視して品質を追求した。"
+ },
+ {
+  "excel_row": 4497,
+  "word": "蜥蜴",
+  "reading": "とかげ",
+  "pos": "名",
+  "meaning_zh": "蜥蜴",
+  "meaning_en": "lizard; skink lizard (Scincidae spp.)",
+  "example_ja": "あの声で蜥蜴食らうか時鳥。",
+  "example_zh": "叫声如此动听的杜鹃，竟然也吃蜥蜴吗？",
+  "example_en": "Does the cuckoo with that lovely voice really eat lizards?",
+  "no": "4496",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #322083 (CK) & #7560454 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1572040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04496",
+  "section": "た行",
+  "section_index": 1057,
+  "section_total": 1348,
+  "global_index": 1057,
+  "global_total": 1348,
+  "global_counter": "と · 1057 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あのこえでとかげくらうかほととぎす。",
+  "display_word": "蜥蜴",
+  "voice_word": "とかげ。",
+  "voice_example": "あの声で蜥蜴食らうか時鳥。"
+ },
+ {
+  "excel_row": 4498,
+  "word": "溶かす，融かす解かす",
+  "reading": "とかす",
+  "pos": "他五",
+  "meaning_zh": "溶解、融化",
+  "meaning_en": "to melt; to liquefy; to thaw; to dissolve (in a liquid); to bring into solution; to lose (money; through gambling, etc.); to squander",
+  "example_ja": "ポップコーンに溶かしバターをかけてください。",
+  "example_zh": "请在爆米花上淋上融化的黄油。",
+  "example_en": "Pour melted butter over the popcorn.",
+  "no": "4497",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #33403 (CK) & #196225 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1546040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04497",
+  "section": "た行",
+  "section_index": 1058,
+  "section_total": 1348,
+  "global_index": 1058,
+  "global_total": 1348,
+  "global_counter": "と · 1058 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぽっぷこーんにとかしばたーをかけてください。",
+  "display_word": "溶かす",
+  "voice_word": "とかす。",
+  "voice_example": "ポップコーンに溶かしバターをかけてください。"
+ },
+ {
+  "excel_row": 4499,
+  "word": "梳かす",
+  "reading": "とかす",
+  "pos": "他五",
+  "meaning_zh": "梳",
+  "meaning_en": "to comb out; to brush; to untangle; to unravel",
+  "example_ja": "髪を梳かしましょうか？",
+  "example_zh": "要我帮你梳头吗？",
+  "example_en": "Do you want me to comb your hair?",
+  "no": "4498",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #448176 (Archibald) & #685948 (arihato)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04498",
+  "section": "た行",
+  "section_index": 1059,
+  "section_total": 1348,
+  "global_index": 1059,
+  "global_total": 1348,
+  "global_counter": "と · 1059 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かみをとかしましょうか？",
+  "display_word": "梳かす",
+  "voice_word": "とかす。",
+  "voice_example": "髪を梳かしましょうか？"
+ },
+ {
+  "excel_row": 4500,
+  "word": "咎める",
+  "reading": "とがめる",
+  "pos": "他下一",
+  "meaning_zh": "责备；内疚；盘问",
+  "meaning_en": "to blame; to reproach; to censure; to rebuke; to reprove; to find fault; to take to task; to criticize; to criticise; to question (a suspect); to challenge; to aggravate (an injury)",
+  "example_ja": "傷口が咎める。",
+  "example_zh": "伤口发炎。",
+  "example_en": "A wound becomes inflamed.",
+  "no": "4499",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1565100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2207"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4500,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04499",
+  "section": "た行",
+  "section_index": 1060,
+  "section_total": 1348,
+  "global_index": 1060,
+  "global_total": 1348,
+  "global_counter": "と · 1060 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2207"
+  ],
+  "pdf_numbers": [
+   2207
+  ],
+  "pdf_pages": [
+   212
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2207"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きずぐちがとがめる。",
+  "display_word": "咎める",
+  "voice_word": "とがめる。",
+  "voice_example": "傷口が咎める。"
+ },
+ {
+  "excel_row": 4501,
+  "word": "尖る",
+  "reading": "とがる",
+  "pos": "自五",
+  "meaning_zh": "尖；（神经）过敏；发怒",
+  "meaning_en": "to taper to a point; to become pointed; to become sharp; to be on edge; to be nervous; to be irritable; to be touchy; to be sharp (of a voice, words, etc.); to be harsh; to be angry",
+  "example_ja": "彼はその棒切れを狩猟ナイフで削り尖らせた。",
+  "example_zh": "他用狩猎刀将木棍削尖了。",
+  "example_en": "He whittled the stick to a sharp point with his hunting knife.",
+  "no": "4500",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #678272 (darinmex) & #2749654 (birdie)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1389970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04500",
+  "section": "た行",
+  "section_index": 1061,
+  "section_total": 1348,
+  "global_index": 1061,
+  "global_total": 1348,
+  "global_counter": "と · 1061 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはそのぼうきれをしゅりょうないふでけずりとがらせた。",
+  "display_word": "尖る",
+  "voice_word": "とがる。",
+  "voice_example": "彼はその棒切れを狩猟ナイフで削り尖らせた。"
+ },
+ {
+  "excel_row": 4502,
+  "word": "時",
+  "reading": "とき",
+  "pos": "名",
+  "meaning_zh": "时间；时辰；时候；时代；季节；当时的；好时机；场合",
+  "meaning_en": "time; hour; moment; occasion; case; chance; opportunity; season",
+  "example_ja": "私たちは、良い時もあれば悪い時もありました。",
+  "example_zh": "我们既有顺境也有逆境。",
+  "example_en": "We had our ups and downs.",
+  "no": "4501",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5744301 (CM) & #10153743 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1315840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04501",
+  "section": "た行",
+  "section_index": 1062,
+  "section_total": 1348,
+  "global_index": 1062,
+  "global_total": 1348,
+  "global_counter": "と · 1062 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちは、よいときもあればわるいときもありました。",
+  "display_word": "時",
+  "voice_word": "とき。",
+  "voice_example": "私たちは、良い時もあれば悪い時もありました。"
+ },
+ {
+  "excel_row": 4503,
+  "word": "土器",
+  "reading": "どき",
+  "pos": "名",
+  "meaning_zh": "土器、陶器",
+  "meaning_en": "earthenware",
+  "example_ja": "博物館で古い土器を見つけた。",
+  "example_zh": "在博物馆里发现了古老的陶器。",
+  "example_en": "I found an old piece of earthenware at the museum.",
+  "no": "4502",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1445310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_zh/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "example_reading": "はくぶつかんでふるいどきをみつけた。",
+  "id": "N1X-04502",
+  "section": "た行",
+  "section_index": 1063,
+  "section_total": 1348,
+  "global_index": 1063,
+  "global_total": 1348,
+  "global_counter": "ど · 1063 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "土器",
+  "voice_word": "どき。",
+  "voice_example": "博物館で古い土器を見つけた。"
+ },
+ {
+  "excel_row": 4504,
+  "word": "怒気",
+  "reading": "どき",
+  "pos": "名",
+  "meaning_zh": "怒气",
+  "meaning_en": "anger; wrath",
+  "example_ja": "彼は怒気に震えていた。",
+  "example_zh": "他因怒气而颤抖。",
+  "example_en": "He was trembling with anger.",
+  "no": "4503",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1445700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04503",
+  "section": "た行",
+  "section_index": 1064,
+  "section_total": 1348,
+  "global_index": 1064,
+  "global_total": 1348,
+  "global_counter": "ど · 1064 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはどきにふるえていた。",
+  "display_word": "怒気",
+  "voice_word": "どき。",
+  "voice_example": "彼は怒気に震えていた。"
+ },
+ {
+  "excel_row": 4505,
+  "word": "時折",
+  "reading": "ときおり",
+  "pos": "副",
+  "meaning_zh": "偶尔",
+  "meaning_en": "sometimes; at intervals; occasionally; on occasion; from time to time",
+  "example_ja": "時折鳥の鳴き声が聞こえる。",
+  "example_zh": "偶尔能听到鸟鸣声。",
+  "example_en": "Bird songs can be heard occasionally.",
+  "no": "4504",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598670",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2208"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4505,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-04504",
+  "section": "た行",
+  "section_index": 1065,
+  "section_total": 1348,
+  "global_index": 1065,
+  "global_total": 1348,
+  "global_counter": "と · 1065 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2208"
+  ],
+  "pdf_numbers": [
+   2208
+  ],
+  "pdf_pages": [
+   212
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2208"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ときおりとりのなきごえがきこえる。",
+  "display_word": "時折",
+  "voice_word": "ときおり。",
+  "voice_example": "時折鳥の鳴き声が聞こえる。"
+ },
+ {
+  "excel_row": 4506,
+  "word": "どきっと",
+  "reading": "どきっと",
+  "pos": "副，サ変",
+  "meaning_zh": "大吃一惊",
+  "meaning_en": "being startled; getting a shock",
+  "example_ja": "突然、音がしてどきっとした。",
+  "example_zh": "突然，听到声音大吃一惊。",
+  "example_en": "I was startled by a sudden sound.",
+  "no": "4505",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1009040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04505",
+  "section": "た行",
+  "section_index": 1066,
+  "section_total": 1348,
+  "global_index": 1066,
+  "global_total": 1348,
+  "global_counter": "ど · 1066 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とつぜん、おとがしてどきっとした。",
+  "display_word": "どきっと",
+  "voice_word": "どきっと。",
+  "voice_example": "突然、音がしてどきっとした。"
+ },
+ {
+  "excel_row": 4507,
+  "word": "時時",
+  "reading": "ときどき",
+  "pos": "副，名",
+  "meaning_zh": "时时；各个时期",
+  "meaning_en": "sometimes; occasionally; at times; from time to time; now and then; once in a while; at intervals; seasonal; of the season; appropriate (for the season or occasion)",
+  "example_ja": "時々、昔の友人に会う。",
+  "example_zh": "偶尔会见见老朋友。",
+  "example_en": "I sometimes meet up with old friends.",
+  "no": "4506",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04506",
+  "section": "た行",
+  "section_index": 1067,
+  "section_total": 1348,
+  "global_index": 1067,
+  "global_total": 1348,
+  "global_counter": "と · 1067 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ときどき、むかしのゆうじんにあう。",
+  "display_word": "時時",
+  "voice_word": "ときどき。",
+  "voice_example": "時々、昔の友人に会う。"
+ },
+ {
+  "excel_row": 4508,
+  "word": "どきどき",
+  "reading": "どきどき",
+  "pos": "副，サ変",
+  "meaning_zh": "扑通扑通地跳",
+  "meaning_en": "thump-thump; bang-bang; pit-a-pat; pitapat; pitter-patter; to beat fast (of one's heart); to throb; to pound; to palpitate",
+  "example_ja": "彼女は心臓がどきどきするのを感じました。",
+  "example_zh": "她感到心脏扑通扑通地跳。",
+  "example_en": "She felt her heart beat quickly.",
+  "no": "4507",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #315121 (CK) & #88586 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1009050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04507",
+  "section": "た行",
+  "section_index": 1068,
+  "section_total": 1348,
+  "global_index": 1068,
+  "global_total": 1348,
+  "global_counter": "ど · 1068 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはしんぞうがどきどきするのをかんじました。",
+  "display_word": "どきどき",
+  "voice_word": "どきどき。",
+  "voice_example": "彼女は心臓がどきどきするのを感じました。"
+ },
+ {
+  "excel_row": 4509,
+  "word": "時に",
+  "reading": "ときに",
+  "pos": "副，接続",
+  "meaning_zh": "有时；可是、不过",
+  "meaning_en": "by the way; incidentally; sometimes; occasionally; on occasion; precisely (at that time); exactly; just (then); right (then)",
+  "example_ja": "時に、昔の友人を思い出す。",
+  "example_zh": "有时会想起老朋友。",
+  "example_en": "I sometimes think of old friends.",
+  "no": "4508",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #72518 (CM) & #235141 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained",
+    "production_status": "Original example source retained for history; current production example replaced."
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required",
+    "production_status": "Original example source retained for history; current production example replaced."
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2021540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Assistant-authored pedagogical example and translations for this production",
+    "date": "2026-11-25",
+    "reason": "Replaces compound-only or wrong-reading example with target-word context.",
+    "status": "Edited teaching draft; final listening and proofreading recommended."
+   }
+  ],
+  "id": "N1X-04508",
+  "section": "た行",
+  "section_index": 1069,
+  "section_total": 1348,
+  "global_index": 1069,
+  "global_total": 1348,
+  "global_counter": "と · 1069 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ときに、むかしのゆうじんをおもいだす。",
+  "display_word": "時に",
+  "voice_example": "ときに、昔の友人を思い出す。",
+  "voice_word": "ときに。"
+ },
+ {
+  "excel_row": 4510,
+  "word": "ときめく",
+  "reading": "ときめく",
+  "pos": "自五",
+  "meaning_zh": "心脏（因兴奋而）扑通乱跳",
+  "meaning_en": "to beat fast (of one's heart); to flutter (with joy, anticipation, etc.); to throb; to pound; to palpitate",
+  "example_ja": "彼は彼女に会って心ときめいた。",
+  "example_zh": "他见到她时心动了。",
+  "example_en": "His heart fluttered when he met her.",
+  "no": "4509",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1008560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04509",
+  "section": "た行",
+  "section_index": 1070,
+  "section_total": 1348,
+  "global_index": 1070,
+  "global_total": 1348,
+  "global_counter": "と · 1070 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはかのじょにあってこころときめいた。",
+  "display_word": "ときめく",
+  "voice_word": "ときめく。",
+  "voice_example": "彼は彼女に会って心ときめいた。"
+ },
+ {
+  "excel_row": 4511,
+  "word": "時めく",
+  "reading": "ときめく",
+  "pos": "自五",
+  "meaning_zh": "得志、走运",
+  "meaning_en": "to be prosperous; to prosper; to flourish; to enjoy great prosperity",
+  "example_ja": "時めく若手俳優が舞台に立った。",
+  "example_zh": "正当红的年轻演员登上了舞台。",
+  "example_en": "A rising young actor took to the stage.",
+  "no": "4510",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1952070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04510",
+  "section": "た行",
+  "section_index": 1071,
+  "section_total": 1348,
+  "global_index": 1071,
+  "global_total": 1348,
+  "global_counter": "と · 1071 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ときめくわかてはいゆうがぶたいにたった。",
+  "display_word": "時めく",
+  "voice_word": "ときめく。",
+  "voice_example": "時めく若手俳優が舞台に立った。"
+ },
+ {
+  "excel_row": 4512,
+  "word": "度胸",
+  "reading": "どきょう",
+  "pos": "名",
+  "meaning_zh": "胆量",
+  "meaning_en": "courage; bravery; pluck; nerve; grit; guts",
+  "example_ja": "度胸のない自分に、我ながらひどく腹が立った。",
+  "example_zh": "我对自己缺乏胆量感到非常生气。",
+  "example_en": "I was very angry with myself for my lack of courage.",
+  "no": "4511",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #279489 (CM) & #124505 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1445190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04511",
+  "section": "た行",
+  "section_index": 1072,
+  "section_total": 1348,
+  "global_index": 1072,
+  "global_total": 1348,
+  "global_counter": "ど · 1072 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "どきょうのないじぶんに、われながらひどくはらがたった。",
+  "display_word": "度胸",
+  "voice_word": "どきょう。",
+  "voice_example": "度胸のない自分に、我ながらひどく腹が立った。"
+ },
+ {
+  "excel_row": 4513,
+  "word": "跡切れる",
+  "reading": "とぎれる",
+  "pos": "自下一",
+  "meaning_zh": "中断",
+  "meaning_en": "to break off; to come to an end; to be interrupted; to be cut short; to pause",
+  "example_ja": "連絡が途切れる。",
+  "example_zh": "联系中断了。",
+  "example_en": "The contact was interrupted.",
+  "no": "4512",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598690",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2210"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4513,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04512",
+  "section": "た行",
+  "section_index": 1073,
+  "section_total": 1348,
+  "global_index": 1073,
+  "global_total": 1348,
+  "global_counter": "と · 1073 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2210"
+  ],
+  "pdf_numbers": [
+   2210
+  ],
+  "pdf_pages": [
+   212
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2210"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "れんらくがとぎれる。",
+  "display_word": "跡切れる",
+  "voice_word": "とぎれる。",
+  "voice_example": "連絡が途切れる。"
+ },
+ {
+  "excel_row": 4514,
+  "word": "解く",
+  "reading": "とく",
+  "pos": "他五",
+  "meaning_zh": "解开、解除；解答；消除；废除",
+  "meaning_en": "to untie; to unfasten; to unwrap; to undo; to unbind; to unpack; to unsew; to unstitch; to solve; to work out; to answer",
+  "example_ja": "この問題を解くのを手伝っていただけませんか？",
+  "example_zh": "能帮我解答这个问题吗？",
+  "example_en": "Could you help me solve this problem?",
+  "no": "4513",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9176797 (CK) & #9176806 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1198890",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04513",
+  "section": "た行",
+  "section_index": 1074,
+  "section_total": 1348,
+  "global_index": 1074,
+  "global_total": 1348,
+  "global_counter": "と · 1074 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このもんだいをとくのをてつだっていただけませんか？",
+  "display_word": "解く",
+  "voice_word": "とく。",
+  "voice_example": "この問題を解くのを手伝っていただけませんか？"
+ },
+ {
+  "excel_row": 4515,
+  "word": "説く",
+  "reading": "とく",
+  "pos": "他五",
+  "meaning_zh": "说明",
+  "meaning_en": "to explain; to preach; to advocate; to persuade; to prevail upon; to reason with; to urge (someone to do)",
+  "example_ja": "原理を説く。",
+  "example_zh": "阐述原理。",
+  "example_en": "To explain the principle.",
+  "no": "4514",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2211"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4515,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04514",
+  "section": "た行",
+  "section_index": 1075,
+  "section_total": 1348,
+  "global_index": 1075,
+  "global_total": 1348,
+  "global_counter": "と · 1075 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2211"
+  ],
+  "pdf_numbers": [
+   2211
+  ],
+  "pdf_pages": [
+   212
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2211"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "げんりをとく。",
+  "display_word": "説く",
+  "voice_word": "とく。",
+  "voice_example": "原理を説く。"
+ },
+ {
+  "excel_row": 4516,
+  "word": "溶く",
+  "reading": "とく",
+  "pos": "他五",
+  "meaning_zh": "溶解、化开",
+  "meaning_en": "to mix (e.g. water with flour); to dissolve (salt in water, paint, etc.); to mix in; to scramble (eggs); to stir; to beat",
+  "example_ja": "小麦粉を水で溶いた。",
+  "example_zh": "用水调开了面粉。",
+  "example_en": "I mixed the flour with water.",
+  "no": "4515",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1546050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-04515",
+  "section": "た行",
+  "section_index": 1076,
+  "section_total": 1348,
+  "global_index": 1076,
+  "global_total": 1348,
+  "global_counter": "と · 1076 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こむぎこなをみずでといた。",
+  "display_word": "溶く",
+  "voice_word": "とく。",
+  "voice_example": "小麦粉を水で溶いた。"
+ },
+ {
+  "excel_row": 4517,
+  "word": "得",
+  "reading": "とく",
+  "pos": "名，形動",
+  "meaning_zh": "收益；得好处、方便、合算",
+  "meaning_en": "profit; advantage; benefit; gain; rebirth in paradise, entering nirvana",
+  "example_ja": "それをやったところで、何の得にもならないよ。",
+  "example_zh": "那样做也毫无好处。",
+  "example_en": "You'll gain nothing from doing that.",
+  "no": "4516",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8983516 (CK) & #10888782 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1454490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04516",
+  "section": "た行",
+  "section_index": 1077,
+  "section_total": 1348,
+  "global_index": 1077,
+  "global_total": 1348,
+  "global_counter": "と · 1077 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "それをやったところで、なんのとくにもならないよ。",
+  "display_word": "得",
+  "voice_word": "とく。",
+  "voice_example": "それをやったところで、何の得にもならないよ。"
+ },
+ {
+  "excel_row": 4518,
+  "word": "研ぐ",
+  "reading": "とぐ",
+  "pos": "他五",
+  "meaning_zh": "研磨；擦亮；淘洗",
+  "meaning_en": "to sharpen; to hone; to whet; to grind; to wash (rice); to scour; to polish; to burnish",
+  "example_ja": "包丁を研ぐ。",
+  "example_zh": "磨刀。",
+  "example_en": "To sharpen a knife.",
+  "no": "4517",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1598700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2212"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 4518,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-04517",
+  "section": "た行",
+  "section_index": 1078,
+  "section_total": 1348,
+  "global_index": 1078,
+  "global_total": 1348,
+  "global_counter": "と · 1078 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-2212"
+  ],
+  "pdf_numbers": [
+   2212
+  ],
+  "pdf_pages": [
+   212
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2212"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ほうちょうをとぐ。",
+  "display_word": "研ぐ",
+  "voice_word": "とぐ。",
+  "voice_example": "包丁を研ぐ。"
+ },
+ {
+  "excel_row": 4519,
+  "word": "退く",
+  "reading": "どく",
+  "pos": "自五",
+  "meaning_zh": "让开、躲开",
+  "meaning_en": "to step aside; to move (out of the way); to make way",
+  "example_ja": "通路から退いてください。",
+  "example_zh": "请从通道上让开。",
+  "example_en": "Please move out of the passageway.",
+  "no": "4518",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1595080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "つうろからどいてください。",
+  "id": "N1X-04518",
+  "section": "た行",
+  "section_index": 1079,
+  "section_total": 1348,
+  "global_index": 1079,
+  "global_total": 1348,
+  "global_counter": "ど · 1079 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "退く",
+  "voice_word": "どく。",
+  "voice_example": "通路から退いてください。"
+ },
+ {
+  "excel_row": 4520,
+  "word": "毒",
+  "reading": "どく",
+  "pos": "名",
+  "meaning_zh": "毒药；有毒；毒害；（语言、行动）伤人",
+  "meaning_en": "poison; toxicant; venom; harm; evil influence; ill will; spite; malice",
+  "example_ja": "ある種の毒は、適切に使用すれば有用である。",
+  "example_zh": "某些毒药如果正确使用，也是有益的。",
+  "example_en": "Certain poisons, properly used, are useful.",
+  "no": "4519",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #67230 (CM) & #11514264 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1455500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-04519",
+  "section": "た行",
+  "section_index": 1080,
+  "section_total": 1348,
+  "global_index": 1080,
+  "global_total": 1348,
+  "global_counter": "ど · 1080 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あるしゅのどくは、てきせつにしようすればゆうようである。",
+  "display_word": "毒",
+  "voice_word": "どく。",
+  "voice_example": "ある種の毒は、適切に使用すれば有用である。"
+ }
+]

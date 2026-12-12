@@ -1,0 +1,305 @@
+{
+ "duration": 180.49999999999997,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "結ぶ",
+   "start": 0,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.2109166666666666,
+   "example_start": 2.2218333333333335,
+   "example_duration": 2.900166666666667
+  },
+  {
+   "id": "word02",
+   "word": "むずむず",
+   "start": 5.8,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3774166666666667,
+   "example_start": 2.5548333333333333,
+   "example_duration": 2.334875
+  },
+  {
+   "id": "word03",
+   "word": "娘",
+   "start": 11.366666666666667,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.299125,
+   "example_start": 2.3982500000000004,
+   "example_duration": 4.024375
+  },
+  {
+   "id": "word04",
+   "word": "噎せ返る",
+   "start": 18.46666666666667,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.5302916666666666,
+   "example_start": 2.8605833333333335,
+   "example_duration": 3.2728333333333333
+  },
+  {
+   "id": "word05",
+   "word": "無責任",
+   "start": 25.26666666666667,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.533875,
+   "example_start": 2.8677500000000005,
+   "example_duration": 3.77375
+  },
+  {
+   "id": "word06",
+   "word": "噎び泣く",
+   "start": 32.56666666666667,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.5192083333333333,
+   "example_start": 2.838416666666667,
+   "example_duration": 2.7582916666666666
+  },
+  {
+   "id": "word07",
+   "word": "咽ぶ，噎ぶ",
+   "start": 38.833333333333336,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1889166666666666,
+   "example_start": 2.1778333333333335,
+   "example_duration": 3.3823333333333334
+  },
+  {
+   "id": "word08",
+   "word": "噎せる",
+   "start": 45.06666666666667,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3001666666666667,
+   "example_start": 2.4003333333333337,
+   "example_duration": 4.20225
+  },
+  {
+   "id": "word09",
+   "word": "無線",
+   "start": 52.333333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.214125,
+   "example_start": 2.22825,
+   "example_duration": 1.0564166666666666
+  },
+  {
+   "id": "word10",
+   "word": "夢想",
+   "start": 57.833333333333336,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3125833333333332,
+   "example_start": 2.4251666666666667,
+   "example_duration": 2.798958333333333
+  },
+  {
+   "id": "word11",
+   "word": "無造作",
+   "start": 63.733333333333334,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.496,
+   "example_start": 2.7920000000000003,
+   "example_duration": 2.6707083333333332
+  },
+  {
+   "id": "word12",
+   "word": "無駄",
+   "start": 69.86666666666667,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.179875,
+   "example_start": 2.15975,
+   "example_duration": 3.7449583333333334
+  },
+  {
+   "id": "word13",
+   "word": "無断",
+   "start": 76.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2659166666666666,
+   "example_start": 2.3318333333333334,
+   "example_duration": 1.5854583333333334
+  },
+  {
+   "id": "word14",
+   "word": "鞭",
+   "start": 81.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0525416666666667,
+   "example_start": 1.9050833333333332,
+   "example_duration": 2.4589583333333334
+  },
+  {
+   "id": "word15",
+   "word": "無知",
+   "start": 87.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0525416666666667,
+   "example_start": 1.9050833333333332,
+   "example_duration": 1.380125
+  },
+  {
+   "id": "word16",
+   "word": "無恥",
+   "start": 92.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0525416666666667,
+   "example_start": 1.9050833333333332,
+   "example_duration": 2.772125
+  },
+  {
+   "id": "word17",
+   "word": "鞭打つ",
+   "start": 98.43333333333334,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.581625,
+   "example_start": 2.96325,
+   "example_duration": 2.9917083333333334
+  },
+  {
+   "id": "word18",
+   "word": "無茶",
+   "start": 105.06666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.07,
+   "example_start": 1.94,
+   "example_duration": 1.0365833333333334
+  },
+  {
+   "id": "word19",
+   "word": "無茶苦茶",
+   "start": 110.56666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3679166666666667,
+   "example_start": 2.535833333333333,
+   "example_duration": 2.1841666666666666
+  },
+  {
+   "id": "word20",
+   "word": "夢中",
+   "start": 116.06666666666668,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2797083333333332,
+   "example_start": 2.3594166666666667,
+   "example_duration": 3.5264583333333333
+  },
+  {
+   "id": "word21",
+   "word": "睦言",
+   "start": 122.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.46875,
+   "example_start": 2.7375000000000003,
+   "example_duration": 1.9897083333333334
+  },
+  {
+   "id": "word22",
+   "word": "六つ",
+   "start": 128.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.210625,
+   "example_start": 2.22125,
+   "example_duration": 2.2335
+  },
+  {
+   "id": "word23",
+   "word": "むっつり",
+   "start": 133.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2228333333333332,
+   "example_start": 2.2456666666666667,
+   "example_duration": 2.0395
+  },
+  {
+   "id": "word24",
+   "word": "睦まじい",
+   "start": 139.13333333333333,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5347916666666666,
+   "example_start": 2.8695833333333334,
+   "example_duration": 2.5203333333333333
+  },
+  {
+   "id": "word25",
+   "word": "無鉄砲",
+   "start": 145.2,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4872083333333332,
+   "example_start": 2.7744166666666668,
+   "example_duration": 2.0157083333333334
+  },
+  {
+   "id": "word26",
+   "word": "無頓着",
+   "start": 150.7,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.5285833333333334,
+   "example_start": 2.8571666666666666,
+   "example_duration": 2.0704166666666666
+  },
+  {
+   "id": "word27",
+   "word": "胸苦しい",
+   "start": 156.29999999999998,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.6332083333333334,
+   "example_start": 3.0664166666666666,
+   "example_duration": 1.9640833333333334
+  },
+  {
+   "id": "word28",
+   "word": "胸算用",
+   "start": 161.99999999999997,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.634625,
+   "example_start": 3.06925,
+   "example_duration": 2.399
+  },
+  {
+   "id": "word29",
+   "word": "空しい，虚しい",
+   "start": 168.1333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3271249999999999,
+   "example_start": 2.45425,
+   "example_duration": 1.29625
+  },
+  {
+   "id": "word30",
+   "word": "胸",
+   "start": 173.6333333333333,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0524583333333333,
+   "example_start": 1.9049166666666668,
+   "example_duration": 4.297958333333334
+  }
+ ]
+}

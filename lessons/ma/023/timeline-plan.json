@@ -1,0 +1,305 @@
+{
+ "duration": 185.50000000000003,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "明瞭",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.5992916666666668,
+   "example_start": 2.998583333333334,
+   "example_duration": 1.5244166666666668
+  },
+  {
+   "id": "word02",
+   "word": "滅入る",
+   "start": 5.5,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.2372916666666667,
+   "example_start": 2.274583333333333,
+   "example_duration": 3.6732916666666666
+  },
+  {
+   "id": "word03",
+   "word": "命令",
+   "start": 12.1,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3908333333333334,
+   "example_start": 2.5816666666666666,
+   "example_duration": 3.822583333333333
+  },
+  {
+   "id": "word04",
+   "word": "迷路",
+   "start": 19.166666666666664,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.200625,
+   "example_start": 2.20125,
+   "example_duration": 4.029166666666667
+  },
+  {
+   "id": "word05",
+   "word": "迷惑",
+   "start": 26.066666666666663,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3695416666666667,
+   "example_start": 2.5390833333333336,
+   "example_duration": 3.5193333333333334
+  },
+  {
+   "id": "word06",
+   "word": "目上",
+   "start": 32.8,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3857083333333333,
+   "example_start": 2.571416666666667,
+   "example_duration": 3.2295833333333333
+  },
+  {
+   "id": "word07",
+   "word": "夫婦",
+   "start": 39.266666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4770416666666666,
+   "example_start": 2.7540833333333334,
+   "example_duration": 2.0661666666666667
+  },
+  {
+   "id": "word08",
+   "word": "妾",
+   "start": 44.766666666666666,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.246625,
+   "example_start": 2.29325,
+   "example_duration": 3.3209583333333335
+  },
+  {
+   "id": "word09",
+   "word": "粧し込む",
+   "start": 51.03333333333333,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.4718333333333333,
+   "example_start": 2.7436666666666665,
+   "example_duration": 3.275625
+  },
+  {
+   "id": "word10",
+   "word": "目頭",
+   "start": 57.733333333333334,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.4011666666666667,
+   "example_start": 2.6023333333333336,
+   "example_duration": 2.442833333333333
+  },
+  {
+   "id": "word11",
+   "word": "めかす",
+   "start": 63.43333333333334,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2795416666666666,
+   "example_start": 2.3590833333333334,
+   "example_duration": 3.6565
+  },
+  {
+   "id": "word12",
+   "word": "目方",
+   "start": 70.10000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3162916666666666,
+   "example_start": 2.4325833333333335,
+   "example_duration": 2.268666666666667
+  },
+  {
+   "id": "word13",
+   "word": "眼鏡",
+   "start": 75.60000000000001,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.284375,
+   "example_start": 2.36875,
+   "example_duration": 3.55175
+  },
+  {
+   "id": "word14",
+   "word": "女神",
+   "start": 82.2,
+   "duration": 7.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2299166666666665,
+   "example_start": 2.2598333333333334,
+   "example_duration": 4.620458333333334
+  },
+  {
+   "id": "word15",
+   "word": "目薬",
+   "start": 89.73333333333333,
+   "duration": 8.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.28275,
+   "example_start": 2.3655000000000004,
+   "example_duration": 5.221416666666666
+  },
+  {
+   "id": "word16",
+   "word": "恵まれる",
+   "start": 98.0,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4276666666666666,
+   "example_start": 2.6553333333333335,
+   "example_duration": 3.496583333333333
+  },
+  {
+   "id": "word17",
+   "word": "芽ぐむ，萌む",
+   "start": 104.83333333333333,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2500416666666667,
+   "example_start": 2.3000833333333333,
+   "example_duration": 2.788875
+  },
+  {
+   "id": "word18",
+   "word": "恵む",
+   "start": 110.6,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.2500416666666667,
+   "example_start": 2.3000833333333333,
+   "example_duration": 2.9495833333333334
+  },
+  {
+   "id": "word19",
+   "word": "盲",
+   "start": 116.5,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.159375,
+   "example_start": 2.11875,
+   "example_duration": 3.046375
+  },
+  {
+   "id": "word20",
+   "word": "巡らす",
+   "start": 122.33333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3264583333333333,
+   "example_start": 2.452916666666667,
+   "example_duration": 1.46125
+  },
+  {
+   "id": "word21",
+   "word": "巡り合い",
+   "start": 127.83333333333333,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4371666666666667,
+   "example_start": 2.6743333333333337,
+   "example_duration": 3.278375
+  },
+  {
+   "id": "word22",
+   "word": "捲る",
+   "start": 134.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1880833333333334,
+   "example_start": 2.1761666666666666,
+   "example_duration": 1.0545
+  },
+  {
+   "id": "word23",
+   "word": "巡る",
+   "start": 139.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2052916666666667,
+   "example_start": 2.2105833333333336,
+   "example_duration": 2.5650416666666667
+  },
+  {
+   "id": "word24",
+   "word": "めげる",
+   "start": 145.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2245416666666666,
+   "example_start": 2.2490833333333335,
+   "example_duration": 2.4365833333333335
+  },
+  {
+   "id": "word25",
+   "word": "目先",
+   "start": 150.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3296666666666666,
+   "example_start": 2.4593333333333334,
+   "example_duration": 2.137166666666667
+  },
+  {
+   "id": "word26",
+   "word": "目指す",
+   "start": 156.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3049583333333332,
+   "example_start": 2.4099166666666667,
+   "example_duration": 2.4009583333333335
+  },
+  {
+   "id": "word27",
+   "word": "目覚しい",
+   "start": 161.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4970833333333333,
+   "example_start": 2.794166666666667,
+   "example_duration": 1.8900833333333333
+  },
+  {
+   "id": "word28",
+   "word": "目覚める",
+   "start": 167.46666666666667,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 3.586333333333333
+  },
+  {
+   "id": "word29",
+   "word": "目障り",
+   "start": 174.23333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2691666666666666,
+   "example_start": 2.3383333333333334,
+   "example_duration": 1.5984166666666666
+  },
+  {
+   "id": "word30",
+   "word": "飯",
+   "start": 179.73333333333335,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1867083333333333,
+   "example_start": 2.1734166666666668,
+   "example_duration": 2.9344166666666665
+  }
+ ]
+}

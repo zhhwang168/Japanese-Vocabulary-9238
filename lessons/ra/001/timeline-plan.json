@@ -1,0 +1,305 @@
+{
+ "duration": 192.23333333333335,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "雷雨",
+   "start": 0,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1471666666666667,
+   "example_start": 2.094333333333333,
+   "example_duration": 3.993125
+  },
+  {
+   "id": "word02",
+   "word": "来客",
+   "start": 6.766666666666667,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2422083333333334,
+   "example_start": 2.2844166666666665,
+   "example_duration": 3.8145416666666665
+  },
+  {
+   "id": "word03",
+   "word": "来月",
+   "start": 13.533333333333333,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.3350416666666667,
+   "example_start": 2.4700833333333336,
+   "example_duration": 4.351875
+  },
+  {
+   "id": "word04",
+   "word": "礼賛",
+   "start": 21.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2465,
+   "example_start": 2.293,
+   "example_duration": 2.35175
+  },
+  {
+   "id": "word05",
+   "word": "来週",
+   "start": 26.53333333333333,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.3649583333333333,
+   "example_start": 2.529916666666667,
+   "example_duration": 2.9909166666666667
+  },
+  {
+   "id": "word06",
+   "word": "来世",
+   "start": 32.733333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.217875,
+   "example_start": 2.23575,
+   "example_duration": 2.109625
+  },
+  {
+   "id": "word07",
+   "word": "来日",
+   "start": 38.233333333333334,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.370375,
+   "example_start": 2.54075,
+   "example_duration": 3.87925
+  },
+  {
+   "id": "word08",
+   "word": "来年",
+   "start": 45.333333333333336,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2457083333333334,
+   "example_start": 2.2914166666666667,
+   "example_duration": 3.595125
+  },
+  {
+   "id": "word09",
+   "word": "来賓",
+   "start": 51.900000000000006,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2954166666666667,
+   "example_start": 2.3908333333333336,
+   "example_duration": 2.3815416666666667
+  },
+  {
+   "id": "word10",
+   "word": "来訪",
+   "start": 57.400000000000006,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3199583333333333,
+   "example_start": 2.4399166666666665,
+   "example_duration": 1.3482916666666667
+  },
+  {
+   "id": "word11",
+   "word": "雷鳴",
+   "start": 62.900000000000006,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2470416666666666,
+   "example_start": 2.2940833333333335,
+   "example_duration": 2.78475
+  },
+  {
+   "id": "word12",
+   "word": "裸眼",
+   "start": 68.63333333333334,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0879166666666666,
+   "example_start": 1.9758333333333336,
+   "example_duration": 4.021041666666667
+  },
+  {
+   "id": "word13",
+   "word": "楽",
+   "start": 75.30000000000001,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2086666666666666,
+   "example_start": 2.2173333333333334,
+   "example_duration": 3.6335416666666664
+  },
+  {
+   "id": "word14",
+   "word": "烙印",
+   "start": 81.83333333333334,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.5645833333333334,
+   "example_start": 2.9291666666666667,
+   "example_duration": 3.0309583333333334
+  },
+  {
+   "id": "word15",
+   "word": "楽園",
+   "start": 88.46666666666668,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2784583333333333,
+   "example_start": 2.3569166666666668,
+   "example_duration": 3.231708333333333
+  },
+  {
+   "id": "word16",
+   "word": "落書き",
+   "start": 94.73333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4253333333333333,
+   "example_start": 2.6506666666666665,
+   "example_duration": 1.5132083333333333
+  },
+  {
+   "id": "word17",
+   "word": "落伍",
+   "start": 100.23333333333335,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.3576666666666666,
+   "example_start": 2.5153333333333334,
+   "example_duration": 3.417375
+  },
+  {
+   "id": "word18",
+   "word": "落語",
+   "start": 106.83333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3576666666666666,
+   "example_start": 2.5153333333333334,
+   "example_duration": 1.9899166666666666
+  },
+  {
+   "id": "word19",
+   "word": "落差",
+   "start": 112.33333333333334,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.257375,
+   "example_start": 2.31475,
+   "example_duration": 2.8125416666666667
+  },
+  {
+   "id": "word20",
+   "word": "落札",
+   "start": 118.13333333333334,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5137083333333332,
+   "example_start": 2.8274166666666667,
+   "example_duration": 3.3597083333333333
+  },
+  {
+   "id": "word21",
+   "word": "落日",
+   "start": 125.0,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4291666666666667,
+   "example_start": 2.6583333333333337,
+   "example_duration": 3.1241666666666665
+  },
+  {
+   "id": "word22",
+   "word": "落成",
+   "start": 131.43333333333334,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3576666666666666,
+   "example_start": 2.5153333333333334,
+   "example_duration": 3.5254583333333334
+  },
+  {
+   "id": "word23",
+   "word": "落選",
+   "start": 138.13333333333333,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3176666666666668,
+   "example_start": 2.435333333333334,
+   "example_duration": 3.624375
+  },
+  {
+   "id": "word24",
+   "word": "駱駝",
+   "start": 144.86666666666665,
+   "duration": 8.333333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1886666666666668,
+   "example_start": 2.1773333333333333,
+   "example_duration": 5.500041666666666
+  },
+  {
+   "id": "word25",
+   "word": "落第",
+   "start": 153.2,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3565416666666668,
+   "example_start": 2.513083333333334,
+   "example_duration": 3.642125
+  },
+  {
+   "id": "word26",
+   "word": "落胆",
+   "start": 160.03333333333333,
+   "duration": 8.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2951666666666666,
+   "example_start": 2.3903333333333334,
+   "example_duration": 4.976875
+  },
+  {
+   "id": "word27",
+   "word": "楽天家",
+   "start": 168.06666666666666,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.468875,
+   "example_start": 2.73775,
+   "example_duration": 2.5408333333333335
+  },
+  {
+   "id": "word28",
+   "word": "落馬",
+   "start": 174.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1871666666666667,
+   "example_start": 2.1743333333333332,
+   "example_duration": 2.6658333333333335
+  },
+  {
+   "id": "word29",
+   "word": "落雷",
+   "start": 179.5,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2915,
+   "example_start": 2.3830000000000005,
+   "example_duration": 3.3815833333333334
+  },
+  {
+   "id": "word30",
+   "word": "裸出",
+   "start": 185.93333333333334,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.383875,
+   "example_start": 2.56775,
+   "example_duration": 3.070708333333333
+  }
+ ]
+}

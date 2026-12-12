@@ -1,0 +1,1659 @@
+[
+ {
+  "excel_row": 3012,
+  "word": "巣",
+  "reading": "す",
+  "pos": "名",
+  "meaning_zh": "巢、窝；贼窝；住处",
+  "meaning_en": "nest; rookery; breeding place; hive; den; haunt",
+  "example_ja": "蜘蛛が巣を作ってるとこって、見たことある？",
+  "example_zh": "你见过蜘蛛结网的过程吗？",
+  "example_en": "Have you ever watched a spider spinning its web?",
+  "no": "3011",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8503747 (sundown) & #11623809 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1400390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03011",
+  "section": "さ行",
+  "section_index": 871,
+  "section_total": 1299,
+  "global_index": 871,
+  "global_total": 1299,
+  "global_counter": "す · 0871 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くもがすをつくってるとこって、みたことある？",
+  "display_word": "巣",
+  "voice_word": "す。",
+  "voice_example": "蜘蛛が巣を作ってるとこって、見たことある？"
+ },
+ {
+  "excel_row": 3013,
+  "word": "酢",
+  "reading": "す",
+  "pos": "名",
+  "meaning_zh": "醋",
+  "meaning_en": "vinegar",
+  "example_ja": "デーツから酢が作れるって、ご存じですか？",
+  "example_zh": "你知道枣可以酿醋吗？",
+  "example_en": "Did you know that vinegar can be made from dates?",
+  "no": "3012",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8733283 (AlanF_US) & #10582936 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1370270",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03012",
+  "section": "さ行",
+  "section_index": 872,
+  "section_total": 1299,
+  "global_index": 872,
+  "global_total": 1299,
+  "global_counter": "す · 0872 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "でーつからすがつくれるって、ごぞんじですか？",
+  "display_word": "酢",
+  "voice_word": "す。",
+  "voice_example": "デーツから酢が作れるって、ご存じですか？"
+ },
+ {
+  "excel_row": 3014,
+  "word": "素足",
+  "reading": "すあし",
+  "pos": "名",
+  "meaning_zh": "赤脚、光脚",
+  "meaning_en": "bare feet",
+  "example_ja": "子どもたちは素足でした。",
+  "example_zh": "孩子们光着脚。",
+  "example_en": "The children were barefoot.",
+  "no": "3013",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4494111 (CK) & #11277627 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1397320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03013",
+  "section": "さ行",
+  "section_index": 873,
+  "section_total": 1299,
+  "global_index": 873,
+  "global_total": 1299,
+  "global_counter": "す · 0873 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "こどもたちはすあしでした。",
+  "display_word": "素足",
+  "voice_word": "すあし。",
+  "voice_example": "子どもたちは素足でした。"
+ },
+ {
+  "excel_row": 3015,
+  "word": "水泳",
+  "reading": "すいえい",
+  "pos": "名，サ変",
+  "meaning_zh": "游泳",
+  "meaning_en": "swimming",
+  "example_ja": "「僕は水泳が下手です」「私もそうなのです」",
+  "example_zh": "\"我游泳游得不好。\" \"我也是。\"",
+  "example_en": "\"I'm not good at swimming.\" \"Neither am I.\"",
+  "no": "3014",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #73527 (CK) & #236151 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03014",
+  "section": "さ行",
+  "section_index": 874,
+  "section_total": 1299,
+  "global_index": 874,
+  "global_total": 1299,
+  "global_counter": "す · 0874 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "「ぼくはすいえいがへたです」「わたくしもそうなのです」",
+  "display_word": "水泳",
+  "voice_word": "すいえい。",
+  "voice_example": "「僕は水泳が下手です」「私もそうなのです」"
+ },
+ {
+  "excel_row": 3016,
+  "word": "水害",
+  "reading": "すいがい",
+  "pos": "名",
+  "meaning_zh": "水害",
+  "meaning_en": "water damage; flood disaster",
+  "example_ja": "トムは水害保険に入ってないんだよ。",
+  "example_zh": "汤姆没有买洪水保险。",
+  "example_en": "Tom doesn't have flood insurance.",
+  "no": "3015",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1414977 (Spamster) & #8914046 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03015",
+  "section": "さ行",
+  "section_index": 875,
+  "section_total": 1299,
+  "global_index": 875,
+  "global_total": 1299,
+  "global_counter": "す · 0875 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむはすいがいほけんにはいってないんだよ。",
+  "display_word": "水害",
+  "voice_word": "すいがい。",
+  "voice_example": "トムは水害保険に入ってないんだよ。"
+ },
+ {
+  "excel_row": 3017,
+  "word": "推敲",
+  "reading": "すいこう",
+  "pos": "名，サ変",
+  "meaning_zh": "推敲",
+  "meaning_en": "polishing (a piece of writing); improvement; revision; refinement",
+  "example_ja": "彼は文章を丁寧に推敲した。",
+  "example_zh": "他仔细地推敲了文章。",
+  "example_en": "He carefully polished the text.",
+  "no": "3016",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03016",
+  "section": "さ行",
+  "section_index": 876,
+  "section_total": 1299,
+  "global_index": 876,
+  "global_total": 1299,
+  "global_counter": "す · 0876 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはぶんしょうをていねいにすいこうした。",
+  "display_word": "推敲",
+  "voice_word": "すいこう。",
+  "voice_example": "彼は文章を丁寧に推敲した。"
+ },
+ {
+  "excel_row": 3018,
+  "word": "遂行",
+  "reading": "すいこう",
+  "pos": "名，サ変",
+  "meaning_zh": "完成、执行",
+  "meaning_en": "accomplishment; execution",
+  "example_ja": "応募者にふさわしい職務遂行能力があるか？",
+  "example_zh": "应聘者是否具备胜任该职务的能力？",
+  "example_en": "Does the applicant have suitable abilities to carry out the job?",
+  "no": "3017",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #328142 (CM) & #75576 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03017",
+  "section": "さ行",
+  "section_index": 877,
+  "section_total": 1299,
+  "global_index": 877,
+  "global_total": 1299,
+  "global_counter": "す · 0877 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おうぼしゃにふさわしいしょくむすいこうのうりょくがあるか？",
+  "display_word": "遂行",
+  "voice_word": "すいこう。",
+  "voice_example": "応募者にふさわしい職務遂行能力があるか？"
+ },
+ {
+  "excel_row": 3019,
+  "word": "随行",
+  "reading": "ずいこう",
+  "pos": "名，サ変",
+  "meaning_zh": "随从、同行",
+  "meaning_en": "attendant; follower",
+  "example_ja": "彼は上司に随行して会議室へ向かった。",
+  "example_zh": "他跟随上司前往会议室。",
+  "example_en": "He followed his boss to the meeting room.",
+  "no": "3018",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03018",
+  "section": "さ行",
+  "section_index": 878,
+  "section_total": 1299,
+  "global_index": 878,
+  "global_total": 1299,
+  "global_counter": "ず · 0878 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはじょうしにずいこうしてかいぎしつへむかった。",
+  "display_word": "随行",
+  "voice_word": "ずいこう。",
+  "voice_example": "彼は上司に随行して会議室へ向かった。"
+ },
+ {
+  "excel_row": 3020,
+  "word": "吸い込む",
+  "reading": "すいこむ",
+  "pos": "他五",
+  "meaning_zh": "吸收",
+  "meaning_en": "to inhale; to breathe in; to suck up; to soak up; to absorb; to swallow up (in a crowd, whirlpool, the darkness, etc.); to suck in",
+  "example_ja": "口から大きく息を吸い込んで。",
+  "example_zh": "张大嘴从口中吸气。",
+  "example_en": "Breathe deeply through your mouth.",
+  "no": "3019",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9853896 (NurseMeeks) & #9854209 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1228230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03019",
+  "section": "さ行",
+  "section_index": 879,
+  "section_total": 1299,
+  "global_index": 879,
+  "global_total": 1299,
+  "global_counter": "す · 0879 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くちからおおきくいきをすいこんで。",
+  "display_word": "吸い込む",
+  "voice_word": "すいこむ。",
+  "voice_example": "口から大きく息を吸い込んで。"
+ },
+ {
+  "excel_row": 3021,
+  "word": "炊事",
+  "reading": "すいじ",
+  "pos": "名，サ変",
+  "meaning_zh": "炊事、做饭菜",
+  "meaning_en": "cooking; kitchen work",
+  "example_ja": "私は炊事が全然できない。",
+  "example_zh": "我完全不会做饭。",
+  "example_en": "I'm all thumbs in the kitchen.",
+  "no": "3020",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #258915 (shanghainese) & #155623 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03020",
+  "section": "さ行",
+  "section_index": 880,
+  "section_total": 1299,
+  "global_index": 880,
+  "global_total": 1299,
+  "global_counter": "す · 0880 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはすいじがぜんぜんできない。",
+  "display_word": "炊事",
+  "voice_word": "すいじ。",
+  "voice_example": "私は炊事が全然できない。"
+ },
+ {
+  "excel_row": 3022,
+  "word": "衰弱",
+  "reading": "すいじゃく",
+  "pos": "名，サ変",
+  "meaning_zh": "衰弱",
+  "meaning_en": "weakness; debility; breakdown; prostration",
+  "example_ja": "彼は失血のため衰弱していた。",
+  "example_zh": "他因失血而身体虚弱。",
+  "example_en": "He was weak from the loss of blood.",
+  "no": "3021",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #803097 (Source_VOA) & #866743 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03021",
+  "section": "さ行",
+  "section_index": 881,
+  "section_total": 1299,
+  "global_index": 881,
+  "global_total": 1299,
+  "global_counter": "す · 0881 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはしっけつのためすいじゃくしていた。",
+  "display_word": "衰弱",
+  "voice_word": "すいじゃく。",
+  "voice_example": "彼は失血のため衰弱していた。"
+ },
+ {
+  "excel_row": 3023,
+  "word": "水準",
+  "reading": "すいじゅん",
+  "pos": "名",
+  "meaning_zh": "标准、程度",
+  "meaning_en": "level; standard; water level",
+  "example_ja": "生活水準の向上が急務である。",
+  "example_zh": "提高生活水平是当务之急。",
+  "example_en": "There is an urgent need for improved living conditions.",
+  "no": "3022",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #903696 (CK) & #2305138 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03022",
+  "section": "さ行",
+  "section_index": 882,
+  "section_total": 1299,
+  "global_index": 882,
+  "global_total": 1299,
+  "global_counter": "す · 0882 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せいかつすいじゅんのこうじょうがきゅうむである。",
+  "display_word": "水準",
+  "voice_word": "すいじゅん。",
+  "voice_example": "生活水準の向上が急務である。"
+ },
+ {
+  "excel_row": 3024,
+  "word": "水上",
+  "reading": "すいじょう",
+  "pos": "名",
+  "meaning_zh": "水上、水面",
+  "meaning_en": "on the water; aquatic; waterside; water's edge",
+  "example_ja": "大勢の人が私たちと水上スキーに行くと思ったが、全く誰も姿を見せなかった。",
+  "example_zh": "我以为很多人会和我们一起去水上滑雪，但结果根本没人出现。",
+  "example_en": "I thought a bunch of people would go water skiing with us, but absolutely no one else showed up.",
+  "no": "3023",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #953657 (CK) & #1520765 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03023",
+  "section": "さ行",
+  "section_index": 883,
+  "section_total": 1299,
+  "global_index": 883,
+  "global_total": 1299,
+  "global_counter": "す · 0883 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おおぜいのひとがわたくしたちとすいじょうすきーにいくとおもったが、まったくだれもすがたをみせなかった。",
+  "display_word": "水上",
+  "voice_word": "すいじょう。",
+  "voice_example": "大勢の人が私たちと水上スキーに行くと思ったが、全く誰も姿を見せなかった。"
+ },
+ {
+  "excel_row": 3025,
+  "word": "水蒸気",
+  "reading": "すいじょうき",
+  "pos": "名",
+  "meaning_zh": "水蒸气",
+  "meaning_en": "water vapour; water vapor; steam",
+  "example_ja": "実験で水蒸気を発生させた。",
+  "example_zh": "在实验中产生了水蒸气。",
+  "example_en": "We produced water vapor in the experiment.",
+  "no": "3024",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   },
+   {
+    "source": "Production editorial correction",
+    "fields": [
+     "example_reading",
+     "voice_example"
+    ],
+    "date": "2026-11-25",
+    "note": "Production kana/reading disambiguation; example replacement removes mismatched compound context where required. Original database retained."
+   }
+  ],
+  "id": "N1X-03024",
+  "section": "さ行",
+  "section_index": 884,
+  "section_total": 1299,
+  "global_index": 884,
+  "global_total": 1299,
+  "global_counter": "す · 0884 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じっけんですいじょうきをはっせいさせた。",
+  "display_word": "水蒸気",
+  "voice_example": "実験ですいじょうきを発生させた。",
+  "voice_word": "すいじょうき。"
+ },
+ {
+  "excel_row": 3026,
+  "word": "推進",
+  "reading": "すいしん",
+  "pos": "名，サ変",
+  "meaning_zh": "推进",
+  "meaning_en": "propulsion; drive; promotion (of a policy, project, movement, etc.); furtherance; advancement; pushing forward",
+  "example_ja": "企画を推進する。",
+  "example_zh": "推进企划。",
+  "example_en": "To advance the project.",
+  "no": "3025",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371140",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1566"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3026,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03025",
+  "section": "さ行",
+  "section_index": 885,
+  "section_total": 1299,
+  "global_index": 885,
+  "global_total": 1299,
+  "global_counter": "す · 0885 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1566"
+  ],
+  "pdf_numbers": [
+   1566
+  ],
+  "pdf_pages": [
+   154
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1566"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きかくをすいしんする。",
+  "display_word": "推進",
+  "voice_word": "すいしん。",
+  "voice_example": "企画を推進する。"
+ },
+ {
+  "excel_row": 3027,
+  "word": "推薦",
+  "reading": "すいせん",
+  "pos": "名，サ変",
+  "meaning_zh": "推荐",
+  "meaning_en": "recommendation; referral; endorsement",
+  "example_ja": "先生は私のために推薦状を書いた。",
+  "example_zh": "老师为我写了推荐信。",
+  "example_en": "My teacher wrote a recommendation for me.",
+  "no": "3026",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #272977 (CK) & #141593 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03026",
+  "section": "さ行",
+  "section_index": 886,
+  "section_total": 1299,
+  "global_index": 886,
+  "global_total": 1299,
+  "global_counter": "す · 0886 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せんせいはわたくしのためにすいせんじょうをかいた。",
+  "display_word": "推薦",
+  "voice_word": "すいせん。",
+  "voice_example": "先生は私のために推薦状を書いた。"
+ },
+ {
+  "excel_row": 3028,
+  "word": "推測",
+  "reading": "すいそく",
+  "pos": "名，サ変",
+  "meaning_zh": "推测",
+  "meaning_en": "guess; conjecture",
+  "example_ja": "君の推測はまったく的外れだ。",
+  "example_zh": "你的推测完全不着边际。",
+  "example_en": "Your guess is entirely off the mark.",
+  "no": "3027",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #17030 (CK) & #178177 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03027",
+  "section": "さ行",
+  "section_index": 887,
+  "section_total": 1299,
+  "global_index": 887,
+  "global_total": 1299,
+  "global_counter": "す · 0887 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きみのすいそくはまったくまとはずれだ。",
+  "display_word": "推測",
+  "voice_word": "すいそく。",
+  "voice_example": "君の推測はまったく的外れだ。"
+ },
+ {
+  "excel_row": 3029,
+  "word": "垂直",
+  "reading": "すいちょく",
+  "pos": "名",
+  "meaning_zh": "垂直",
+  "meaning_en": "vertical; perpendicular",
+  "example_ja": "厳密に言えば、それは垂直線ではなかった。",
+  "example_zh": "严格来说，那并不是一条垂直线。",
+  "example_en": "Strictly speaking, it was not a vertical line.",
+  "no": "3028",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #239504 (Zifre) & #174963 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1370980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03028",
+  "section": "さ行",
+  "section_index": 888,
+  "section_total": 1299,
+  "global_index": 888,
+  "global_total": 1299,
+  "global_counter": "す · 0888 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "げんみつにいえば、それはすいちょくせんではなかった。",
+  "display_word": "垂直",
+  "voice_word": "すいちょく。",
+  "voice_example": "厳密に言えば、それは垂直線ではなかった。"
+ },
+ {
+  "excel_row": 3030,
+  "word": "吸い付く",
+  "reading": "すいつく",
+  "pos": "自五",
+  "meaning_zh": "紧贴、紧咬",
+  "meaning_en": "to stick to; to cling to",
+  "example_ja": "濡れた服が肌に吸い付く。",
+  "example_zh": "湿衣服紧贴着皮肤。",
+  "example_en": "The wet clothes cling to the skin.",
+  "no": "3029",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1228250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-03029",
+  "section": "さ行",
+  "section_index": 889,
+  "section_total": 1299,
+  "global_index": 889,
+  "global_total": 1299,
+  "global_counter": "す · 0889 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぬれたふくがはだにすいつく。",
+  "display_word": "吸い付く",
+  "voice_word": "すいつく。",
+  "voice_example": "濡れた服が肌に吸い付く。"
+ },
+ {
+  "excel_row": 3031,
+  "word": "推定",
+  "reading": "すいてい",
+  "pos": "名，サ変",
+  "meaning_zh": "推定、假定、估计",
+  "meaning_en": "presumption; assumption; estimation",
+  "example_ja": "距離は推定しにくいな。",
+  "example_zh": "距离很难估算啊。",
+  "example_en": "The distance is hard to estimate.",
+  "no": "3030",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7722076 (AlanF_US) & #11983987 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03030",
+  "section": "さ行",
+  "section_index": 890,
+  "section_total": 1299,
+  "global_index": 890,
+  "global_total": 1299,
+  "global_counter": "す · 0890 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きょりはすいていしにくいな。",
+  "display_word": "推定",
+  "voice_word": "すいてい。",
+  "voice_example": "距離は推定しにくいな。"
+ },
+ {
+  "excel_row": 3032,
+  "word": "水道",
+  "reading": "すいどう",
+  "pos": "名",
+  "meaning_zh": "自来水设施；海峡；水路",
+  "meaning_en": "water supply; water service; waterworks; tap water; channel; strait; water course; waterway",
+  "example_ja": "オーストラリアの水道水は飲めるんですか？",
+  "example_zh": "澳大利亚的自来水能喝吗？",
+  "example_en": "Is the tap water in Australia drinkable?",
+  "no": "3031",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3040117 (AnneWy) & #3023048 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371920",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03031",
+  "section": "さ行",
+  "section_index": 891,
+  "section_total": 1299,
+  "global_index": 891,
+  "global_total": 1299,
+  "global_counter": "す · 0891 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おーすとらりあのすいどうすいはのめるんですか？",
+  "display_word": "水道",
+  "voice_word": "すいどう。",
+  "voice_example": "オーストラリアの水道水は飲めるんですか？"
+ },
+ {
+  "excel_row": 3033,
+  "word": "吸い取る",
+  "reading": "すいとる",
+  "pos": "他五",
+  "meaning_zh": "吸取、吸吮；榨取",
+  "meaning_en": "to suck up; to absorb; to squeeze (money)",
+  "example_ja": "スポンジは液体を吸い取る。",
+  "example_zh": "海绵会吸收液体。",
+  "example_en": "A sponge absorbs liquids.",
+  "no": "3032",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #51614 (CK) & #214322 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1228240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03032",
+  "section": "さ行",
+  "section_index": 892,
+  "section_total": 1299,
+  "global_index": 892,
+  "global_total": 1299,
+  "global_counter": "す · 0892 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すぽんじはえきたいをすいとる。",
+  "display_word": "吸い取る",
+  "voice_word": "すいとる。",
+  "voice_example": "スポンジは液体を吸い取る。"
+ },
+ {
+  "excel_row": 3034,
+  "word": "随筆",
+  "reading": "ずいひつ",
+  "pos": "名",
+  "meaning_zh": "随笔、漫笔",
+  "meaning_en": "essays; miscellaneous writings; literary jottings",
+  "example_ja": "彼は趣味で随筆を書いている。",
+  "example_zh": "他以爱好写随笔。",
+  "example_en": "He writes essays as a hobby.",
+  "no": "3033",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372790",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03033",
+  "section": "さ行",
+  "section_index": 893,
+  "section_total": 1299,
+  "global_index": 893,
+  "global_total": 1299,
+  "global_counter": "ず · 0893 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはしゅみでずいひつをかいている。",
+  "display_word": "随筆",
+  "voice_word": "ずいひつ。",
+  "voice_example": "彼は趣味で随筆を書いている。"
+ },
+ {
+  "excel_row": 3035,
+  "word": "随分",
+  "reading": "ずいぶん",
+  "pos": "副，形動",
+  "meaning_zh": "非常；特别；够呛；冷酷",
+  "meaning_en": "very; extremely; surprisingly; fairly; quite; considerably; awfully; terribly; terrible; horrid; contemptible; reprehensible; remarkable; extraordinary",
+  "example_ja": "４２１９だなんて、随分と語呂が悪い番号だな。",
+  "example_zh": "4219 这个号码真是不吉利啊。",
+  "example_en": "4,219 is an extremely unlucky number.",
+  "no": "3034",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1302651 (CK) & #1220910 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03034",
+  "section": "さ行",
+  "section_index": 894,
+  "section_total": 1299,
+  "global_index": 894,
+  "global_total": 1299,
+  "global_counter": "ず · 0894 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "４２１９だなんて、ずいぶんとごろがわるいばんごうだな。",
+  "display_word": "随分",
+  "voice_word": "ずいぶん。",
+  "voice_example": "４２１９だなんて、随分と語呂が悪い番号だな。"
+ },
+ {
+  "excel_row": 3036,
+  "word": "水平",
+  "reading": "すいへい",
+  "pos": "名",
+  "meaning_zh": "水平",
+  "meaning_en": "horizontal; level; even",
+  "example_ja": "太陽が水平線の下に沈みかけている。",
+  "example_zh": "太阳正沉入地平线以下。",
+  "example_en": "The sun is sinking below the horizon.",
+  "no": "3035",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #275074 (CK) & #138161 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03035",
+  "section": "さ行",
+  "section_index": 895,
+  "section_total": 1299,
+  "global_index": 895,
+  "global_total": 1299,
+  "global_counter": "す · 0895 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たいようがすいへいせんのしたにしずみかけている。",
+  "display_word": "水平",
+  "voice_word": "すいへい。",
+  "voice_example": "太陽が水平線の下に沈みかけている。"
+ },
+ {
+  "excel_row": 3037,
+  "word": "睡眠",
+  "reading": "すいみん",
+  "pos": "名，サ変",
+  "meaning_zh": "睡眠",
+  "meaning_en": "sleep",
+  "example_ja": "風邪を引いているなら、睡眠不足はよくないよ。",
+  "example_zh": "如果感冒了，睡眠不足对你不好。",
+  "example_en": "If you have a cold, lack of sleep is very bad for you.",
+  "no": "3036",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #63730 (CK) & #3416672 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03036",
+  "section": "さ行",
+  "section_index": 896,
+  "section_total": 1299,
+  "global_index": 896,
+  "global_total": 1299,
+  "global_counter": "す · 0896 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぜをひいているなら、すいみんふそくはよくないよ。",
+  "display_word": "睡眠",
+  "voice_word": "すいみん。",
+  "voice_example": "風邪を引いているなら、睡眠不足はよくないよ。"
+ },
+ {
+  "excel_row": 3038,
+  "word": "水面",
+  "reading": "すいめん",
+  "pos": "名",
+  "meaning_zh": "水面",
+  "meaning_en": "water's surface",
+  "example_ja": "潜水艦の潜望鏡が水面から突き出ていた。",
+  "example_zh": "潜水艇的潜望镜从水面伸出。",
+  "example_en": "The submarine's periscope was sticking out of the water.",
+  "no": "3037",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11211784 (CK) & #6037137 (atmarksharp)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1372120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03037",
+  "section": "さ行",
+  "section_index": 897,
+  "section_total": 1299,
+  "global_index": 897,
+  "global_total": 1299,
+  "global_counter": "す · 0897 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せんすいかんのせんぼうきょうがすいめんからつきでていた。",
+  "display_word": "水面",
+  "voice_word": "すいめん。",
+  "voice_example": "潜水艦の潜望鏡が水面から突き出ていた。"
+ },
+ {
+  "excel_row": 3039,
+  "word": "推理",
+  "reading": "すいり",
+  "pos": "名，サ変",
+  "meaning_zh": "推理",
+  "meaning_en": "reasoning; inference; deduction; mystery genre; detective genre",
+  "example_ja": "推理小説",
+  "example_zh": "推理小说",
+  "example_en": "A mystery novel",
+  "no": "3038",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1572"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3039,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03038",
+  "section": "さ行",
+  "section_index": 898,
+  "section_total": 1299,
+  "global_index": 898,
+  "global_total": 1299,
+  "global_counter": "す · 0898 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1572"
+  ],
+  "pdf_numbers": [
+   1572
+  ],
+  "pdf_pages": [
+   154
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1572"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すいりしょうせつ",
+  "display_word": "推理",
+  "voice_word": "すいり。",
+  "voice_example": "推理小説"
+ },
+ {
+  "excel_row": 3040,
+  "word": "推量",
+  "reading": "すいりょう",
+  "pos": "名，サ変",
+  "meaning_zh": "推测、推论",
+  "meaning_en": "guess; conjecture; supposition; inference",
+  "example_ja": "彼は結果を推量して答えた。",
+  "example_zh": "他推测结果后回答。",
+  "example_en": "He answered by guessing the result.",
+  "no": "3039",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1371230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03039",
+  "section": "さ行",
+  "section_index": 899,
+  "section_total": 1299,
+  "global_index": 899,
+  "global_total": 1299,
+  "global_counter": "す · 0899 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはけっかをすいりょうしてこたえた。",
+  "display_word": "推量",
+  "voice_word": "すいりょう。",
+  "voice_example": "彼は結果を推量して答えた。"
+ },
+ {
+  "excel_row": 3041,
+  "word": "吸う",
+  "reading": "すう",
+  "pos": "他五",
+  "meaning_zh": "呼吸；吸（烟）；吸收",
+  "meaning_en": "to breathe in; to inhale; to smoke (a cigarette, etc.); to suck; to sip; to slurp; to absorb; to soak up",
+  "example_ja": "ここで煙草を吸うのはご遠慮くださいませんか。",
+  "example_zh": "请在这里不要吸烟。",
+  "example_en": "Please refrain from smoking cigarettes here.",
+  "no": "3040",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #61915 (CK) & #224580 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1228260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03040",
+  "section": "さ行",
+  "section_index": 900,
+  "section_total": 1299,
+  "global_index": 900,
+  "global_total": 1299,
+  "global_counter": "す · 0900 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ここでたばこをすうのはごえんりょくださいませんか。",
+  "display_word": "吸う",
+  "voice_word": "すう。",
+  "voice_example": "ここで煙草を吸うのはご遠慮くださいませんか。"
+ }
+]

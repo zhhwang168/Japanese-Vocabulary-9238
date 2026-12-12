@@ -1,0 +1,305 @@
+{
+ "duration": 178.8666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "風物",
+   "start": 0,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.457875,
+   "example_start": 2.7157500000000003,
+   "example_duration": 2.401291666666667
+  },
+  {
+   "id": "word02",
+   "word": "風来坊",
+   "start": 5.8,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4835416666666668,
+   "example_start": 2.7670833333333333,
+   "example_duration": 2.6460416666666666
+  },
+  {
+   "id": "word03",
+   "word": "風流",
+   "start": 11.866666666666667,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3285,
+   "example_start": 2.4570000000000003,
+   "example_duration": 2.44325
+  },
+  {
+   "id": "word04",
+   "word": "不運",
+   "start": 17.433333333333334,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.643875
+  },
+  {
+   "id": "word05",
+   "word": "笛",
+   "start": 23.766666666666666,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1070416666666667,
+   "example_start": 2.0140833333333332,
+   "example_duration": 4.072
+  },
+  {
+   "id": "word06",
+   "word": "不得手",
+   "start": 30.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.26,
+   "example_start": 2.32,
+   "example_duration": 1.344125
+  },
+  {
+   "id": "word07",
+   "word": "増える，殖える",
+   "start": 36.03333333333333,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.5324166666666668
+  },
+  {
+   "id": "word08",
+   "word": "敷衍",
+   "start": 42.266666666666666,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1062083333333332,
+   "example_start": 2.0124166666666667,
+   "example_duration": 2.9579166666666667
+  },
+  {
+   "id": "word09",
+   "word": "無遠慮",
+   "start": 47.9,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.3402916666666667,
+   "example_start": 2.480583333333333,
+   "example_duration": 2.7504583333333334
+  },
+  {
+   "id": "word10",
+   "word": "不可",
+   "start": 53.8,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0219583333333333,
+   "example_start": 1.8439166666666664,
+   "example_duration": 3.132875
+  },
+  {
+   "id": "word11",
+   "word": "付加，附加",
+   "start": 59.43333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0219583333333333,
+   "example_start": 1.8439166666666664,
+   "example_duration": 2.405625
+  },
+  {
+   "id": "word12",
+   "word": "部下",
+   "start": 64.93333333333334,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.1835833333333334,
+   "example_start": 2.1671666666666667,
+   "example_duration": 3.8624583333333335
+  },
+  {
+   "id": "word13",
+   "word": "深い",
+   "start": 71.63333333333334,
+   "duration": 7.2,
+   "word_first": 0.3,
+   "word_second": 1.1840833333333334,
+   "example_start": 2.1681666666666666,
+   "example_duration": 4.357208333333333
+  },
+  {
+   "id": "word14",
+   "word": "不快",
+   "start": 78.83333333333334,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1840833333333334,
+   "example_start": 2.1681666666666666,
+   "example_duration": 4.121291666666667
+  },
+  {
+   "id": "word15",
+   "word": "不甲斐無い，不甲斐ない",
+   "start": 85.80000000000001,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3897083333333333,
+   "example_start": 2.5794166666666665,
+   "example_duration": 2.41975
+  },
+  {
+   "id": "word16",
+   "word": "不覚",
+   "start": 91.46666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1636666666666666,
+   "example_start": 2.1273333333333335,
+   "example_duration": 2.136
+  },
+  {
+   "id": "word17",
+   "word": "不可欠",
+   "start": 96.96666666666668,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.3903333333333334,
+   "example_start": 2.580666666666667,
+   "example_duration": 3.541916666666667
+  },
+  {
+   "id": "word18",
+   "word": "更かす",
+   "start": 103.76666666666668,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1962916666666668,
+   "example_start": 2.1925833333333333,
+   "example_duration": 2.708125
+  },
+  {
+   "id": "word19",
+   "word": "蒸かす",
+   "start": 109.33333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1962916666666668,
+   "example_start": 2.1925833333333333,
+   "example_duration": 2.1646666666666667
+  },
+  {
+   "id": "word20",
+   "word": "吹かす",
+   "start": 114.83333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1962916666666668,
+   "example_start": 2.1925833333333333,
+   "example_duration": 2.492166666666667
+  },
+  {
+   "id": "word21",
+   "word": "深深と",
+   "start": 120.33333333333334,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.4295416666666667,
+   "example_start": 2.6590833333333337,
+   "example_duration": 2.2707083333333333
+  },
+  {
+   "id": "word22",
+   "word": "深まる",
+   "start": 125.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2807916666666666,
+   "example_start": 2.3615833333333334,
+   "example_duration": 1.786375
+  },
+  {
+   "id": "word23",
+   "word": "深み",
+   "start": 131.43333333333334,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.158625,
+   "example_start": 2.11725,
+   "example_duration": 3.015416666666667
+  },
+  {
+   "id": "word24",
+   "word": "深める",
+   "start": 137.23333333333335,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.295375,
+   "example_start": 2.39075,
+   "example_duration": 2.9215833333333334
+  },
+  {
+   "id": "word25",
+   "word": "俯瞰",
+   "start": 143.20000000000002,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1362083333333333,
+   "example_start": 2.072416666666667,
+   "example_duration": 4.022708333333333
+  },
+  {
+   "id": "word26",
+   "word": "付記",
+   "start": 149.9666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.1672083333333334
+  },
+  {
+   "id": "word27",
+   "word": "武器",
+   "start": 155.4666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.6205
+  },
+  {
+   "id": "word28",
+   "word": "吹き替える",
+   "start": 161.7666666666667,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.5434166666666667,
+   "example_start": 2.886833333333333,
+   "example_duration": 2.5482916666666666
+  },
+  {
+   "id": "word29",
+   "word": "不機嫌",
+   "start": 167.8666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2922083333333334,
+   "example_start": 2.384416666666667,
+   "example_duration": 1.4208333333333334
+  },
+  {
+   "id": "word30",
+   "word": "吹き込む",
+   "start": 173.3666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3585416666666668,
+   "example_start": 2.5170833333333333,
+   "example_duration": 1.9522083333333333
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "duration": 183.99999999999997,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "絹",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9855,
+   "example_start": 1.771,
+   "example_duration": 2.953666666666667
+  },
+  {
+   "id": "word02",
+   "word": "記念",
+   "start": 5.5,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1645416666666666,
+   "example_start": 2.1290833333333334,
+   "example_duration": 4.576125
+  },
+  {
+   "id": "word03",
+   "word": "昨日",
+   "start": 12.866666666666667,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.186375,
+   "example_start": 2.17275,
+   "example_duration": 2.7620416666666667
+  },
+  {
+   "id": "word04",
+   "word": "機能",
+   "start": 18.46666666666667,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.186375,
+   "example_start": 2.17275,
+   "example_duration": 3.8920416666666666
+  },
+  {
+   "id": "word05",
+   "word": "気の毒",
+   "start": 25.200000000000003,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.3146666666666667,
+   "example_start": 2.4293333333333336,
+   "example_duration": 3.715333333333333
+  },
+  {
+   "id": "word06",
+   "word": "気迫",
+   "start": 32.0,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.309125,
+   "example_start": 2.41825,
+   "example_duration": 2.91175
+  },
+  {
+   "id": "word07",
+   "word": "希薄",
+   "start": 38.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.309125,
+   "example_start": 2.41825,
+   "example_duration": 1.3916666666666666
+  },
+  {
+   "id": "word08",
+   "word": "奇抜",
+   "start": 43.5,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2365,
+   "example_start": 2.273,
+   "example_duration": 2.6620833333333334
+  },
+  {
+   "id": "word09",
+   "word": "基盤",
+   "start": 49.1,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.138,
+   "example_start": 2.076,
+   "example_duration": 2.9084583333333334
+  },
+  {
+   "id": "word10",
+   "word": "厳しい",
+   "start": 54.766666666666666,
+   "duration": 7.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3383333333333334,
+   "example_start": 2.476666666666667,
+   "example_duration": 4.494541666666667
+  },
+  {
+   "id": "word11",
+   "word": "寄付",
+   "start": 62.4,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.19325
+  },
+  {
+   "id": "word12",
+   "word": "気風",
+   "start": 68.26666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2367916666666667,
+   "example_start": 2.2735833333333333,
+   "example_duration": 1.08925
+  },
+  {
+   "id": "word13",
+   "word": "気分",
+   "start": 73.76666666666667,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.0842916666666667,
+   "example_start": 1.9685833333333336,
+   "example_duration": 3.850875
+  },
+  {
+   "id": "word14",
+   "word": "規模",
+   "start": 80.26666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.05725,
+   "example_start": 1.9144999999999999,
+   "example_duration": 2.6367083333333334
+  },
+  {
+   "id": "word15",
+   "word": "希望",
+   "start": 85.76666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.1569166666666666,
+   "example_start": 2.1138333333333335,
+   "example_duration": 3.5254166666666666
+  },
+  {
+   "id": "word16",
+   "word": "基本",
+   "start": 92.06666666666666,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.17225,
+   "example_start": 2.1445,
+   "example_duration": 3.5632916666666667
+  },
+  {
+   "id": "word17",
+   "word": "気まぐれ",
+   "start": 98.43333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.26875,
+   "example_start": 2.3375,
+   "example_duration": 1.882625
+  },
+  {
+   "id": "word18",
+   "word": "決まる",
+   "start": 103.93333333333332,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2313333333333334,
+   "example_start": 2.2626666666666666,
+   "example_duration": 3.5290416666666666
+  },
+  {
+   "id": "word19",
+   "word": "君",
+   "start": 110.39999999999999,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.0580833333333333,
+   "example_start": 1.9161666666666668,
+   "example_duration": 3.204458333333333
+  },
+  {
+   "id": "word20",
+   "word": "気味",
+   "start": 116.19999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0580833333333333,
+   "example_start": 1.9161666666666668,
+   "example_duration": 2.466
+  },
+  {
+   "id": "word21",
+   "word": "義務",
+   "start": 121.69999999999999,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0786666666666667,
+   "example_start": 1.9573333333333331,
+   "example_duration": 4.044291666666667
+  },
+  {
+   "id": "word22",
+   "word": "決める",
+   "start": 128.36666666666665,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.2535833333333333
+  },
+  {
+   "id": "word23",
+   "word": "肝",
+   "start": 134.29999999999998,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0480833333333333,
+   "example_start": 1.8961666666666668,
+   "example_duration": 3.0094166666666666
+  },
+  {
+   "id": "word24",
+   "word": "気持ち",
+   "start": 139.86666666666665,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.21925,
+   "example_start": 2.2385,
+   "example_duration": 3.871208333333333
+  },
+  {
+   "id": "word25",
+   "word": "着物",
+   "start": 146.63333333333333,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1827083333333333,
+   "example_start": 2.1654166666666668,
+   "example_duration": 3.3228333333333335
+  },
+  {
+   "id": "word26",
+   "word": "疑問",
+   "start": 152.79999999999998,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.054958333333333
+  },
+  {
+   "id": "word27",
+   "word": "客",
+   "start": 159.5333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.154875,
+   "example_start": 2.10975,
+   "example_duration": 3.5467916666666666
+  },
+  {
+   "id": "word28",
+   "word": "逆",
+   "start": 165.86666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1595833333333334,
+   "example_start": 2.1191666666666666,
+   "example_duration": 2.460625
+  },
+  {
+   "id": "word29",
+   "word": "脚色",
+   "start": 171.36666666666665,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4844583333333332,
+   "example_start": 2.7689166666666667,
+   "example_duration": 2.5235833333333333
+  },
+  {
+   "id": "word30",
+   "word": "逆説",
+   "start": 177.33333333333331,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3778333333333332,
+   "example_start": 2.5556666666666668,
+   "example_duration": 3.4562083333333335
+  }
+ ]
+}

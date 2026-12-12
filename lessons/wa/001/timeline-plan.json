@@ -1,0 +1,305 @@
+{
+ "duration": 181.13333333333335,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "輪",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.961,
+   "example_start": 1.722,
+   "example_duration": 2.075625
+  },
+  {
+   "id": "word02",
+   "word": "和",
+   "start": 5.5,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 0.961,
+   "example_start": 1.722,
+   "example_duration": 3.9563333333333333
+  },
+  {
+   "id": "word03",
+   "word": "猥褻",
+   "start": 11.833333333333332,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.35,
+   "example_start": 2.5000000000000004,
+   "example_duration": 3.6662916666666665
+  },
+  {
+   "id": "word04",
+   "word": "賄賂",
+   "start": 18.666666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0697083333333333,
+   "example_start": 1.9394166666666668,
+   "example_duration": 1.7713333333333334
+  },
+  {
+   "id": "word05",
+   "word": "わいわい",
+   "start": 24.166666666666664,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3424583333333333,
+   "example_start": 2.484916666666667,
+   "example_duration": 2.4679583333333333
+  },
+  {
+   "id": "word06",
+   "word": "和歌",
+   "start": 29.799999999999997,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1040416666666666,
+   "example_start": 2.0080833333333334,
+   "example_duration": 2.1518333333333333
+  },
+  {
+   "id": "word07",
+   "word": "若い",
+   "start": 35.3,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2368333333333332,
+   "example_start": 2.2736666666666667,
+   "example_duration": 3.4275
+  },
+  {
+   "id": "word08",
+   "word": "和解",
+   "start": 41.666666666666664,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2368333333333332,
+   "example_start": 2.2736666666666667,
+   "example_duration": 3.8160416666666666
+  },
+  {
+   "id": "word09",
+   "word": "若返る",
+   "start": 48.43333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4064166666666666,
+   "example_start": 2.6128333333333336,
+   "example_duration": 2.1314166666666665
+  },
+  {
+   "id": "word10",
+   "word": "和菓子",
+   "start": 53.93333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1754583333333333,
+   "example_start": 2.150916666666667,
+   "example_duration": 2.6915416666666667
+  },
+  {
+   "id": "word11",
+   "word": "若死に",
+   "start": 59.43333333333333,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.238375,
+   "example_start": 2.27675,
+   "example_duration": 3.0135833333333335
+  },
+  {
+   "id": "word12",
+   "word": "沸かす",
+   "start": 65.39999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2748333333333333,
+   "example_start": 2.349666666666667,
+   "example_duration": 1.6536666666666666
+  },
+  {
+   "id": "word13",
+   "word": "分かつ",
+   "start": 70.89999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.237125,
+   "example_start": 2.27425,
+   "example_duration": 2.19625
+  },
+  {
+   "id": "word14",
+   "word": "若作り",
+   "start": 76.39999999999999,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.404,
+   "example_start": 2.608,
+   "example_duration": 2.9499583333333335
+  },
+  {
+   "id": "word15",
+   "word": "若手",
+   "start": 82.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1758333333333333,
+   "example_start": 2.151666666666667,
+   "example_duration": 2.2840833333333332
+  },
+  {
+   "id": "word16",
+   "word": "若葉",
+   "start": 88.13333333333333,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3935,
+   "example_start": 2.587,
+   "example_duration": 2.9967916666666667
+  },
+  {
+   "id": "word17",
+   "word": "我輩",
+   "start": 94.39999999999999,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3245,
+   "example_start": 2.4490000000000003,
+   "example_duration": 2.9389166666666666
+  },
+  {
+   "id": "word18",
+   "word": "我が儘",
+   "start": 100.46666666666665,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.2527916666666667,
+   "example_start": 2.3055833333333333,
+   "example_duration": 3.225625
+  },
+  {
+   "id": "word19",
+   "word": "若布",
+   "start": 106.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1868333333333334,
+   "example_start": 2.1736666666666666,
+   "example_duration": 2.0343333333333335
+  },
+  {
+   "id": "word20",
+   "word": "若者",
+   "start": 112.16666666666666,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2925833333333334,
+   "example_start": 2.385166666666667,
+   "example_duration": 3.5962083333333332
+  },
+  {
+   "id": "word21",
+   "word": "我が物顔",
+   "start": 118.8,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.799375,
+   "example_start": 3.39875,
+   "example_duration": 2.734
+  },
+  {
+   "id": "word22",
+   "word": "我が家",
+   "start": 125.6,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.797625
+  },
+  {
+   "id": "word23",
+   "word": "分かる，判る",
+   "start": 132.1,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.187,
+   "example_start": 2.174,
+   "example_duration": 3.464875
+  },
+  {
+   "id": "word24",
+   "word": "別れ",
+   "start": 138.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.107,
+   "example_start": 2.0140000000000002,
+   "example_duration": 2.6605416666666666
+  },
+  {
+   "id": "word25",
+   "word": "分かれ目",
+   "start": 143.9,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2374583333333333,
+   "example_start": 2.2749166666666665,
+   "example_duration": 3.0849583333333332
+  },
+  {
+   "id": "word26",
+   "word": "分かれる",
+   "start": 149.93333333333334,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.2384166666666667,
+   "example_start": 2.2768333333333333,
+   "example_duration": 4.342333333333333
+  },
+  {
+   "id": "word27",
+   "word": "別れる",
+   "start": 157.23333333333335,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.2384166666666667,
+   "example_start": 2.2768333333333333,
+   "example_duration": 3.143291666666667
+  },
+  {
+   "id": "word28",
+   "word": "脇",
+   "start": 163.33333333333334,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.12925
+  },
+  {
+   "id": "word29",
+   "word": "和気藹々",
+   "start": 169.13333333333335,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.449875,
+   "example_start": 2.6997500000000003,
+   "example_duration": 3.1401666666666666
+  },
+  {
+   "id": "word30",
+   "word": "湧き上がる",
+   "start": 175.63333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3859166666666667,
+   "example_start": 2.5718333333333336,
+   "example_duration": 1.854125
+  }
+ ]
+}

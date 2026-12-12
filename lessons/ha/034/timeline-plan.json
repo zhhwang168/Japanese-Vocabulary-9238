@@ -1,0 +1,305 @@
+{
+ "duration": 182.36666666666665,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "武士",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1081666666666667,
+   "example_start": 2.0163333333333333,
+   "example_duration": 2.244083333333333
+  },
+  {
+   "id": "word02",
+   "word": "無事",
+   "start": 5.5,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.662625
+  },
+  {
+   "id": "word03",
+   "word": "不思議",
+   "start": 12.833333333333332,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.238375,
+   "example_start": 2.27675,
+   "example_duration": 3.72225
+  },
+  {
+   "id": "word04",
+   "word": "不自然",
+   "start": 19.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2445833333333334,
+   "example_start": 2.2891666666666666,
+   "example_duration": 2.2372083333333332
+  },
+  {
+   "id": "word05",
+   "word": "ふしだら",
+   "start": 25.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.252875,
+   "example_start": 2.30575,
+   "example_duration": 2.3517083333333333
+  },
+  {
+   "id": "word06",
+   "word": "部室",
+   "start": 30.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3576666666666666,
+   "example_start": 2.5153333333333334,
+   "example_duration": 2.2167083333333335
+  },
+  {
+   "id": "word07",
+   "word": "節節",
+   "start": 36.0,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3376666666666666,
+   "example_start": 2.4753333333333334,
+   "example_duration": 3.0283333333333333
+  },
+  {
+   "id": "word08",
+   "word": "節回し",
+   "start": 42.166666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4832916666666667,
+   "example_start": 2.7665833333333336,
+   "example_duration": 1.86925
+  },
+  {
+   "id": "word09",
+   "word": "節目",
+   "start": 47.666666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1985416666666666,
+   "example_start": 2.1970833333333335,
+   "example_duration": 2.0614583333333334
+  },
+  {
+   "id": "word10",
+   "word": "伏目",
+   "start": 53.166666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1985416666666666,
+   "example_start": 2.1970833333333335,
+   "example_duration": 1.8940833333333333
+  },
+  {
+   "id": "word11",
+   "word": "不自由",
+   "start": 58.666666666666664,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3032916666666667,
+   "example_start": 2.4065833333333333,
+   "example_duration": 4.079458333333333
+  },
+  {
+   "id": "word12",
+   "word": "不十分",
+   "start": 65.83333333333333,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3410416666666667,
+   "example_start": 2.482083333333333,
+   "example_duration": 3.104375
+  },
+  {
+   "id": "word13",
+   "word": "武術",
+   "start": 72.1,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.3860416666666666,
+   "example_start": 2.5720833333333335,
+   "example_duration": 2.563625
+  },
+  {
+   "id": "word14",
+   "word": "不純",
+   "start": 77.89999999999999,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.928875
+  },
+  {
+   "id": "word15",
+   "word": "不順",
+   "start": 83.49999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.5102083333333334
+  },
+  {
+   "id": "word16",
+   "word": "婦女",
+   "start": 88.99999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 2.46075
+  },
+  {
+   "id": "word17",
+   "word": "扶助",
+   "start": 94.49999999999999,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 3.3480833333333333
+  },
+  {
+   "id": "word18",
+   "word": "部署",
+   "start": 100.36666666666665,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.06875,
+   "example_start": 1.9375,
+   "example_duration": 4.109458333333333
+  },
+  {
+   "id": "word19",
+   "word": "不肖",
+   "start": 107.06666666666665,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.53675,
+   "example_start": 2.8735000000000004,
+   "example_duration": 3.111375
+  },
+  {
+   "id": "word20",
+   "word": "不詳",
+   "start": 113.73333333333332,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.53675,
+   "example_start": 2.8735000000000004,
+   "example_duration": 2.6525416666666666
+  },
+  {
+   "id": "word21",
+   "word": "不祥",
+   "start": 119.93333333333332,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.53675,
+   "example_start": 2.8735000000000004,
+   "example_duration": 3.5616666666666665
+  },
+  {
+   "id": "word22",
+   "word": "負傷",
+   "start": 127.03333333333332,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.53675,
+   "example_start": 2.8735000000000004,
+   "example_duration": 3.453333333333333
+  },
+  {
+   "id": "word23",
+   "word": "不精",
+   "start": 134.0333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.3107083333333334
+  },
+  {
+   "id": "word24",
+   "word": "武将",
+   "start": 140.36666666666665,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.1299166666666665
+  },
+  {
+   "id": "word25",
+   "word": "不承不承",
+   "start": 146.49999999999997,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.7317083333333334,
+   "example_start": 3.2634166666666666,
+   "example_duration": 3.4716666666666667
+  },
+  {
+   "id": "word26",
+   "word": "腐食，腐蝕",
+   "start": 153.89999999999998,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1682083333333333,
+   "example_start": 2.136416666666667,
+   "example_duration": 2.974125
+  },
+  {
+   "id": "word27",
+   "word": "侮辱",
+   "start": 159.66666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2372083333333332,
+   "example_start": 2.2744166666666668,
+   "example_duration": 1.6494166666666668
+  },
+  {
+   "id": "word28",
+   "word": "不信",
+   "start": 165.16666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.353125
+  },
+  {
+   "id": "word29",
+   "word": "不審",
+   "start": 171.36666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 1.31225
+  },
+  {
+   "id": "word30",
+   "word": "不振",
+   "start": 176.86666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.2855416666666666
+  }
+ ]
+}

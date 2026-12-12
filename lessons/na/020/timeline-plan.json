@@ -1,0 +1,305 @@
+{
+ "duration": 182.3,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "臨む",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.208875,
+   "example_start": 2.21775,
+   "example_duration": 1.4161666666666666
+  },
+  {
+   "id": "word02",
+   "word": "後",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2245,
+   "example_start": 2.249,
+   "example_duration": 1.8347083333333334
+  },
+  {
+   "id": "word03",
+   "word": "後後",
+   "start": 11.0,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.4089166666666666,
+   "example_start": 2.6178333333333335,
+   "example_duration": 3.109208333333333
+  },
+  {
+   "id": "word04",
+   "word": "乗っ取る",
+   "start": 17.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2818333333333334,
+   "example_start": 2.3636666666666666,
+   "example_duration": 1.3338333333333334
+  },
+  {
+   "id": "word05",
+   "word": "則る",
+   "start": 22.9,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.2818333333333334,
+   "example_start": 2.3636666666666666,
+   "example_duration": 2.554708333333333
+  },
+  {
+   "id": "word06",
+   "word": "のっぽ",
+   "start": 28.5,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.2467916666666667,
+   "example_start": 2.2935833333333333,
+   "example_duration": 2.9487083333333333
+  },
+  {
+   "id": "word07",
+   "word": "喉",
+   "start": 34.4,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.025375,
+   "example_start": 1.8507500000000001,
+   "example_duration": 3.871208333333333
+  },
+  {
+   "id": "word08",
+   "word": "のどやか",
+   "start": 40.8,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4010833333333332,
+   "example_start": 2.6021666666666667,
+   "example_duration": 3.485708333333333
+  },
+  {
+   "id": "word09",
+   "word": "罵る",
+   "start": 47.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4086666666666667,
+   "example_start": 2.6173333333333333,
+   "example_duration": 2.151875
+  },
+  {
+   "id": "word10",
+   "word": "伸ばす",
+   "start": 53.06666666666666,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2149166666666666,
+   "example_start": 2.2298333333333336,
+   "example_duration": 4.267833333333333
+  },
+  {
+   "id": "word11",
+   "word": "延ばす",
+   "start": 60.23333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.2149166666666666,
+   "example_start": 2.2298333333333336,
+   "example_duration": 3.4127916666666667
+  },
+  {
+   "id": "word12",
+   "word": "野放し",
+   "start": 66.53333333333333,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4812916666666667,
+   "example_start": 2.762583333333333,
+   "example_duration": 2.40925
+  },
+  {
+   "id": "word13",
+   "word": "野原",
+   "start": 72.36666666666666,
+   "duration": 7.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.35475,
+   "example_start": 2.5095,
+   "example_duration": 3.9797083333333334
+  },
+  {
+   "id": "word14",
+   "word": "伸び縮み",
+   "start": 79.53333333333333,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.451625,
+   "example_start": 2.70325,
+   "example_duration": 2.60575
+  },
+  {
+   "id": "word15",
+   "word": "伸び悩む",
+   "start": 85.5,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.5784166666666668,
+   "example_start": 2.9568333333333334,
+   "example_duration": 2.996
+  },
+  {
+   "id": "word16",
+   "word": "伸び伸び",
+   "start": 92.13333333333334,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.306,
+   "example_start": 2.4120000000000004,
+   "example_duration": 2.5636666666666668
+  },
+  {
+   "id": "word17",
+   "word": "延び延び",
+   "start": 97.76666666666668,
+   "duration": 6.6,
+   "word_first": 0.3,
+   "word_second": 1.306,
+   "example_start": 2.4120000000000004,
+   "example_duration": 3.5205
+  },
+  {
+   "id": "word18",
+   "word": "伸びる",
+   "start": 104.36666666666667,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.211625,
+   "example_start": 2.22325,
+   "example_duration": 3.847375
+  },
+  {
+   "id": "word19",
+   "word": "延びる",
+   "start": 111.10000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.211625,
+   "example_start": 2.22325,
+   "example_duration": 1.9001666666666666
+  },
+  {
+   "id": "word20",
+   "word": "延べ",
+   "start": 116.60000000000001,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0894166666666667,
+   "example_start": 1.9788333333333332,
+   "example_duration": 2.706166666666667
+  },
+  {
+   "id": "word21",
+   "word": "伸べる",
+   "start": 122.10000000000001,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2094583333333333,
+   "example_start": 2.218916666666667,
+   "example_duration": 2.651625
+  },
+  {
+   "id": "word22",
+   "word": "延べる",
+   "start": 127.63333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2094583333333333,
+   "example_start": 2.218916666666667,
+   "example_duration": 1.770625
+  },
+  {
+   "id": "word23",
+   "word": "述べる",
+   "start": 133.13333333333333,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.2094583333333333,
+   "example_start": 2.218916666666667,
+   "example_duration": 4.219083333333334
+  },
+  {
+   "id": "word24",
+   "word": "上せる",
+   "start": 140.23333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3707916666666666,
+   "example_start": 2.5415833333333335,
+   "example_duration": 2.1475416666666667
+  },
+  {
+   "id": "word25",
+   "word": "逆上せる",
+   "start": 145.73333333333332,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3707916666666666,
+   "example_start": 2.5415833333333335,
+   "example_duration": 3.808666666666667
+  },
+  {
+   "id": "word26",
+   "word": "上り",
+   "start": 152.76666666666665,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2202083333333333,
+   "example_start": 2.2404166666666665,
+   "example_duration": 2.3814166666666665
+  },
+  {
+   "id": "word27",
+   "word": "上る",
+   "start": 158.26666666666665,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1517083333333333,
+   "example_start": 2.1034166666666665,
+   "example_duration": 3.14775
+  },
+  {
+   "id": "word28",
+   "word": "登る",
+   "start": 164.2,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.1517083333333333,
+   "example_start": 2.1034166666666665,
+   "example_duration": 3.5145833333333334
+  },
+  {
+   "id": "word29",
+   "word": "昇る",
+   "start": 170.5,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.1517083333333333,
+   "example_start": 2.1034166666666665,
+   "example_duration": 3.539083333333333
+  },
+  {
+   "id": "word30",
+   "word": "呑まれる",
+   "start": 176.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2733333333333334,
+   "example_start": 2.3466666666666667,
+   "example_duration": 1.8359166666666666
+  }
+ ]
+}

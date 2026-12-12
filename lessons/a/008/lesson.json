@@ -1,0 +1,1333 @@
+[
+ {
+  "excel_row": 167,
+  "word": "値",
+  "reading": "あたい",
+  "pos": "名",
+  "meaning_zh": "数学值",
+  "meaning_en": "price; cost; value; worth; merit",
+  "example_ja": "値をつける。",
+  "example_zh": "标注价格。",
+  "example_en": "To assign a value.",
+  "no": 166,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1581630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00166",
+  "display_word": "値",
+  "voice_word": "あたい。",
+  "voice_example": "値をつける。",
+  "example_reading": "あたいをつける。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0166 / 0894",
+  "global_index": 166,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0048",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 168,
+  "word": "与える",
+  "reading": "あたえる",
+  "pos": "他下一",
+  "meaning_zh": "授予；给予；使蒙受",
+  "meaning_en": "to give (esp. to someone of lower status); to bestow; to grant; to confer; to present; to award; to provide; to afford; to offer; to supply; to assign",
+  "example_ja": "テレビ番組が子供たちに悪い影響を与えている。",
+  "example_zh": "电视节目正在给孩子们带来不良影响。",
+  "example_en": "TV programs have a bad influence on children.",
+  "no": 167,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1544730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #39136 (CM) & #201925 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00167",
+  "display_word": "与える",
+  "voice_word": "あたえる。",
+  "voice_example": "テレビ番組が子供たちに悪い影響を与えている。",
+  "example_reading": "てれびばんぐみがこどもたちにわるいえいきょうをあたえている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0167 / 0894",
+  "global_index": 167,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 169,
+  "word": "あたかも",
+  "reading": "あたかも",
+  "pos": "副",
+  "meaning_zh": "宛如；正值",
+  "meaning_en": "as if; as it were; as though; right then; just then; at that moment",
+  "example_ja": "あたかも雪のようだ。",
+  "example_zh": "宛如雪花。（＝まるで）",
+  "example_en": "Just like snow flakes.",
+  "no": 168,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1208190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00168",
+  "display_word": "あたかも",
+  "voice_word": "あたかも。",
+  "voice_example": "あたかも雪のようだ。",
+  "example_reading": "あたかもゆきのようだ。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0168 / 0894",
+  "global_index": 168,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0050",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 170,
+  "word": "暖かい，温かい",
+  "reading": "あたたかい",
+  "pos": "形",
+  "meaning_zh": "温暖；和睦；富足",
+  "meaning_en": "warm; mild; (pleasantly) hot; considerate; kind; genial; warm (of a colour); mellow",
+  "example_ja": "さあ、できたての温かいうちに食べてください。",
+  "example_zh": "趁热吃吧，刚做好的还很烫。",
+  "example_en": "Please eat it while it's still hot.",
+  "no": 169,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1586420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1084165 (Scott) & #1071236 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00169",
+  "display_word": "暖かい",
+  "voice_word": "あたたかい。",
+  "voice_example": "さあ、できたての温かいうちに食べてください。",
+  "example_reading": "さあ、できたてのあたたかいうちにたべてください。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0169 / 0894",
+  "global_index": 169,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 171,
+  "word": "暖まる，温まる",
+  "reading": "あたたまる",
+  "pos": "自五",
+  "meaning_zh": "变热；感到温暖",
+  "meaning_en": "to warm oneself; to sun oneself; to warm up; to get warm",
+  "example_ja": "このヒーターじゃ、あの広い部屋は暖まらないよ。",
+  "example_zh": "这个加热器加热不了那么大的房间。",
+  "example_en": "This heater won't heat up that large room.",
+  "no": 170,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1586430",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #60963 (CK) & #10752309 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00170",
+  "display_word": "暖まる",
+  "voice_word": "あたたまる。",
+  "voice_example": "このヒーターじゃ、あの広い部屋は暖まらないよ。",
+  "example_reading": "このひーたーじゃ、あのひろいへやはあたたまらないよ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0170 / 0894",
+  "global_index": 170,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 172,
+  "word": "暖める，温める",
+  "reading": "あたためる",
+  "pos": "他下一",
+  "meaning_zh": "加热；孵蛋；珍藏、重温；悄悄地据为己有",
+  "meaning_en": "to warm (up); to heat (up); to sit on (an idea, plan, etc.); to keep to oneself; to nurse; to mull over; to renew (an old friendship)",
+  "example_ja": "彼女は両手を暖めるために息を吹きかけた。",
+  "example_zh": "她向双手哈气来取暖。",
+  "example_en": "She blew on her hands to warm them.",
+  "no": 171,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1586440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #317424 (CK) & #86287 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00171",
+  "display_word": "暖める",
+  "voice_word": "あたためる。",
+  "voice_example": "彼女は両手を暖めるために息を吹きかけた。",
+  "example_reading": "かのじょはりょうてをあたためるためにいきをふきかけた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0171 / 0894",
+  "global_index": 171,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 173,
+  "word": "渾名，綽名",
+  "reading": "あだな",
+  "pos": "名",
+  "meaning_zh": "小名、外号",
+  "meaning_en": "nickname",
+  "example_ja": "彼の渾名は「お調子者」だ。",
+  "example_zh": "他的绰号是“爱出风头的人”。",
+  "example_en": "His nickname is 'the show-off'.",
+  "no": 172,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1586450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00172",
+  "display_word": "渾名",
+  "voice_word": "あだな。",
+  "voice_example": "彼の渾名は「お調子者」だ。",
+  "example_reading": "かれのあだなは「おちょうししゃ」だ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0172 / 0894",
+  "global_index": 172,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 174,
+  "word": "頭",
+  "reading": "あたま",
+  "pos": "名",
+  "meaning_zh": "头",
+  "meaning_en": "head; hair (on one's head); mind; brains; intellect",
+  "example_ja": "頭を動かさずに、私の指を目で追ってください。",
+  "example_zh": "请不用动头，用眼睛跟随我的手指。",
+  "example_en": "Please follow my finger without moving your head.",
+  "no": 173,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1582310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9853807 (NurseMeeks) & #11031527 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00173",
+  "display_word": "頭",
+  "voice_word": "あたま。",
+  "voice_example": "頭を動かさずに、私の指を目で追ってください。",
+  "example_reading": "あたまをうごかさずに、わたくしのゆびをめでおってください。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0173 / 0894",
+  "global_index": 173,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 175,
+  "word": "頭金",
+  "reading": "あたまきん",
+  "pos": "名",
+  "meaning_zh": "定金、押金",
+  "meaning_en": "down payment; deposit",
+  "example_ja": "頭金を払って家を建てた。",
+  "example_zh": "他付了首付建了房子。",
+  "example_en": "He paid the down payment to build a house.",
+  "no": 174,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1450840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00174",
+  "display_word": "頭金",
+  "voice_word": "あたまきん。",
+  "voice_example": "頭金を払って家を建てた。",
+  "example_reading": "あたまきんをはらっていえをたてた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0174 / 0894",
+  "global_index": 174,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 176,
+  "word": "新しい",
+  "reading": "あたらしい",
+  "pos": "形",
+  "meaning_zh": "新的；新式的；新鲜的、有活力的；现代的、进步的",
+  "meaning_en": "new; novel; fresh; recent; latest; up-to-date; modern",
+  "example_ja": "新しいことに挑戦するのを怖がっちゃ駄目だよ。",
+  "example_zh": "不要害怕尝试新事物。",
+  "example_en": "Don't be afraid to try new things.",
+  "no": 175,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1361490",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #269230 (CK) & #10336442 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00175",
+  "display_word": "新しい",
+  "voice_word": "あたらしい。",
+  "voice_example": "新しいことに挑戦するのを怖がっちゃ駄目だよ。",
+  "example_reading": "あたらしいことにちょうせんするのをこわがっちゃだめだよ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0175 / 0894",
+  "global_index": 175,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 177,
+  "word": "辺り",
+  "reading": "あたり",
+  "pos": "名",
+  "meaning_zh": "周围；大约；之类的",
+  "meaning_en": "(in the) neighbourhood; neighborhood; vicinity; nearby; surroundings; around; about; or thereabouts; for instance; say; such as",
+  "example_ja": "この辺りに、美味しいレストランはありますか？",
+  "example_zh": "这附近有什么好吃的餐厅吗？",
+  "example_en": "Are there any good restaurants around here?",
+  "no": 176,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1512080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #57198 (CK) & #9192846 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00176",
+  "display_word": "辺り",
+  "voice_word": "あたり。",
+  "voice_example": "この辺りに、美味しいレストランはありますか？",
+  "example_reading": "このあたりに、おいしいれすとらんはありますか？",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0176 / 0894",
+  "global_index": 176,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 178,
+  "word": "当たり前",
+  "reading": "あたりまえ",
+  "pos": "形動",
+  "meaning_zh": "当然；普通",
+  "meaning_en": "natural; reasonable; obvious; usual; common; ordinary; commonplace; the norm",
+  "example_ja": "「大金持ちになりたい？」「当たり前でしょ？」",
+  "example_zh": "\"想成为大富豪吗？\" \"那当然啦！\"",
+  "example_en": "\"Do you want to be a millionaire?\" \"Who doesn't?\"",
+  "no": 177,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1448800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1554660 (CM) & #11731734 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00177",
+  "display_word": "当たり前",
+  "voice_word": "あたりまえ。",
+  "voice_example": "「大金持ちになりたい？」「当たり前でしょ？」",
+  "example_reading": "「おおかねもちになりたい？」「あたりまえでしょ？」",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0177 / 0894",
+  "global_index": 177,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 179,
+  "word": "当たる",
+  "reading": "あたる",
+  "pos": "自五",
+  "meaning_zh": "晒（太阳）；吹（风）等；顺利、成功；击中、命中、猜队；粗暴对待；承担、担任；对抗；被指名；查探；查、对照；相当于；（与否定连用表示）没必要",
+  "meaning_en": "to be hit; to strike; to touch; to be in contact; to be affixed; to be equivalent to; to be applicable; to apply to",
+  "example_ja": "そこは、日中問わず兵士が警備に当たっている。",
+  "example_zh": "那里无论白天还是黑夜都有士兵在执勤。",
+  "example_en": "Soldiers guard the place day and night.",
+  "no": 178,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1448810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2711591 (sharptoothed) & #11592320 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00178",
+  "display_word": "当たる",
+  "voice_word": "あたる。",
+  "voice_example": "そこは、日中問わず兵士が警備に当たっている。",
+  "example_reading": "そこは、にっちゅうとわずへいしがけいびにあたっている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0178 / 0894",
+  "global_index": 178,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 180,
+  "word": "あちこち",
+  "reading": "あちこち",
+  "pos": "代",
+  "meaning_zh": "到处；顺序乱",
+  "meaning_en": "here and there; various places; all around; all over; everywhere; throughout; muddled; confused; in the wrong order; back to front",
+  "example_ja": "あちこち探したんだけど、見つからないのよ。",
+  "example_zh": "到处都找过了，就是找不到。",
+  "example_en": "I've looked everywhere, but can't find it.",
+  "no": 179,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1612620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3022528 (sharptoothed) & #12167574 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00179",
+  "display_word": "あちこち",
+  "voice_word": "あちこち。",
+  "voice_example": "あちこち探したんだけど、見つからないのよ。",
+  "example_reading": "あちこちさがしたんだけど、みつからないのよ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0179 / 0894",
+  "global_index": 179,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 181,
+  "word": "あちら",
+  "reading": "あちら",
+  "pos": "代，名",
+  "meaning_zh": "那边；那个；那位",
+  "meaning_en": "that way; that direction; over there; yonder; that (one); that person",
+  "example_ja": "こちらの机はあちらのと同じぐらい、いいものですよ。",
+  "example_zh": "这张桌子跟那边的差不多，质量很好。",
+  "example_en": "This desk is as good as that one.",
+  "no": 180,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1483185",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #59864 (CK) & #9229970 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00180",
+  "display_word": "あちら",
+  "voice_word": "あちら。",
+  "voice_example": "こちらの机はあちらのと同じぐらい、いいものですよ。",
+  "example_reading": "こちらのつくえはあちらのとおなじぐらい、いいものですよ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0180 / 0894",
+  "global_index": 180,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 182,
+  "word": "熱い",
+  "reading": "あつい",
+  "pos": "形",
+  "meaning_zh": "温度高；体温高、热烈的",
+  "meaning_en": "hot (to the touch); passionate (feelings, etc.); ardent; hot (e.g. gaze); hot (e.g. temper)",
+  "example_ja": "熱い石炭の上を裸足で歩く男を見たことがある。",
+  "example_zh": "曾见过有人光着脚在热炭上行走。",
+  "example_en": "I once saw a man walk barefoot over hot coals.",
+  "no": 181,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1467720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #565792 (darinmex) & #869850 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00181",
+  "display_word": "熱い",
+  "voice_word": "あつい。",
+  "voice_example": "熱い石炭の上を裸足で歩く男を見たことがある。",
+  "example_reading": "あついせきたんのうえをはだしであるくおとこをみたことがある。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0181 / 0894",
+  "global_index": 181,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 183,
+  "word": "暑い",
+  "reading": "あつい",
+  "pos": "形",
+  "meaning_zh": "气温高",
+  "meaning_en": "hot; warm; sultry; heated; passionate; impassioned; burning (desire, etc.); on everybody's mind; on the radar; du jour; interested (gaze, etc.)",
+  "example_ja": "とても暑い日だったので僕たちは泳ぎに行った。",
+  "example_zh": "那天非常热，所以我们去游泳了。",
+  "example_en": "It was such a hot day that we went swimming.",
+  "no": 182,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1343460",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #37795 (CK) & #200594 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00182",
+  "display_word": "暑い",
+  "voice_word": "あつい。",
+  "voice_example": "とても暑い日だったので僕たちは泳ぎに行った。",
+  "example_reading": "とてもあついひだったのでぼくたちはおよぎにいった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0182 / 0894",
+  "global_index": 182,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 184,
+  "word": "厚い",
+  "reading": "あつい",
+  "pos": "形",
+  "meaning_zh": "有厚度；人情深厚；程度很深",
+  "meaning_en": "thick; deep; heavy; kind; cordial; hospitable; warm; faithful; abundant",
+  "example_ja": "その床には厚いじゅうたんが敷いてある。",
+  "example_zh": "地板上铺着一块厚厚的地毯。",
+  "example_en": "The floor is covered with a thick carpet.",
+  "no": 183,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1275320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #46268 (CK) & #209008 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00183",
+  "display_word": "厚い",
+  "voice_word": "あつい。",
+  "voice_example": "その床には厚いじゅうたんが敷いてある。",
+  "example_reading": "そのゆかにはあついじゅうたんがしいてある。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0183 / 0894",
+  "global_index": 183,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 185,
+  "word": "篤い",
+  "reading": "あつい",
+  "pos": "形",
+  "meaning_zh": "病重；志笃、（感情）深厚",
+  "meaning_en": "kind; cordial; hospitable; warm; faithful; serious (of an illness)",
+  "example_ja": "彼は信仰が篤い。",
+  "example_zh": "他的信仰很虔诚。",
+  "example_en": "He is deeply religious.",
+  "no": 184,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1275320",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; original values in change log"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00184",
+  "display_word": "篤い",
+  "voice_word": "あつい。",
+  "voice_example": "彼は信仰が篤い。",
+  "example_reading": "かれはしんこうがあちい。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0184 / 0894",
+  "global_index": 184,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 186,
+  "word": "悪化",
+  "reading": "あっか",
+  "pos": "名，サ変",
+  "meaning_zh": "（人的品行、事物状态等）变坏、恶化",
+  "meaning_en": "deterioration; getting worse; worsening; aggravation; degeneration; corruption",
+  "example_ja": "財政状態は週ごとに悪化している。",
+  "example_zh": "财政状况正每周恶化。",
+  "example_en": "The financial situation is getting worse week by week.",
+  "no": 185,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1151470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #244268 (CM) & #170216 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00185",
+  "display_word": "悪化",
+  "voice_word": "あっか。",
+  "voice_example": "財政状態は週ごとに悪化している。",
+  "example_reading": "ざいせいじょうたいはしゅうごとにあっかしている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0185 / 0894",
+  "global_index": 185,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 187,
+  "word": "扱う",
+  "reading": "あつかう",
+  "pos": "他五",
+  "meaning_zh": "操作；对待、待遇；处理；出售；报道",
+  "meaning_en": "to deal with (a person); to treat; to handle; to take care of; to entertain; to deal with (a problem); to manage; to operate (e.g. a machine); to work",
+  "example_ja": "この問題をどのように扱えばよいのでしょうか。",
+  "example_zh": "我们应该如何处理这个问题？",
+  "example_en": "How shall we deal with this problem?",
+  "no": 186,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #37550 (CK) & #219343 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00186",
+  "display_word": "扱う",
+  "voice_word": "あつかう。",
+  "voice_example": "この問題をどのように扱えばよいのでしょうか。",
+  "example_reading": "このもんだいをどのようにあつかえばよいのでしょうか。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0186 / 0894",
+  "global_index": 186,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 188,
+  "word": "厚かましい",
+  "reading": "あつかましい",
+  "pos": "形",
+  "meaning_zh": "无耻、脸皮厚",
+  "meaning_en": "impudent; shameless; brazen; cheeky; presumptuous",
+  "example_ja": "お前の厚かましさには呆れるよ。",
+  "example_zh": "我对你的厚颜无耻感到惊讶。",
+  "example_en": "I'm amazed at your audacity.",
+  "no": 187,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1275330",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6873120 (CK) & #10643701 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00187",
+  "display_word": "厚かましい",
+  "voice_word": "あつかましい。",
+  "voice_example": "お前の厚かましさには呆れるよ。",
+  "example_reading": "おまえのあつかましさにはあきれるよ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0187 / 0894",
+  "global_index": 187,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 189,
+  "word": "呆気ない",
+  "reading": "あっけない",
+  "pos": "形",
+  "meaning_zh": "（内容等）过于简单、未尽兴",
+  "meaning_en": "unsatisfying; disappointing; abrupt; not enough; too quick; too short; over too soon",
+  "example_ja": "その結末は呆気なかった。",
+  "example_zh": "那个结局令人失望。",
+  "example_en": "That ending was anticlimactic.",
+  "no": 188,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1515600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00188",
+  "display_word": "呆気ない",
+  "voice_word": "あっけない。",
+  "voice_example": "その結末は呆気なかった。",
+  "example_reading": "そのけつまつはあっけなかった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0188 / 0894",
+  "global_index": 188,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 190,
+  "word": "あっさり",
+  "reading": "あっさり",
+  "pos": "副",
+  "meaning_zh": "清淡；轻易",
+  "meaning_en": "easily; readily; quickly; flatly (refuse); lightly (seasoned food, applied make-up, etc.); plainly; simply",
+  "example_ja": "あっさり（と）負けてしまった。",
+  "example_zh": "一下子就输掉了。",
+  "example_en": "Lost easily.",
+  "no": 189,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1000360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00189",
+  "display_word": "あっさり",
+  "voice_word": "あっさり。",
+  "voice_example": "あっさり（と）負けてしまった。",
+  "example_reading": "あっさり（と）まけてしまった。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0189 / 0894",
+  "global_index": 189,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0056",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 191,
+  "word": "圧縮",
+  "reading": "あっしゅく",
+  "pos": "名，サ変",
+  "meaning_zh": "加压；压缩",
+  "meaning_en": "compression; condensing; shortening; summarizing; compression (of data)",
+  "example_ja": "圧縮したファイルを添付で送ってください。",
+  "example_zh": "请作为压缩文件附带发送给我。",
+  "example_en": "Send it to me as a compressed file.",
+  "no": 190,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #28509 (Swift) & #191347 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00190",
+  "display_word": "圧縮",
+  "voice_word": "あっしゅく。",
+  "voice_example": "圧縮したファイルを添付で送ってください。",
+  "example_reading": "あっしゅくしたふぁいるをてんぷでおくってください。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0190 / 0894",
+  "global_index": 190,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 192,
+  "word": "斡旋",
+  "reading": "あっせん",
+  "pos": "名，サ変",
+  "meaning_zh": "斡旋、调停；介绍",
+  "meaning_en": "good offices; kind offices; services; influence; recommendation; mediation; intercession; conciliation; acting as a go-between",
+  "example_ja": "人の斡旋でこの会社に入った。",
+  "example_zh": "通过别人介绍进了该公司。",
+  "example_en": "Got into this company through someone's introduction.",
+  "no": 191,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153410",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00191",
+  "display_word": "斡旋",
+  "voice_word": "あっせん。",
+  "voice_example": "人の斡旋でこの会社に入った。",
+  "example_reading": "ひとのあっせんでこのかいしゃにはいった。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0191 / 0894",
+  "global_index": 191,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0057",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 193,
+  "word": "あっという間に",
+  "reading": "あっというまに",
+  "pos": "連語",
+  "meaning_zh": "转眼功夫、一瞬间",
+  "meaning_en": "in an instant; in a flash; in the blink of an eye; in no time at all; just like that",
+  "example_ja": "彼はあっという間にゴールを越えた。",
+  "example_zh": "他转眼功夫就冲过了终点线。",
+  "example_en": "He crossed the finish line in an instant.",
+  "no": 192,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1000390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00192",
+  "display_word": "あっという間に",
+  "voice_word": "あっというまに。",
+  "voice_example": "彼はあっという間にゴールを越えた。",
+  "example_reading": "かれはあっというまにごーるをこえた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0192 / 0894",
+  "global_index": 192,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 194,
+  "word": "圧倒",
+  "reading": "あっとう",
+  "pos": "名，サ変",
+  "meaning_zh": "压倒",
+  "meaning_en": "to overwhelm (e.g. an opponent); to overpower; to crush; to defeat completely; to overwhelm (someone with emotion); to move; to impress; to fill with emotion; to intimidate; to frighten",
+  "example_ja": "相手の気合に圧倒される。",
+  "example_zh": "被对方的气势所折服。",
+  "example_en": "Overwhelmed by the opponent's spirit.",
+  "no": 193,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00193",
+  "display_word": "圧倒",
+  "voice_word": "あっとう。",
+  "voice_example": "相手の気合に圧倒される。",
+  "example_reading": "あいてのきあいにあっとうされる。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0193 / 0894",
+  "global_index": 193,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0058",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 195,
+  "word": "圧迫",
+  "reading": "あっぱく",
+  "pos": "名，サ変",
+  "meaning_zh": "压迫感；威压、压制",
+  "meaning_en": "pressure; oppression; suppression",
+  "example_ja": "ローンの返済が家計を圧迫している。",
+  "example_zh": "（还）房贷给日常经济生活带来了压力。",
+  "example_en": "Loan repayments are putting pressure on our household budget.",
+  "no": 194,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1153310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00194",
+  "display_word": "圧迫",
+  "voice_word": "あっぱく。",
+  "voice_example": "ローンの返済が家計を圧迫している。",
+  "example_reading": "ろーんのへんさいがかけいをあっぱくしている。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "あ · 0194 / 0894",
+  "global_index": 194,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0061",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 196,
+  "word": "集まる",
+  "reading": "あつまる",
+  "pos": "自五",
+  "meaning_zh": "集合、聚集；收集；集中",
+  "meaning_en": "to gather; to collect; to assemble",
+  "example_ja": "夕暮れ時になるとこの辺に人々が集まって来る。",
+  "example_zh": "一到黄昏，人们就会聚集到这一带。",
+  "example_en": "People gather around here when it gets dark.",
+  "no": 195,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1333550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #324661 (CM) & #79056 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00195",
+  "display_word": "集まる",
+  "voice_word": "あつまる。",
+  "voice_example": "夕暮れ時になるとこの辺に人々が集まって来る。",
+  "example_reading": "ゆうぐれときになるとこのへんにひとびとがあつまってくる。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "あ · 0195 / 0894",
+  "global_index": 195,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ }
+]

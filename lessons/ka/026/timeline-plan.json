@@ -1,0 +1,305 @@
+{
+ "duration": 182.13333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "汲む",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9860833333333333,
+   "example_start": 1.7721666666666667,
+   "example_duration": 1.9976666666666667
+  },
+  {
+   "id": "word02",
+   "word": "酌む",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9860833333333333,
+   "example_start": 1.7721666666666667,
+   "example_duration": 2.8697916666666665
+  },
+  {
+   "id": "word03",
+   "word": "組む",
+   "start": 11.0,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 0.9860833333333333,
+   "example_start": 1.7721666666666667,
+   "example_duration": 3.685
+  },
+  {
+   "id": "word04",
+   "word": "雲",
+   "start": 17.133333333333333,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 0.99675,
+   "example_start": 1.7934999999999999,
+   "example_duration": 3.293458333333333
+  },
+  {
+   "id": "word05",
+   "word": "蜘蛛",
+   "start": 22.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.99675,
+   "example_start": 1.7934999999999999,
+   "example_duration": 1.6737083333333334
+  },
+  {
+   "id": "word06",
+   "word": "曇る",
+   "start": 28.4,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.107,
+   "example_start": 2.0140000000000002,
+   "example_duration": 3.421625
+  },
+  {
+   "id": "word07",
+   "word": "悔しい",
+   "start": 34.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.244375,
+   "example_start": 2.28875,
+   "example_duration": 2.467791666666667
+  },
+  {
+   "id": "word08",
+   "word": "悔やむ",
+   "start": 40.0,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2443333333333333,
+   "example_start": 2.288666666666667,
+   "example_duration": 3.175
+  },
+  {
+   "id": "word09",
+   "word": "くよくよ",
+   "start": 46.13333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.38575,
+   "example_start": 2.5715,
+   "example_duration": 1.8659166666666667
+  },
+  {
+   "id": "word10",
+   "word": "倉，蔵",
+   "start": 51.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 0.9279166666666667,
+   "example_start": 1.6558333333333333,
+   "example_duration": 2.0573333333333332
+  },
+  {
+   "id": "word11",
+   "word": "位",
+   "start": 57.13333333333333,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1038333333333332,
+   "example_start": 2.0076666666666667,
+   "example_duration": 3.8917916666666668
+  },
+  {
+   "id": "word12",
+   "word": "暗い",
+   "start": 63.7,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.1038333333333332,
+   "example_start": 2.0076666666666667,
+   "example_duration": 3.821375
+  },
+  {
+   "id": "word13",
+   "word": "暮らす",
+   "start": 70.2,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1415833333333334,
+   "example_start": 2.0831666666666666,
+   "example_duration": 3.723625
+  },
+  {
+   "id": "word14",
+   "word": "比べる，較べる",
+   "start": 76.66666666666667,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.2184583333333334,
+   "example_start": 2.2369166666666667,
+   "example_duration": 3.58175
+  },
+  {
+   "id": "word15",
+   "word": "晦ます，暗ます",
+   "start": 83.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.398791666666667
+  },
+  {
+   "id": "word16",
+   "word": "繰り上げる",
+   "start": 88.66666666666667,
+   "duration": 5.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3400416666666666,
+   "example_start": 2.4800833333333334,
+   "example_duration": 2.475416666666667
+  },
+  {
+   "id": "word17",
+   "word": "繰り返す",
+   "start": 94.30000000000001,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3755833333333334,
+   "example_start": 2.5511666666666666,
+   "example_duration": 3.556583333333333
+  },
+  {
+   "id": "word18",
+   "word": "繰り下げる",
+   "start": 101.06666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.33525,
+   "example_start": 2.4705,
+   "example_duration": 2.0500833333333333
+  },
+  {
+   "id": "word19",
+   "word": "来る",
+   "start": 106.56666666666668,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 3.042375
+  },
+  {
+   "id": "word20",
+   "word": "狂う",
+   "start": 112.13333333333334,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.2470416666666666,
+   "example_start": 2.2940833333333335,
+   "example_duration": 3.1239166666666667
+  },
+  {
+   "id": "word21",
+   "word": "苦しい",
+   "start": 118.23333333333333,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2392916666666667,
+   "example_start": 2.278583333333333,
+   "example_duration": 4.410541666666667
+  },
+  {
+   "id": "word22",
+   "word": "苦しむ",
+   "start": 125.6,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.2426666666666666,
+   "example_start": 2.2853333333333334,
+   "example_duration": 3.241375
+  },
+  {
+   "id": "word23",
+   "word": "車",
+   "start": 131.79999999999998,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.868375
+  },
+  {
+   "id": "word24",
+   "word": "包む",
+   "start": 138.36666666666665,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0731249999999999,
+   "example_start": 1.94625,
+   "example_duration": 3.3155
+  },
+  {
+   "id": "word25",
+   "word": "くれぐれ",
+   "start": 144.29999999999998,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2395833333333333,
+   "example_start": 2.279166666666667,
+   "example_duration": 3.38425
+  },
+  {
+   "id": "word26",
+   "word": "暮れる",
+   "start": 150.63333333333333,
+   "duration": 6.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0534999999999999,
+   "example_start": 1.907,
+   "example_duration": 4.277208333333333
+  },
+  {
+   "id": "word27",
+   "word": "呉れる",
+   "start": 157.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0534999999999999,
+   "example_start": 1.907,
+   "example_duration": 2.4640416666666667
+  },
+  {
+   "id": "word28",
+   "word": "黒",
+   "start": 163.0,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 0.9679583333333333,
+   "example_start": 1.7359166666666668,
+   "example_duration": 3.9797083333333334
+  },
+  {
+   "id": "word29",
+   "word": "黒い",
+   "start": 169.36666666666667,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1579166666666667,
+   "example_start": 2.1158333333333332,
+   "example_duration": 3.77225
+  },
+  {
+   "id": "word30",
+   "word": "苦労",
+   "start": 175.93333333333334,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.5255833333333335
+  }
+ ]
+}

@@ -1,0 +1,1776 @@
+[
+ {
+  "excel_row": 3471,
+  "word": "退治",
+  "reading": "たいじ",
+  "pos": "名，サ変",
+  "meaning_zh": "消灭、扑灭、惩治",
+  "meaning_en": "extermination; elimination; eradication; destruction; suppression; subjugation; getting rid of; stamping out; wiping out; rooting out",
+  "example_ja": "ゴキブリを退治する。",
+  "example_zh": "消灭蟑螂。",
+  "example_en": "To exterminate cockroaches.",
+  "no": "3470",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1411390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1824"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3471,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03470",
+  "section": "た行",
+  "section_index": 31,
+  "section_total": 1348,
+  "global_index": 31,
+  "global_total": 1348,
+  "global_counter": "た · 0031 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-1824"
+  ],
+  "pdf_numbers": [
+   1824
+  ],
+  "pdf_pages": [
+   178
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1824"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ごきぶりをたいじする。",
+  "display_word": "退治",
+  "voice_word": "たいじ。",
+  "voice_example": "ゴキブリを退治する。"
+ },
+ {
+  "excel_row": 3472,
+  "word": "大事",
+  "reading": "だいじ",
+  "pos": "名，形動",
+  "meaning_zh": "大事；重要、关键；贵重的、珍贵的",
+  "meaning_en": "important; serious; crucial; valuable; precious; serious matter; major incident; matter of grave concern; crisis",
+  "example_ja": "幸い、火事は大事に至らぬ内に消し止められた。",
+  "example_zh": "幸运的是，火灾在酿成大祸之前就被扑灭了。",
+  "example_en": "Fortunately, the fire was put out before it became too serious.",
+  "no": "3471",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #54157 (CK) & #216850 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1413940",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03471",
+  "section": "た行",
+  "section_index": 32,
+  "section_total": 1348,
+  "global_index": 32,
+  "global_total": 1348,
+  "global_counter": "だ · 0032 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "さいわい、かじはだいじにいたらぬうちにけしとめられた。",
+  "display_word": "大事",
+  "voice_word": "だいじ。",
+  "voice_example": "幸い、火事は大事に至らぬ内に消し止められた。"
+ },
+ {
+  "excel_row": 3473,
+  "word": "大した",
+  "reading": "たいした",
+  "pos": "連体",
+  "meaning_zh": "了不起；（下接否定）不算什么、不要紧",
+  "meaning_en": "considerable; great; important; significant; a big deal",
+  "example_ja": "その映画は大した出来ではないと思っていた。",
+  "example_zh": "我觉得那部电影没什么了不起。",
+  "example_en": "I thought that movie wasn't very good.",
+  "no": "3472",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8290755 (CK) & #9842648 (MsFixer)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1412960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03472",
+  "section": "た行",
+  "section_index": 33,
+  "section_total": 1348,
+  "global_index": 33,
+  "global_total": 1348,
+  "global_counter": "た · 0033 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのえいがはたいしたできではないとおもっていた。",
+  "display_word": "大した",
+  "voice_word": "たいした。",
+  "voice_example": "その映画は大した出来ではないと思っていた。"
+ },
+ {
+  "excel_row": 3474,
+  "word": "体質",
+  "reading": "たいしつ",
+  "pos": "名",
+  "meaning_zh": "体质；事物或组织的本质",
+  "meaning_en": "constitution (physical); physical make-up; predisposition (to disease); disposition; tendency; character (of a group, organization, etc.); innate characteristics; make-up; nature; culture",
+  "example_ja": "風邪を引きやすい体質",
+  "example_zh": "容易感冒的体质。",
+  "example_en": "A constitution prone to colds.",
+  "no": "3473",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1409520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1826"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3474,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03473",
+  "section": "た行",
+  "section_index": 34,
+  "section_total": 1348,
+  "global_index": 34,
+  "global_total": 1348,
+  "global_counter": "た · 0034 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-1826"
+  ],
+  "pdf_numbers": [
+   1826
+  ],
+  "pdf_pages": [
+   179
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1826"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぜをひきやすいたいしつ",
+  "display_word": "体質",
+  "voice_word": "たいしつ。",
+  "voice_example": "風邪を引きやすい体質"
+ },
+ {
+  "excel_row": 3475,
+  "word": "大衆",
+  "reading": "たいしゅう",
+  "pos": "名",
+  "meaning_zh": "大众",
+  "meaning_en": "general public; the masses",
+  "example_ja": "大衆の支持を得る。",
+  "example_zh": "获得大众的支持。",
+  "example_en": "To gain public support.",
+  "no": "3474",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1828"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3475,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03474",
+  "section": "た行",
+  "section_index": 35,
+  "section_total": 1348,
+  "global_index": 35,
+  "global_total": 1348,
+  "global_counter": "た · 0035 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-1828"
+  ],
+  "pdf_numbers": [
+   1828
+  ],
+  "pdf_pages": [
+   179
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1828"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たいしゅうのしじをうる。",
+  "display_word": "大衆",
+  "voice_word": "たいしゅう。",
+  "voice_example": "大衆の支持を得る。"
+ },
+ {
+  "excel_row": 3476,
+  "word": "体重",
+  "reading": "たいじゅう",
+  "pos": "名",
+  "meaning_zh": "体重",
+  "meaning_en": "(body) weight",
+  "example_ja": "私にとって、体重を落とすのって大変なのよ。",
+  "example_zh": "对我来说，减肥是很困难的。",
+  "example_en": "It's hard for me to lose weight.",
+  "no": "3475",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9052886 (shekitten) & #10802117 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1409540",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03475",
+  "section": "た行",
+  "section_index": 36,
+  "section_total": 1348,
+  "global_index": 36,
+  "global_total": 1348,
+  "global_counter": "た · 0036 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしにとって、たいじゅうをおとすのってたいへんなのよ。",
+  "display_word": "体重",
+  "voice_word": "たいじゅう。",
+  "voice_example": "私にとって、体重を落とすのって大変なのよ。"
+ },
+ {
+  "excel_row": 3477,
+  "word": "対処",
+  "reading": "たいしょ",
+  "pos": "名，サ変",
+  "meaning_zh": "处理、应付",
+  "meaning_en": "dealing with; coping with",
+  "example_ja": "そういう問題には対処できないかもしれないよ。",
+  "example_zh": "也许无法应对这样的问题。",
+  "example_en": "I may not be able to cope with those problems.",
+  "no": "3476",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #254703 (CK) & #10790121 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1410070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03476",
+  "section": "た行",
+  "section_index": 37,
+  "section_total": 1348,
+  "global_index": 37,
+  "global_total": 1348,
+  "global_counter": "た · 0037 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そういうもんだいにはたいしょできないかもしれないよ。",
+  "display_word": "対処",
+  "voice_word": "たいしょ。",
+  "voice_example": "そういう問題には対処できないかもしれないよ。"
+ },
+ {
+  "excel_row": 3478,
+  "word": "対象",
+  "reading": "たいしょう",
+  "pos": "名",
+  "meaning_zh": "对象",
+  "meaning_en": "target; object (of worship, study, etc.); subject (of taxation, etc.); coverage",
+  "example_ja": "あなたのこと好きだけど、恋愛対象ではないの。",
+  "example_zh": "我喜欢你，但只是朋友关系，不是恋人。",
+  "example_en": "I like you, but not in a romantic way.",
+  "no": "3477",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9096321 (Hybrid) & #9096337 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1410120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03477",
+  "section": "た行",
+  "section_index": 38,
+  "section_total": 1348,
+  "global_index": 38,
+  "global_total": 1348,
+  "global_counter": "た · 0038 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あなたのことすきだけど、れんあいたいしょうではないの。",
+  "display_word": "対象",
+  "voice_word": "たいしょう。",
+  "voice_example": "あなたのこと好きだけど、恋愛対象ではないの。"
+ },
+ {
+  "excel_row": 3479,
+  "word": "対照",
+  "reading": "たいしょう",
+  "pos": "名，サ変",
+  "meaning_zh": "对比；比较",
+  "meaning_en": "contrast; antithesis; comparison",
+  "example_ja": "二つの作品を対照して読んだ。",
+  "example_zh": "我对照着读了这两部作品。",
+  "example_en": "I read the two works side by side to compare them.",
+  "no": "3478",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1410080",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-03478",
+  "section": "た行",
+  "section_index": 39,
+  "section_total": 1348,
+  "global_index": 39,
+  "global_total": 1348,
+  "global_counter": "た · 0039 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ふたつのさくひんをたいしょうしてよんだ。",
+  "display_word": "対照",
+  "voice_word": "たいしょう。",
+  "voice_example": "二つの作品を対照して読んだ。"
+ },
+ {
+  "excel_row": 3480,
+  "word": "大正",
+  "reading": "たいしょう",
+  "pos": "名",
+  "meaning_zh": "大正",
+  "meaning_en": "Taishō era (1912.7.30-1926.12.25); Taisho era",
+  "example_ja": "大正時代には、新しい文化が生まれた。",
+  "example_zh": "在大正时代，诞生了新的文化。",
+  "example_en": "In the Taishō era, new culture was born.",
+  "no": "3479",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03479",
+  "section": "た行",
+  "section_index": 40,
+  "section_total": 1348,
+  "global_index": 40,
+  "global_total": 1348,
+  "global_counter": "た · 0040 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たいしょうじだいには、あたらしいぶんかがうまれた。",
+  "display_word": "大正",
+  "voice_word": "たいしょう。",
+  "voice_example": "大正時代には、新しい文化が生まれた。"
+ },
+ {
+  "excel_row": 3481,
+  "word": "退場",
+  "reading": "たいじょう",
+  "pos": "名，サ変",
+  "meaning_zh": "退会、退席、退场",
+  "meaning_en": "leaving (a hall, meeting, stadium, etc.); exit; walkout; exit (from the stage); leaving the stage",
+  "example_ja": "彼はルール違反で退場を命じられた。",
+  "example_zh": "他因违规被勒令退场。",
+  "example_en": "He was ordered to leave for breaking the rules.",
+  "no": "3480",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1619510",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-03480",
+  "section": "た行",
+  "section_index": 41,
+  "section_total": 1348,
+  "global_index": 41,
+  "global_total": 1348,
+  "global_counter": "た · 0041 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはるーるいはんでたいじょうをめいじられた。",
+  "display_word": "退場",
+  "voice_word": "たいじょう。",
+  "voice_example": "彼はルール違反で退場を命じられた。"
+ },
+ {
+  "excel_row": 3482,
+  "word": "大丈夫",
+  "reading": "だいじょうぶ",
+  "pos": "形動",
+  "meaning_zh": "安全、放心；没关系、不要紧",
+  "meaning_en": "safe; secure; sound; problem-free; without fear; all right; alright; OK; okay; certainly; surely; undoubtedly; no thanks; I'm good; that's alright",
+  "example_ja": "犬にレタスを食べさせても大丈夫でしょうか？",
+  "example_zh": "给狗吃生菜可以吗？",
+  "example_en": "Is it OK to feed my dog lettuce?",
+  "no": "3481",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #898538 (CK) & #2955237 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414150",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03481",
+  "section": "た行",
+  "section_index": 42,
+  "section_total": 1348,
+  "global_index": 42,
+  "global_total": 1348,
+  "global_counter": "だ · 0042 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いぬにれたすをたべさせてもだいじょうぶでしょうか？",
+  "display_word": "大丈夫",
+  "voice_word": "だいじょうぶ。",
+  "voice_example": "犬にレタスを食べさせても大丈夫でしょうか？"
+ },
+ {
+  "excel_row": 3483,
+  "word": "退職",
+  "reading": "たいしょく",
+  "pos": "名，サ変",
+  "meaning_zh": "离职、退休",
+  "meaning_en": "retirement; resignation",
+  "example_ja": "私は退職後のために８エーカーの農場を買った。",
+  "example_zh": "我为退休后生活买了八英亩的农场。",
+  "example_en": "I bought an eight-acre farm for my retirement.",
+  "no": "3482",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #259309 (CK) & #155230 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1411420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03482",
+  "section": "た行",
+  "section_index": 43,
+  "section_total": 1348,
+  "global_index": 43,
+  "global_total": 1348,
+  "global_counter": "た · 0043 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはたいしょくごのために８えーかーののうじょうをかった。",
+  "display_word": "退職",
+  "voice_word": "たいしょく。",
+  "voice_example": "私は退職後のために８エーカーの農場を買った。"
+ },
+ {
+  "excel_row": 3484,
+  "word": "大臣",
+  "reading": "だいじん",
+  "pos": "名",
+  "meaning_zh": "大臣、中央政府的部长",
+  "meaning_en": "cabinet minister",
+  "example_ja": "外務大臣がその会議に出席した。",
+  "example_zh": "外务大臣出席了那次会议。",
+  "example_en": "The foreign minister attended the talks.",
+  "no": "3483",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21843 (CK) & #184715 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03483",
+  "section": "た行",
+  "section_index": 44,
+  "section_total": 1348,
+  "global_index": 44,
+  "global_total": 1348,
+  "global_counter": "だ · 0044 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "がいむだいじんがそのかいぎにしゅっせきした。",
+  "display_word": "大臣",
+  "voice_word": "だいじん。",
+  "voice_example": "外務大臣がその会議に出席した。"
+ },
+ {
+  "excel_row": 3485,
+  "word": "対する",
+  "reading": "たいする",
+  "pos": "サ変",
+  "meaning_zh": "相对、面对；对于；对抗；对照、与……相比",
+  "meaning_en": "to face (each other); to be facing; to be directed toward (the future, etc.); to be in response to; to be related to; to receive (a client, etc.)",
+  "example_ja": "このニュースに対する彼の反応はどうでしたか。",
+  "example_zh": "他对这则新闻的反应如何？",
+  "example_en": "What was his reaction to this news?",
+  "no": "3484",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #60748 (CK) & #237503 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1610160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03484",
+  "section": "た行",
+  "section_index": 45,
+  "section_total": 1348,
+  "global_index": 45,
+  "global_total": 1348,
+  "global_counter": "た · 0045 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このにゅーすにたいするかれのはんのうはどうでしたか。",
+  "display_word": "対する",
+  "voice_word": "たいする。",
+  "voice_example": "このニュースに対する彼の反応はどうでしたか。"
+ },
+ {
+  "excel_row": 3486,
+  "word": "大勢",
+  "reading": "たいせい",
+  "pos": "名",
+  "meaning_zh": "大势；大局",
+  "meaning_en": "general trend; current of events; overall situation",
+  "example_ja": "時代の大勢を見極める必要がある。",
+  "example_zh": "有必要看清时代的大势。",
+  "example_en": "We need to discern the overall trend of the times.",
+  "no": "3485",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414230",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en/meaning_en/example_reading",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "example_reading": "じだいのたいせいをみきわめるひつようがある。",
+  "id": "N1X-03485",
+  "section": "た行",
+  "section_index": 46,
+  "section_total": 1348,
+  "global_index": 46,
+  "global_total": 1348,
+  "global_counter": "た · 0046 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "display_word": "大勢",
+  "voice_word": "たいせい。",
+  "voice_example": "時代の大勢を見極める必要がある。"
+ },
+ {
+  "excel_row": 3487,
+  "word": "体制",
+  "reading": "たいせい",
+  "pos": "名",
+  "meaning_zh": "体制",
+  "meaning_en": "order; system; structure; set-up; organization; organisation; the establishment; (ruling) regime; those in power; structural plan; body plan; anatomy",
+  "example_ja": "新しい体制で、会社はより効率的になった。",
+  "example_zh": "在新的体制下，公司变得更有效率了。",
+  "example_en": "With the new system, the company became more efficient.",
+  "no": "3486",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1409550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03486",
+  "section": "た行",
+  "section_index": 47,
+  "section_total": 1348,
+  "global_index": 47,
+  "global_total": 1348,
+  "global_counter": "た · 0047 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あたらしいたいせいで、かいしゃはよりこうりつてきになった。",
+  "display_word": "体制",
+  "voice_word": "たいせい。",
+  "voice_example": "新しい体制で、会社はより効率的になった。"
+ },
+ {
+  "excel_row": 3488,
+  "word": "耐性",
+  "reading": "たいせい",
+  "pos": "名",
+  "meaning_zh": "抗药性",
+  "meaning_en": "resistance (to heat, corrosion, etc.); tolerance (to a drug, pain, etc.); resistance (to drugs, pesticides, etc.)",
+  "example_ja": "その細菌は薬に対する耐性を持っている。",
+  "example_zh": "那种细菌对药物具有耐药性。",
+  "example_en": "Those bacteria are resistant to the drug.",
+  "no": "3487",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1817250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-03487",
+  "section": "た行",
+  "section_index": 48,
+  "section_total": 1348,
+  "global_index": 48,
+  "global_total": 1348,
+  "global_counter": "た · 0048 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "そのさいきんはくすりにたいするたいせいをもっている。",
+  "display_word": "耐性",
+  "voice_word": "たいせい。",
+  "voice_example": "その細菌は薬に対する耐性を持っている。"
+ },
+ {
+  "excel_row": 3489,
+  "word": "態勢",
+  "reading": "たいせい",
+  "pos": "名",
+  "meaning_zh": "状态、准备",
+  "meaning_en": "attitude; posture; preparedness; readiness",
+  "example_ja": "受け入れ態勢を整える。",
+  "example_zh": "做好接待准备。",
+  "example_en": "Prepare to receive.",
+  "no": "3488",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1410770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1830"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3489,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03488",
+  "section": "た行",
+  "section_index": 49,
+  "section_total": 1348,
+  "global_index": 49,
+  "global_total": 1348,
+  "global_counter": "た · 0049 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-1830"
+  ],
+  "pdf_numbers": [
+   1830
+  ],
+  "pdf_pages": [
+   179
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1830"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "うけいれたいせいをととのえる。",
+  "display_word": "態勢",
+  "voice_word": "たいせい。",
+  "voice_example": "受け入れ態勢を整える。"
+ },
+ {
+  "excel_row": 3490,
+  "word": "体積",
+  "reading": "たいせき",
+  "pos": "名",
+  "meaning_zh": "体积",
+  "meaning_en": "capacity; volume",
+  "example_ja": "この箱の体積はどれくらいですか。",
+  "example_zh": "这个盒子的体积是多少？",
+  "example_en": "What is the volume of this box?",
+  "no": "3489",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1409560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03489",
+  "section": "た行",
+  "section_index": 50,
+  "section_total": 1348,
+  "global_index": 50,
+  "global_total": 1348,
+  "global_counter": "た · 0050 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このばこのたいせきはどれくらいですか。",
+  "display_word": "体積",
+  "voice_word": "たいせき。",
+  "voice_example": "この箱の体積はどれくらいですか。"
+ },
+ {
+  "excel_row": 3491,
+  "word": "大切",
+  "reading": "たいせつ",
+  "pos": "形動",
+  "meaning_zh": "重要、贵重；爱惜、珍重",
+  "meaning_en": "important; significant; serious; crucial; precious; valuable; dear; cherished; beloved; careful",
+  "example_ja": "家族と一緒に食べることは大切だと思いますか。",
+  "example_zh": "你觉得和家人一起吃饭很重要吗？",
+  "example_en": "Do you think eating with your family is important?",
+  "no": "3490",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8180163 (CK) & #1172975 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414340",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03490",
+  "section": "た行",
+  "section_index": 51,
+  "section_total": 1348,
+  "global_index": 51,
+  "global_total": 1348,
+  "global_counter": "た · 0051 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぞくといっしょにたべることはたいせつだとおもいますか。",
+  "display_word": "大切",
+  "voice_word": "たいせつ。",
+  "voice_example": "家族と一緒に食べることは大切だと思いますか。"
+ },
+ {
+  "excel_row": 3492,
+  "word": "体操",
+  "reading": "たいそう",
+  "pos": "名",
+  "meaning_zh": "体操；活动、运动",
+  "meaning_en": "gymnastics; physical exercises",
+  "example_ja": "妹の体操服を探してるんです。",
+  "example_zh": "我在找妹妹的体操服。",
+  "example_en": "I'm looking for a gym suit for my sister.",
+  "no": "3491",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #738076 (CM) & #11241493 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1409580",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03491",
+  "section": "た行",
+  "section_index": 52,
+  "section_total": 1348,
+  "global_index": 52,
+  "global_total": 1348,
+  "global_counter": "た · 0052 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いもうとのたいそうふくをさがしてるんです。",
+  "display_word": "体操",
+  "voice_word": "たいそう。",
+  "voice_example": "妹の体操服を探してるんです。"
+ },
+ {
+  "excel_row": 3493,
+  "word": "大体",
+  "reading": "だいたい",
+  "pos": "名，副",
+  "meaning_zh": "大体上、大概、概略；基本上、差不多；全部；本来、原来",
+  "meaning_en": "generally; on the whole; mostly; almost; nearly; approximately; roughly; about; general; rough; outline; main points; gist; substance; essence",
+  "example_ja": "彼女は大体あなたと同じくらいの身長です。",
+  "example_zh": "她的身高跟你差不多。",
+  "example_en": "She's about the same height as you.",
+  "no": "3492",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #310259 (CK) & #1035899 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03492",
+  "section": "た行",
+  "section_index": 53,
+  "section_total": 1348,
+  "global_index": 53,
+  "global_total": 1348,
+  "global_counter": "だ · 0053 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはだいたいあなたとおなじくらいのしんちょうです。",
+  "display_word": "大体",
+  "voice_word": "だいたい。",
+  "voice_example": "彼女は大体あなたと同じくらいの身長です。"
+ },
+ {
+  "excel_row": 3494,
+  "word": "大胆",
+  "reading": "だいたん",
+  "pos": "形動",
+  "meaning_zh": "大胆、有勇气；旁若无人的",
+  "meaning_en": "bold; daring; audacious",
+  "example_ja": "大胆な計画",
+  "example_zh": "大胆的企划",
+  "example_en": "A bold plan.",
+  "no": "3493",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414500",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1832"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3494,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03493",
+  "section": "た行",
+  "section_index": 54,
+  "section_total": 1348,
+  "global_index": 54,
+  "global_total": 1348,
+  "global_counter": "だ · 0054 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-1832"
+  ],
+  "pdf_numbers": [
+   1832
+  ],
+  "pdf_pages": [
+   179
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1832"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "だいたんなけいかく",
+  "display_word": "大胆",
+  "voice_word": "だいたん。",
+  "voice_example": "大胆な計画"
+ },
+ {
+  "excel_row": 3495,
+  "word": "大抵",
+  "reading": "たいてい",
+  "pos": "副",
+  "meaning_zh": "通常；大概、也许；适度、适当；普通",
+  "meaning_en": "mostly; ordinarily; usually; generally; probably; most; almost all",
+  "example_ja": "ハリウッドスターの結婚は、大抵長続きしない。",
+  "example_zh": "好莱坞明星的婚姻大都不长久。",
+  "example_en": "Hollywood marriages rarely last.",
+  "no": "3494",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #729864 (darinmex) & #875888 (thyc244)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414580",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03494",
+  "section": "た行",
+  "section_index": 55,
+  "section_total": 1348,
+  "global_index": 55,
+  "global_total": 1348,
+  "global_counter": "た · 0055 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はりうっどすたーのけっこんは、たいていながつづきしない。",
+  "display_word": "大抵",
+  "voice_word": "たいてい。",
+  "voice_example": "ハリウッドスターの結婚は、大抵長続きしない。"
+ },
+ {
+  "excel_row": 3496,
+  "word": "態度",
+  "reading": "たいど",
+  "pos": "名",
+  "meaning_zh": "态度、举止；看法、想法",
+  "meaning_en": "attitude; manner; behaviour; demeanour; bearing; attitude (towards an issue, etc.); position; stance; stand",
+  "example_ja": "私は彼のあのいやな態度にはもはや我慢できない。",
+  "example_zh": "我已经无法忍受他那讨厌的态度了。",
+  "example_en": "I can't stand that nasty attitude of his any longer.",
+  "no": "3495",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #31630 (CK) & #154037 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1410780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03495",
+  "section": "た行",
+  "section_index": 56,
+  "section_total": 1348,
+  "global_index": 56,
+  "global_total": 1348,
+  "global_counter": "た · 0056 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはかれのあのいやなたいどにはもはやがまんできない。",
+  "display_word": "態度",
+  "voice_word": "たいど。",
+  "voice_example": "私は彼のあのいやな態度にはもはや我慢できない。"
+ },
+ {
+  "excel_row": 3497,
+  "word": "対等",
+  "reading": "たいとう",
+  "pos": "形動",
+  "meaning_zh": "对等、不相上下、平等",
+  "meaning_en": "equality (esp. of status); equal footing; equal terms",
+  "example_ja": "対等の立場",
+  "example_zh": "对等的地位",
+  "example_en": "An equal status.",
+  "no": "3496",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1410250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1833"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3497,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03496",
+  "section": "た行",
+  "section_index": 57,
+  "section_total": 1348,
+  "global_index": 57,
+  "global_total": 1348,
+  "global_counter": "た · 0057 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-1833"
+  ],
+  "pdf_numbers": [
+   1833
+  ],
+  "pdf_pages": [
+   179
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1833"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "たいとうのたちば",
+  "display_word": "対等",
+  "voice_word": "たいとう。",
+  "voice_example": "対等の立場"
+ },
+ {
+  "excel_row": 3498,
+  "word": "台頭",
+  "reading": "たいとう",
+  "pos": "名，サ変",
+  "meaning_zh": "抬头、兴起",
+  "meaning_en": "rise (e.g. of a movement); emergence; rearing one's head; gaining prominence; coming to the fore; gaining power; gathering strength",
+  "example_ja": "新しい企業が次々と台頭している。",
+  "example_zh": "新兴企业正接连崛起。",
+  "example_en": "New companies are emerging one after another.",
+  "no": "3497",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1412730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-03497",
+  "section": "た行",
+  "section_index": 58,
+  "section_total": 1348,
+  "global_index": 58,
+  "global_total": 1348,
+  "global_counter": "た · 0058 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あたらしいきぎょうがつぎつぎとたいとうしている。",
+  "display_word": "台頭",
+  "voice_word": "たいとう。",
+  "voice_example": "新しい企業が次々と台頭している。"
+ },
+ {
+  "excel_row": 3499,
+  "word": "大統領",
+  "reading": "だいとうりょう",
+  "pos": "名",
+  "meaning_zh": "总统",
+  "meaning_en": "president (of a country); big man; boss; buddy; mate",
+  "example_ja": "リンカーンは１８６０年に大統領に選ばれた。",
+  "example_zh": "林肯于1860年当选总统。",
+  "example_en": "Lincoln was elected President in 1860.",
+  "no": "3498",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #29654 (CK) & #192490 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1414650",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03498",
+  "section": "た行",
+  "section_index": 59,
+  "section_total": 1348,
+  "global_index": 59,
+  "global_total": 1348,
+  "global_counter": "だ · 0059 / 1348",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りんかーんは１８６０ねんにだいとうりょうにえらばれた。",
+  "display_word": "大統領",
+  "voice_word": "だいとうりょう。",
+  "voice_example": "リンカーンは１８６０年に大統領に選ばれた。"
+ },
+ {
+  "excel_row": 3500,
+  "word": "台無し",
+  "reading": "だいなし",
+  "pos": "名，形動",
+  "meaning_zh": "告吹、弄坏了",
+  "meaning_en": "spoiled; spoilt; ruined; wasted (chance, etc.); messed up; destroyed; (coming to) nothing",
+  "example_ja": "全ての努力が台無しになった。",
+  "example_zh": "所有的努力都付诸东流了。",
+  "example_en": "All efforts were ruined.",
+  "no": "3499",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1412770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1834"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3500,
+    "backup": "N1-词汇数据-before-ta-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03499",
+  "section": "た行",
+  "section_index": 60,
+  "section_total": 1348,
+  "global_index": 60,
+  "global_total": 1348,
+  "global_counter": "だ · 0060 / 1348",
+  "pdf_entry_ids": [
+   "N1PDF-1834"
+  ],
+  "pdf_numbers": [
+   1834
+  ],
+  "pdf_pages": [
+   179
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1834"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "すべてのどりょくがだいなしになった。",
+  "display_word": "台無し",
+  "voice_word": "だいなし。",
+  "voice_example": "全ての努力が台無しになった。"
+ }
+]

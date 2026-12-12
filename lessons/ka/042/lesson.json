@@ -1,0 +1,970 @@
+[
+ {
+  "excel_row": 2126,
+  "word": "言語",
+  "reading": "ごんご",
+  "pos": "名",
+  "meaning_zh": "语言",
+  "meaning_en": "language",
+  "example_ja": "彼の行為は言語道断だ。",
+  "example_zh": "他的行为实在令人无法容忍。",
+  "example_en": "His behavior is outrageous.",
+  "no": "2125",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1264420",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   },
+   {
+    "source": "Production editorial correction",
+    "fields": [
+     "example_ja",
+     "example_zh",
+     "example_en",
+     "example_reading"
+    ],
+    "date": "2026-11-25",
+    "note": "Kana disambiguation; for ごんご a new example uses 言語道断 to match the intended reading. Full original database retained."
+   }
+  ],
+  "id": "N1X-02125",
+  "section": "か行",
+  "section_index": 1231,
+  "section_total": 1246,
+  "global_index": 1231,
+  "global_total": 1246,
+  "global_counter": "ご · 1231 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かれのこういはごんごどうだんだ。",
+  "display_word": "言語",
+  "voice_word": "ごんご。",
+  "voice_example": "彼の行為は言語道断だ。"
+ },
+ {
+  "excel_row": 2127,
+  "word": "混交",
+  "reading": "こんこう",
+  "pos": "名，サ変",
+  "meaning_zh": "混杂",
+  "meaning_en": "mixture; intermixture; mixing up; jumbling together; contamination",
+  "example_ja": "この文章には漢字と仮名が混交している。",
+  "example_zh": "这篇文章中混用了汉字和假名。",
+  "example_en": "This text uses a mixture of kanji and kana.",
+  "no": "2126",
+  "sources": [
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1290350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-02126",
+  "section": "か行",
+  "section_index": 1232,
+  "section_total": 1246,
+  "global_index": 1232,
+  "global_total": 1246,
+  "global_counter": "こ · 1232 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "このぶんしょうにはかんじとかながこんこうしている。",
+  "display_word": "混交",
+  "voice_word": "こんこう。",
+  "voice_example": "この文章には漢字と仮名が混交している。"
+ },
+ {
+  "excel_row": 2128,
+  "word": "混合",
+  "reading": "こんごう",
+  "pos": "名，サ変",
+  "meaning_zh": "混合",
+  "meaning_en": "mixing; mixture; meld; miscegenation",
+  "example_ja": "仕事と娯楽を混合するのは好きじゃない。",
+  "example_zh": "我不喜欢把工作和娱乐混在一起。",
+  "example_en": "I don't like to mix business with pleasure.",
+  "no": "2127",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #257902 (CK) & #3583174 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1290360",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02127",
+  "section": "か行",
+  "section_index": 1233,
+  "section_total": 1246,
+  "global_index": 1233,
+  "global_total": 1246,
+  "global_counter": "こ · 1233 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "しごととごらくをこんごうするのはすきじゃない。",
+  "display_word": "混合",
+  "voice_word": "こんごう。",
+  "voice_example": "仕事と娯楽を混合するのは好きじゃない。"
+ },
+ {
+  "excel_row": 2129,
+  "word": "混雑",
+  "reading": "こんざつ",
+  "pos": "名，サ変",
+  "meaning_zh": "拥挤、混乱",
+  "meaning_en": "congestion; crush; crowding; jam; confusion; disorder",
+  "example_ja": "毎朝の地下鉄があんなに混雑しなかったらなあ。",
+  "example_zh": "要是每天早上地铁不那么拥挤就好了。",
+  "example_en": "I wish the subway wasn't so crowded every morning.",
+  "no": "2128",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #242257 (CK) & #81334 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1290390",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02128",
+  "section": "か行",
+  "section_index": 1234,
+  "section_total": 1246,
+  "global_index": 1234,
+  "global_total": 1246,
+  "global_counter": "こ · 1234 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "まいあさのちかてつがあんなにこんざつしなかったらなあ。",
+  "display_word": "混雑",
+  "voice_word": "こんざつ。",
+  "voice_example": "毎朝の地下鉄があんなに混雑しなかったらなあ。"
+ },
+ {
+  "excel_row": 2130,
+  "word": "今週",
+  "reading": "こんしゅう",
+  "pos": "名",
+  "meaning_zh": "本周、这一周",
+  "meaning_en": "this week",
+  "example_ja": "今週はオーストラリアにいるんだと思ってたよ。",
+  "example_zh": "我以为你这周会在澳大利亚。",
+  "example_en": "I thought you'd be in Australia this week.",
+  "no": "2129",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7163393 (CK) & #11390387 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1289220",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02129",
+  "section": "か行",
+  "section_index": 1235,
+  "section_total": 1246,
+  "global_index": 1235,
+  "global_total": 1246,
+  "global_counter": "こ · 1235 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こんしゅうはおーすとらりあにいるんだとおもってたよ。",
+  "display_word": "今週",
+  "voice_word": "こんしゅう。",
+  "voice_example": "今週はオーストラリアにいるんだと思ってたよ。"
+ },
+ {
+  "excel_row": 2131,
+  "word": "根性",
+  "reading": "こんじょう",
+  "pos": "名",
+  "meaning_zh": "性质、气质；毅力",
+  "meaning_en": "willpower; guts; determination; grit; spirit; character; nature; disposition; personality",
+  "example_ja": "根性が曲がっている。",
+  "example_zh": "心术不正。",
+  "example_en": "To have a twisted nature.",
+  "no": "2130",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1290210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1150"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2131,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-02130",
+  "section": "か行",
+  "section_index": 1236,
+  "section_total": 1246,
+  "global_index": 1236,
+  "global_total": 1246,
+  "global_counter": "こ · 1236 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1150"
+  ],
+  "pdf_numbers": [
+   1150
+  ],
+  "pdf_pages": [
+   118
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1150"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こんじょうがまがっている。",
+  "display_word": "根性",
+  "voice_word": "こんじょう。",
+  "voice_example": "根性が曲がっている。"
+ },
+ {
+  "excel_row": 2132,
+  "word": "今度",
+  "reading": "こんど",
+  "pos": "名",
+  "meaning_zh": "这次、这回；最近、上次；下次",
+  "meaning_en": "this time; now; next time; another time; shortly; soon; recently; lately; the other day",
+  "example_ja": "彼女は今度の日曜日は暇かどうか私にたずねた。",
+  "example_zh": "她问我下周日是否有空。",
+  "example_en": "She asked me if I would be free next Sunday.",
+  "no": "2131",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #313718 (CK) & #89997 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1289370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02131",
+  "section": "か行",
+  "section_index": 1237,
+  "section_total": 1246,
+  "global_index": 1237,
+  "global_total": 1246,
+  "global_counter": "こ · 1237 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かのじょはこんどのにちようひはひまかどうかわたくしにたずねた。",
+  "display_word": "今度",
+  "voice_word": "こんど。",
+  "voice_example": "彼女は今度の日曜日は暇かどうか私にたずねた。"
+ },
+ {
+  "excel_row": 2133,
+  "word": "混同",
+  "reading": "こんどう",
+  "pos": "名，サ変",
+  "meaning_zh": "混同、混淆",
+  "meaning_en": "confusion; mixing; merger",
+  "example_ja": "同情と愛情を決して混同しないように。",
+  "example_zh": "千万不要把同情和爱情混为一谈。",
+  "example_en": "Never confuse pity with love.",
+  "no": "2132",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #280347 (CK) & #123649 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1290480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02132",
+  "section": "か行",
+  "section_index": 1238,
+  "section_total": 1246,
+  "global_index": 1238,
+  "global_total": 1246,
+  "global_counter": "こ · 1238 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "どうじょうとあいじょうをけっしてこんどうしないように。",
+  "display_word": "混同",
+  "voice_word": "こんどう。",
+  "voice_example": "同情と愛情を決して混同しないように。"
+ },
+ {
+  "excel_row": 2134,
+  "word": "困難",
+  "reading": "こんなん",
+  "pos": "名，形動",
+  "meaning_zh": "困难的、棘手的",
+  "meaning_en": "difficulty; hardship; trouble; distress; infeasibility; inability (to carry out)",
+  "example_ja": "小額の年金で生活するのは彼には困難であった。",
+  "example_zh": "靠微薄的养老金生活对他来说很困难。",
+  "example_en": "It was hard for him to live on his small pension.",
+  "no": "2133",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #267586 (CK) & #146975 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1289620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02133",
+  "section": "か行",
+  "section_index": 1239,
+  "section_total": 1246,
+  "global_index": 1239,
+  "global_total": 1246,
+  "global_counter": "こ · 1239 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "しょうがくのねんきんでせいかつするのはかれにはこんなんであった。",
+  "display_word": "困難",
+  "voice_word": "こんなん。",
+  "voice_example": "小額の年金で生活するのは彼には困難であった。"
+ },
+ {
+  "excel_row": 2135,
+  "word": "今日",
+  "reading": "こんにち",
+  "pos": "名",
+  "meaning_zh": "今天；当代、现代",
+  "meaning_en": "today; this day; these days; recently; nowadays",
+  "example_ja": "今日銀行からお金を引き出すことができない。",
+  "example_zh": "今天我去银行取不出钱来。",
+  "example_en": "I can't get my money out of the bank today.",
+  "no": "2134",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1951660 (CK) & #2110150 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1579110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02134",
+  "section": "か行",
+  "section_index": 1240,
+  "section_total": 1246,
+  "global_index": 1240,
+  "global_total": 1246,
+  "global_counter": "こ · 1240 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こんにちぎんこうからおかねをひきだすことができない。",
+  "display_word": "今日",
+  "voice_word": "こんにち。",
+  "voice_example": "今日銀行からお金を引き出すことができない。"
+ },
+ {
+  "excel_row": 2136,
+  "word": "今晩",
+  "reading": "こんばん",
+  "pos": "名",
+  "meaning_zh": "今晚、津液",
+  "meaning_en": "tonight; this evening",
+  "example_ja": "今晩あなたと一緒にレストランにいけません。",
+  "example_zh": "今晚我不能和你一起去餐厅。",
+  "example_en": "I can't go to the restaurant with you tonight.",
+  "no": "2135",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #243203 (CK) & #236798 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1289470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02135",
+  "section": "か行",
+  "section_index": 1241,
+  "section_total": 1246,
+  "global_index": 1241,
+  "global_total": 1246,
+  "global_counter": "こ · 1241 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こんばんあなたといっしょにれすとらんにいけません。",
+  "display_word": "今晩",
+  "voice_word": "こんばん。",
+  "voice_example": "今晩あなたと一緒にレストランにいけません。"
+ },
+ {
+  "excel_row": 2137,
+  "word": "根本",
+  "reading": "こんぽん",
+  "pos": "名",
+  "meaning_zh": "基本、根本、本质",
+  "meaning_en": "root; source; origin; foundation; basis; essence",
+  "example_ja": "根本から間違っている。",
+  "example_zh": "从根本上来说是错误的。",
+  "example_en": "It is wrong at the root.",
+  "no": "2136",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "2848289",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1158"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2137,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-02136",
+  "section": "か行",
+  "section_index": 1242,
+  "section_total": 1246,
+  "global_index": 1242,
+  "global_total": 1246,
+  "global_counter": "こ · 1242 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1158"
+  ],
+  "pdf_numbers": [
+   1158
+  ],
+  "pdf_pages": [
+   119
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1158"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こんぽんからまちがっている。",
+  "display_word": "根本",
+  "voice_word": "こんぽん。",
+  "voice_example": "根本から間違っている。"
+ },
+ {
+  "excel_row": 2138,
+  "word": "今夜",
+  "reading": "こんや",
+  "pos": "名",
+  "meaning_zh": "今夜",
+  "meaning_en": "this evening; tonight",
+  "example_ja": "今夜あなたの車をお借りすることはできますか。",
+  "example_zh": "今晚我可以借用你的车吗？",
+  "example_en": "Can I borrow your car tonight?",
+  "no": "2137",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #371967 (saeb) & #1533170 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1289520",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02137",
+  "section": "か行",
+  "section_index": 1243,
+  "section_total": 1246,
+  "global_index": 1243,
+  "global_total": 1246,
+  "global_counter": "こ · 1243 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "こんやあなたのくるまをおかりすることはできますか。",
+  "display_word": "今夜",
+  "voice_word": "こんや。",
+  "voice_example": "今夜あなたの車をお借りすることはできますか。"
+ },
+ {
+  "excel_row": 2139,
+  "word": "婚約",
+  "reading": "こんやく",
+  "pos": "名，サ変",
+  "meaning_zh": "订婚、婚约",
+  "meaning_en": "engagement; betrothal",
+  "example_ja": "彼女は弁護士の友人との婚約を発表をした。",
+  "example_zh": "她宣布与律师朋友订婚。",
+  "example_en": "She announced her engagement to her lawyer friend.",
+  "no": "2138",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #316918 (CK) & #86792 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1289710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02138",
+  "section": "か行",
+  "section_index": 1244,
+  "section_total": 1246,
+  "global_index": 1244,
+  "global_total": 1246,
+  "global_counter": "こ · 1244 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "かのじょはべんごしのゆうじんとのこんやくをはっぴょうをした。",
+  "display_word": "婚約",
+  "voice_word": "こんやく。",
+  "voice_example": "彼女は弁護士の友人との婚約を発表をした。"
+ },
+ {
+  "excel_row": 2140,
+  "word": "混乱",
+  "reading": "こんらん",
+  "pos": "名，サ変",
+  "meaning_zh": "混乱",
+  "meaning_en": "disorder; chaos; confusion; mayhem",
+  "example_ja": "すみません、どうやら混乱させてしまったようですね。",
+  "example_zh": "对不起，看来我让您感到困惑了。",
+  "example_en": "Sorry, I seem to have confused you.",
+  "no": "2139",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2811847 (xylian) & #2774326 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1290560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-02139",
+  "section": "か行",
+  "section_index": 1245,
+  "section_total": 1246,
+  "global_index": 1245,
+  "global_total": 1246,
+  "global_counter": "こ · 1245 / 1246",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "すみません、どうやらこんらんさせてしまったようですね。",
+  "display_word": "混乱",
+  "voice_word": "こんらん。",
+  "voice_example": "すみません、どうやら混乱させてしまったようですね。"
+ },
+ {
+  "excel_row": 2141,
+  "word": "困惑",
+  "reading": "こんわく",
+  "pos": "名，サ変",
+  "meaning_zh": "困惑、为难",
+  "meaning_en": "bewilderment; perplexity; embarrassment; discomfiture; bafflement",
+  "example_ja": "質問に困惑する。",
+  "example_zh": "对问题感到困惑。",
+  "example_en": "To be confused by the question.",
+  "no": "2140",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1289630",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1161"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 2141,
+    "backup": "N1-词汇数据-before-ka-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original values retained in workbook backup and change log"
+   }
+  ],
+  "id": "N1X-02140",
+  "section": "か行",
+  "section_index": 1246,
+  "section_total": 1246,
+  "global_index": 1246,
+  "global_total": 1246,
+  "global_counter": "こ · 1246 / 1246",
+  "pdf_entry_ids": [
+   "N1PDF-1161"
+  ],
+  "pdf_numbers": [
+   1161
+  ],
+  "pdf_pages": [
+   119
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1161"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和人工抽样，发布前仍需逐项校对",
+  "example_reading": "しつもんにこんわくする。",
+  "display_word": "困惑",
+  "voice_word": "こんわく。",
+  "voice_example": "質問に困惑する。"
+ }
+]

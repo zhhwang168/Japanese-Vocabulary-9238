@@ -1,0 +1,305 @@
+{
+ "duration": 194.6333333333333,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "尚，猶",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0844166666666666,
+   "example_start": 1.9688333333333334,
+   "example_duration": 2.694166666666667
+  },
+  {
+   "id": "word02",
+   "word": "尚且つ",
+   "start": 5.5,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.347375,
+   "example_start": 2.4947500000000002,
+   "example_duration": 3.5984583333333333
+  },
+  {
+   "id": "word03",
+   "word": "なおさら",
+   "start": 12.266666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.3669583333333333,
+   "example_start": 2.533916666666667,
+   "example_duration": 2.998875
+  },
+  {
+   "id": "word04",
+   "word": "治す，直す",
+   "start": 18.466666666666665,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0789166666666667,
+   "example_start": 1.9578333333333333,
+   "example_duration": 3.8195
+  },
+  {
+   "id": "word05",
+   "word": "直る，治る",
+   "start": 24.9,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2150833333333333,
+   "example_start": 2.230166666666667,
+   "example_duration": 4.34575
+  },
+  {
+   "id": "word06",
+   "word": "中",
+   "start": 32.13333333333333,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.153625,
+   "example_start": 2.10725,
+   "example_duration": 3.02
+  },
+  {
+   "id": "word07",
+   "word": "仲",
+   "start": 37.93333333333333,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.153625,
+   "example_start": 2.10725,
+   "example_duration": 3.7287083333333335
+  },
+  {
+   "id": "word08",
+   "word": "長雨",
+   "start": 44.43333333333333,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.387375,
+   "example_start": 2.5747500000000003,
+   "example_duration": 2.892875
+  },
+  {
+   "id": "word09",
+   "word": "長い,永い",
+   "start": 50.56666666666666,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2684583333333332,
+   "example_start": 2.3369166666666668,
+   "example_duration": 3.5252916666666665
+  },
+  {
+   "id": "word10",
+   "word": "長居",
+   "start": 57.099999999999994,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2684583333333332,
+   "example_start": 2.3369166666666668,
+   "example_duration": 1.0838333333333334
+  },
+  {
+   "id": "word11",
+   "word": "長生き",
+   "start": 62.599999999999994,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.371625,
+   "example_start": 2.54325,
+   "example_duration": 3.59225
+  },
+  {
+   "id": "word12",
+   "word": "流し",
+   "start": 69.39999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.264875,
+   "example_start": 2.32975,
+   "example_duration": 1.7479166666666666
+  },
+  {
+   "id": "word13",
+   "word": "流す",
+   "start": 74.89999999999999,
+   "duration": 7.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2546666666666666,
+   "example_start": 2.3093333333333335,
+   "example_duration": 4.566166666666667
+  },
+  {
+   "id": "word14",
+   "word": "長袖",
+   "start": 82.43333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3141666666666667,
+   "example_start": 2.4283333333333332,
+   "example_duration": 1.6227083333333334
+  },
+  {
+   "id": "word15",
+   "word": "長続き",
+   "start": 87.93333333333332,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.5585416666666667,
+   "example_start": 2.9170833333333337,
+   "example_duration": 3.724875
+  },
+  {
+   "id": "word16",
+   "word": "中でも",
+   "start": 95.23333333333332,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.2690416666666666,
+   "example_start": 2.3380833333333335,
+   "example_duration": 4.398875
+  },
+  {
+   "id": "word17",
+   "word": "ながなが",
+   "start": 102.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3400833333333333,
+   "example_start": 2.480166666666667,
+   "example_duration": 1.7565
+  },
+  {
+   "id": "word18",
+   "word": "中中",
+   "start": 108.13333333333333,
+   "duration": 6.1,
+   "word_first": 0.3,
+   "word_second": 1.3241666666666667,
+   "example_start": 2.4483333333333337,
+   "example_duration": 2.9980416666666665
+  },
+  {
+   "id": "word19",
+   "word": "なかほど",
+   "start": 114.23333333333332,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3157916666666667,
+   "example_start": 2.4315833333333337,
+   "example_duration": 2.6229583333333335
+  },
+  {
+   "id": "word20",
+   "word": "長年，永年",
+   "start": 119.96666666666665,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.26775,
+   "example_start": 2.3355,
+   "example_duration": 3.882833333333333
+  },
+  {
+   "id": "word21",
+   "word": "半ば",
+   "start": 126.86666666666666,
+   "duration": 7.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2139583333333333,
+   "example_start": 2.2279166666666668,
+   "example_duration": 4.925291666666666
+  },
+  {
+   "id": "word22",
+   "word": "長引く",
+   "start": 134.7,
+   "duration": 5.8,
+   "word_first": 0.3,
+   "word_second": 1.3647916666666666,
+   "example_start": 2.5295833333333335,
+   "example_duration": 2.6155833333333334
+  },
+  {
+   "id": "word23",
+   "word": "仲間",
+   "start": 140.5,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.21475,
+   "example_start": 2.2295,
+   "example_duration": 3.544208333333333
+  },
+  {
+   "id": "word24",
+   "word": "中身",
+   "start": 146.93333333333334,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2175416666666667,
+   "example_start": 2.2350833333333333,
+   "example_duration": 4.177333333333333
+  },
+  {
+   "id": "word25",
+   "word": "眺める",
+   "start": 154.0,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3024583333333333,
+   "example_start": 2.404916666666667,
+   "example_duration": 3.0945416666666667
+  },
+  {
+   "id": "word26",
+   "word": "長持ち",
+   "start": 160.16666666666666,
+   "duration": 8.1,
+   "word_first": 0.3,
+   "word_second": 1.4081666666666666,
+   "example_start": 2.6163333333333334,
+   "example_duration": 4.806166666666667
+  },
+  {
+   "id": "word27",
+   "word": "中休み",
+   "start": 168.26666666666665,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4991666666666668,
+   "example_start": 2.7983333333333333,
+   "example_duration": 3.662333333333333
+  },
+  {
+   "id": "word28",
+   "word": "仲良し",
+   "start": 175.39999999999998,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.338875,
+   "example_start": 2.47775,
+   "example_duration": 3.4772083333333335
+  },
+  {
+   "id": "word29",
+   "word": "ながら",
+   "start": 182.0333333333333,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.2127083333333333,
+   "example_start": 2.225416666666667,
+   "example_duration": 3.5109583333333334
+  },
+  {
+   "id": "word30",
+   "word": "莫れ，勿れ",
+   "start": 188.4333333333333,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.1617083333333333,
+   "example_start": 2.1234166666666665,
+   "example_duration": 3.4105833333333333
+  }
+ ]
+}

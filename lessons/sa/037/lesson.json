@@ -1,0 +1,1729 @@
+[
+ {
+  "excel_row": 3222,
+  "word": "世相",
+  "reading": "せそう",
+  "pos": "名",
+  "meaning_zh": "世态",
+  "meaning_en": "social conditions; phase of life; (sign of) the times; state of society",
+  "example_ja": "世相を反映する。",
+  "example_zh": "反映世态。",
+  "example_en": "To reflect the state of society.",
+  "no": "3221",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1374110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1676"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3222,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03221",
+  "section": "さ行",
+  "section_index": 1081,
+  "section_total": 1299,
+  "global_index": 1081,
+  "global_total": 1299,
+  "global_counter": "せ · 1081 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1676"
+  ],
+  "pdf_numbers": [
+   1676
+  ],
+  "pdf_pages": [
+   165
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1676"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せそうをはんえいする。",
+  "display_word": "世相",
+  "voice_word": "せそう。",
+  "voice_example": "世相を反映する。"
+ },
+ {
+  "excel_row": 3223,
+  "word": "世帯",
+  "reading": "せたい",
+  "pos": "名",
+  "meaning_zh": "家庭",
+  "meaning_en": "household; family",
+  "example_ja": "この村に５０世帯がいます。",
+  "example_zh": "这个村子里有五十户人家。",
+  "example_en": "There are fifty families in this village.",
+  "no": "3222",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #58006 (CK) & #10958283 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1374170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03222",
+  "section": "さ行",
+  "section_index": 1082,
+  "section_total": 1299,
+  "global_index": 1082,
+  "global_total": 1299,
+  "global_counter": "せ · 1082 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このむらにふぃふてぃーせたいがいます。",
+  "display_word": "世帯",
+  "voice_word": "せたい。",
+  "voice_example": "この村に５０世帯がいます。"
+ },
+ {
+  "excel_row": 3224,
+  "word": "世代",
+  "reading": "せだい",
+  "pos": "名",
+  "meaning_zh": "世代、代、辈；同时代的人",
+  "meaning_en": "generation",
+  "example_ja": "彼らは年上の世代と何の共通点もない。",
+  "example_zh": "他们与年长的一代没有任何共同点。",
+  "example_en": "They have nothing in common with the older generation.",
+  "no": "3223",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #307300 (CK) & #96405 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1374190",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03223",
+  "section": "さ行",
+  "section_index": 1083,
+  "section_total": 1299,
+  "global_index": 1083,
+  "global_total": 1299,
+  "global_counter": "せ · 1083 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれらはとしうえのせだいとなんのきょうつうてんもない。",
+  "display_word": "世代",
+  "voice_word": "せだい。",
+  "voice_example": "彼らは年上の世代と何の共通点もない。"
+ },
+ {
+  "excel_row": 3225,
+  "word": "折角",
+  "reading": "せっかく",
+  "pos": "副",
+  "meaning_zh": "费周折、好不容易；特意；难得的；尽力",
+  "meaning_en": "with trouble; at great pains; rare; valuable; precious; long-awaited; kind; generous",
+  "example_ja": "折角来たのに、会えなかった。",
+  "example_zh": "好不容易来了，却没见到面。",
+  "example_en": "I came all this way only to not meet you.",
+  "no": "3224",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1596090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03224",
+  "section": "さ行",
+  "section_index": 1084,
+  "section_total": 1299,
+  "global_index": 1084,
+  "global_total": 1299,
+  "global_counter": "せ · 1084 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せっかくきたのに、あえなかった。",
+  "display_word": "折角",
+  "voice_word": "せっかく。",
+  "voice_example": "折角来たのに、会えなかった。"
+ },
+ {
+  "excel_row": 3226,
+  "word": "せっかち",
+  "reading": "せっかち",
+  "pos": "形動",
+  "meaning_zh": "急躁、性急",
+  "meaning_en": "hasty; impatient; restless; rash",
+  "example_ja": "トムはちょっとせっかちすぎると思う。",
+  "example_zh": "我觉得汤姆有点太急躁了。",
+  "example_en": "I think Tom is a bit too impatient.",
+  "no": "3225",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3184367 (CK) & #3588714 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1006550",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03225",
+  "section": "さ行",
+  "section_index": 1085,
+  "section_total": 1299,
+  "global_index": 1085,
+  "global_total": 1299,
+  "global_counter": "せ · 1085 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむはちょっとせっかちすぎるとおもう。",
+  "display_word": "せっかち",
+  "voice_word": "せっかち。",
+  "voice_example": "トムはちょっとせっかちすぎると思う。"
+ },
+ {
+  "excel_row": 3227,
+  "word": "積極",
+  "reading": "せっきょく",
+  "pos": "名",
+  "meaning_zh": "积极",
+  "meaning_en": "active; positive; progressive",
+  "example_ja": "彼女は婦人解放運動で積極的な役割をした。",
+  "example_zh": "她在妇女解放运动中发挥了积极的作用。",
+  "example_en": "She played a part in the women's lib movement.",
+  "no": "3226",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #316785 (CK) & #86926 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1383010",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03226",
+  "section": "さ行",
+  "section_index": 1086,
+  "section_total": 1299,
+  "global_index": 1086,
+  "global_total": 1299,
+  "global_counter": "せ · 1086 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょはふじんかいほううんどうでせっきょくてきなやくわりをした。",
+  "display_word": "積極",
+  "voice_word": "せっきょく。",
+  "voice_example": "彼女は婦人解放運動で積極的な役割をした。"
+ },
+ {
+  "excel_row": 3228,
+  "word": "接近",
+  "reading": "せっきん",
+  "pos": "名，サ変",
+  "meaning_zh": "接近",
+  "meaning_en": "getting closer; drawing nearer; approaching; being not much different; being near (age, skill, etc.); becoming close (i.e. friendly); becoming intimate",
+  "example_ja": "彼はあの手この手を使って彼女に接近しようとした。",
+  "example_zh": "他千方百计地试图接近她。",
+  "example_en": "He tried to approach her using every possible means.",
+  "no": "3227",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1316500 (CK) & #114895 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1385370",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03227",
+  "section": "さ行",
+  "section_index": 1087,
+  "section_total": 1299,
+  "global_index": 1087,
+  "global_total": 1299,
+  "global_counter": "せ · 1087 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはあのてこのてをつかってかのじょにせっきんしようとした。",
+  "display_word": "接近",
+  "voice_word": "せっきん。",
+  "voice_example": "彼はあの手この手を使って彼女に接近しようとした。"
+ },
+ {
+  "excel_row": 3229,
+  "word": "設計",
+  "reading": "せっけい",
+  "pos": "名，サ変",
+  "meaning_zh": "设计；规划",
+  "meaning_en": "plan; design; layout",
+  "example_ja": "ホワイトハウスを設計したのは誰でしょうか。",
+  "example_zh": "是谁设计了白宫？",
+  "example_en": "Who designed the White House?",
+  "no": "3228",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #33104 (CK) & #2141445 (Blanka_Meduzo)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386020",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03228",
+  "section": "さ行",
+  "section_index": 1088,
+  "section_total": 1299,
+  "global_index": 1088,
+  "global_total": 1299,
+  "global_counter": "せ · 1088 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ほわいとはうすをせっけいしたのはだれでしょうか。",
+  "display_word": "設計",
+  "voice_word": "せっけい。",
+  "voice_example": "ホワイトハウスを設計したのは誰でしょうか。"
+ },
+ {
+  "excel_row": 3230,
+  "word": "絶好",
+  "reading": "ぜっこう",
+  "pos": "名",
+  "meaning_zh": "最好、特好",
+  "meaning_en": "best; ideal; perfect",
+  "example_ja": "絶好の場所を見つけた。",
+  "example_zh": "我找到了一个绝佳的地方。",
+  "example_en": "I found the perfect place.",
+  "no": "3229",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11975929 (ddnktr) & #12725772 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386810",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03229",
+  "section": "さ行",
+  "section_index": 1089,
+  "section_total": 1299,
+  "global_index": 1089,
+  "global_total": 1299,
+  "global_counter": "ぜ · 1089 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぜっこうのばしょをみつけた。",
+  "display_word": "絶好",
+  "voice_word": "ぜっこう。",
+  "voice_example": "絶好の場所を見つけた。"
+ },
+ {
+  "excel_row": 3231,
+  "word": "絶交",
+  "reading": "ぜっこう",
+  "pos": "名，サ変",
+  "meaning_zh": "绝交",
+  "meaning_en": "breaking off a relationship; permanent breach of friendship; rupture",
+  "example_ja": "この事誰かに言おうものなら、絶交だからね。",
+  "example_zh": "如果这件事被任何人知道，我们就绝交了。",
+  "example_en": "If you say anything about this to anyone, we're through.",
+  "no": "3230",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11056155 (DJ_Saidez) & #11056128 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03230",
+  "section": "さ行",
+  "section_index": 1090,
+  "section_total": 1299,
+  "global_index": 1090,
+  "global_total": 1299,
+  "global_counter": "ぜ · 1090 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このことだれかにいおうものなら、ぜっこうだからね。",
+  "display_word": "絶交",
+  "voice_word": "ぜっこう。",
+  "voice_example": "この事誰かに言おうものなら、絶交だからね。"
+ },
+ {
+  "excel_row": 3232,
+  "word": "切実",
+  "reading": "せつじつ",
+  "pos": "形動",
+  "meaning_zh": "切实、迫切",
+  "meaning_en": "earnest; sincere; acute; keen; fervent; pressing; urgent; serious; severe; pertinent; appropriate",
+  "example_ja": "切実に願う。",
+  "example_zh": "迫切地希望。",
+  "example_en": "To earnestly wish.",
+  "no": "3231",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1385050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1682"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3232,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03231",
+  "section": "さ行",
+  "section_index": 1091,
+  "section_total": 1299,
+  "global_index": 1091,
+  "global_total": 1299,
+  "global_counter": "せ · 1091 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1682"
+  ],
+  "pdf_numbers": [
+   1682
+  ],
+  "pdf_pages": [
+   165
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1682"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せつじつにねがう。",
+  "display_word": "切実",
+  "voice_word": "せつじつ。",
+  "voice_example": "切実に願う。"
+ },
+ {
+  "excel_row": 3233,
+  "word": "摂取",
+  "reading": "せっしゅ",
+  "pos": "名，サ変",
+  "meaning_zh": "摄取、吸收",
+  "meaning_en": "intake (e.g. of salt); ingestion; absorption (e.g. of new knowledge); adoption (e.g. of foreign culture); assimilation; reception and protection",
+  "example_ja": "栄養を摂取する。",
+  "example_zh": "摄取营养。",
+  "example_en": "To ingest nutrients.",
+  "no": "3232",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1385710",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1683"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3233,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03232",
+  "section": "さ行",
+  "section_index": 1092,
+  "section_total": 1299,
+  "global_index": 1092,
+  "global_total": 1299,
+  "global_counter": "せ · 1092 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1683"
+  ],
+  "pdf_numbers": [
+   1683
+  ],
+  "pdf_pages": [
+   165
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1683"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "えいようをせっしゅする。",
+  "display_word": "摂取",
+  "voice_word": "せっしゅ。",
+  "voice_example": "栄養を摂取する。"
+ },
+ {
+  "excel_row": 3234,
+  "word": "折衝",
+  "reading": "せっしょう",
+  "pos": "名，サ変",
+  "meaning_zh": "谈判",
+  "meaning_en": "negotiation",
+  "example_ja": "彼は相手と折衝して合意を得た。",
+  "example_zh": "他与对方进行了谈判并达成了协议。",
+  "example_en": "He negotiated with the other party and reached an agreement.",
+  "no": "3233",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1385950",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03233",
+  "section": "さ行",
+  "section_index": 1093,
+  "section_total": 1299,
+  "global_index": 1093,
+  "global_total": 1299,
+  "global_counter": "せ · 1093 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはあいてとせっしょうしてごういをえた。",
+  "display_word": "折衝",
+  "voice_word": "せっしょう。",
+  "voice_example": "彼は相手と折衝して合意を得た。"
+ },
+ {
+  "excel_row": 3235,
+  "word": "接触",
+  "reading": "せっしょく",
+  "pos": "名，サ変",
+  "meaning_zh": "接触；来往、交往、交际",
+  "meaning_en": "touch; contact; touching; contact (with people); dealings; relations; tangency",
+  "example_ja": "彼はいろいろな人種の人と接触している。",
+  "example_zh": "他与各种种族的人都有接触。",
+  "example_en": "He is in touch with all kinds of people.",
+  "no": "3234",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #289275 (CM) & #237478 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1385450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03234",
+  "section": "さ行",
+  "section_index": 1094,
+  "section_total": 1299,
+  "global_index": 1094,
+  "global_total": 1299,
+  "global_counter": "せ · 1094 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはいろいろなじんしゅのひととせっしょくしている。",
+  "display_word": "接触",
+  "voice_word": "せっしょく。",
+  "voice_example": "彼はいろいろな人種の人と接触している。"
+ },
+ {
+  "excel_row": 3236,
+  "word": "接する",
+  "reading": "せっする",
+  "pos": "サ変",
+  "meaning_zh": "接壤；交汇；接近；接触；应对、接待",
+  "meaning_en": "to touch; to come in contact with; to border on; to adjoin; to be adjacent; to be close; to receive (e.g. visitor); to attend to; to serve; to take care of; to look after; to act towards",
+  "example_ja": "娘とどう接したらいいのか、全くわからなくて。",
+  "example_zh": "完全不知道该如何对待女儿。",
+  "example_en": "I have no idea how to deal with my daughter.",
+  "no": "3235",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #261897 (CK) & #12312107 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1385350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03235",
+  "section": "さ行",
+  "section_index": 1095,
+  "section_total": 1299,
+  "global_index": 1095,
+  "global_total": 1299,
+  "global_counter": "せ · 1095 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "むすめとどうせっしたらいいのか、まったくわからなくて。",
+  "display_word": "接する",
+  "voice_word": "せっする。",
+  "voice_example": "娘とどう接したらいいのか、全くわからなくて。"
+ },
+ {
+  "excel_row": 3237,
+  "word": "接続",
+  "reading": "せつぞく",
+  "pos": "名，サ変",
+  "meaning_zh": "结合、连结；衔接",
+  "meaning_en": "connection; attachment; union; join; joint; link; changing trains",
+  "example_ja": "インターネット接続を確認してみてください。",
+  "example_zh": "请确认网络连接。",
+  "example_en": "Please check your internet connection.",
+  "no": "3236",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10110458 (ddnktr) & #12462080 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1385480",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03236",
+  "section": "さ行",
+  "section_index": 1096,
+  "section_total": 1299,
+  "global_index": 1096,
+  "global_total": 1299,
+  "global_counter": "せ · 1096 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いんたーねっとせつぞくをかくにんしてみてください。",
+  "display_word": "接続",
+  "voice_word": "せつぞく。",
+  "voice_example": "インターネット接続を確認してみてください。"
+ },
+ {
+  "excel_row": 3238,
+  "word": "絶対",
+  "reading": "ぜったい",
+  "pos": "名，副",
+  "meaning_zh": "绝对；决（不、没有）",
+  "meaning_en": "absolutely; definitely; unconditionally; absolute; unconditional; unmistakable; absoluteness",
+  "example_ja": "今、教えてくれたこと、絶対誰にも言わないよ。",
+  "example_zh": "我现在告诉你的事，绝对谁也不会说。",
+  "example_en": "I'll never tell anyone what you just told me.",
+  "no": "3237",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2537987 (CK) & #10645500 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386840",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03237",
+  "section": "さ行",
+  "section_index": 1097,
+  "section_total": 1299,
+  "global_index": 1097,
+  "global_total": 1299,
+  "global_counter": "ぜ · 1097 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "いま、おしえてくれたこと、ぜったいだれにもいわないよ。",
+  "display_word": "絶対",
+  "voice_word": "ぜったい。",
+  "voice_example": "今、教えてくれたこと、絶対誰にも言わないよ。"
+ },
+ {
+  "excel_row": 3239,
+  "word": "設置",
+  "reading": "せっち",
+  "pos": "名，サ変",
+  "meaning_zh": "设置、开设、设立；配置",
+  "meaning_en": "establishment; institution; installation (of a machine or equipment)",
+  "example_ja": "モーションセンサーを設置しました。",
+  "example_zh": "安装了运动传感器。",
+  "example_en": "I set up motion sensors.",
+  "no": "3238",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9165283 (DJ_Saidez) & #9458120 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03238",
+  "section": "さ行",
+  "section_index": 1098,
+  "section_total": 1299,
+  "global_index": 1098,
+  "global_total": 1299,
+  "global_counter": "せ · 1098 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "もーしょんせんさーをせっちしました。",
+  "display_word": "設置",
+  "voice_word": "せっち。",
+  "voice_example": "モーションセンサーを設置しました。"
+ },
+ {
+  "excel_row": 3240,
+  "word": "設定",
+  "reading": "せってい",
+  "pos": "名，サ変",
+  "meaning_zh": "设定、制定",
+  "meaning_en": "establishment; creation; posing (a problem); setting (movie, novel, etc.); scene; options setting; preference settings; configuration; setup",
+  "example_ja": "ゲームの設定を自由にカスタマイズした。",
+  "example_zh": "我自由地自定义了游戏设置。",
+  "example_en": "I customized the game settings freely.",
+  "no": "3239",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03239",
+  "section": "さ行",
+  "section_index": 1099,
+  "section_total": 1299,
+  "global_index": 1099,
+  "global_total": 1299,
+  "global_counter": "せ · 1099 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "げーむのせっていをじゆうにかすたまいずした。",
+  "display_word": "設定",
+  "voice_word": "せってい。",
+  "voice_example": "ゲームの設定を自由にカスタマイズした。"
+ },
+ {
+  "excel_row": 3241,
+  "word": "説得",
+  "reading": "せっとく",
+  "pos": "名，サ変",
+  "meaning_zh": "说服",
+  "meaning_en": "persuasion",
+  "example_ja": "彼女は、自分と結婚するよう、彼を説得した。",
+  "example_zh": "她说服了他和自己结婚。",
+  "example_en": "She persuaded him to marry her.",
+  "no": "3240",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #887326 (CK) & #3402642 (e4zh1nmcz)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03240",
+  "section": "さ行",
+  "section_index": 1100,
+  "section_total": 1299,
+  "global_index": 1100,
+  "global_total": 1299,
+  "global_counter": "せ · 1100 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かのじょは、じぶんとけっこんするよう、かれをせっとくした。",
+  "display_word": "説得",
+  "voice_word": "せっとく。",
+  "voice_example": "彼女は、自分と結婚するよう、彼を説得した。"
+ },
+ {
+  "excel_row": 3242,
+  "word": "切ない",
+  "reading": "せつない",
+  "pos": "形",
+  "meaning_zh": "苦恼、难过、痛苦",
+  "meaning_en": "painful; heartrending; trying; oppressive; suffocating; miserable",
+  "example_ja": "切ない思いをする。",
+  "example_zh": "感到苦恼。",
+  "example_en": "To feel distressed.",
+  "no": "3241",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1383770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1685"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3242,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03241",
+  "section": "さ行",
+  "section_index": 1101,
+  "section_total": 1299,
+  "global_index": 1101,
+  "global_total": 1299,
+  "global_counter": "せ · 1101 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1685"
+  ],
+  "pdf_numbers": [
+   1685
+  ],
+  "pdf_pages": [
+   165
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1685"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "せつないおもいをする。",
+  "display_word": "切ない",
+  "voice_word": "せつない。",
+  "voice_example": "切ない思いをする。"
+ },
+ {
+  "excel_row": 3243,
+  "word": "切迫",
+  "reading": "せっぱく",
+  "pos": "名，サ変",
+  "meaning_zh": "紧迫、吃紧；迫近、逼近",
+  "meaning_en": "pressure; urgency; tension; imminence; acuteness",
+  "example_ja": "期限が切迫する。",
+  "example_zh": "期限迫近。",
+  "example_en": "The deadline is approaching.",
+  "no": "3242",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1385160",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1686"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3243,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   },
+   {
+    "field": "example_ja",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-03242",
+  "section": "さ行",
+  "section_index": 1102,
+  "section_total": 1299,
+  "global_index": 1102,
+  "global_total": 1299,
+  "global_counter": "せ · 1102 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1686"
+  ],
+  "pdf_numbers": [
+   1686
+  ],
+  "pdf_pages": [
+   165
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1686"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "きげんがせっぱくする。",
+  "display_word": "切迫",
+  "voice_word": "せっぱく。",
+  "voice_example": "期限が切迫する。"
+ },
+ {
+  "excel_row": 3244,
+  "word": "設備",
+  "reading": "せつび",
+  "pos": "名，サ変",
+  "meaning_zh": "设备",
+  "meaning_en": "equipment; facilities; installation; accommodations; conveniences; arrangements",
+  "example_ja": "電器設備に近づかないように。",
+  "example_zh": "请勿靠近电器设备。",
+  "example_en": "Keep away from the electrical equipment.",
+  "no": "3243",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #279133 (CK) & #124860 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03243",
+  "section": "さ行",
+  "section_index": 1103,
+  "section_total": 1299,
+  "global_index": 1103,
+  "global_total": 1299,
+  "global_counter": "せ · 1103 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "でんきせつびにちかづかないように。",
+  "display_word": "設備",
+  "voice_word": "せつび。",
+  "voice_example": "電器設備に近づかないように。"
+ },
+ {
+  "excel_row": 3245,
+  "word": "絶望",
+  "reading": "ぜつぼう",
+  "pos": "名，サ変",
+  "meaning_zh": "绝望",
+  "meaning_en": "despair; hopelessness",
+  "example_ja": "絶望の境地に陥る。",
+  "example_zh": "陷入绝望。",
+  "example_en": "To fall into despair.",
+  "no": "3244",
+  "sources": [
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386960",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-1688"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 3245,
+    "backup": "N1-词汇数据-before-sa-completion.xlsx"
+   }
+  ],
+  "id": "N1X-03244",
+  "section": "さ行",
+  "section_index": 1104,
+  "section_total": 1299,
+  "global_index": 1104,
+  "global_total": 1299,
+  "global_counter": "ぜ · 1104 / 1299",
+  "pdf_entry_ids": [
+   "N1PDF-1688"
+  ],
+  "pdf_numbers": [
+   1688
+  ],
+  "pdf_pages": [
+   165
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-1688"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ぜつぼうのきょうちにおちいる。",
+  "display_word": "絶望",
+  "voice_word": "ぜつぼう。",
+  "voice_example": "絶望の境地に陥る。"
+ },
+ {
+  "excel_row": 3246,
+  "word": "説明",
+  "reading": "せつめい",
+  "pos": "名，サ変",
+  "meaning_zh": "说明",
+  "meaning_en": "explanation; exposition; description; account; caption; legend",
+  "example_ja": "理由はこうこうであるとちゃんと説明しなさい。",
+  "example_zh": "请清楚地说明理由就是这些。",
+  "example_en": "Explain exactly what the reasons are.",
+  "no": "3245",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #328052 (CK) & #75666 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386460",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03245",
+  "section": "さ行",
+  "section_index": 1105,
+  "section_total": 1299,
+  "global_index": 1105,
+  "global_total": 1299,
+  "global_counter": "せ · 1105 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "りゆうはこうこうであるとちゃんとせつめいしなさい。",
+  "display_word": "説明",
+  "voice_word": "せつめい。",
+  "voice_example": "理由はこうこうであるとちゃんと説明しなさい。"
+ },
+ {
+  "excel_row": 3247,
+  "word": "節約",
+  "reading": "せつやく",
+  "pos": "名，サ変",
+  "meaning_zh": "节约、节省",
+  "meaning_en": "saving (e.g. time, money, resources); economising; economizing",
+  "example_ja": "車を利用すれば時間をかなり節約できますよ。",
+  "example_zh": "如果利用汽车，可以节省不少时间。",
+  "example_en": "You'll save yourself a lot of time if you take the car.",
+  "no": "3246",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #265632 (CK) & #148925 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386350",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03246",
+  "section": "さ行",
+  "section_index": 1106,
+  "section_total": 1299,
+  "global_index": 1106,
+  "global_total": 1299,
+  "global_counter": "せ · 1106 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "くるまをりようすればじかんをかなりせつやくできますよ。",
+  "display_word": "節約",
+  "voice_word": "せつやく。",
+  "voice_example": "車を利用すれば時間をかなり節約できますよ。"
+ },
+ {
+  "excel_row": 3248,
+  "word": "設立",
+  "reading": "せつりつ",
+  "pos": "名，サ変",
+  "meaning_zh": "设立、开设、成立",
+  "meaning_en": "establishment; founding; incorporation (of a business)",
+  "example_ja": "ハーバード大学は１６３６年に設立された。",
+  "example_zh": "哈佛大学成立于1636年。",
+  "example_en": "Harvard University was founded in 1636.",
+  "no": "3247",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #35606 (CK) & #198415 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1386090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03247",
+  "section": "さ行",
+  "section_index": 1107,
+  "section_total": 1299,
+  "global_index": 1107,
+  "global_total": 1299,
+  "global_counter": "せ · 1107 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "はーばーどだいがくは１６３６ねんにせつりつされた。",
+  "display_word": "設立",
+  "voice_word": "せつりつ。",
+  "voice_example": "ハーバード大学は１６３６年に設立された。"
+ },
+ {
+  "excel_row": 3249,
+  "word": "瀬戸際",
+  "reading": "せとぎわ",
+  "pos": "名",
+  "meaning_zh": "关键时刻、紧要关头",
+  "meaning_en": "brink; verge; critical moment; crucial moment",
+  "example_ja": "会社は倒産の瀬戸際に立たされている。",
+  "example_zh": "公司已被逼到濒临倒闭的地步。",
+  "example_en": "The company is on the brink of bankruptcy.",
+  "no": "3248",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1374380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-03248",
+  "section": "さ行",
+  "section_index": 1108,
+  "section_total": 1299,
+  "global_index": 1108,
+  "global_total": 1299,
+  "global_counter": "せ · 1108 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かいしゃはとうさんのせとぎわにたたされている。",
+  "display_word": "瀬戸際",
+  "voice_word": "せとぎわ。",
+  "voice_example": "会社は倒産の瀬戸際に立たされている。"
+ },
+ {
+  "excel_row": 3250,
+  "word": "背中",
+  "reading": "せなか",
+  "pos": "名",
+  "meaning_zh": "背、背面",
+  "meaning_en": "back (of the body)",
+  "example_ja": "お腹と背中がくっつきそうなくらい腹ぺこだよ。",
+  "example_zh": "肚子饿得好像要把肚皮和背贴在一起了。",
+  "example_en": "I'm so hungry I could eat a horse.",
+  "no": "3249",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #953852 (CK) & #1157335 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1472800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03249",
+  "section": "さ行",
+  "section_index": 1109,
+  "section_total": 1299,
+  "global_index": 1109,
+  "global_total": 1299,
+  "global_counter": "せ · 1109 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "おなかとせなかがくっつきそうなくらいはらぺこだよ。",
+  "display_word": "背中",
+  "voice_word": "せなか。",
+  "voice_example": "お腹と背中がくっつきそうなくらい腹ぺこだよ。"
+ },
+ {
+  "excel_row": 3251,
+  "word": "是非",
+  "reading": "ぜひ",
+  "pos": "名，副",
+  "meaning_zh": "是非、善恶；一定、必定、肯定",
+  "meaning_en": "certainly; without fail; right and wrong; pros and cons",
+  "example_ja": "「キャッチボールしようか」「よし、是非やろう」",
+  "example_zh": "\"来玩接球吧？\" \"好，一定要玩！\"",
+  "example_en": "\"How about playing catch?\" \"Sure, why not?\"",
+  "no": "3250",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #73920 (CK) & #236631 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1374530",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-03250",
+  "section": "さ行",
+  "section_index": 1110,
+  "section_total": 1299,
+  "global_index": 1110,
+  "global_total": 1299,
+  "global_counter": "ぜ · 1110 / 1299",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "「きゃっちぼーるしようか」「よし、ぜひやろう」",
+  "display_word": "是非",
+  "voice_word": "ぜひ。",
+  "voice_example": "「キャッチボールしようか」「よし、是非やろう」"
+ }
+]

@@ -1,0 +1,305 @@
+{
+ "duration": 180.13333333333335,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "赤い",
+   "start": 0,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.12825,
+   "example_start": 2.0565,
+   "example_duration": 2.9657916666666666
+  },
+  {
+   "id": "word02",
+   "word": "足掻く",
+   "start": 5.7,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3199583333333333,
+   "example_start": 2.4399166666666665,
+   "example_duration": 3.2165
+  },
+  {
+   "id": "word03",
+   "word": "赤字",
+   "start": 12.033333333333333,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2435,
+   "example_start": 2.287,
+   "example_duration": 4.472541666666666
+  },
+  {
+   "id": "word04",
+   "word": "赤信号",
+   "start": 19.46666666666667,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.544125,
+   "example_start": 2.88825,
+   "example_duration": 3.0007083333333333
+  },
+  {
+   "id": "word05",
+   "word": "飽かす",
+   "start": 26.033333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 2.939208333333333
+  },
+  {
+   "id": "word06",
+   "word": "明かす",
+   "start": 31.533333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 1.180625
+  },
+  {
+   "id": "word07",
+   "word": "赤ちゃん",
+   "start": 37.03333333333333,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.2447916666666667,
+   "example_start": 2.2895833333333333,
+   "example_duration": 3.2412916666666667
+  },
+  {
+   "id": "word08",
+   "word": "暁",
+   "start": 43.233333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.339125,
+   "example_start": 2.47825,
+   "example_duration": 1.3935
+  },
+  {
+   "id": "word09",
+   "word": "明かり",
+   "start": 48.733333333333334,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.157,
+   "example_start": 2.114,
+   "example_duration": 3.605166666666667
+  },
+  {
+   "id": "word10",
+   "word": "上がる",
+   "start": 55.13333333333333,
+   "duration": 5.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0550833333333334,
+   "example_start": 1.9101666666666666,
+   "example_duration": 3.2703333333333333
+  },
+  {
+   "id": "word11",
+   "word": "揚がる",
+   "start": 60.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0550833333333334,
+   "example_start": 1.9101666666666666,
+   "example_duration": 2.17375
+  },
+  {
+   "id": "word12",
+   "word": "明るい",
+   "start": 66.46666666666667,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3007083333333334,
+   "example_start": 2.4014166666666665,
+   "example_duration": 4.407166666666667
+  },
+  {
+   "id": "word13",
+   "word": "空き",
+   "start": 73.93333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0530833333333334,
+   "example_start": 1.9061666666666666,
+   "example_duration": 2.34725
+  },
+  {
+   "id": "word14",
+   "word": "秋",
+   "start": 79.43333333333334,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0530833333333334,
+   "example_start": 1.9061666666666666,
+   "example_duration": 3.6662916666666665
+  },
+  {
+   "id": "word15",
+   "word": "飽き，厭き",
+   "start": 85.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0530833333333334,
+   "example_start": 1.9061666666666666,
+   "example_duration": 2.781458333333333
+  },
+  {
+   "id": "word16",
+   "word": "空き巣",
+   "start": 91.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.248375,
+   "example_start": 2.29675,
+   "example_duration": 1.5865833333333332
+  },
+  {
+   "id": "word17",
+   "word": "商う",
+   "start": 96.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3120416666666666,
+   "example_start": 2.4240833333333334,
+   "example_duration": 1.8578333333333332
+  },
+  {
+   "id": "word18",
+   "word": "明らか",
+   "start": 102.16666666666667,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2523333333333333,
+   "example_start": 2.304666666666667,
+   "example_duration": 3.3823333333333334
+  },
+  {
+   "id": "word19",
+   "word": "諦める",
+   "start": 108.53333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.39675,
+   "example_start": 2.5935,
+   "example_duration": 3.0885833333333332
+  },
+  {
+   "id": "word20",
+   "word": "飽きる",
+   "start": 114.86666666666666,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2377916666666666,
+   "example_start": 2.2755833333333335,
+   "example_duration": 2.9800416666666667
+  },
+  {
+   "id": "word21",
+   "word": "呆れる",
+   "start": 120.8,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.237,
+   "example_start": 2.274,
+   "example_duration": 1.5254583333333334
+  },
+  {
+   "id": "word22",
+   "word": "開く，明く",
+   "start": 126.3,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.0709583333333332,
+   "example_start": 1.9419166666666667,
+   "example_duration": 3.294375
+  },
+  {
+   "id": "word23",
+   "word": "空く",
+   "start": 132.2,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.0709583333333332,
+   "example_start": 1.9419166666666667,
+   "example_duration": 3.7056666666666667
+  },
+  {
+   "id": "word24",
+   "word": "悪",
+   "start": 138.5,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.0709583333333332,
+   "example_start": 1.9419166666666667,
+   "example_duration": 3.652041666666667
+  },
+  {
+   "id": "word25",
+   "word": "悪意",
+   "start": 144.76666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.211,
+   "example_start": 2.222,
+   "example_duration": 1.6851666666666667
+  },
+  {
+   "id": "word26",
+   "word": "悪質",
+   "start": 150.26666666666668,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3734583333333332,
+   "example_start": 2.5469166666666667,
+   "example_duration": 1.3380833333333333
+  },
+  {
+   "id": "word27",
+   "word": "握手",
+   "start": 155.76666666666668,
+   "duration": 6.9,
+   "word_first": 0.3,
+   "word_second": 1.2445833333333334,
+   "example_start": 2.2891666666666666,
+   "example_duration": 3.9507083333333335
+  },
+  {
+   "id": "word28",
+   "word": "悪臭",
+   "start": 162.66666666666669,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 2.8786666666666667
+  },
+  {
+   "id": "word29",
+   "word": "悪習",
+   "start": 168.86666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 2.14425
+  },
+  {
+   "id": "word30",
+   "word": "悪循環",
+   "start": 174.36666666666667,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.524375,
+   "example_start": 2.8487500000000003,
+   "example_duration": 2.259375
+  }
+ ]
+}

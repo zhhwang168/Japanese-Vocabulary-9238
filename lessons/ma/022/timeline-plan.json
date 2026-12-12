@@ -1,0 +1,305 @@
+{
+ "duration": 180.8,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "明暗",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.349625,
+   "example_start": 2.4992500000000004,
+   "example_duration": 2.1750416666666665
+  },
+  {
+   "id": "word02",
+   "word": "明快",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.24125,
+   "example_start": 2.2825,
+   "example_duration": 2.4317083333333334
+  },
+  {
+   "id": "word03",
+   "word": "明確",
+   "start": 11.0,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3216666666666665,
+   "example_start": 2.4433333333333334,
+   "example_duration": 3.9630833333333335
+  },
+  {
+   "id": "word04",
+   "word": "銘柄",
+   "start": 18.066666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2377916666666666,
+   "example_start": 2.2755833333333335,
+   "example_duration": 2.101208333333333
+  },
+  {
+   "id": "word05",
+   "word": "明記",
+   "start": 23.566666666666666,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.338875,
+   "example_start": 2.47775,
+   "example_duration": 2.380625
+  },
+  {
+   "id": "word06",
+   "word": "名作",
+   "start": 29.1,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.4005,
+   "example_start": 2.6010000000000004,
+   "example_duration": 3.72475
+  },
+  {
+   "id": "word07",
+   "word": "名産",
+   "start": 36.1,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3192083333333333,
+   "example_start": 2.438416666666667,
+   "example_duration": 1.89125
+  },
+  {
+   "id": "word08",
+   "word": "名刺",
+   "start": 41.6,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2958749999999999,
+   "example_start": 2.39175,
+   "example_duration": 2.160875
+  },
+  {
+   "id": "word09",
+   "word": "名詞",
+   "start": 47.1,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2958749999999999,
+   "example_start": 2.39175,
+   "example_duration": 2.4715
+  },
+  {
+   "id": "word10",
+   "word": "明示",
+   "start": 52.63333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3505833333333332,
+   "example_start": 2.5011666666666668,
+   "example_duration": 1.9095833333333334
+  },
+  {
+   "id": "word11",
+   "word": "名所",
+   "start": 58.13333333333333,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.3392916666666665,
+   "example_start": 2.4785833333333334,
+   "example_duration": 2.5652083333333335
+  },
+  {
+   "id": "word12",
+   "word": "名称",
+   "start": 63.833333333333336,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4087083333333332,
+   "example_start": 2.6174166666666667,
+   "example_duration": 1.3417916666666667
+  },
+  {
+   "id": "word13",
+   "word": "命じる",
+   "start": 69.33333333333334,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3154166666666667,
+   "example_start": 2.4308333333333336,
+   "example_duration": 3.4758333333333336
+  },
+  {
+   "id": "word14",
+   "word": "銘じる",
+   "start": 75.9,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3154166666666667,
+   "example_start": 2.4308333333333336,
+   "example_duration": 2.414041666666667
+  },
+  {
+   "id": "word15",
+   "word": "迷信",
+   "start": 81.4,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4264583333333334,
+   "example_start": 2.6529166666666666,
+   "example_duration": 1.382
+  },
+  {
+   "id": "word16",
+   "word": "名人",
+   "start": 86.9,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.292125,
+   "example_start": 2.38425,
+   "example_duration": 3.2137083333333334
+  },
+  {
+   "id": "word17",
+   "word": "瞑想",
+   "start": 93.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4065,
+   "example_start": 2.613,
+   "example_duration": 1.669625
+  },
+  {
+   "id": "word18",
+   "word": "命中",
+   "start": 98.66666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2069583333333334,
+   "example_start": 2.2139166666666665,
+   "example_duration": 1.3884583333333333
+  },
+  {
+   "id": "word19",
+   "word": "酩酊",
+   "start": 104.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.31725,
+   "example_start": 2.4345000000000003,
+   "example_duration": 1.7186666666666666
+  },
+  {
+   "id": "word20",
+   "word": "冥土",
+   "start": 109.66666666666667,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.28525,
+   "example_start": 2.3705000000000003,
+   "example_duration": 2.8761666666666668
+  },
+  {
+   "id": "word21",
+   "word": "鳴動",
+   "start": 115.56666666666668,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.42575,
+   "example_start": 2.6515,
+   "example_duration": 3.5023333333333335
+  },
+  {
+   "id": "word22",
+   "word": "命日",
+   "start": 122.4,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.45325,
+   "example_start": 2.7065,
+   "example_duration": 3.9085833333333335
+  },
+  {
+   "id": "word23",
+   "word": "明白",
+   "start": 129.66666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3657083333333333,
+   "example_start": 2.531416666666667,
+   "example_duration": 1.2950416666666666
+  },
+  {
+   "id": "word24",
+   "word": "冥福",
+   "start": 135.16666666666669,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3576666666666666,
+   "example_start": 2.5153333333333334,
+   "example_duration": 1.894875
+  },
+  {
+   "id": "word25",
+   "word": "名物",
+   "start": 140.66666666666669,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.369,
+   "example_start": 2.538,
+   "example_duration": 3.7662916666666666
+  },
+  {
+   "id": "word26",
+   "word": "名簿",
+   "start": 147.63333333333335,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2851666666666666,
+   "example_start": 2.3703333333333334,
+   "example_duration": 1.7750416666666666
+  },
+  {
+   "id": "word27",
+   "word": "銘銘",
+   "start": 153.13333333333335,
+   "duration": 7.5,
+   "word_first": 0.3,
+   "word_second": 1.4258333333333333,
+   "example_start": 2.651666666666667,
+   "example_duration": 4.174166666666666
+  },
+  {
+   "id": "word28",
+   "word": "明滅",
+   "start": 160.63333333333335,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4934166666666666,
+   "example_start": 2.7868333333333335,
+   "example_duration": 3.98925
+  },
+  {
+   "id": "word29",
+   "word": "名目",
+   "start": 168.0666666666667,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3547916666666666,
+   "example_start": 2.5095833333333335,
+   "example_duration": 4.050541666666667
+  },
+  {
+   "id": "word30",
+   "word": "名誉",
+   "start": 175.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3058333333333334,
+   "example_start": 2.4116666666666666,
+   "example_duration": 1.3205
+  }
+ ]
+}

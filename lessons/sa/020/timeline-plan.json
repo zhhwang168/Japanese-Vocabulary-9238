@@ -1,0 +1,305 @@
+{
+ "duration": 192.40000000000003,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "出張",
+   "start": 0,
+   "duration": 6.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4716666666666667,
+   "example_start": 2.7433333333333336,
+   "example_duration": 3.514666666666667
+  },
+  {
+   "id": "word02",
+   "word": "出入",
+   "start": 6.933333333333334,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.6332916666666668,
+   "example_start": 3.0665833333333334,
+   "example_duration": 2.45425
+  },
+  {
+   "id": "word03",
+   "word": "出発",
+   "start": 13.133333333333333,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4418333333333333,
+   "example_start": 2.683666666666667,
+   "example_duration": 3.27175
+  },
+  {
+   "id": "word04",
+   "word": "出版",
+   "start": 19.766666666666666,
+   "duration": 7.6,
+   "word_first": 0.3,
+   "word_second": 1.4535416666666667,
+   "example_start": 2.7070833333333337,
+   "example_duration": 4.226541666666667
+  },
+  {
+   "id": "word05",
+   "word": "出力",
+   "start": 27.366666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 2.0705
+  },
+  {
+   "id": "word06",
+   "word": "首都",
+   "start": 32.86666666666667,
+   "duration": 7.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 4.93075
+  },
+  {
+   "id": "word07",
+   "word": "主導",
+   "start": 40.63333333333333,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.5377083333333332,
+   "example_start": 2.8754166666666667,
+   "example_duration": 2.0227916666666665
+  },
+  {
+   "id": "word08",
+   "word": "受動",
+   "start": 46.2,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 3.019125
+  },
+  {
+   "id": "word09",
+   "word": "取得",
+   "start": 52.233333333333334,
+   "duration": 7.3,
+   "word_first": 0.3,
+   "word_second": 1.242875,
+   "example_start": 2.28575,
+   "example_duration": 4.346541666666667
+  },
+  {
+   "id": "word10",
+   "word": "守備",
+   "start": 59.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1395416666666667,
+   "example_start": 2.079083333333333,
+   "example_duration": 1.410375
+  },
+  {
+   "id": "word11",
+   "word": "首尾",
+   "start": 65.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1395416666666667,
+   "example_start": 2.079083333333333,
+   "example_duration": 2.1365833333333333
+  },
+  {
+   "id": "word12",
+   "word": "主賓",
+   "start": 70.53333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.38875,
+   "example_start": 2.5775,
+   "example_duration": 1.995375
+  },
+  {
+   "id": "word13",
+   "word": "主婦",
+   "start": 76.03333333333333,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 0.95,
+   "example_start": 1.7000000000000002,
+   "example_duration": 3.346
+  },
+  {
+   "id": "word14",
+   "word": "趣味",
+   "start": 81.73333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.168,
+   "example_start": 2.136,
+   "example_duration": 3.539458333333333
+  },
+  {
+   "id": "word15",
+   "word": "寿命",
+   "start": 88.06666666666666,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.2635833333333333,
+   "example_start": 2.327166666666667,
+   "example_duration": 3.5031666666666665
+  },
+  {
+   "id": "word16",
+   "word": "種目",
+   "start": 94.56666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3881666666666665,
+   "example_start": 2.5763333333333334,
+   "example_duration": 2.1268333333333334
+  },
+  {
+   "id": "word17",
+   "word": "主役",
+   "start": 100.06666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3240833333333333,
+   "example_start": 2.448166666666667,
+   "example_duration": 1.8103333333333333
+  },
+  {
+   "id": "word18",
+   "word": "主要",
+   "start": 105.56666666666666,
+   "duration": 7.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3258333333333334,
+   "example_start": 2.4516666666666667,
+   "example_duration": 4.652
+  },
+  {
+   "id": "word19",
+   "word": "受容",
+   "start": 113.33333333333333,
+   "duration": 6.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2386666666666666,
+   "example_start": 2.2773333333333334,
+   "example_duration": 3.4126666666666665
+  },
+  {
+   "id": "word20",
+   "word": "需要",
+   "start": 119.69999999999999,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.2386666666666666,
+   "example_start": 2.2773333333333334,
+   "example_duration": 3.847375
+  },
+  {
+   "id": "word21",
+   "word": "主流",
+   "start": 126.49999999999999,
+   "duration": 6.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2629166666666667,
+   "example_start": 2.325833333333333,
+   "example_duration": 3.54725
+  },
+  {
+   "id": "word22",
+   "word": "主力",
+   "start": 133.03333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.5369583333333334,
+   "example_start": 2.8739166666666667,
+   "example_duration": 2.762125
+  },
+  {
+   "id": "word23",
+   "word": "種類",
+   "start": 139.33333333333334,
+   "duration": 6.4,
+   "word_first": 0.3,
+   "word_second": 1.30075,
+   "example_start": 2.4015,
+   "example_duration": 3.32775
+  },
+  {
+   "id": "word24",
+   "word": "手腕",
+   "start": 145.73333333333335,
+   "duration": 6.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3465416666666667,
+   "example_start": 2.4930833333333333,
+   "example_duration": 3.613583333333333
+  },
+  {
+   "id": "word25",
+   "word": "順位",
+   "start": 152.50000000000003,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 4.345125
+  },
+  {
+   "id": "word26",
+   "word": "潤滑油",
+   "start": 159.53333333333336,
+   "duration": 6.833333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4930833333333333,
+   "example_start": 2.786166666666667,
+   "example_duration": 3.38325
+  },
+  {
+   "id": "word27",
+   "word": "瞬間",
+   "start": 166.3666666666667,
+   "duration": 7.4,
+   "word_first": 0.3,
+   "word_second": 1.4515833333333332,
+   "example_start": 2.7031666666666667,
+   "example_duration": 4.017666666666667
+  },
+  {
+   "id": "word28",
+   "word": "循環",
+   "start": 173.7666666666667,
+   "duration": 6.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2445833333333334,
+   "example_start": 2.2891666666666666,
+   "example_duration": 3.701416666666667
+  },
+  {
+   "id": "word29",
+   "word": "順序",
+   "start": 180.43333333333337,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 3.1545833333333335
+  },
+  {
+   "id": "word30",
+   "word": "準じる",
+   "start": 186.43333333333337,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2885833333333334,
+   "example_start": 2.377166666666667,
+   "example_duration": 2.9225
+  }
+ ]
+}

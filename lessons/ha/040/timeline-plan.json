@@ -1,0 +1,305 @@
+{
+ "duration": 182.8,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "不用，不要",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2727083333333333,
+   "example_start": 2.3454166666666665,
+   "example_duration": 1.8154166666666667
+  },
+  {
+   "id": "word02",
+   "word": "舞踊",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1931666666666667,
+   "example_start": 2.1863333333333332,
+   "example_duration": 1.1692083333333334
+  },
+  {
+   "id": "word03",
+   "word": "不養生",
+   "start": 11.0,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.6289166666666668,
+   "example_start": 3.0578333333333334,
+   "example_duration": 2.9917083333333334
+  },
+  {
+   "id": "word04",
+   "word": "不用心，無用心",
+   "start": 17.7,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.43,
+   "example_start": 2.66,
+   "example_duration": 2.6492916666666666
+  },
+  {
+   "id": "word05",
+   "word": "ぶよぶよ",
+   "start": 23.666666666666664,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.29425,
+   "example_start": 2.3885,
+   "example_duration": 2.279375
+  },
+  {
+   "id": "word06",
+   "word": "無頼",
+   "start": 29.166666666666664,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.1639583333333334,
+   "example_start": 2.1279166666666667,
+   "example_duration": 2.7957083333333332
+  },
+  {
+   "id": "word07",
+   "word": "部落",
+   "start": 34.766666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.191125,
+   "example_start": 2.18225,
+   "example_duration": 2.652791666666667
+  },
+  {
+   "id": "word08",
+   "word": "ぶら下がる",
+   "start": 40.266666666666666,
+   "duration": 8.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4502083333333333,
+   "example_start": 2.700416666666667,
+   "example_duration": 5.596958333333333
+  },
+  {
+   "id": "word09",
+   "word": "ぶら下げる",
+   "start": 49.233333333333334,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3403333333333334,
+   "example_start": 2.4806666666666666,
+   "example_duration": 2.50525
+  },
+  {
+   "id": "word10",
+   "word": "不埒",
+   "start": 54.9,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.23325,
+   "example_start": 2.2665,
+   "example_duration": 2.776708333333333
+  },
+  {
+   "id": "word11",
+   "word": "ふらつく",
+   "start": 60.6,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2528333333333332,
+   "example_start": 2.3056666666666668,
+   "example_duration": 3.17125
+  },
+  {
+   "id": "word12",
+   "word": "ぶらつく",
+   "start": 66.73333333333333,
+   "duration": 7.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.243625,
+   "example_start": 2.2872500000000002,
+   "example_duration": 4.61825
+  },
+  {
+   "id": "word13",
+   "word": "ふらふら",
+   "start": 74.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.035833333333333
+  },
+  {
+   "id": "word14",
+   "word": "ぶらぶら",
+   "start": 79.8,
+   "duration": 6.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2260416666666667,
+   "example_start": 2.252083333333333,
+   "example_duration": 3.1481666666666666
+  },
+  {
+   "id": "word15",
+   "word": "ふらり（と）",
+   "start": 85.86666666666666,
+   "duration": 5.666666666666667,
+   "word_first": 0.3,
+   "word_second": 1.320875,
+   "example_start": 2.4417500000000003,
+   "example_duration": 2.5454166666666667
+  },
+  {
+   "id": "word16",
+   "word": "振り",
+   "start": 91.53333333333333,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.0444583333333333,
+   "example_start": 1.8889166666666668,
+   "example_duration": 3.7539166666666666
+  },
+  {
+   "id": "word17",
+   "word": "不利",
+   "start": 97.83333333333333,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.0444583333333333,
+   "example_start": 1.8889166666666668,
+   "example_duration": 3.7924166666666665
+  },
+  {
+   "id": "word18",
+   "word": "振り当てる",
+   "start": 104.16666666666666,
+   "duration": 6.2,
+   "word_first": 0.3,
+   "word_second": 1.4330416666666665,
+   "example_start": 2.6660833333333334,
+   "example_duration": 2.873125
+  },
+  {
+   "id": "word19",
+   "word": "振り替え",
+   "start": 110.36666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2435833333333333,
+   "example_start": 2.287166666666667,
+   "example_duration": 1.748125
+  },
+  {
+   "id": "word20",
+   "word": "振り替える",
+   "start": 115.86666666666666,
+   "duration": 6.0,
+   "word_first": 0.3,
+   "word_second": 1.34,
+   "example_start": 2.48,
+   "example_duration": 2.85625
+  },
+  {
+   "id": "word21",
+   "word": "振り返る",
+   "start": 121.86666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.34,
+   "example_start": 2.48,
+   "example_duration": 1.5065416666666667
+  },
+  {
+   "id": "word22",
+   "word": "振り仮名",
+   "start": 127.36666666666666,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3813333333333333,
+   "example_start": 2.562666666666667,
+   "example_duration": 2.307875
+  },
+  {
+   "id": "word23",
+   "word": "振り切る",
+   "start": 132.9,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2440416666666667,
+   "example_start": 2.2880833333333332,
+   "example_duration": 3.524125
+  },
+  {
+   "id": "word24",
+   "word": "振り込む",
+   "start": 139.36666666666667,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.3786666666666667,
+   "example_start": 2.5573333333333337,
+   "example_duration": 2.3808333333333334
+  },
+  {
+   "id": "word25",
+   "word": "降りしきる",
+   "start": 144.96666666666667,
+   "duration": 6.633333333333334,
+   "word_first": 0.3,
+   "word_second": 1.379375,
+   "example_start": 2.5587500000000003,
+   "example_duration": 3.412
+  },
+  {
+   "id": "word26",
+   "word": "振袖",
+   "start": 151.6,
+   "duration": 7.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2082916666666668,
+   "example_start": 2.2165833333333333,
+   "example_duration": 4.582583333333333
+  },
+  {
+   "id": "word27",
+   "word": "振りまく",
+   "start": 159.06666666666666,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.239375,
+   "example_start": 2.27875,
+   "example_duration": 2.961291666666667
+  },
+  {
+   "id": "word28",
+   "word": "振り向く",
+   "start": 164.96666666666667,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.185125,
+   "example_start": 2.1702500000000002,
+   "example_duration": 3.013708333333333
+  },
+  {
+   "id": "word29",
+   "word": "振り向ける",
+   "start": 170.83333333333334,
+   "duration": 6.466666666666667,
+   "word_first": 0.3,
+   "word_second": 1.4352916666666666,
+   "example_start": 2.6705833333333335,
+   "example_duration": 3.1170833333333334
+  },
+  {
+   "id": "word30",
+   "word": "不慮",
+   "start": 177.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0718333333333334,
+   "example_start": 1.9436666666666667,
+   "example_duration": 1.885625
+  }
+ ]
+}

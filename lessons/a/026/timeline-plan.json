@@ -1,0 +1,265 @@
+{
+ "duration": 153.96666666666664,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "選ぶ",
+   "start": 0,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.1376666666666666,
+   "example_start": 2.0753333333333335,
+   "example_duration": 3.43775
+  },
+  {
+   "id": "word02",
+   "word": "襟",
+   "start": 6.166666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0391249999999999,
+   "example_start": 1.87825,
+   "example_duration": 1.8872083333333334
+  },
+  {
+   "id": "word03",
+   "word": "選り好み",
+   "start": 11.666666666666668,
+   "duration": 5.6,
+   "word_first": 0.3,
+   "word_second": 1.4165416666666666,
+   "example_start": 2.6330833333333334,
+   "example_duration": 2.3009166666666667
+  },
+  {
+   "id": "word04",
+   "word": "得る",
+   "start": 17.266666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0091666666666668,
+   "example_start": 1.8183333333333334,
+   "example_duration": 3.0003333333333333
+  },
+  {
+   "id": "word05",
+   "word": "円",
+   "start": 22.766666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0862916666666667,
+   "example_start": 1.9725833333333336,
+   "example_duration": 2.8372083333333333
+  },
+  {
+   "id": "word06",
+   "word": "縁",
+   "start": 28.266666666666666,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.0862916666666667,
+   "example_start": 1.9725833333333336,
+   "example_duration": 0.9558333333333333
+  },
+  {
+   "id": "word07",
+   "word": "延延",
+   "start": 33.766666666666666,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.184875,
+   "example_start": 2.16975,
+   "example_duration": 3.3401666666666667
+  },
+  {
+   "id": "word08",
+   "word": "円滑",
+   "start": 39.93333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3209166666666667,
+   "example_start": 2.4418333333333337,
+   "example_duration": 2.0165
+  },
+  {
+   "id": "word09",
+   "word": "縁起",
+   "start": 45.43333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2486666666666666,
+   "example_start": 2.2973333333333334,
+   "example_duration": 1.9176666666666666
+  },
+  {
+   "id": "word10",
+   "word": "演技",
+   "start": 50.93333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2486666666666666,
+   "example_start": 2.2973333333333334,
+   "example_duration": 2.0716666666666668
+  },
+  {
+   "id": "word11",
+   "word": "婉曲",
+   "start": 56.43333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3999166666666667,
+   "example_start": 2.599833333333333,
+   "example_duration": 1.31375
+  },
+  {
+   "id": "word12",
+   "word": "演劇",
+   "start": 61.93333333333333,
+   "duration": 6.8,
+   "word_first": 0.3,
+   "word_second": 1.3605,
+   "example_start": 2.5210000000000004,
+   "example_duration": 3.598708333333333
+  },
+  {
+   "id": "word13",
+   "word": "援護",
+   "start": 68.73333333333333,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1697083333333333,
+   "example_start": 2.1394166666666665,
+   "example_duration": 3.0481666666666665
+  },
+  {
+   "id": "word14",
+   "word": "演習",
+   "start": 74.6,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.38375,
+   "example_start": 2.5675000000000003,
+   "example_duration": 3.076041666666667
+  },
+  {
+   "id": "word15",
+   "word": "演出",
+   "start": 80.89999999999999,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.414,
+   "example_start": 2.628,
+   "example_duration": 2.2304583333333334
+  },
+  {
+   "id": "word16",
+   "word": "援助",
+   "start": 86.43333333333332,
+   "duration": 6.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2219583333333333,
+   "example_start": 2.243916666666667,
+   "example_duration": 4.0725
+  },
+  {
+   "id": "word17",
+   "word": "炎症",
+   "start": 93.39999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3330833333333334,
+   "example_start": 2.4661666666666666,
+   "example_duration": 1.2572083333333333
+  },
+  {
+   "id": "word18",
+   "word": "演じる",
+   "start": 98.89999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3273333333333333,
+   "example_start": 2.4546666666666668,
+   "example_duration": 1.3960416666666666
+  },
+  {
+   "id": "word19",
+   "word": "沿線",
+   "start": 104.39999999999999,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.4065,
+   "example_start": 2.613,
+   "example_duration": 1.9919166666666666
+  },
+  {
+   "id": "word20",
+   "word": "演説",
+   "start": 109.89999999999999,
+   "duration": 7.066666666666666,
+   "word_first": 0.3,
+   "word_second": 1.3667083333333334,
+   "example_start": 2.533416666666667,
+   "example_duration": 3.8742083333333333
+  },
+  {
+   "id": "word21",
+   "word": "演奏",
+   "start": 116.96666666666665,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3177916666666667,
+   "example_start": 2.435583333333333,
+   "example_duration": 3.1657083333333333
+  },
+  {
+   "id": "word22",
+   "word": "縁談",
+   "start": 123.23333333333332,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2592916666666667,
+   "example_start": 2.318583333333333,
+   "example_duration": 1.38025
+  },
+  {
+   "id": "word23",
+   "word": "延長",
+   "start": 128.73333333333332,
+   "duration": 6.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3588333333333333,
+   "example_start": 2.5176666666666665,
+   "example_duration": 3.261416666666667
+  },
+  {
+   "id": "word24",
+   "word": "鉛筆",
+   "start": 135.16666666666666,
+   "duration": 6.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4130833333333332,
+   "example_start": 2.6261666666666668,
+   "example_duration": 3.45125
+  },
+  {
+   "id": "word25",
+   "word": "円満",
+   "start": 141.89999999999998,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2005,
+   "example_start": 2.201,
+   "example_duration": 0.81125
+  },
+  {
+   "id": "word26",
+   "word": "遠慮",
+   "start": 147.39999999999998,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.1890833333333333,
+   "example_start": 2.178166666666667,
+   "example_duration": 3.7203333333333335
+  }
+ ]
+}

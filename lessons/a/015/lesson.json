@@ -1,0 +1,1366 @@
+[
+ {
+  "excel_row": 371,
+  "word": "囲碁",
+  "reading": "いご",
+  "pos": "名",
+  "meaning_zh": "围棋 1",
+  "meaning_en": "go (board game)",
+  "example_ja": "祖父は囲碁でよく勝つ。",
+  "example_zh": "祖父在围棋中经常获胜。",
+  "example_en": "My grandfather often wins at Go.",
+  "no": 370,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1155990",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00370",
+  "display_word": "囲碁",
+  "voice_word": "いご。",
+  "voice_example": "祖父は囲碁でよく勝つ。",
+  "example_reading": "そふはいごでよくかつ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0370 / 0894",
+  "global_index": 370,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 372,
+  "word": "憩い",
+  "reading": "いこい",
+  "pos": "名",
+  "meaning_zh": "休息 1",
+  "meaning_en": "rest; relaxation",
+  "example_ja": "市民の憩いの場",
+  "example_zh": "市民休息的场所。",
+  "example_en": "A place for citizens to rest.",
+  "no": 371,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1250580",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00371",
+  "display_word": "憩い",
+  "voice_word": "いこい。",
+  "voice_example": "市民の憩いの場",
+  "example_reading": "しみんのいこいのば",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0371 / 0894",
+  "global_index": 371,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0144",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 373,
+  "word": "移行",
+  "reading": "いこう",
+  "pos": "名，サ変",
+  "meaning_zh": "转移、过度",
+  "meaning_en": "transition; changeover; switchover; shift; transfer (of powers, weight, etc.); shift (e.g. of centre of gravity)",
+  "example_ja": "新しい教育制度への移行",
+  "example_zh": "向新的教育制度过渡。",
+  "example_en": "Transition to a new educational system.",
+  "no": 372,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1158240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00372",
+  "display_word": "移行",
+  "voice_word": "いこう。",
+  "voice_example": "新しい教育制度への移行",
+  "example_reading": "あたらしいきょういくせいどへのいこう",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0372 / 0894",
+  "global_index": 372,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0146",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 374,
+  "word": "意向",
+  "reading": "いこう",
+  "pos": "名",
+  "meaning_zh": "意图、愿望",
+  "meaning_en": "intention; inclination; mind; idea; wish; view",
+  "example_ja": "相手の意向を聞く。",
+  "example_zh": "询问对方的意向。",
+  "example_en": "Ask the other party's intentions.",
+  "no": 373,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1587200",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00373",
+  "display_word": "意向",
+  "voice_word": "いこう。",
+  "voice_example": "相手の意向を聞く。",
+  "example_reading": "あいてのいこうをきく。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0373 / 0894",
+  "global_index": 373,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0145",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 375,
+  "word": "潔い",
+  "reading": "いさぎよい",
+  "pos": "形",
+  "meaning_zh": "坦率、勇敢；干脆 1",
+  "meaning_en": "gracious (defeat, apology, etc.); graceful; honourable (e.g. death); noble; gallant; brave; manly; sportsmanlike; unspoiled (scenery, etc.); pure; clean",
+  "example_ja": "潔く自分の非を認める。",
+  "example_zh": "坦率地承认自己的错误。",
+  "example_en": "Admit one's mistakes frankly.",
+  "no": 374,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1254440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00374",
+  "display_word": "潔い",
+  "voice_word": "いさぎよい。",
+  "voice_example": "潔く自分の非を認める。",
+  "example_reading": "いさぎよくじぶんのひをみとめる。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0374 / 0894",
+  "global_index": 374,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0148",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 376,
+  "word": "聊か，些か",
+  "reading": "いささか",
+  "pos": "副",
+  "meaning_zh": "仅仅、很少 1",
+  "meaning_en": "a little; a bit; somewhat; slightly; rather",
+  "example_ja": "聊かだが、その言葉は心に響いた。",
+  "example_zh": "虽然只是寥寥数语，但那些话却触动了我的心。",
+  "example_en": "Although it was just a little, those words touched my heart.",
+  "no": 375,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1610600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00375",
+  "display_word": "聊か",
+  "voice_word": "いささか。",
+  "voice_example": "聊かだが、その言葉は心に響いた。",
+  "example_reading": "いささかだが、そのことばはこころにひびいた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0375 / 0894",
+  "global_index": 375,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 377,
+  "word": "勇ましい",
+  "reading": "いさましい",
+  "pos": "形",
+  "meaning_zh": "勇敢的；大胆的；雄壮 1",
+  "meaning_en": "brave; valiant; gallant; courageous; stirring; vigorous; rousing",
+  "example_ja": "勇ましい行為",
+  "example_zh": "勇敢的行为。",
+  "example_en": "Brave acts.",
+  "no": 376,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1539660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00376",
+  "display_word": "勇ましい",
+  "voice_word": "いさましい。",
+  "voice_example": "勇ましい行為",
+  "example_reading": "いさましいこうい",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0376 / 0894",
+  "global_index": 376,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0150",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 378,
+  "word": "諫める",
+  "reading": "いさめる",
+  "pos": "他下一",
+  "meaning_zh": "禁止、制止；劝告、谏告 1",
+  "meaning_en": "to remonstrate; to admonish (someone) for; to advise (someone) not to; to warn against",
+  "example_ja": "彼は友人を諫め、危険から守った。",
+  "example_zh": "他劝告朋友，使其免受危险。",
+  "example_en": "He advised his friend and protected him from danger.",
+  "no": 377,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1572800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00377",
+  "display_word": "諫める",
+  "voice_word": "いさめる。",
+  "voice_example": "彼は友人を諫め、危険から守った。",
+  "example_reading": "かれはゆうじんをいさめ、きけんからまもった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0377 / 0894",
+  "global_index": 377,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 379,
+  "word": "遺産",
+  "reading": "いさん",
+  "pos": "名",
+  "meaning_zh": "遗产；（先人的）功绩 1",
+  "meaning_en": "inheritance; bequest; legacy; heritage",
+  "example_ja": "世界遺産",
+  "example_zh": "世界遗产。",
+  "example_en": "World Heritage",
+  "no": 378,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1159260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00378",
+  "display_word": "遺産",
+  "voice_word": "いさん。",
+  "voice_example": "世界遺産",
+  "example_reading": "せかいいさん",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0378 / 0894",
+  "global_index": 378,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0151",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 380,
+  "word": "石",
+  "reading": "いし",
+  "pos": "名",
+  "meaning_zh": "石子；宝石",
+  "meaning_en": "stone; rock; pebble; jewel; precious stone; flint (in a lighter)",
+  "example_ja": "その石は重すぎて誰も持ち上げられなかった。",
+  "example_zh": "那块石头太重了，谁也搬不动。",
+  "example_en": "The stone was so heavy that nobody could lift it.",
+  "no": 379,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1382440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #45882 (CK) & #208623 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00379",
+  "display_word": "石",
+  "voice_word": "いし。",
+  "voice_example": "その石は重すぎて誰も持ち上げられなかった。",
+  "example_reading": "そのいしはおもすぎてだれももちあげられなかった。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0379 / 0894",
+  "global_index": 379,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 381,
+  "word": "意志",
+  "reading": "いし",
+  "pos": "名",
+  "meaning_zh": "意志；意向",
+  "meaning_en": "will; volition; intention; intent; determination",
+  "example_ja": "意志に反して何かを無理にさせる事はできない。",
+  "example_zh": "违背意志强迫人做某事是不可能的。",
+  "example_en": "No one can force you to do anything against your will.",
+  "no": 380,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1156560",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #28212 (CK) & #191052 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00380",
+  "display_word": "意志",
+  "voice_word": "いし。",
+  "voice_example": "意志に反して何かを無理にさせる事はできない。",
+  "example_reading": "いしにはんしてなんかをむりにさせることはできない。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0380 / 0894",
+  "global_index": 380,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 382,
+  "word": "意思",
+  "reading": "いし",
+  "pos": "名",
+  "meaning_zh": "想法、打算",
+  "meaning_en": "intention; wish; purpose; mind (to do)",
+  "example_ja": "言葉は人々が他人と意思伝達をする手段である。",
+  "example_zh": "语言是人们与他人交流思想的手段。",
+  "example_en": "Language is the means by which people communicate with others.",
+  "no": 381,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1156610",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #239788 (Snout) & #174681 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00381",
+  "display_word": "意思",
+  "voice_word": "いし。",
+  "voice_example": "言葉は人々が他人と意思伝達をする手段である。",
+  "example_reading": "ことばはひとびとがたにんといしでんたつをするしゅだんである。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0381 / 0894",
+  "global_index": 381,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 383,
+  "word": "意地",
+  "reading": "いじ",
+  "pos": "名",
+  "meaning_zh": "气质、性情；固执、要强；物欲、食欲",
+  "meaning_en": "stubbornness; obstinacy; willpower; pride; disposition; nature; appetite; desire; greed",
+  "example_ja": "その老人は見かけほど意地悪くなかった。",
+  "example_zh": "那位老人并不像看起来那么刻薄。",
+  "example_en": "The old man was not as mean as he looked.",
+  "no": 382,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1156720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #43377 (CK) & #206131 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00382",
+  "display_word": "意地",
+  "voice_word": "いじ。",
+  "voice_example": "その老人は見かけほど意地悪くなかった。",
+  "example_reading": "そのろうじんはみかけほどいじわるくなかった。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0382 / 0894",
+  "global_index": 382,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0152",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 384,
+  "word": "遺児",
+  "reading": "いじ",
+  "pos": "名",
+  "meaning_zh": "遗腹子",
+  "meaning_en": "orphan; child left by the deceased; abandoned child",
+  "example_ja": "彼は亡き父の遺児として育てられた。",
+  "example_zh": "他在父亲去世后，作为遗孤被抚养长大。",
+  "example_en": "He was raised after losing his father.",
+  "no": 383,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1159310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh/example_en",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00383",
+  "display_word": "遺児",
+  "voice_word": "いじ。",
+  "voice_example": "彼は亡き父の遺児として育てられた。",
+  "example_reading": "かれはなきちちのいじとしてそだてられた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0383 / 0894",
+  "global_index": 383,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 385,
+  "word": "維持",
+  "reading": "いじ",
+  "pos": "名，サ変",
+  "meaning_zh": "维持",
+  "meaning_en": "maintenance; preservation; improvement",
+  "example_ja": "体型を維持するためにしていることは何ですか？",
+  "example_zh": "为了保持身材你在做什么？",
+  "example_en": "What do you do to stay in shape?",
+  "no": 384,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1158450",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #275274 (CK) & #10656601 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00384",
+  "display_word": "維持",
+  "voice_word": "いじ。",
+  "voice_example": "体型を維持するためにしていることは何ですか？",
+  "example_reading": "たいけいをいじするためにしていることはなんですか？",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0384 / 0894",
+  "global_index": 384,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 386,
+  "word": "意識",
+  "reading": "いしき",
+  "pos": "名",
+  "meaning_zh": "知觉；认识、觉悟到；意识",
+  "meaning_en": "consciousness; becoming aware (of); awareness; sense; mano-vijnana (mental consciousness, cognizer of sensory information)",
+  "example_ja": "彼女は意識不明のまま病院に運ばれた。",
+  "example_zh": "她是在昏迷状态下被送往医院的。",
+  "example_en": "She was taken to hospital unconscious.",
+  "no": 385,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1156640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #312512 (CM) & #91202 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00385",
+  "display_word": "意識",
+  "voice_word": "いしき。",
+  "voice_example": "彼女は意識不明のまま病院に運ばれた。",
+  "example_reading": "かのじょはいしきふめいのままびょういんにはこばれた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0385 / 0894",
+  "global_index": 385,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 387,
+  "word": "異質",
+  "reading": "いしつ",
+  "pos": "名",
+  "meaning_zh": "性质不同；相异性",
+  "meaning_en": "different (quality, nature); heterogeneous",
+  "example_ja": "この部屋は他の部屋とは異質だ。",
+  "example_zh": "这个房间与其他房间性质不同。",
+  "example_en": "This room is different in nature from the others.",
+  "no": 386,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1157700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00386",
+  "display_word": "異質",
+  "voice_word": "いしつ。",
+  "voice_example": "この部屋は他の部屋とは異質だ。",
+  "example_reading": "このへやはたのへやとはいしつだ。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0386 / 0894",
+  "global_index": 386,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 388,
+  "word": "苛める",
+  "reading": "いじめる",
+  "pos": "他下一",
+  "meaning_zh": "虐待；戏弄 1",
+  "meaning_en": "to ill-treat; to bully; to torment; to pick on; to tease; to be cruel to; to persecute; to be tough on (e.g. one's body); to treat harshly",
+  "example_ja": "彼は子供を苛めて泣かせた。",
+  "example_zh": "他欺负孩子，让他哭了。",
+  "example_en": "He bullied the child until he cried.",
+  "no": 387,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1195140",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00387",
+  "display_word": "苛める",
+  "voice_word": "いじめる。",
+  "voice_example": "彼は子供を苛めて泣かせた。",
+  "example_reading": "かれはこどもをいじめてなかせた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0387 / 0894",
+  "global_index": 387,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 389,
+  "word": "医者",
+  "reading": "いしゃ",
+  "pos": "名",
+  "meaning_zh": "医生",
+  "meaning_en": "doctor; physician",
+  "example_ja": "お客様の中にお医者様はいらっしゃいませんか。",
+  "example_zh": "请问各位乘客中是否有医生？",
+  "example_en": "Is there a doctor on board?",
+  "no": 388,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1159980",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #463451 (CK) & #227310 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00388",
+  "display_word": "医者",
+  "voice_word": "いしゃ。",
+  "voice_example": "お客様の中にお医者様はいらっしゃいませんか。",
+  "example_reading": "おきゃくさまのなかにおいしゃさまはいらっしゃいませんか。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0388 / 0894",
+  "global_index": 388,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 390,
+  "word": "衣装",
+  "reading": "いしょう",
+  "pos": "名",
+  "meaning_zh": "服装；盛装、戏装 1",
+  "meaning_en": "clothing; costume; outfit; garment; dress",
+  "example_ja": "花嫁衣装",
+  "example_zh": "新娘礼服。",
+  "example_en": "Bridal attire",
+  "no": 389,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1158760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00389",
+  "display_word": "衣装",
+  "voice_word": "いしょう。",
+  "voice_example": "花嫁衣装",
+  "example_reading": "はなよめいしょう",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0389 / 0894",
+  "global_index": 389,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0154",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 391,
+  "word": "異常",
+  "reading": "いじょう",
+  "pos": "名，形動",
+  "meaning_zh": "异常的、非同寻常的",
+  "meaning_en": "abnormal; unusual; extraordinary; remarkable; uncommon",
+  "example_ja": "環境汚染は、異常な気象状況を引き起こしている。",
+  "example_zh": "环境污染正在引发异常的气象状况。",
+  "example_en": "Environmental pollution is causing abnormal weather conditions.",
+  "no": 390,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1157760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21016 (CK) & #183891 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00390",
+  "display_word": "異常",
+  "voice_word": "いじょう。",
+  "voice_example": "環境汚染は、異常な気象状況を引き起こしている。",
+  "example_reading": "かんきょうおせんは、いじょうなきしょうじょうきょうをひきおこしている。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0390 / 0894",
+  "global_index": 390,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 392,
+  "word": "以上",
+  "reading": "いじょう",
+  "pos": "名",
+  "meaning_zh": "上述；完、终；以上、既然",
+  "meaning_en": "not less than ...; ... and over; ... and above; ... and upwards; ... or more; beyond (e.g. one's expectations); above; more than; further than; the above; the above-mentioned",
+  "example_ja": "もうこれ以上あなたの言いなりにはなりません。",
+  "example_zh": "我再也不会完全听你的话了。",
+  "example_en": "I refuse to obey you any longer.",
+  "no": 391,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1155120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #54917 (CK) & #10329997 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00391",
+  "display_word": "以上",
+  "voice_word": "いじょう。",
+  "voice_example": "もうこれ以上あなたの言いなりにはなりません。",
+  "example_reading": "もうこれいじょうあなたのいいなりにはなりません。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0391 / 0894",
+  "global_index": 391,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 393,
+  "word": "衣食",
+  "reading": "いしょく",
+  "pos": "名",
+  "meaning_zh": "衣食、生活",
+  "meaning_en": "food and clothing; living; livelihood",
+  "example_ja": "衣食は生活する上で不可欠なものである。",
+  "example_zh": "衣食是生活中不可或缺的东西。",
+  "example_en": "Food and clothes are necessities of life.",
+  "no": 392,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1158770",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #28144 (CK) & #190984 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00392",
+  "display_word": "衣食",
+  "voice_word": "いしょく。",
+  "voice_example": "衣食は生活する上で不可欠なものである。",
+  "example_reading": "いしょくはせいかつするうえでふかけつなものである。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0392 / 0894",
+  "global_index": 392,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 394,
+  "word": "移植",
+  "reading": "いしょく",
+  "pos": "名，サ変",
+  "meaning_zh": "移植",
+  "meaning_en": "transplanting (a plant); transplant; grafting; transplantation (of an organ, tissue, etc.); embryo transfer; embryo transplant",
+  "example_ja": "心臓移植手術",
+  "example_zh": "心脏移植手术。",
+  "example_en": "Heart transplant surgery.",
+  "no": 393,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1158310",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00393",
+  "display_word": "移植",
+  "voice_word": "いしょく。",
+  "voice_example": "心臓移植手術",
+  "example_reading": "しんぞういしょくしゅじゅつ",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0393 / 0894",
+  "global_index": 393,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0155",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 395,
+  "word": "いじらしい",
+  "reading": "いじらしい",
+  "pos": "形",
+  "meaning_zh": "可爱；令人怜爱 1",
+  "meaning_en": "lovable; sweet; charming; pitiful; pathetic; touching",
+  "example_ja": "その子犬の姿はいじらしい。",
+  "example_zh": "那只小狗的样子很可爱。",
+  "example_en": "That puppy is so cute.",
+  "no": 394,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1000800",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00394",
+  "display_word": "いじらしい",
+  "voice_word": "いじらしい。",
+  "voice_example": "その子犬の姿はいじらしい。",
+  "example_reading": "そのこいぬのすがたはいじらしい。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0394 / 0894",
+  "global_index": 394,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 396,
+  "word": "弄る",
+  "reading": "いじる",
+  "pos": "他五",
+  "meaning_zh": "抚弄、玩弄；玩味、摆弄；随意改动 1",
+  "meaning_en": "to finger; to touch; to play with; to fiddle with; to toy with; to make changes to; to tinker with; to tamper with; to dabble in; to do as a hobby; to play around with",
+  "example_ja": "指で髪の毛を弄る。",
+  "example_zh": "用手指拨弄头发。",
+  "example_en": "Playing with hair using fingers.",
+  "no": 395,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1560700",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "source": "Editorial correction",
+    "field": "example_ja/example_zh",
+    "status": "sample reviewed; originals preserved in backup and change log"
+   }
+  ],
+  "review_status": "已编辑抽查；新增AI文本仍待逐项校对",
+  "id": "N1X-00395",
+  "display_word": "弄る",
+  "voice_word": "いじる。",
+  "voice_example": "指で髪の毛を弄る。",
+  "example_reading": "ゆびでかみのけをいじる。",
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "global_counter": "い · 0395 / 0894",
+  "global_index": 395,
+  "global_total": 894,
+  "pdf_entry_id": "N1PDF-0156",
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 397,
+  "word": "意地悪",
+  "reading": "いじわる",
+  "pos": "名，形動",
+  "meaning_zh": "心眼坏的 1",
+  "meaning_en": "malicious; ill-tempered; unkind; mean; nasty",
+  "example_ja": "意地悪なことを言わないで。",
+  "example_zh": "别说心眼坏的话。",
+  "example_en": "Don't say mean things.",
+  "no": 396,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1156740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00396",
+  "display_word": "意地悪",
+  "voice_word": "いじわる。",
+  "voice_example": "意地悪なことを言わないで。",
+  "example_reading": "いじわるなことをいわないで。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0396 / 0894",
+  "global_index": 396,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 398,
+  "word": "椅子",
+  "reading": "いす",
+  "pos": "名",
+  "meaning_zh": "椅子；职位",
+  "meaning_en": "chair; seat; stool; bench; post; position; office",
+  "example_ja": "猫は椅子に飛び乗ってそのままじっとしていた。",
+  "example_zh": "猫跳上椅子，然后一动不动地待着。",
+  "example_en": "A cat jumped onto the chair and lay motionless.",
+  "no": 397,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1157070",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #282050 (CM) & #121953 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00397",
+  "display_word": "椅子",
+  "voice_word": "いす。",
+  "voice_example": "猫は椅子に飛び乗ってそのままじっとしていた。",
+  "example_reading": "ねこはいすにとびのってそのままじっとしていた。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0397 / 0894",
+  "global_index": 397,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 399,
+  "word": "泉",
+  "reading": "いずみ",
+  "pos": "名",
+  "meaning_zh": "泉、泉水；源泉",
+  "meaning_en": "spring; fountain",
+  "example_ja": "村の真ん中には、泉があります。",
+  "example_zh": "村子中央有一个泉。",
+  "example_en": "There's a spring in the center of the village.",
+  "no": 398,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1390780",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3677275 (Hybrid) & #11992271 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00398",
+  "display_word": "泉",
+  "voice_word": "いずみ。",
+  "voice_example": "村の真ん中には、泉があります。",
+  "example_reading": "むらのまんなかには、いずみがあります。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0398 / 0894",
+  "global_index": 398,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ },
+ {
+  "excel_row": 400,
+  "word": "何れ,孰れ",
+  "reading": "いずれ",
+  "pos": "代，副",
+  "meaning_zh": "二者之中、多者之中、其中；归根结底、终归；不久、最近",
+  "meaning_en": "which; where; who; all; both; anyway; anyhow; at any rate; in any case",
+  "example_ja": "何れにせよありがとう。",
+  "example_zh": "无论如何都要谢谢。",
+  "example_en": "Thanks all the same.",
+  "no": 399,
+  "sources": [
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1566210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1559896 (CM) & #187633 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   }
+  ],
+  "review_status": "有来源补全；新增AI译文或例句待逐项校对",
+  "id": "N1X-00399",
+  "display_word": "何れ",
+  "voice_word": "いずれ。",
+  "voice_example": "何れにせよありがとう。",
+  "example_reading": "いずれにせよありがとう。",
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "global_counter": "い · 0399 / 0894",
+  "global_index": 399,
+  "global_total": 894,
+  "pdf_entry_id": null,
+  "classification_basis": "existing PDF-entry association; no inferred JLPT level"
+ }
+]

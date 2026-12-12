@@ -1,0 +1,1647 @@
+[
+ {
+  "excel_row": 5299,
+  "word": "粘土",
+  "reading": "ねんど",
+  "pos": "名",
+  "meaning_zh": "粘土",
+  "meaning_en": "clay",
+  "example_ja": "粘土で遊ぶ",
+  "example_zh": "玩粘土",
+  "example_en": "play with clay",
+  "no": "108",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469760",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2400"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5299,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05298",
+  "section": "な行",
+  "section_index": 511,
+  "section_total": 632,
+  "global_index": 511,
+  "global_total": 632,
+  "global_counter": "ね · 0511 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2400"
+  ],
+  "pdf_numbers": [
+   2400
+  ],
+  "pdf_pages": [
+   229
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2400"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ねんどであそぶ",
+  "display_word": "粘土",
+  "voice_word": "ねんど。",
+  "voice_example": "粘土で遊ぶ"
+ },
+ {
+  "excel_row": 5300,
+  "word": "念頭",
+  "reading": "ねんとう",
+  "pos": "名",
+  "meaning_zh": "念头",
+  "meaning_en": "(on one's) mind; heed",
+  "example_ja": "ある程度の遅延は念頭に置いておかなければいけない。",
+  "example_zh": "必须考虑到一定程度的延误。",
+  "example_en": "We must allow for some delays.",
+  "no": "109",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #263137 (CK) & #10643986 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469440",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05299",
+  "section": "な行",
+  "section_index": 512,
+  "section_total": 632,
+  "global_index": 512,
+  "global_total": 632,
+  "global_counter": "ね · 0512 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "あるていどのちえんはねんとうにおいておかなければいけない。",
+  "display_word": "念頭",
+  "voice_word": "ねんとう。",
+  "voice_example": "ある程度の遅延は念頭に置いておかなければいけない。"
+ },
+ {
+  "excel_row": 5301,
+  "word": "年配",
+  "reading": "ねんぱい",
+  "pos": "名",
+  "meaning_zh": "大致的年龄；中老年",
+  "meaning_en": "(approximate) age; years; elderly; old; aged; older (than); senior",
+  "example_ja": "年配の人はまだケネディー暗殺事件を覚えている。",
+  "example_zh": "年长的人（中老年）还记得肯尼迪遇刺事件。",
+  "example_en": "Older people still remember the Kennedy assassination.",
+  "no": "110",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #282212 (CM) & #121793 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469090",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05300",
+  "section": "な行",
+  "section_index": 513,
+  "section_total": 632,
+  "global_index": 513,
+  "global_total": 632,
+  "global_counter": "ね · 0513 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ねんぱいのひとはまだけねでぃーあんさつじけんをおぼえている。",
+  "display_word": "年配",
+  "voice_word": "ねんぱい。",
+  "voice_example": "年配の人はまだケネディー暗殺事件を覚えている。"
+ },
+ {
+  "excel_row": 5302,
+  "word": "念仏",
+  "reading": "ねんぶつ",
+  "pos": "名，サ変",
+  "meaning_zh": "念佛",
+  "meaning_en": "nembutsu; nianfo; the three-word invocation \"Namu Amida Butsu\" dedicated to the Amitabha Buddha; visualizing a Buddha (in one's mind)",
+  "example_ja": "彼に忠告したところで、馬の耳に念仏だよ。",
+  "example_zh": "劝他也没用，就像对牛弹琴一样。",
+  "example_en": "Giving advice to him is like talking to a brick wall.",
+  "no": "111",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #285131 (Dejo) & #118532 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469470",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05301",
+  "section": "な行",
+  "section_index": 514,
+  "section_total": 632,
+  "global_index": 514,
+  "global_total": 632,
+  "global_counter": "ね · 0514 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれにちゅうこくしたところで、うまのみみにねんぶつだよ。",
+  "display_word": "念仏",
+  "voice_word": "ねんぶつ。",
+  "voice_example": "彼に忠告したところで、馬の耳に念仏だよ。"
+ },
+ {
+  "excel_row": 5303,
+  "word": "年俸",
+  "reading": "ねんぽう",
+  "pos": "名",
+  "meaning_zh": "年俸",
+  "meaning_en": "annual salary",
+  "example_ja": "彼らの年俸は十分だ。",
+  "example_zh": "他们的年薪很充足。",
+  "example_en": "Their annual salary is sufficient.",
+  "no": "112",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469170",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05302",
+  "section": "な行",
+  "section_index": 515,
+  "section_total": 632,
+  "global_index": 515,
+  "global_total": 632,
+  "global_counter": "ね · 0515 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれらのねんぽうはじゅうぶんだ。",
+  "display_word": "年俸",
+  "voice_word": "ねんぽう。",
+  "voice_example": "彼らの年俸は十分だ。"
+ },
+ {
+  "excel_row": 5304,
+  "word": "年末",
+  "reading": "ねんまつ",
+  "pos": "名",
+  "meaning_zh": "年末、岁尾",
+  "meaning_en": "end-of-year; year-end",
+  "example_ja": "年末までに30件の家を建てることが目標です。",
+  "example_zh": "目标是在年底前建成30栋房屋。",
+  "example_en": "Our goal is to build thirty houses before the end of the year.",
+  "no": "113",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9736033 (CK) & #9736288 (Ninja)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469210",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05303",
+  "section": "な行",
+  "section_index": 516,
+  "section_total": 632,
+  "global_index": 516,
+  "global_total": 632,
+  "global_counter": "ね · 0516 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ねんまつまでに30けんのいえをたてることがもくひょうです。",
+  "display_word": "年末",
+  "voice_word": "ねんまつ。",
+  "voice_example": "年末までに30件の家を建てることが目標です。"
+ },
+ {
+  "excel_row": 5305,
+  "word": "燃料",
+  "reading": "ねんりょう",
+  "pos": "名",
+  "meaning_zh": "燃料",
+  "meaning_en": "fuel",
+  "example_ja": "何百万という木が切り倒されて燃料になった。",
+  "example_zh": "数百万棵树被砍伐用作燃料。",
+  "example_en": "Millions of trees have been cut down for fuel.",
+  "no": "114",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #24444 (CK) & #187307 (tommy__san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05304",
+  "section": "な行",
+  "section_index": 517,
+  "section_total": 632,
+  "global_index": 517,
+  "global_total": 632,
+  "global_counter": "ね · 0517 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "なんびゃくまんというきがきりたおされてねんりょうになった。",
+  "display_word": "燃料",
+  "voice_word": "ねんりょう。",
+  "voice_example": "何百万という木が切り倒されて燃料になった。"
+ },
+ {
+  "excel_row": 5306,
+  "word": "年輪",
+  "reading": "ねんりん",
+  "pos": "名",
+  "meaning_zh": "（树木的）年轮；（事物逐年成长、变化的）历史过程",
+  "meaning_en": "annual tree ring; growth ring; experience in life",
+  "example_ja": "樹木の年輪",
+  "example_zh": "树木的年轮",
+  "example_en": "tree rings",
+  "no": "115",
+  "sources": [
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469260",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2401"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5306,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05305",
+  "section": "な行",
+  "section_index": 518,
+  "section_total": 632,
+  "global_index": 518,
+  "global_total": 632,
+  "global_counter": "ね · 0518 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2401"
+  ],
+  "pdf_numbers": [
+   2401
+  ],
+  "pdf_pages": [
+   229
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2401"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "じゅもくのねんりん",
+  "display_word": "年輪",
+  "voice_word": "ねんりん。",
+  "voice_example": "樹木の年輪"
+ },
+ {
+  "excel_row": 5307,
+  "word": "年齢",
+  "reading": "ねんれい",
+  "pos": "名",
+  "meaning_zh": "年龄",
+  "meaning_en": "age; years",
+  "example_ja": "年齢を重ねるとともに知恵がついてくるのです。",
+  "example_zh": "随着年龄的增长，智慧也随之而来。",
+  "example_en": "We gain wisdom with age.",
+  "no": "116",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #248734 (CM) & #10138004 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1600240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05306",
+  "section": "な行",
+  "section_index": 519,
+  "section_total": 632,
+  "global_index": 519,
+  "global_total": 632,
+  "global_counter": "ね · 0519 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "ねんれいをかさねるとともにちえがついてくるのです。",
+  "display_word": "年齢",
+  "voice_word": "ねんれい。",
+  "voice_example": "年齢を重ねるとともに知恵がついてくるのです。"
+ },
+ {
+  "excel_row": 5308,
+  "word": "野",
+  "reading": "の",
+  "pos": "名，接頭",
+  "meaning_zh": "原野；野生的",
+  "meaning_en": "field; plain; hidden interior part (of a structure or object); wild (of an animal or plant)",
+  "example_ja": "私の趣味は野の花の写真を撮ることです。",
+  "example_zh": "我的爱好是拍摄野花。",
+  "example_en": "My hobby is taking pictures of wild flowers.",
+  "no": "5307",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #251151 (CK) & #163361 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1537250",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05307",
+  "section": "な行",
+  "section_index": 520,
+  "section_total": 632,
+  "global_index": 520,
+  "global_total": 632,
+  "global_counter": "の · 0520 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしのしゅみはののはなのしゃしんをとることです。",
+  "display_word": "野",
+  "voice_word": "の。",
+  "voice_example": "私の趣味は野の花の写真を撮ることです。"
+ },
+ {
+  "excel_row": 5309,
+  "word": "能",
+  "reading": "のう",
+  "pos": "名",
+  "meaning_zh": "能力；（日本古典戏剧）能乐",
+  "meaning_en": "talent; gift; function; noh (theatre)",
+  "example_ja": "私は能に興味を持つアメリカ人に会いました。",
+  "example_zh": "我遇到了一位对能剧感兴趣的美国人。",
+  "example_en": "I met an American who was interested in Noh plays.",
+  "no": "5308",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #259895 (CK) & #154645 (KK_kaku_)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470120",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05308",
+  "section": "な行",
+  "section_index": 521,
+  "section_total": 632,
+  "global_index": 521,
+  "global_total": 632,
+  "global_counter": "の · 0521 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはのうにきょうみをもつあめりかにんにあいました。",
+  "display_word": "能",
+  "voice_word": "のう。",
+  "voice_example": "私は能に興味を持つアメリカ人に会いました。"
+ },
+ {
+  "excel_row": 5310,
+  "word": "農",
+  "reading": "のう",
+  "pos": "名",
+  "meaning_zh": "农业",
+  "meaning_en": "farming; agriculture",
+  "example_ja": "私たちは農作業を手伝いました。",
+  "example_zh": "我们帮忙做了农活。",
+  "example_en": "We helped on the farm.",
+  "no": "5309",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4881214 (kenji_yamada50) & #4881213 (kenji_yamada50)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470600",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05309",
+  "section": "な行",
+  "section_index": 522,
+  "section_total": 632,
+  "global_index": 522,
+  "global_total": 632,
+  "global_counter": "の · 0522 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしたちはのうさぎょうをてつだいました。",
+  "display_word": "農",
+  "voice_word": "のう。",
+  "voice_example": "私たちは農作業を手伝いました。"
+ },
+ {
+  "excel_row": 5311,
+  "word": "脳",
+  "reading": "のう",
+  "pos": "名",
+  "meaning_zh": "脑；头脑、头脑的功能",
+  "meaning_en": "brain; brains; mind",
+  "example_ja": "人間の脳みその重さって、３ポンドくらいなのよ。",
+  "example_zh": "人类的大脑重量大约是 3 磅。",
+  "example_en": "The human brain weighs about three pounds.",
+  "no": "5310",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #680415 (Source_VOA) & #9824738 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470380",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05310",
+  "section": "な行",
+  "section_index": 523,
+  "section_total": 632,
+  "global_index": 523,
+  "global_total": 632,
+  "global_counter": "の · 0523 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "にんげんののうみそのおもさって、３ぽんどくらいなのよ。",
+  "display_word": "脳",
+  "voice_word": "のう。",
+  "voice_example": "人間の脳みその重さって、３ポンドくらいなのよ。"
+ },
+ {
+  "excel_row": 5312,
+  "word": "農家",
+  "reading": "のうか",
+  "pos": "名",
+  "meaning_zh": "农家、农户",
+  "meaning_en": "farmer; farming family; farmhouse; School of Agrarianism (China); School of Agronomists",
+  "example_ja": "農家のちょうど後ろに馬小屋がある。",
+  "example_zh": "马厩就在农家的正后方。",
+  "example_en": "The stable is right behind the farm house.",
+  "no": "5311",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #282293 (CK) & #121712 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470620",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05311",
+  "section": "な行",
+  "section_index": 524,
+  "section_total": 632,
+  "global_index": 524,
+  "global_total": 632,
+  "global_counter": "の · 0524 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のうかのちょうどうしろにうまこやがある。",
+  "display_word": "農家",
+  "voice_word": "のうか。",
+  "voice_example": "農家のちょうど後ろに馬小屋がある。"
+ },
+ {
+  "excel_row": 5313,
+  "word": "能楽",
+  "reading": "のうがく",
+  "pos": "名",
+  "meaning_zh": "（日本古典戏剧）能乐",
+  "meaning_en": "noh play",
+  "example_ja": "彼は能楽を静かに観賞した。",
+  "example_zh": "他静静地观赏了能剧。",
+  "example_en": "He watched the Noh play quietly.",
+  "no": "5312",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470140",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05312",
+  "section": "な行",
+  "section_index": 525,
+  "section_total": 632,
+  "global_index": 525,
+  "global_total": 632,
+  "global_counter": "の · 0525 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはのうがくをしずかにかんしょうした。",
+  "display_word": "能楽",
+  "voice_word": "のうがく。",
+  "voice_example": "彼は能楽を静かに観賞した。"
+ },
+ {
+  "excel_row": 5314,
+  "word": "納棺",
+  "reading": "のうかん",
+  "pos": "名，サ変",
+  "meaning_zh": "入棺、入殓",
+  "meaning_en": "placing a body in a coffin",
+  "example_ja": "家族は納棺の儀式を見送った。",
+  "example_zh": "家人目送了入殓仪式。",
+  "example_en": "The family witnessed the funeral rite of placing the body in a coffin.",
+  "no": "5313",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470040",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05313",
+  "section": "な行",
+  "section_index": 526,
+  "section_total": 632,
+  "global_index": 526,
+  "global_total": 632,
+  "global_counter": "の · 0526 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かぞくはのうかんのぎしきをみおくった。",
+  "display_word": "納棺",
+  "voice_word": "のうかん。",
+  "voice_example": "家族は納棺の儀式を見送った。"
+ },
+ {
+  "excel_row": 5315,
+  "word": "農閑期",
+  "reading": "のうかんき",
+  "pos": "名",
+  "meaning_zh": "农闲期",
+  "meaning_en": "slack season for farmers; leisure season for farmers",
+  "example_ja": "農閑期には田舎で休む。",
+  "example_zh": "农闲时在乡下休息。",
+  "example_en": "One rests in the countryside during the slack season for farmers.",
+  "no": "5314",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470640",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05314",
+  "section": "な行",
+  "section_index": 527,
+  "section_total": 632,
+  "global_index": 527,
+  "global_total": 632,
+  "global_counter": "の · 0527 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のうかんきにはいなかでやすむ。",
+  "display_word": "農閑期",
+  "voice_word": "のうかんき。",
+  "voice_example": "農閑期には田舎で休む。"
+ },
+ {
+  "excel_row": 5316,
+  "word": "納期",
+  "reading": "のうき",
+  "pos": "名",
+  "meaning_zh": "交货期限；交税（款）期限",
+  "meaning_en": "appointed date of delivery; delivery time; due date for payment; period for payment; deadline (for payment or delivery)",
+  "example_ja": "納期を守る。",
+  "example_zh": "遵守交货期限。",
+  "example_en": "Keep the delivery deadline.",
+  "no": "5315",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470050",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2403"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5316,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05315",
+  "section": "な行",
+  "section_index": 528,
+  "section_total": 632,
+  "global_index": 528,
+  "global_total": 632,
+  "global_counter": "の · 0528 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2403"
+  ],
+  "pdf_numbers": [
+   2403
+  ],
+  "pdf_pages": [
+   229
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2403"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のうきをまもる。",
+  "display_word": "納期",
+  "voice_word": "のうき。",
+  "voice_example": "納期を守る。"
+ },
+ {
+  "excel_row": 5317,
+  "word": "農業",
+  "reading": "のうぎょう",
+  "pos": "名",
+  "meaning_zh": "农业",
+  "meaning_en": "agriculture; farming",
+  "example_ja": "彼らはもともと農業をやっていました。",
+  "example_zh": "他们原本从事农业。",
+  "example_en": "Originally they were farmers.",
+  "no": "5316",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #306094 (CM) & #97610 (arnab)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470660",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05316",
+  "section": "な行",
+  "section_index": 529,
+  "section_total": 632,
+  "global_index": 529,
+  "global_total": 632,
+  "global_counter": "の · 0529 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれらはもともとのうぎょうをやっていました。",
+  "display_word": "農業",
+  "voice_word": "のうぎょう。",
+  "voice_example": "彼らはもともと農業をやっていました。"
+ },
+ {
+  "excel_row": 5318,
+  "word": "濃厚",
+  "reading": "のうこう",
+  "pos": "形動",
+  "meaning_zh": "浓厚的；男女关系密切、亲密；浓厚、显著",
+  "meaning_en": "rich (flavor, color, etc.); strong (e.g. odor); heavy; thick (soup, makeup, etc.); dense; probable; (very) likely; strong (suspicion, sense, etc.); pronounced; passionate; sensuous; hot",
+  "example_ja": "このハチミツ、めっちゃ濃厚。",
+  "example_zh": "这蜂蜜味道真浓郁。",
+  "example_en": "This honey is very thick.",
+  "no": "5317",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9312564 (Nylez) & #11512665 (small_snow)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469910",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05317",
+  "section": "な行",
+  "section_index": 530,
+  "section_total": 632,
+  "global_index": 530,
+  "global_total": 632,
+  "global_counter": "の · 0530 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このはちみつ、めっちゃのうこう。",
+  "display_word": "濃厚",
+  "voice_word": "のうこう。",
+  "voice_example": "このハチミツ、めっちゃ濃厚。"
+ },
+ {
+  "excel_row": 5319,
+  "word": "農耕",
+  "reading": "のうこう",
+  "pos": "名",
+  "meaning_zh": "农耕",
+  "meaning_en": "farming; agriculture; cultivation",
+  "example_ja": "彼は田んぼで農耕を始めた。",
+  "example_zh": "他在稻田里开始了农耕。",
+  "example_en": "He started farming in the rice paddy.",
+  "no": "5318",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470680",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05318",
+  "section": "な行",
+  "section_index": 531,
+  "section_total": 632,
+  "global_index": 531,
+  "global_total": 632,
+  "global_counter": "の · 0531 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはたんぼでのうこうをはじめた。",
+  "display_word": "農耕",
+  "voice_word": "のうこう。",
+  "voice_example": "彼は田んぼで農耕を始めた。"
+ },
+ {
+  "excel_row": 5320,
+  "word": "農場",
+  "reading": "のうじょう",
+  "pos": "名",
+  "meaning_zh": "农场",
+  "meaning_en": "farm (agriculture)",
+  "example_ja": "私は退職後のために８エーカーの農場を買った。",
+  "example_zh": "为了退休生活，我买了一个八英亩的农场。",
+  "example_en": "I bought an eight-acre farm for my retirement.",
+  "no": "5319",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #259309 (CK) & #155230 (bunbuku)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470720",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05319",
+  "section": "な行",
+  "section_index": 532,
+  "section_total": 632,
+  "global_index": 532,
+  "global_total": 632,
+  "global_counter": "の · 0532 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "わたくしはたいしょくごのために８えーかーののうじょうをかった。",
+  "display_word": "農場",
+  "voice_word": "のうじょう。",
+  "voice_example": "私は退職後のために８エーカーの農場を買った。"
+ },
+ {
+  "excel_row": 5321,
+  "word": "納税",
+  "reading": "のうぜい",
+  "pos": "名，サ変",
+  "meaning_zh": "纳税",
+  "meaning_en": "payment of taxes",
+  "example_ja": "納税は国民の義務の一つだ。",
+  "example_zh": "纳税是国民的义务之一。",
+  "example_en": "Paying taxes is one of citizens' duties.",
+  "no": "5320",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470060",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   },
+   {
+    "field": "example_ja",
+    "source": "Newly edited teaching example",
+    "note": "Replaces an unrelated example or damaged segment; not claimed as verbatim PDF text"
+   }
+  ],
+  "id": "N1X-05320",
+  "section": "な行",
+  "section_index": 533,
+  "section_total": 632,
+  "global_index": 533,
+  "global_total": 632,
+  "global_counter": "の · 0533 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のうぜいはこくみんのぎむのひとつだ。",
+  "display_word": "納税",
+  "voice_word": "のうぜい。",
+  "voice_example": "納税は国民の義務の一つだ。"
+ },
+ {
+  "excel_row": 5322,
+  "word": "農村",
+  "reading": "のうそん",
+  "pos": "名",
+  "meaning_zh": "农村",
+  "meaning_en": "agricultural community; farm village; rural",
+  "example_ja": "トムはインドの農村事情に詳しい。",
+  "example_zh": "汤姆对印度的农村情况很了解。",
+  "example_en": "Tom is well-informed about the circumstances present within the Indian agricultural community.",
+  "no": "5321",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8699057 (chanchan) & #2702388 (tommy_san)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470730",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05321",
+  "section": "な行",
+  "section_index": 534,
+  "section_total": 632,
+  "global_index": 534,
+  "global_total": 632,
+  "global_counter": "の · 0534 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "とむはいんどののうそんじじょうにくわしい。",
+  "display_word": "農村",
+  "voice_word": "のうそん。",
+  "voice_example": "トムはインドの農村事情に詳しい。"
+ },
+ {
+  "excel_row": 5323,
+  "word": "農地",
+  "reading": "のうち",
+  "pos": "名",
+  "meaning_zh": "农地、农田",
+  "meaning_en": "agricultural land; farmland",
+  "example_ja": "彼は高い農地代を払わなければならなかった。",
+  "example_zh": "他不得不支付高昂的土地租金。",
+  "example_en": "He had to pay a high rent for his farm.",
+  "no": "5322",
+  "sources": [
+   {
+    "field": "example_ja/example_en",
+    "source": "Tatoeba via ManyThings",
+    "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #296382 (CM) & #107305 (mookeee)",
+    "url": "https://www.manythings.org/anki/",
+    "license": "CC BY 2.0 FR; original sentence IDs and owners retained"
+   },
+   {
+    "field": "example_zh",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470740",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05322",
+  "section": "な行",
+  "section_index": 535,
+  "section_total": 632,
+  "global_index": 535,
+  "global_total": 632,
+  "global_counter": "の · 0535 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはたかいのうちだいをはらわなければならなかった。",
+  "display_word": "農地",
+  "voice_word": "のうち。",
+  "voice_example": "彼は高い農地代を払わなければならなかった。"
+ },
+ {
+  "excel_row": 5324,
+  "word": "濃度",
+  "reading": "のうど",
+  "pos": "名",
+  "meaning_zh": "浓度",
+  "meaning_en": "concentration; density; cardinality",
+  "example_ja": "この溶液の濃度は高い。",
+  "example_zh": "这种溶液的浓度很高。",
+  "example_en": "The concentration of this solution is high.",
+  "no": "5323",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1469970",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05323",
+  "section": "な行",
+  "section_index": 536,
+  "section_total": 632,
+  "global_index": 536,
+  "global_total": 632,
+  "global_counter": "の · 0536 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "このようえきののうどはたかい。",
+  "display_word": "濃度",
+  "voice_word": "のうど。",
+  "voice_example": "この溶液の濃度は高い。"
+ },
+ {
+  "excel_row": 5325,
+  "word": "能無し",
+  "reading": "のうなし",
+  "pos": "名",
+  "meaning_zh": "无能、没用的人",
+  "meaning_en": "incompetent; no-talent; worthless person; dimwit; incompetence",
+  "example_ja": "彼は能無しで、仕事ができない。",
+  "example_zh": "他无能，做不了工作。",
+  "example_en": "He is incompetent and cannot do the job.",
+  "no": "5324",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470290",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05324",
+  "section": "な行",
+  "section_index": 537,
+  "section_total": 632,
+  "global_index": 537,
+  "global_total": 632,
+  "global_counter": "の · 0537 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはのうなしで、しごとができない。",
+  "display_word": "能無し",
+  "voice_word": "のうなし。",
+  "voice_example": "彼は能無しで、仕事ができない。"
+ },
+ {
+  "excel_row": 5326,
+  "word": "能筆",
+  "reading": "のうひつ",
+  "pos": "名",
+  "meaning_zh": "擅长书法（的人）、写字好（的人）",
+  "meaning_en": "skillful penmanship; skilled calligrapher",
+  "example_ja": "彼はその能筆で有名な書道家だ。",
+  "example_zh": "他是那位以擅长书法闻名的书法家。",
+  "example_en": "He is a famous calligrapher known for his skillful penmanship.",
+  "no": "5325",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470240",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "id": "N1X-05325",
+  "section": "な行",
+  "section_index": 538,
+  "section_total": 632,
+  "global_index": 538,
+  "global_total": 632,
+  "global_counter": "の · 0538 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "かれはそののうひつでゆうめいなしょどうかだ。",
+  "display_word": "能筆",
+  "voice_word": "のうひつ。",
+  "voice_example": "彼はその能筆で有名な書道家だ。"
+ },
+ {
+  "excel_row": 5327,
+  "word": "納品",
+  "reading": "のうひん",
+  "pos": "名，サ変",
+  "meaning_zh": "（向订户）交货",
+  "meaning_en": "delivery of goods",
+  "example_ja": "約束どおり納品する。",
+  "example_zh": "按约定交货。",
+  "example_en": "Deliver as promised.",
+  "no": "5326",
+  "sources": [
+   {
+    "field": "example_zh/example_en",
+    "source": "AI translation of fixed source text",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470100",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "word provenance",
+    "source": "User-supplied N1 PDF",
+    "entry_ids": [
+     "N1PDF-2406"
+    ],
+    "match_kind": [
+     "headword"
+    ],
+    "note": "PDF occurrence; not an official JLPT word-level classification"
+   },
+   {
+    "field": "original fields",
+    "source": "Existing workbook",
+    "excel_row": 5327,
+    "backup": "N1-词汇数据-before-remaining-completion.xlsx"
+   }
+  ],
+  "id": "N1X-05326",
+  "section": "な行",
+  "section_index": 539,
+  "section_total": 632,
+  "global_index": 539,
+  "global_total": 632,
+  "global_counter": "の · 0539 / 632",
+  "pdf_entry_ids": [
+   "N1PDF-2406"
+  ],
+  "pdf_numbers": [
+   2406
+  ],
+  "pdf_pages": [
+   229
+  ],
+  "pdf_candidate_ids": [
+   "N1PDF-2406"
+  ],
+  "is_pdf_vocabulary": true,
+  "pdf_match_kind": [
+   "headword"
+  ],
+  "lesson_title": "N1常用高频词汇 / N1 HIGH-FREQUENCY VOCABULARY",
+  "lesson_title_color": "#B45309",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "やくそくどおりのうひんする。",
+  "display_word": "納品",
+  "voice_word": "のうひん。",
+  "voice_example": "約束どおり納品する。"
+ },
+ {
+  "excel_row": 5328,
+  "word": "納付",
+  "reading": "のうふ",
+  "pos": "名，サ変",
+  "meaning_zh": "向政府机关等缴纳款项；缴付",
+  "meaning_en": "payment; supply",
+  "example_ja": "納付期限までに料金を支払う。",
+  "example_zh": "在缴纳期限内支付费用。",
+  "example_en": "Pay the fee by the payment deadline.",
+  "no": "5327",
+  "sources": [
+   {
+    "field": "example_ja/example_zh/example_en",
+    "source": "AI-authored teaching example",
+    "model": "qwen3.5:9b",
+    "status": "editorial review required"
+   },
+   {
+    "field": "meaning_en",
+    "source": "JMdict / EDRDG",
+    "entry_id": "1470110",
+    "url": "https://www.edrdg.org/dokuwiki/doku.php?id=wiki:JMdict-EDICT_Dictionary_Project",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "field": "meaning_zh",
+    "source": "Editorial correction / OCR cleanup",
+    "note": "Original workbook values retained in backup; corpus/model drafts retained in reference JSON and completion batches; final edits recorded in change log"
+   }
+  ],
+  "id": "N1X-05327",
+  "section": "な行",
+  "section_index": 540,
+  "section_total": 632,
+  "global_index": 540,
+  "global_total": 632,
+  "global_counter": "の · 0540 / 632",
+  "pdf_entry_ids": [],
+  "pdf_numbers": [],
+  "pdf_pages": [],
+  "pdf_candidate_ids": [],
+  "is_pdf_vocabulary": false,
+  "pdf_match_kind": [],
+  "lesson_title": "日语常用词汇 / EVERYDAY JAPANESE VOCABULARY",
+  "lesson_title_color": "#172D3E",
+  "review_status": "词典/语料来源已保留；完成机器译文复核和助手二次编辑抽查，发布前仍需逐项校对",
+  "example_reading": "のうふきげんまでにりょうきんをしはらう。",
+  "display_word": "納付",
+  "voice_word": "のうふ。",
+  "voice_example": "納付期限までに料金を支払う。"
+ }
+]

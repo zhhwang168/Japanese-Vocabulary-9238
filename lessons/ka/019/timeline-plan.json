@@ -1,0 +1,305 @@
+{
+ "duration": 189.46666666666667,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "虐待",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3364583333333333,
+   "example_start": 2.472916666666667,
+   "example_duration": 1.519125
+  },
+  {
+   "id": "word02",
+   "word": "逆転",
+   "start": 5.5,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3768333333333334,
+   "example_start": 2.553666666666667,
+   "example_duration": 1.6699166666666667
+  },
+  {
+   "id": "word03",
+   "word": "脚本",
+   "start": 11.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.474875,
+   "example_start": 2.74975,
+   "example_duration": 1.2323333333333333
+  },
+  {
+   "id": "word04",
+   "word": "客観",
+   "start": 16.5,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3210833333333334,
+   "example_start": 2.4421666666666666,
+   "example_duration": 3.1683333333333334
+  },
+  {
+   "id": "word05",
+   "word": "休暇",
+   "start": 22.766666666666666,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1677916666666666,
+   "example_start": 2.1355833333333334,
+   "example_duration": 3.323583333333333
+  },
+  {
+   "id": "word06",
+   "word": "救急",
+   "start": 28.9,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.3084166666666666,
+   "example_start": 2.4168333333333334,
+   "example_duration": 4.362958333333333
+  },
+  {
+   "id": "word07",
+   "word": "窮屈",
+   "start": 36.33333333333333,
+   "duration": 5.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2330416666666666,
+   "example_start": 2.2660833333333334,
+   "example_duration": 2.62725
+  },
+  {
+   "id": "word08",
+   "word": "休憩",
+   "start": 41.89999999999999,
+   "duration": 7.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5526250000000001,
+   "example_start": 2.90525,
+   "example_duration": 3.470625
+  },
+  {
+   "id": "word09",
+   "word": "急激",
+   "start": 48.93333333333332,
+   "duration": 7.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.3922916666666667,
+   "example_start": 2.5845833333333332,
+   "example_duration": 4.002666666666666
+  },
+  {
+   "id": "word10",
+   "word": "急行",
+   "start": 56.19999999999999,
+   "duration": 7.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.2750416666666666,
+   "example_start": 2.3500833333333335,
+   "example_duration": 4.3120416666666666
+  },
+  {
+   "id": "word11",
+   "word": "休講",
+   "start": 63.533333333333324,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2750416666666666,
+   "example_start": 2.3500833333333335,
+   "example_duration": 2.0854166666666667
+  },
+  {
+   "id": "word12",
+   "word": "休止",
+   "start": 69.03333333333333,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.237125,
+   "example_start": 2.27425,
+   "example_duration": 1.5067916666666668
+  },
+  {
+   "id": "word13",
+   "word": "休日",
+   "start": 74.53333333333333,
+   "duration": 7.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4052916666666666,
+   "example_start": 2.6105833333333335,
+   "example_duration": 4.586458333333334
+  },
+  {
+   "id": "word14",
+   "word": "吸収",
+   "start": 82.39999999999999,
+   "duration": 5.9,
+   "word_first": 0.3,
+   "word_second": 1.400375,
+   "example_start": 2.60075,
+   "example_duration": 2.6390833333333332
+  },
+  {
+   "id": "word15",
+   "word": "急所",
+   "start": 88.3,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.1563333333333332,
+   "example_start": 2.1126666666666667,
+   "example_duration": 2.0898333333333334
+  },
+  {
+   "id": "word16",
+   "word": "救助",
+   "start": 93.8,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2020416666666667,
+   "example_start": 2.204083333333333,
+   "example_duration": 3.297833333333333
+  },
+  {
+   "id": "word17",
+   "word": "急進",
+   "start": 99.96666666666667,
+   "duration": 6.3,
+   "word_first": 0.3,
+   "word_second": 1.4003333333333334,
+   "example_start": 2.6006666666666667,
+   "example_duration": 3.0309583333333334
+  },
+  {
+   "id": "word18",
+   "word": "旧跡",
+   "start": 106.26666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3922916666666667,
+   "example_start": 2.5845833333333332,
+   "example_duration": 1.8941666666666668
+  },
+  {
+   "id": "word19",
+   "word": "急増",
+   "start": 111.76666666666667,
+   "duration": 5.7,
+   "word_first": 0.3,
+   "word_second": 1.3404166666666666,
+   "example_start": 2.4808333333333334,
+   "example_duration": 2.536375
+  },
+  {
+   "id": "word20",
+   "word": "急速",
+   "start": 117.46666666666667,
+   "duration": 7.0,
+   "word_first": 0.3,
+   "word_second": 1.3991666666666667,
+   "example_start": 2.598333333333333,
+   "example_duration": 3.7225
+  },
+  {
+   "id": "word21",
+   "word": "及第",
+   "start": 124.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2435416666666665,
+   "example_start": 2.2870833333333334,
+   "example_duration": 2.5067916666666665
+  },
+  {
+   "id": "word22",
+   "word": "窮地",
+   "start": 129.96666666666667,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 1.4482916666666668,
+   "example_start": 2.6965833333333333,
+   "example_duration": 2.668833333333333
+  },
+  {
+   "id": "word23",
+   "word": "急場",
+   "start": 136.0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2062916666666668,
+   "example_start": 2.2125833333333333,
+   "example_duration": 2.5012916666666665
+  },
+  {
+   "id": "word24",
+   "word": "急病",
+   "start": 141.5,
+   "duration": 7.433333333333334,
+   "word_first": 0.3,
+   "word_second": 1.482,
+   "example_start": 2.7640000000000002,
+   "example_duration": 4.004291666666667
+  },
+  {
+   "id": "word25",
+   "word": "給与",
+   "start": 148.93333333333334,
+   "duration": 8.333333333333334,
+   "word_first": 0.3,
+   "word_second": 1.289,
+   "example_start": 2.378,
+   "example_duration": 5.299375
+  },
+  {
+   "id": "word26",
+   "word": "休養",
+   "start": 157.26666666666668,
+   "duration": 7.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.4079166666666667,
+   "example_start": 2.6158333333333332,
+   "example_duration": 3.8564166666666666
+  },
+  {
+   "id": "word27",
+   "word": "給料",
+   "start": 164.4,
+   "duration": 7.366666666666666,
+   "word_first": 0.3,
+   "word_second": 1.4508333333333334,
+   "example_start": 2.7016666666666667,
+   "example_duration": 3.996166666666667
+  },
+  {
+   "id": "word28",
+   "word": "清い",
+   "start": 171.76666666666668,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.1642083333333333,
+   "example_start": 2.128416666666667,
+   "example_duration": 2.7238333333333333
+  },
+  {
+   "id": "word29",
+   "word": "今日",
+   "start": 177.3,
+   "duration": 6.033333333333333,
+   "word_first": 0.3,
+   "word_second": 0.9965416666666667,
+   "example_start": 1.7930833333333331,
+   "example_duration": 3.586625
+  },
+  {
+   "id": "word30",
+   "word": "器用",
+   "start": 183.33333333333334,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.1481666666666666,
+   "example_start": 2.0963333333333334,
+   "example_duration": 3.3841666666666668
+  }
+ ]
+}

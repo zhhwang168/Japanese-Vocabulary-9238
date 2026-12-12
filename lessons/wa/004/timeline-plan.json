@@ -1,0 +1,305 @@
+{
+ "duration": 181.59999999999997,
+ "scenes": [
+  {
+   "id": "word01",
+   "word": "笑い事",
+   "start": 0,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3958333333333333,
+   "example_start": 2.591666666666667,
+   "example_duration": 1.562125
+  },
+  {
+   "id": "word02",
+   "word": "笑い飛ばす",
+   "start": 5.5,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5622916666666666,
+   "example_start": 2.924583333333333,
+   "example_duration": 2.1584166666666667
+  },
+  {
+   "id": "word03",
+   "word": "笑い話",
+   "start": 11.233333333333334,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.5812083333333333,
+   "example_start": 2.9624166666666665,
+   "example_duration": 2.601958333333333
+  },
+  {
+   "id": "word04",
+   "word": "笑う",
+   "start": 17.46666666666667,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.0696666666666668,
+   "example_start": 1.9393333333333334,
+   "example_duration": 3.3230833333333334
+  },
+  {
+   "id": "word05",
+   "word": "草鞋",
+   "start": 23.400000000000002,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 2.547083333333333
+  },
+  {
+   "id": "word06",
+   "word": "割",
+   "start": 28.900000000000002,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 0.95,
+   "example_start": 1.7000000000000002,
+   "example_duration": 4.148958333333334
+  },
+  {
+   "id": "word07",
+   "word": "割合",
+   "start": 35.400000000000006,
+   "duration": 5.766666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2364583333333332,
+   "example_start": 2.2729166666666667,
+   "example_duration": 2.8390833333333334
+  },
+  {
+   "id": "word08",
+   "word": "割り当て",
+   "start": 41.16666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.03,
+   "example_start": 1.8599999999999999,
+   "example_duration": 1.8622916666666667
+  },
+  {
+   "id": "word09",
+   "word": "割り当てる",
+   "start": 46.66666666666667,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.385125,
+   "example_start": 2.57025,
+   "example_duration": 2.49525
+  },
+  {
+   "id": "word10",
+   "word": "割り切る",
+   "start": 52.400000000000006,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.245375,
+   "example_start": 2.29075,
+   "example_duration": 3.6085
+  },
+  {
+   "id": "word11",
+   "word": "割り切れる",
+   "start": 58.96666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.3400416666666666,
+   "example_start": 2.4800833333333334,
+   "example_duration": 1.6992916666666666
+  },
+  {
+   "id": "word12",
+   "word": "割り込む",
+   "start": 64.46666666666667,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.27,
+   "example_start": 2.34,
+   "example_duration": 1.1988333333333334
+  },
+  {
+   "id": "word13",
+   "word": "割に",
+   "start": 69.96666666666667,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.63175
+  },
+  {
+   "id": "word14",
+   "word": "割引",
+   "start": 76.3,
+   "duration": 7.1,
+   "word_first": 0.3,
+   "word_second": 1.2442083333333334,
+   "example_start": 2.2884166666666665,
+   "example_duration": 4.148958333333334
+  },
+  {
+   "id": "word15",
+   "word": "割り引く",
+   "start": 83.39999999999999,
+   "duration": 5.866666666666666,
+   "word_first": 0.3,
+   "word_second": 1.2527083333333333,
+   "example_start": 2.305416666666667,
+   "example_duration": 2.906125
+  },
+  {
+   "id": "word16",
+   "word": "割り振る",
+   "start": 89.26666666666665,
+   "duration": 6.5,
+   "word_first": 0.3,
+   "word_second": 1.277,
+   "example_start": 2.354,
+   "example_duration": 3.483875
+  },
+  {
+   "id": "word17",
+   "word": "割り前",
+   "start": 95.76666666666665,
+   "duration": 6.133333333333334,
+   "word_first": 0.3,
+   "word_second": 1.24275,
+   "example_start": 2.2855,
+   "example_duration": 3.19375
+  },
+  {
+   "id": "word18",
+   "word": "割り増し",
+   "start": 101.89999999999999,
+   "duration": 5.966666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2835416666666666,
+   "example_start": 2.3670833333333334,
+   "example_duration": 2.9483333333333333
+  },
+  {
+   "id": "word19",
+   "word": "割安",
+   "start": 107.86666666666666,
+   "duration": 5.733333333333333,
+   "word_first": 0.3,
+   "word_second": 1.19,
+   "example_start": 2.18,
+   "example_duration": 2.8722916666666665
+  },
+  {
+   "id": "word20",
+   "word": "割る",
+   "start": 113.6,
+   "duration": 6.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.010125,
+   "example_start": 1.8202500000000001,
+   "example_duration": 3.7595
+  },
+  {
+   "id": "word21",
+   "word": "悪",
+   "start": 119.83333333333333,
+   "duration": 6.266666666666667,
+   "word_first": 0.3,
+   "word_second": 1.010125,
+   "example_start": 1.8202500000000001,
+   "example_duration": 3.7745
+  },
+  {
+   "id": "word22",
+   "word": "悪い",
+   "start": 126.1,
+   "duration": 6.333333333333333,
+   "word_first": 0.3,
+   "word_second": 1.11,
+   "example_start": 2.02,
+   "example_duration": 3.6605
+  },
+  {
+   "id": "word23",
+   "word": "悪気",
+   "start": 132.43333333333334,
+   "duration": 5.5,
+   "word_first": 0.3,
+   "word_second": 1.2384166666666667,
+   "example_start": 2.2768333333333333,
+   "example_duration": 2.565125
+  },
+  {
+   "id": "word24",
+   "word": "悪口",
+   "start": 137.93333333333334,
+   "duration": 6.7,
+   "word_first": 0.3,
+   "word_second": 1.3829166666666666,
+   "example_start": 2.5658333333333334,
+   "example_duration": 3.4672083333333332
+  },
+  {
+   "id": "word25",
+   "word": "悪さ",
+   "start": 144.63333333333333,
+   "duration": 5.933333333333334,
+   "word_first": 0.3,
+   "word_second": 1.2616666666666667,
+   "example_start": 2.3233333333333333,
+   "example_duration": 2.947583333333333
+  },
+  {
+   "id": "word26",
+   "word": "悪者",
+   "start": 150.56666666666666,
+   "duration": 6.166666666666667,
+   "word_first": 0.3,
+   "word_second": 1.2880416666666668,
+   "example_start": 2.3760833333333333,
+   "example_duration": 3.1345
+  },
+  {
+   "id": "word27",
+   "word": "我",
+   "start": 156.73333333333332,
+   "duration": 6.566666666666666,
+   "word_first": 0.3,
+   "word_second": 1.0084583333333335,
+   "example_start": 1.8169166666666667,
+   "example_duration": 4.07675
+  },
+  {
+   "id": "word28",
+   "word": "我勝ちに",
+   "start": 163.29999999999998,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3707083333333334,
+   "example_start": 2.541416666666667,
+   "example_duration": 2.327125
+  },
+  {
+   "id": "word29",
+   "word": "我知らず",
+   "start": 168.83333333333331,
+   "duration": 5.533333333333333,
+   "word_first": 0.3,
+   "word_second": 1.3932916666666666,
+   "example_start": 2.5865833333333335,
+   "example_duration": 2.2716666666666665
+  },
+  {
+   "id": "word30",
+   "word": "我ながら",
+   "start": 174.36666666666665,
+   "duration": 7.233333333333333,
+   "word_first": 0.3,
+   "word_second": 1.343625,
+   "example_start": 2.48725,
+   "example_duration": 4.07675
+  }
+ ]
+}
