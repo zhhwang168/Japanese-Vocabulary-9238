@@ -4,20 +4,22 @@ Ten kana groups, 9,238 entries, 316 editable sections. Japanese narration with C
 
 ## Watch the 10 lessons
 
+[Full YouTube playlist](https://www.youtube.com/playlist?list=PLUjASI3Eo95A) · [How I made the series](https://www.youtube.com/watch?v=Mf0ktUy5mDc)
+
 The recordings are excluded from this repository. You can open [Vocabulary.xlsx](Vocabulary.xlsx) directly and inspect the bilingual cards and timing files without installing any software. The links below are for the finished lessons.
 
 | Row | Entries | Sections | Watch on YouTube |
 |---|---:|---:|---|
-| あ a |894|33| Link pending <!-- Replace this cell with [Watch](URL) for a --> |
-| か ka |1246|42| Link pending <!-- Replace this cell with [Watch](URL) for ka --> |
-| さ sa |1299|44| Link pending <!-- Replace this cell with [Watch](URL) for sa --> |
-| た ta |1348|45| Link pending <!-- Replace this cell with [Watch](URL) for ta --> |
-| な na |632|22| Link pending <!-- Replace this cell with [Watch](URL) for na --> |
-| は ha |1827|61| Link pending <!-- Replace this cell with [Watch](URL) for ha --> |
-| ま ma |903|31| Link pending <!-- Replace this cell with [Watch](URL) for ma --> |
-| や ya |562|19| Link pending <!-- Replace this cell with [Watch](URL) for ya --> |
-| ら ra |399|14| Link pending <!-- Replace this cell with [Watch](URL) for ra --> |
-| わ wa |128|5| Link pending <!-- Replace this cell with [Watch](URL) for wa --> |
+| あ a |894|33| [Watch lesson 1](https://www.youtube.com/watch?v=OlDWRtHfRkg) |
+| か ka |1246|42| [Watch lesson 2](https://www.youtube.com/watch?v=U8wnyHw038s) |
+| さ sa |1299|44| [Watch lesson 3](https://www.youtube.com/watch?v=ZxnxxaPUy9o) |
+| た ta |1348|45| [Watch lesson 4](https://www.youtube.com/watch?v=wBdKoWnU9co) |
+| な na |632|22| [Watch lesson 5](https://www.youtube.com/watch?v=7uA_CIBrD50) |
+| は ha |1827|61| [Watch lesson 6](https://www.youtube.com/watch?v=_y-VhwGdprk) |
+| ま ma |903|31| [Watch lesson 7](https://www.youtube.com/watch?v=5aqyvLow_KE) |
+| や ya |562|19| [Watch lesson 8](https://www.youtube.com/watch?v=gZcYmKHY3Xo) |
+| ら ra |399|14| [Watch lesson 9](https://www.youtube.com/watch?v=VJ2413TY3Dc) |
+| わ wa |128|5| [Watch lesson 10](https://www.youtube.com/watch?v=AcAV0Lx-fXw) |
 
 ## Rendering with the original audio packs
 
